@@ -1,0 +1,2099 @@
+{
+  "s2_bin_length_dev": [
+    {
+      "bin": "very_negative (<-5)",
+      "mean_len_dev": -0.031,
+      "std_len_dev": 0.755,
+      "pct_compression": 6.6,
+      "pct_expansion": 5.9,
+      "pct_equal": 87.5,
+      "n": 2310
+    },
+    {
+      "bin": "negative (-5 to -1)",
+      "mean_len_dev": 0.067,
+      "std_len_dev": 1.454,
+      "pct_compression": 20.9,
+      "pct_expansion": 23.4,
+      "pct_equal": 55.7,
+      "n": 25766
+    },
+    {
+      "bin": "near_zero (-1 to 1)",
+      "mean_len_dev": 0.373,
+      "std_len_dev": 1.865,
+      "pct_compression": 23.8,
+      "pct_expansion": 37.5,
+      "pct_equal": 38.7,
+      "n": 11658
+    },
+    {
+      "bin": "positive (1 to 5)",
+      "mean_len_dev": 0.987,
+      "std_len_dev": 2.39,
+      "pct_compression": 26.0,
+      "pct_expansion": 57.3,
+      "pct_equal": 16.7,
+      "n": 10257
+    },
+    {
+      "bin": "high (5 to 10)",
+      "mean_len_dev": 1.667,
+      "std_len_dev": 2.593,
+      "pct_compression": 20.3,
+      "pct_expansion": 67.2,
+      "pct_equal": 12.5,
+      "n": 4039
+    },
+    {
+      "bin": "very_high (>10)",
+      "mean_len_dev": 2.044,
+      "std_len_dev": 2.807,
+      "pct_compression": 16.0,
+      "pct_expansion": 70.0,
+      "pct_equal": 14.0,
+      "n": 819
+    }
+  ],
+  "rank_zone_length_dev": [
+    {
+      "zone": "exact_match (rank 1)",
+      "mean_len_dev": 0.0,
+      "pct_compression": 0.0,
+      "pct_expansion": 0.0,
+      "mean_s2": -2.948,
+      "n": 15289
+    },
+    {
+      "zone": "near_miss (rank 2-5)",
+      "mean_len_dev": -0.069,
+      "pct_compression": 38.5,
+      "pct_expansion": 34.7,
+      "mean_s2": -2.122,
+      "n": 12175
+    },
+    {
+      "zone": "moderate (rank 6-20)",
+      "mean_len_dev": 0.349,
+      "pct_compression": 32.1,
+      "pct_expansion": 46.1,
+      "mean_s2": -0.544,
+      "n": 8450
+    },
+    {
+      "zone": "distant (rank 21-100)",
+      "mean_len_dev": 0.734,
+      "pct_compression": 28.2,
+      "pct_expansion": 54.6,
+      "mean_s2": 1.004,
+      "n": 7749
+    },
+    {
+      "zone": "extreme (rank >100)",
+      "mean_len_dev": 1.496,
+      "pct_compression": 21.0,
+      "pct_expansion": 65.7,
+      "mean_s2": 4.295,
+      "n": 11186
+    }
+  ],
+  "era_stats": {
+    "romantic": {
+      "mean_len_dev_all": 0.456,
+      "mean_len_dev_high_s2": 1.396,
+      "pct_compression_high_s2": 21.1,
+      "n_all": 3944,
+      "n_high_s2": 834
+    },
+    "19th_century": {
+      "mean_len_dev_all": 0.491,
+      "mean_len_dev_high_s2": 1.331,
+      "pct_compression_high_s2": 23.2,
+      "n_all": 3073,
+      "n_high_s2": 671
+    },
+    "modernist": {
+      "mean_len_dev_all": 0.512,
+      "mean_len_dev_high_s2": 1.533,
+      "pct_compression_high_s2": 21.6,
+      "n_all": 2801,
+      "n_high_s2": 645
+    },
+    "beat": {
+      "mean_len_dev_all": 0.42,
+      "mean_len_dev_high_s2": 1.525,
+      "pct_compression_high_s2": 24.5,
+      "n_all": 521,
+      "n_high_s2": 139
+    },
+    "confessional": {
+      "mean_len_dev_all": 0.347,
+      "mean_len_dev_high_s2": 1.289,
+      "pct_compression_high_s2": 26.4,
+      "n_all": 519,
+      "n_high_s2": 121
+    },
+    "mid_century": {
+      "mean_len_dev_all": 0.643,
+      "mean_len_dev_high_s2": 1.582,
+      "pct_compression_high_s2": 18.0,
+      "n_all": 524,
+      "n_high_s2": 122
+    },
+    "new_york_school": {
+      "mean_len_dev_all": 0.407,
+      "mean_len_dev_high_s2": 1.327,
+      "pct_compression_high_s2": 25.9,
+      "n_all": 2506,
+      "n_high_s2": 498
+    },
+    "language": {
+      "mean_len_dev_all": 0.415,
+      "mean_len_dev_high_s2": 1.584,
+      "pct_compression_high_s2": 26.0,
+      "n_all": 446,
+      "n_high_s2": 77
+    },
+    "contemporary": {
+      "mean_len_dev_all": 0.476,
+      "mean_len_dev_high_s2": 1.487,
+      "pct_compression_high_s2": 24.2,
+      "n_all": 2849,
+      "n_high_s2": 599
+    },
+    "harlem_renaissance": {
+      "mean_len_dev_all": 0.392,
+      "mean_len_dev_high_s2": 0.983,
+      "pct_compression_high_s2": 31.8,
+      "n_all": 855,
+      "n_high_s2": 176
+    },
+    "oulipo": {
+      "mean_len_dev_all": 0.48,
+      "mean_len_dev_high_s2": 1.332,
+      "pct_compression_high_s2": 22.0,
+      "n_all": 1185,
+      "n_high_s2": 286
+    },
+    "surrealist": {
+      "mean_len_dev_all": 0.377,
+      "mean_len_dev_high_s2": 1.251,
+      "pct_compression_high_s2": 25.6,
+      "n_all": 1007,
+      "n_high_s2": 211
+    },
+    "deep_image": {
+      "mean_len_dev_all": 0.724,
+      "mean_len_dev_high_s2": 2.235,
+      "pct_compression_high_s2": 17.6,
+      "n_all": 58,
+      "n_high_s2": 17
+    },
+    "control": {
+      "mean_len_dev_all": 0.974,
+      "mean_len_dev_high_s2": 4.333,
+      "pct_compression_high_s2": 0.0,
+      "n_all": 153,
+      "n_high_s2": 12
+    },
+    "german_symbolist": {
+      "mean_len_dev_all": 0.373,
+      "mean_len_dev_high_s2": 0.659,
+      "pct_compression_high_s2": 30.7,
+      "n_all": 303,
+      "n_high_s2": 88
+    },
+    "german_expressionist": {
+      "mean_len_dev_all": 0.445,
+      "mean_len_dev_high_s2": 1.299,
+      "pct_compression_high_s2": 21.7,
+      "n_all": 685,
+      "n_high_s2": 184
+    },
+    "german_modernist": {
+      "mean_len_dev_all": 0.302,
+      "mean_len_dev_high_s2": 1.032,
+      "pct_compression_high_s2": 25.8,
+      "n_all": 205,
+      "n_high_s2": 62
+    },
+    "victorian": {
+      "mean_len_dev_all": 0.457,
+      "mean_len_dev_high_s2": 1.287,
+      "pct_compression_high_s2": 22.3,
+      "n_all": 5505,
+      "n_high_s2": 1284
+    },
+    "haiku": {
+      "mean_len_dev_all": 0.379,
+      "mean_len_dev_high_s2": 1.185,
+      "pct_compression_high_s2": 23.1,
+      "n_all": 248,
+      "n_high_s2": 65
+    },
+    "ancient": {
+      "mean_len_dev_all": 0.521,
+      "mean_len_dev_high_s2": 1.409,
+      "pct_compression_high_s2": 20.5,
+      "n_all": 386,
+      "n_high_s2": 88
+    },
+    "prose_poetry": {
+      "mean_len_dev_all": 0.539,
+      "mean_len_dev_high_s2": 1.635,
+      "pct_compression_high_s2": 19.2,
+      "n_all": 1321,
+      "n_high_s2": 266
+    },
+    "ballad": {
+      "mean_len_dev_all": 0.207,
+      "mean_len_dev_high_s2": 0.834,
+      "pct_compression_high_s2": 32.6,
+      "n_all": 857,
+      "n_high_s2": 175
+    },
+    "song_lyrics": {
+      "mean_len_dev_all": 0.211,
+      "mean_len_dev_high_s2": 1.08,
+      "pct_compression_high_s2": 28.0,
+      "n_all": 506,
+      "n_high_s2": 75
+    },
+    "nursery_rhyme": {
+      "mean_len_dev_all": 0.398,
+      "mean_len_dev_high_s2": 1.553,
+      "pct_compression_high_s2": 21.1,
+      "n_all": 211,
+      "n_high_s2": 38
+    },
+    "metaphysical": {
+      "mean_len_dev_all": 0.47,
+      "mean_len_dev_high_s2": 1.468,
+      "pct_compression_high_s2": 23.4,
+      "n_all": 858,
+      "n_high_s2": 171
+    },
+    "early_modern": {
+      "mean_len_dev_all": 0.568,
+      "mean_len_dev_high_s2": 1.8,
+      "pct_compression_high_s2": 18.4,
+      "n_all": 1675,
+      "n_high_s2": 365
+    },
+    "spoken_word": {
+      "mean_len_dev_all": 0.308,
+      "mean_len_dev_high_s2": 0.714,
+      "pct_compression_high_s2": 30.6,
+      "n_all": 237,
+      "n_high_s2": 49
+    },
+    "found_poetry": {
+      "mean_len_dev_all": 0.278,
+      "mean_len_dev_high_s2": 1.03,
+      "pct_compression_high_s2": 32.9,
+      "n_all": 1072,
+      "n_high_s2": 167
+    },
+    "fixed_form": {
+      "mean_len_dev_all": 0.351,
+      "mean_len_dev_high_s2": 0.774,
+      "pct_compression_high_s2": 28.7,
+      "n_all": 780,
+      "n_high_s2": 164
+    },
+    "cliche_control": {
+      "mean_len_dev_all": 0.424,
+      "mean_len_dev_high_s2": 1.3,
+      "pct_compression_high_s2": 20.0,
+      "n_all": 448,
+      "n_high_s2": 70
+    },
+    "18th_century": {
+      "mean_len_dev_all": 0.627,
+      "mean_len_dev_high_s2": 1.757,
+      "pct_compression_high_s2": 15.8,
+      "n_all": 1358,
+      "n_high_s2": 304
+    },
+    "biblical": {
+      "mean_len_dev_all": 0.386,
+      "mean_len_dev_high_s2": 1.321,
+      "pct_compression_high_s2": 22.3,
+      "n_all": 1289,
+      "n_high_s2": 215
+    },
+    "concrete": {
+      "mean_len_dev_all": -0.012,
+      "mean_len_dev_high_s2": 1.122,
+      "pct_compression_high_s2": 31.7,
+      "n_all": 249,
+      "n_high_s2": 41
+    },
+    "latin_american": {
+      "mean_len_dev_all": 0.465,
+      "mean_len_dev_high_s2": 1.68,
+      "pct_compression_high_s2": 23.7,
+      "n_all": 413,
+      "n_high_s2": 97
+    },
+    "black_arts": {
+      "mean_len_dev_all": 0.417,
+      "mean_len_dev_high_s2": 1.104,
+      "pct_compression_high_s2": 20.8,
+      "n_all": 223,
+      "n_high_s2": 48
+    },
+    "korean_modernist": {
+      "mean_len_dev_all": 0.373,
+      "mean_len_dev_high_s2": 0.8,
+      "pct_compression_high_s2": 26.7,
+      "n_all": 75,
+      "n_high_s2": 15
+    },
+    "imagist": {
+      "mean_len_dev_all": 0.204,
+      "mean_len_dev_high_s2": 0.846,
+      "pct_compression_high_s2": 30.8,
+      "n_all": 284,
+      "n_high_s2": 65
+    },
+    "parody_original": {
+      "mean_len_dev_all": 0.464,
+      "mean_len_dev_high_s2": 1.293,
+      "pct_compression_high_s2": 19.5,
+      "n_all": 425,
+      "n_high_s2": 82
+    },
+    "parody": {
+      "mean_len_dev_all": 0.529,
+      "mean_len_dev_high_s2": 1.465,
+      "pct_compression_high_s2": 23.3,
+      "n_all": 624,
+      "n_high_s2": 129
+    },
+    "classical_chinese": {
+      "mean_len_dev_all": 0.526,
+      "mean_len_dev_high_s2": 1.674,
+      "pct_compression_high_s2": 19.6,
+      "n_all": 213,
+      "n_high_s2": 46
+    },
+    "persian": {
+      "mean_len_dev_all": 0.289,
+      "mean_len_dev_high_s2": 1.291,
+      "pct_compression_high_s2": 22.8,
+      "n_all": 325,
+      "n_high_s2": 79
+    },
+    "japanese_classical": {
+      "mean_len_dev_all": 0.412,
+      "mean_len_dev_high_s2": 0.692,
+      "pct_compression_high_s2": 38.5,
+      "n_all": 51,
+      "n_high_s2": 13
+    },
+    "limerick": {
+      "mean_len_dev_all": 0.115,
+      "mean_len_dev_high_s2": 0.694,
+      "pct_compression_high_s2": 29.2,
+      "n_all": 401,
+      "n_high_s2": 72
+    },
+    "old_english": {
+      "mean_len_dev_all": 0.516,
+      "mean_len_dev_high_s2": 1.551,
+      "pct_compression_high_s2": 20.6,
+      "n_all": 566,
+      "n_high_s2": 136
+    },
+    "protest_political": {
+      "mean_len_dev_all": 0.569,
+      "mean_len_dev_high_s2": 1.489,
+      "pct_compression_high_s2": 15.6,
+      "n_all": 225,
+      "n_high_s2": 45
+    },
+    "ghazal": {
+      "mean_len_dev_all": 0.689,
+      "mean_len_dev_high_s2": 2.014,
+      "pct_compression_high_s2": 20.5,
+      "n_all": 299,
+      "n_high_s2": 73
+    },
+    "war_poetry": {
+      "mean_len_dev_all": 0.588,
+      "mean_len_dev_high_s2": 1.79,
+      "pct_compression_high_s2": 14.5,
+      "n_all": 590,
+      "n_high_s2": 138
+    },
+    "postcolonial": {
+      "mean_len_dev_all": 0.201,
+      "mean_len_dev_high_s2": 0.875,
+      "pct_compression_high_s2": 28.1,
+      "n_all": 795,
+      "n_high_s2": 160
+    },
+    "dramatic_monologue": {
+      "mean_len_dev_all": 0.501,
+      "mean_len_dev_high_s2": 1.494,
+      "pct_compression_high_s2": 18.0,
+      "n_all": 4796,
+      "n_high_s2": 1011
+    },
+    "elegy": {
+      "mean_len_dev_all": 0.447,
+      "mean_len_dev_high_s2": 1.162,
+      "pct_compression_high_s2": 25.4,
+      "n_all": 1162,
+      "n_high_s2": 272
+    },
+    "clerihew": {
+      "mean_len_dev_all": 0.777,
+      "mean_len_dev_high_s2": 1.788,
+      "pct_compression_high_s2": 19.7,
+      "n_all": 211,
+      "n_high_s2": 66
+    },
+    "double_dactyl": {
+      "mean_len_dev_all": 0.194,
+      "mean_len_dev_high_s2": 1.615,
+      "pct_compression_high_s2": 10.3,
+      "n_all": 206,
+      "n_high_s2": 39
+    },
+    "ekphrastic": {
+      "mean_len_dev_all": 0.468,
+      "mean_len_dev_high_s2": 1.365,
+      "pct_compression_high_s2": 19.0,
+      "n_all": 1727,
+      "n_high_s2": 373
+    },
+    "villanelle": {
+      "mean_len_dev_all": 0.401,
+      "mean_len_dev_high_s2": 1.52,
+      "pct_compression_high_s2": 25.3,
+      "n_all": 399,
+      "n_high_s2": 75
+    },
+    "pantoum": {
+      "mean_len_dev_all": 0.529,
+      "mean_len_dev_high_s2": 1.702,
+      "pct_compression_high_s2": 21.3,
+      "n_all": 255,
+      "n_high_s2": 47
+    },
+    "triolet": {
+      "mean_len_dev_all": 0.025,
+      "mean_len_dev_high_s2": -0.211,
+      "pct_compression_high_s2": 36.8,
+      "n_all": 120,
+      "n_high_s2": 19
+    },
+    "rondeau": {
+      "mean_len_dev_all": 0.5,
+      "mean_len_dev_high_s2": 1.682,
+      "pct_compression_high_s2": 13.6,
+      "n_all": 116,
+      "n_high_s2": 22
+    },
+    "nonsense": {
+      "mean_len_dev_all": 0.295,
+      "mean_len_dev_high_s2": 0.955,
+      "pct_compression_high_s2": 23.6,
+      "n_all": 465,
+      "n_high_s2": 89
+    },
+    "procedural": {
+      "mean_len_dev_all": 0.484,
+      "mean_len_dev_high_s2": 1.708,
+      "pct_compression_high_s2": 17.7,
+      "n_all": 576,
+      "n_high_s2": 130
+    },
+    "social_media_poetry": {
+      "mean_len_dev_all": -0.023,
+      "mean_len_dev_high_s2": 2.333,
+      "pct_compression_high_s2": 16.7,
+      "n_all": 44,
+      "n_high_s2": 6
+    },
+    "objectivist": {
+      "mean_len_dev_all": 0.17,
+      "mean_len_dev_high_s2": 0.906,
+      "pct_compression_high_s2": 33.9,
+      "n_all": 629,
+      "n_high_s2": 127
+    }
+  },
+  "poet_stats": {
+    "William Wordsworth": {
+      "mean_len_dev_high_s2": 1.667,
+      "pct_compression": 11.9,
+      "pct_expansion": 61.9,
+      "n_high_s2": 42
+    },
+    "John Keats": {
+      "mean_len_dev_high_s2": 1.526,
+      "pct_compression": 18.0,
+      "pct_expansion": 67.1,
+      "n_high_s2": 511
+    },
+    "Emily Dickinson": {
+      "mean_len_dev_high_s2": 1.008,
+      "pct_compression": 26.5,
+      "pct_expansion": 57.6,
+      "n_high_s2": 132
+    },
+    "Walt Whitman": {
+      "mean_len_dev_high_s2": 1.466,
+      "pct_compression": 22.7,
+      "pct_expansion": 66.3,
+      "n_high_s2": 427
+    },
+    "Matthew Arnold": {
+      "mean_len_dev_high_s2": 0.615,
+      "pct_compression": 34.9,
+      "pct_expansion": 47.7,
+      "n_high_s2": 109
+    },
+    "Percy Bysshe Shelley": {
+      "mean_len_dev_high_s2": 1.549,
+      "pct_compression": 19.5,
+      "pct_expansion": 66.2,
+      "n_high_s2": 133
+    },
+    "T.S. Eliot": {
+      "mean_len_dev_high_s2": 1.597,
+      "pct_compression": 22.0,
+      "pct_expansion": 61.6,
+      "n_high_s2": 159
+    },
+    "William Carlos Williams": {
+      "mean_len_dev_high_s2": 0.5,
+      "pct_compression": 40.0,
+      "pct_expansion": 30.0,
+      "n_high_s2": 20
+    },
+    "Wallace Stevens": {
+      "mean_len_dev_high_s2": 1.5,
+      "pct_compression": 26.0,
+      "pct_expansion": 62.0,
+      "n_high_s2": 50
+    },
+    "Allen Ginsberg": {
+      "mean_len_dev_high_s2": 2.378,
+      "pct_compression": 22.2,
+      "pct_expansion": 73.3,
+      "n_high_s2": 45
+    },
+    "Sylvia Plath": {
+      "mean_len_dev_high_s2": 0.778,
+      "pct_compression": 29.6,
+      "pct_expansion": 55.6,
+      "n_high_s2": 27
+    },
+    "Elizabeth Bishop": {
+      "mean_len_dev_high_s2": 0.7,
+      "pct_compression": 20.0,
+      "pct_expansion": 40.0,
+      "n_high_s2": 10
+    },
+    "John Ashbery": {
+      "mean_len_dev_high_s2": 1.482,
+      "pct_compression": 24.3,
+      "pct_expansion": 63.6,
+      "n_high_s2": 272
+    },
+    "Frank O'Hara": {
+      "mean_len_dev_high_s2": 0.351,
+      "pct_compression": 39.2,
+      "pct_expansion": 36.5,
+      "n_high_s2": 74
+    },
+    "Ron Silliman": {
+      "mean_len_dev_high_s2": 0.6,
+      "pct_compression": 40.0,
+      "pct_expansion": 60.0,
+      "n_high_s2": 10
+    },
+    "Bruce Andrews": {
+      "mean_len_dev_high_s2": 1.5,
+      "pct_compression": 40.0,
+      "pct_expansion": 40.0,
+      "n_high_s2": 10
+    },
+    "Claudia Rankine": {
+      "mean_len_dev_high_s2": 0.897,
+      "pct_compression": 24.1,
+      "pct_expansion": 55.2,
+      "n_high_s2": 29
+    },
+    "Layli Long Soldier": {
+      "mean_len_dev_high_s2": 0.667,
+      "pct_compression": 33.3,
+      "pct_expansion": 66.7,
+      "n_high_s2": 15
+    },
+    "Lucille Clifton": {
+      "mean_len_dev_high_s2": 0.719,
+      "pct_compression": 31.2,
+      "pct_expansion": 59.4,
+      "n_high_s2": 64
+    },
+    "Langston Hughes": {
+      "mean_len_dev_high_s2": 0.128,
+      "pct_compression": 51.3,
+      "pct_expansion": 41.0,
+      "n_high_s2": 39
+    },
+    "Gwendolyn Brooks": {
+      "mean_len_dev_high_s2": 1.5,
+      "pct_compression": 25.0,
+      "pct_expansion": 75.0,
+      "n_high_s2": 16
+    },
+    "Georges Perec": {
+      "mean_len_dev_high_s2": 1.719,
+      "pct_compression": 18.8,
+      "pct_expansion": 75.0,
+      "n_high_s2": 32
+    },
+    "Andr\u00e9 Breton": {
+      "mean_len_dev_high_s2": 0.9,
+      "pct_compression": 50.0,
+      "pct_expansion": 50.0,
+      "n_high_s2": 10
+    },
+    "Robert Desnos": {
+      "mean_len_dev_high_s2": 2.37,
+      "pct_compression": 11.1,
+      "pct_expansion": 77.8,
+      "n_high_s2": 27
+    },
+    "Federico Garc\u00eda Lorca": {
+      "mean_len_dev_high_s2": 0.697,
+      "pct_compression": 30.3,
+      "pct_expansion": 54.5,
+      "n_high_s2": 33
+    },
+    "C\u00e9sar Vallejo": {
+      "mean_len_dev_high_s2": 1.415,
+      "pct_compression": 22.0,
+      "pct_expansion": 56.1,
+      "n_high_s2": 41
+    },
+    "Paul \u00c9luard": {
+      "mean_len_dev_high_s2": 1.35,
+      "pct_compression": 25.0,
+      "pct_expansion": 50.0,
+      "n_high_s2": 20
+    },
+    "Pablo Neruda": {
+      "mean_len_dev_high_s2": 0.917,
+      "pct_compression": 31.9,
+      "pct_expansion": 56.9,
+      "n_high_s2": 72
+    },
+    "Arthur Rimbaud": {
+      "mean_len_dev_high_s2": 1.679,
+      "pct_compression": 14.3,
+      "pct_expansion": 64.3,
+      "n_high_s2": 28
+    },
+    "Robert Bly": {
+      "mean_len_dev_high_s2": 2.235,
+      "pct_compression": 17.6,
+      "pct_expansion": 64.7,
+      "n_high_s2": 17
+    },
+    "Control": {
+      "mean_len_dev_high_s2": 4.333,
+      "pct_compression": 0.0,
+      "pct_expansion": 83.3,
+      "n_high_s2": 12
+    },
+    "Stefan George": {
+      "mean_len_dev_high_s2": 0.659,
+      "pct_compression": 30.7,
+      "pct_expansion": 54.5,
+      "n_high_s2": 88
+    },
+    "Georg Trakl": {
+      "mean_len_dev_high_s2": 1.055,
+      "pct_compression": 28.8,
+      "pct_expansion": 52.1,
+      "n_high_s2": 73
+    },
+    "Rainer Maria Rilke": {
+      "mean_len_dev_high_s2": 1.032,
+      "pct_compression": 25.8,
+      "pct_expansion": 53.2,
+      "n_high_s2": 62
+    },
+    "Gerard Manley Hopkins": {
+      "mean_len_dev_high_s2": 1.554,
+      "pct_compression": 19.5,
+      "pct_expansion": 67.1,
+      "n_high_s2": 231
+    },
+    "Alfred Lord Tennyson": {
+      "mean_len_dev_high_s2": 1.613,
+      "pct_compression": 15.0,
+      "pct_expansion": 70.2,
+      "n_high_s2": 346
+    },
+    "Paul Laurence Dunbar": {
+      "mean_len_dev_high_s2": 0.545,
+      "pct_compression": 32.7,
+      "pct_expansion": 47.3,
+      "n_high_s2": 55
+    },
+    "Thomas Hardy": {
+      "mean_len_dev_high_s2": 1.278,
+      "pct_compression": 24.2,
+      "pct_expansion": 63.9,
+      "n_high_s2": 227
+    },
+    "Robert Browning": {
+      "mean_len_dev_high_s2": 1.474,
+      "pct_compression": 17.7,
+      "pct_expansion": 65.4,
+      "n_high_s2": 654
+    },
+    "Anne Sexton": {
+      "mean_len_dev_high_s2": 2.278,
+      "pct_compression": 22.2,
+      "pct_expansion": 72.2,
+      "n_high_s2": 18
+    },
+    "Marianne Moore": {
+      "mean_len_dev_high_s2": 1.962,
+      "pct_compression": 15.2,
+      "pct_expansion": 81.0,
+      "n_high_s2": 79
+    },
+    "Gertrude Stein": {
+      "mean_len_dev_high_s2": 1.505,
+      "pct_compression": 23.4,
+      "pct_expansion": 58.6,
+      "n_high_s2": 111
+    },
+    "E.E. Cummings": {
+      "mean_len_dev_high_s2": 0.667,
+      "pct_compression": 33.3,
+      "pct_expansion": 48.5,
+      "n_high_s2": 33
+    },
+    "Matsuo Basho": {
+      "mean_len_dev_high_s2": 1.231,
+      "pct_compression": 15.4,
+      "pct_expansion": 61.5,
+      "n_high_s2": 13
+    },
+    "Kobayashi Issa": {
+      "mean_len_dev_high_s2": 2.077,
+      "pct_compression": 15.4,
+      "pct_expansion": 76.9,
+      "n_high_s2": 13
+    },
+    "Vachel Lindsay": {
+      "mean_len_dev_high_s2": 1.917,
+      "pct_compression": 25.0,
+      "pct_expansion": 66.7,
+      "n_high_s2": 12
+    },
+    "Sappho": {
+      "mean_len_dev_high_s2": 1.771,
+      "pct_compression": 17.1,
+      "pct_expansion": 57.1,
+      "n_high_s2": 35
+    },
+    "Charles Baudelaire": {
+      "mean_len_dev_high_s2": 1.258,
+      "pct_compression": 25.8,
+      "pct_expansion": 54.8,
+      "n_high_s2": 31
+    },
+    "William Blake": {
+      "mean_len_dev_high_s2": 1.323,
+      "pct_compression": 26.2,
+      "pct_expansion": 61.6,
+      "n_high_s2": 164
+    },
+    "Edgar Allan Poe": {
+      "mean_len_dev_high_s2": 1.478,
+      "pct_compression": 17.8,
+      "pct_expansion": 63.1,
+      "n_high_s2": 157
+    },
+    "Christina Rossetti": {
+      "mean_len_dev_high_s2": 1.055,
+      "pct_compression": 26.6,
+      "pct_expansion": 60.3,
+      "n_high_s2": 199
+    },
+    "Walter de la Mare": {
+      "mean_len_dev_high_s2": 0.96,
+      "pct_compression": 20.0,
+      "pct_expansion": 52.0,
+      "n_high_s2": 25
+    },
+    "Claude McKay": {
+      "mean_len_dev_high_s2": 1.345,
+      "pct_compression": 22.4,
+      "pct_expansion": 62.1,
+      "n_high_s2": 58
+    },
+    "Countee Cullen": {
+      "mean_len_dev_high_s2": 1.219,
+      "pct_compression": 28.1,
+      "pct_expansion": 64.1,
+      "n_high_s2": 64
+    },
+    "Robert Burns": {
+      "mean_len_dev_high_s2": 0.692,
+      "pct_compression": 26.9,
+      "pct_expansion": 51.9,
+      "n_high_s2": 52
+    },
+    "Philip Larkin": {
+      "mean_len_dev_high_s2": 1.577,
+      "pct_compression": 15.4,
+      "pct_expansion": 69.2,
+      "n_high_s2": 26
+    },
+    "Seamus Heaney": {
+      "mean_len_dev_high_s2": 1.818,
+      "pct_compression": 18.2,
+      "pct_expansion": 69.7,
+      "n_high_s2": 33
+    },
+    "Wislawa Szymborska": {
+      "mean_len_dev_high_s2": 2.481,
+      "pct_compression": 18.5,
+      "pct_expansion": 77.8,
+      "n_high_s2": 27
+    },
+    "Mary Oliver": {
+      "mean_len_dev_high_s2": 1.0,
+      "pct_compression": 32.4,
+      "pct_expansion": 51.4,
+      "n_high_s2": 37
+    },
+    "W.B. Yeats": {
+      "mean_len_dev_high_s2": 1.602,
+      "pct_compression": 21.2,
+      "pct_expansion": 65.3,
+      "n_high_s2": 118
+    },
+    "Robert Frost": {
+      "mean_len_dev_high_s2": 1.726,
+      "pct_compression": 17.1,
+      "pct_expansion": 74.4,
+      "n_high_s2": 117
+    },
+    "Traditional (Scottish ballad)": {
+      "mean_len_dev_high_s2": 0.791,
+      "pct_compression": 33.8,
+      "pct_expansion": 52.5,
+      "n_high_s2": 139
+    },
+    "Traditional (English/Scottish ballad)": {
+      "mean_len_dev_high_s2": 1.0,
+      "pct_compression": 27.8,
+      "pct_expansion": 61.1,
+      "n_high_s2": 36
+    },
+    "Carolyn Forch\u00e9": {
+      "mean_len_dev_high_s2": 1.643,
+      "pct_compression": 7.1,
+      "pct_expansion": 71.4,
+      "n_high_s2": 14
+    },
+    "Russell Edson": {
+      "mean_len_dev_high_s2": 1.918,
+      "pct_compression": 14.3,
+      "pct_expansion": 63.3,
+      "n_high_s2": 49
+    },
+    "William Shakespeare": {
+      "mean_len_dev_high_s2": 1.439,
+      "pct_compression": 23.2,
+      "pct_expansion": 64.6,
+      "n_high_s2": 82
+    },
+    "John Milton": {
+      "mean_len_dev_high_s2": 1.446,
+      "pct_compression": 21.7,
+      "pct_expansion": 66.3,
+      "n_high_s2": 83
+    },
+    "Edna St. Vincent Millay": {
+      "mean_len_dev_high_s2": 2.15,
+      "pct_compression": 10.0,
+      "pct_expansion": 85.0,
+      "n_high_s2": 20
+    },
+    "Traditional (American folk)": {
+      "mean_len_dev_high_s2": 1.16,
+      "pct_compression": 16.0,
+      "pct_expansion": 64.0,
+      "n_high_s2": 25
+    },
+    "Traditional (American sea chanty)": {
+      "mean_len_dev_high_s2": 0.565,
+      "pct_compression": 43.5,
+      "pct_expansion": 47.8,
+      "n_high_s2": 23
+    },
+    "Brewster Higley": {
+      "mean_len_dev_high_s2": 1.444,
+      "pct_compression": 25.9,
+      "pct_expansion": 55.6,
+      "n_high_s2": 27
+    },
+    "Traditional (English)": {
+      "mean_len_dev_high_s2": 1.553,
+      "pct_compression": 21.1,
+      "pct_expansion": 63.2,
+      "n_high_s2": 38
+    },
+    "Killarney Clary": {
+      "mean_len_dev_high_s2": 1.167,
+      "pct_compression": 20.8,
+      "pct_expansion": 66.7,
+      "n_high_s2": 24
+    },
+    "Rae Armantrout": {
+      "mean_len_dev_high_s2": 1.0,
+      "pct_compression": 25.0,
+      "pct_expansion": 65.0,
+      "n_high_s2": 20
+    },
+    "David Antin": {
+      "mean_len_dev_high_s2": 0.688,
+      "pct_compression": 37.5,
+      "pct_expansion": 50.0,
+      "n_high_s2": 16
+    },
+    "John Donne": {
+      "mean_len_dev_high_s2": 2.135,
+      "pct_compression": 10.4,
+      "pct_expansion": 81.2,
+      "n_high_s2": 96
+    },
+    "George Herbert": {
+      "mean_len_dev_high_s2": 1.458,
+      "pct_compression": 25.0,
+      "pct_expansion": 64.6,
+      "n_high_s2": 48
+    },
+    "Thomas Wyatt": {
+      "mean_len_dev_high_s2": 1.868,
+      "pct_compression": 17.6,
+      "pct_expansion": 65.9,
+      "n_high_s2": 91
+    },
+    "Matsuo Bash\u014d": {
+      "mean_len_dev_high_s2": 0.385,
+      "pct_compression": 38.5,
+      "pct_expansion": 46.2,
+      "n_high_s2": 13
+    },
+    "Charles Darwin (found text)": {
+      "mean_len_dev_high_s2": 0.9,
+      "pct_compression": 35.0,
+      "pct_expansion": 45.0,
+      "n_high_s2": 20
+    },
+    "Anonymous (KJV, found text)": {
+      "mean_len_dev_high_s2": 1.652,
+      "pct_compression": 21.7,
+      "pct_expansion": 56.5,
+      "n_high_s2": 23
+    },
+    "Thomas Jefferson (found text)": {
+      "mean_len_dev_high_s2": -1.857,
+      "pct_compression": 64.3,
+      "pct_expansion": 14.3,
+      "n_high_s2": 14
+    },
+    "Anonymous (found text)": {
+      "mean_len_dev_high_s2": 1.56,
+      "pct_compression": 32.0,
+      "pct_expansion": 57.3,
+      "n_high_s2": 75
+    },
+    "Isaac Newton (found text)": {
+      "mean_len_dev_high_s2": 0.909,
+      "pct_compression": 18.2,
+      "pct_expansion": 45.5,
+      "n_high_s2": 22
+    },
+    "John Berryman": {
+      "mean_len_dev_high_s2": 1.52,
+      "pct_compression": 32.0,
+      "pct_expansion": 68.0,
+      "n_high_s2": 25
+    },
+    "Robert Lowell": {
+      "mean_len_dev_high_s2": 1.7,
+      "pct_compression": 25.0,
+      "pct_expansion": 65.0,
+      "n_high_s2": 20
+    },
+    "Andrew Marvell": {
+      "mean_len_dev_high_s2": 1.111,
+      "pct_compression": 38.9,
+      "pct_expansion": 50.0,
+      "n_high_s2": 18
+    },
+    "Ben Jonson": {
+      "mean_len_dev_high_s2": 0.884,
+      "pct_compression": 25.6,
+      "pct_expansion": 58.1,
+      "n_high_s2": 43
+    },
+    "Edmund Spenser": {
+      "mean_len_dev_high_s2": 1.722,
+      "pct_compression": 11.1,
+      "pct_expansion": 66.7,
+      "n_high_s2": 18
+    },
+    "Oscar Wilde": {
+      "mean_len_dev_high_s2": 1.111,
+      "pct_compression": 27.8,
+      "pct_expansion": 50.0,
+      "n_high_s2": 18
+    },
+    "Edwin Arlington Robinson": {
+      "mean_len_dev_high_s2": 0.304,
+      "pct_compression": 41.3,
+      "pct_expansion": 41.3,
+      "n_high_s2": 46
+    },
+    "Ernest Dowson": {
+      "mean_len_dev_high_s2": 0.87,
+      "pct_compression": 17.4,
+      "pct_expansion": 60.9,
+      "n_high_s2": 23
+    },
+    "William Ernest Henley": {
+      "mean_len_dev_high_s2": 1.583,
+      "pct_compression": 18.8,
+      "pct_expansion": 56.2,
+      "n_high_s2": 48
+    },
+    "Dante Gabriel Rossetti": {
+      "mean_len_dev_high_s2": 1.015,
+      "pct_compression": 19.4,
+      "pct_expansion": 56.7,
+      "n_high_s2": 67
+    },
+    "Austin Dobson": {
+      "mean_len_dev_high_s2": 0.957,
+      "pct_compression": 30.4,
+      "pct_expansion": 56.5,
+      "n_high_s2": 23
+    },
+    "Rudyard Kipling": {
+      "mean_len_dev_high_s2": 0.911,
+      "pct_compression": 26.8,
+      "pct_expansion": 55.4,
+      "n_high_s2": 56
+    },
+    "Alfred, Lord Tennyson": {
+      "mean_len_dev_high_s2": 1.151,
+      "pct_compression": 21.3,
+      "pct_expansion": 64.4,
+      "n_high_s2": 239
+    },
+    "Synthetic (research test case)": {
+      "mean_len_dev_high_s2": 1.574,
+      "pct_compression": 17.0,
+      "pct_expansion": 66.0,
+      "n_high_s2": 47
+    },
+    "Christopher Smart": {
+      "mean_len_dev_high_s2": 1.538,
+      "pct_compression": 11.8,
+      "pct_expansion": 62.4,
+      "n_high_s2": 93
+    },
+    "Samuel Taylor Coleridge": {
+      "mean_len_dev_high_s2": 0.839,
+      "pct_compression": 26.8,
+      "pct_expansion": 58.9,
+      "n_high_s2": 56
+    },
+    "Felicia Hemans": {
+      "mean_len_dev_high_s2": 1.0,
+      "pct_compression": 21.2,
+      "pct_expansion": 63.6,
+      "n_high_s2": 33
+    },
+    "Carl Sandburg": {
+      "mean_len_dev_high_s2": 1.739,
+      "pct_compression": 26.1,
+      "pct_expansion": 69.6,
+      "n_high_s2": 23
+    },
+    "Hart Crane": {
+      "mean_len_dev_high_s2": 1.387,
+      "pct_compression": 18.9,
+      "pct_expansion": 64.2,
+      "n_high_s2": 106
+    },
+    "Anonymous (Hebrew Bible)": {
+      "mean_len_dev_high_s2": 1.354,
+      "pct_compression": 21.7,
+      "pct_expansion": 65.8,
+      "n_high_s2": 161
+    },
+    "Pablo Neruda (trans. W.S. Merwin)": {
+      "mean_len_dev_high_s2": 2.409,
+      "pct_compression": 18.2,
+      "pct_expansion": 72.7,
+      "n_high_s2": 22
+    },
+    "Federico Garc\u00eda Lorca (trans. Stephen Spender & J.L. Gili)": {
+      "mean_len_dev_high_s2": 0.938,
+      "pct_compression": 31.2,
+      "pct_expansion": 56.2,
+      "n_high_s2": 16
+    },
+    "C\u00e9sar Vallejo (trans. Thomas Merton)": {
+      "mean_len_dev_high_s2": 1.706,
+      "pct_compression": 20.6,
+      "pct_expansion": 61.8,
+      "n_high_s2": 34
+    },
+    "Amiri Baraka (LeRoi Jones)": {
+      "mean_len_dev_high_s2": 1.152,
+      "pct_compression": 21.2,
+      "pct_expansion": 60.6,
+      "n_high_s2": 33
+    },
+    "Ko Un (trans. Brother Anthony of Taiz\u00e9)": {
+      "mean_len_dev_high_s2": 0.8,
+      "pct_compression": 26.7,
+      "pct_expansion": 60.0,
+      "n_high_s2": 15
+    },
+    "Amy Lowell": {
+      "mean_len_dev_high_s2": 0.878,
+      "pct_compression": 31.7,
+      "pct_expansion": 48.8,
+      "n_high_s2": 41
+    },
+    "Homer (trans. Alexander Pope)": {
+      "mean_len_dev_high_s2": 0.9,
+      "pct_compression": 30.0,
+      "pct_expansion": 70.0,
+      "n_high_s2": 20
+    },
+    "Anonymous (trans. Francis B. Gummere)": {
+      "mean_len_dev_high_s2": 1.333,
+      "pct_compression": 18.2,
+      "pct_expansion": 60.6,
+      "n_high_s2": 33
+    },
+    "Phillis Wheatley": {
+      "mean_len_dev_high_s2": 1.083,
+      "pct_compression": 29.2,
+      "pct_expansion": 58.3,
+      "n_high_s2": 24
+    },
+    "Gregory Corso": {
+      "mean_len_dev_high_s2": 1.074,
+      "pct_compression": 22.2,
+      "pct_expansion": 57.4,
+      "n_high_s2": 54
+    },
+    "Lawrence Ferlinghetti": {
+      "mean_len_dev_high_s2": 1.423,
+      "pct_compression": 23.1,
+      "pct_expansion": 65.4,
+      "n_high_s2": 26
+    },
+    "Gottfried Benn": {
+      "mean_len_dev_high_s2": 1.574,
+      "pct_compression": 17.0,
+      "pct_expansion": 68.1,
+      "n_high_s2": 47
+    },
+    "Georg Heym": {
+      "mean_len_dev_high_s2": 1.375,
+      "pct_compression": 17.2,
+      "pct_expansion": 64.1,
+      "n_high_s2": 64
+    },
+    "Isaac Watts": {
+      "mean_len_dev_high_s2": 0.927,
+      "pct_compression": 19.5,
+      "pct_expansion": 68.3,
+      "n_high_s2": 41
+    },
+    "Lewis Carroll": {
+      "mean_len_dev_high_s2": 1.232,
+      "pct_compression": 22.6,
+      "pct_expansion": 57.1,
+      "n_high_s2": 177
+    },
+    "Robert Southey": {
+      "mean_len_dev_high_s2": 1.659,
+      "pct_compression": 19.5,
+      "pct_expansion": 68.3,
+      "n_high_s2": 41
+    },
+    "Alexander Pope": {
+      "mean_len_dev_high_s2": 1.631,
+      "pct_compression": 18.8,
+      "pct_expansion": 67.5,
+      "n_high_s2": 160
+    },
+    "Louise Gluck": {
+      "mean_len_dev_high_s2": 3.057,
+      "pct_compression": 8.6,
+      "pct_expansion": 80.0,
+      "n_high_s2": 35
+    },
+    "Carolyn Forche": {
+      "mean_len_dev_high_s2": 1.822,
+      "pct_compression": 15.6,
+      "pct_expansion": 73.3,
+      "n_high_s2": 45
+    },
+    "Christian B\u00f6k": {
+      "mean_len_dev_high_s2": 1.813,
+      "pct_compression": 13.3,
+      "pct_expansion": 69.3,
+      "n_high_s2": 75
+    },
+    "Raymond Queneau": {
+      "mean_len_dev_high_s2": 1.571,
+      "pct_compression": 9.5,
+      "pct_expansion": 81.0,
+      "n_high_s2": 21
+    },
+    "Jean Lescure": {
+      "mean_len_dev_high_s2": 0.407,
+      "pct_compression": 37.0,
+      "pct_expansion": 51.9,
+      "n_high_s2": 27
+    },
+    "Charles Bernstein": {
+      "mean_len_dev_high_s2": 1.086,
+      "pct_compression": 28.6,
+      "pct_expansion": 57.1,
+      "n_high_s2": 35
+    },
+    "Lorine Niedecker": {
+      "mean_len_dev_high_s2": 0.75,
+      "pct_compression": 30.6,
+      "pct_expansion": 52.8,
+      "n_high_s2": 36
+    },
+    "Du Fu": {
+      "mean_len_dev_high_s2": 1.812,
+      "pct_compression": 25.0,
+      "pct_expansion": 56.2,
+      "n_high_s2": 16
+    },
+    "Cui Hao": {
+      "mean_len_dev_high_s2": 1.333,
+      "pct_compression": 20.0,
+      "pct_expansion": 60.0,
+      "n_high_s2": 15
+    },
+    "Omar Khayyam (trans. FitzGerald, 1859)": {
+      "mean_len_dev_high_s2": 1.291,
+      "pct_compression": 22.8,
+      "pct_expansion": 62.0,
+      "n_high_s2": 79
+    },
+    "Anonymous (limerick tradition)": {
+      "mean_len_dev_high_s2": 0.529,
+      "pct_compression": 35.3,
+      "pct_expansion": 58.8,
+      "n_high_s2": 17
+    },
+    "Caedmon (trans. anon.)": {
+      "mean_len_dev_high_s2": 2.222,
+      "pct_compression": 22.2,
+      "pct_expansion": 72.2,
+      "n_high_s2": 18
+    },
+    "Anonymous (Old English, trans. anon.)": {
+      "mean_len_dev_high_s2": 1.375,
+      "pct_compression": 18.8,
+      "pct_expansion": 81.2,
+      "n_high_s2": 16
+    },
+    "Emma Lazarus": {
+      "mean_len_dev_high_s2": 1.64,
+      "pct_compression": 16.0,
+      "pct_expansion": 68.0,
+      "n_high_s2": 25
+    },
+    "Maya Angelou": {
+      "mean_len_dev_high_s2": 1.3,
+      "pct_compression": 15.0,
+      "pct_expansion": 75.0,
+      "n_high_s2": 20
+    },
+    "Charles Bukowski": {
+      "mean_len_dev_high_s2": 0.75,
+      "pct_compression": 33.3,
+      "pct_expansion": 66.7,
+      "n_high_s2": 12
+    },
+    "Heather McHugh": {
+      "mean_len_dev_high_s2": 1.604,
+      "pct_compression": 27.1,
+      "pct_expansion": 62.5,
+      "n_high_s2": 48
+    },
+    "Anonymous": {
+      "mean_len_dev_high_s2": 0.583,
+      "pct_compression": 25.0,
+      "pct_expansion": 33.3,
+      "n_high_s2": 24
+    },
+    "Edward Lear": {
+      "mean_len_dev_high_s2": 0.864,
+      "pct_compression": 27.3,
+      "pct_expansion": 63.6,
+      "n_high_s2": 22
+    },
+    "Wilfred Owen": {
+      "mean_len_dev_high_s2": 1.718,
+      "pct_compression": 15.5,
+      "pct_expansion": 65.0,
+      "n_high_s2": 103
+    },
+    "Rupert Brooke": {
+      "mean_len_dev_high_s2": 2.0,
+      "pct_compression": 11.4,
+      "pct_expansion": 65.7,
+      "n_high_s2": 35
+    },
+    "Anonymous (trans. Hall)": {
+      "mean_len_dev_high_s2": 1.368,
+      "pct_compression": 17.5,
+      "pct_expansion": 57.9,
+      "n_high_s2": 57
+    },
+    "John Dryden": {
+      "mean_len_dev_high_s2": 2.387,
+      "pct_compression": 19.4,
+      "pct_expansion": 71.0,
+      "n_high_s2": 31
+    },
+    "Samuel Johnson": {
+      "mean_len_dev_high_s2": 2.324,
+      "pct_compression": 13.5,
+      "pct_expansion": 73.0,
+      "n_high_s2": 37
+    },
+    "Joy Harjo": {
+      "mean_len_dev_high_s2": 0.766,
+      "pct_compression": 26.6,
+      "pct_expansion": 52.1,
+      "n_high_s2": 94
+    },
+    "Derek Walcott": {
+      "mean_len_dev_high_s2": 1.04,
+      "pct_compression": 24.0,
+      "pct_expansion": 60.0,
+      "n_high_s2": 25
+    },
+    "Agha Shahid Ali": {
+      "mean_len_dev_high_s2": 0.695,
+      "pct_compression": 35.6,
+      "pct_expansion": 52.5,
+      "n_high_s2": 59
+    },
+    "Kamau Brathwaite": {
+      "mean_len_dev_high_s2": 0.885,
+      "pct_compression": 23.1,
+      "pct_expansion": 57.7,
+      "n_high_s2": 26
+    },
+    "Thomas Gray": {
+      "mean_len_dev_high_s2": 1.171,
+      "pct_compression": 31.4,
+      "pct_expansion": 62.9,
+      "n_high_s2": 35
+    },
+    "A.E. Housman": {
+      "mean_len_dev_high_s2": 2.0,
+      "pct_compression": 22.2,
+      "pct_expansion": 74.1,
+      "n_high_s2": 27
+    },
+    "Edmund Clerihew Bentley": {
+      "mean_len_dev_high_s2": 1.467,
+      "pct_compression": 33.3,
+      "pct_expansion": 66.7,
+      "n_high_s2": 15
+    },
+    "Synthetic (clerihew test case)": {
+      "mean_len_dev_high_s2": 1.882,
+      "pct_compression": 15.7,
+      "pct_expansion": 72.5,
+      "n_high_s2": 51
+    },
+    "Synthetic (double dactyl test case)": {
+      "mean_len_dev_high_s2": 1.615,
+      "pct_compression": 10.3,
+      "pct_expansion": 76.9,
+      "n_high_s2": 39
+    },
+    "Robinson Jeffers": {
+      "mean_len_dev_high_s2": 1.276,
+      "pct_compression": 27.6,
+      "pct_expansion": 55.2,
+      "n_high_s2": 29
+    },
+    "Anne Carson": {
+      "mean_len_dev_high_s2": 0.529,
+      "pct_compression": 41.2,
+      "pct_expansion": 47.1,
+      "n_high_s2": 17
+    },
+    "Algernon Charles Swinburne": {
+      "mean_len_dev_high_s2": 1.549,
+      "pct_compression": 18.8,
+      "pct_expansion": 67.7,
+      "n_high_s2": 133
+    },
+    "Anonymous (trans. E.V. Gordon)": {
+      "mean_len_dev_high_s2": 1.578,
+      "pct_compression": 24.4,
+      "pct_expansion": 73.3,
+      "n_high_s2": 45
+    },
+    "Arthur Symons": {
+      "mean_len_dev_high_s2": -1.0,
+      "pct_compression": 36.4,
+      "pct_expansion": 18.2,
+      "n_high_s2": 11
+    },
+    "John McCrae": {
+      "mean_len_dev_high_s2": 1.682,
+      "pct_compression": 13.6,
+      "pct_expansion": 72.7,
+      "n_high_s2": 22
+    },
+    "Adelaide Crapsey": {
+      "mean_len_dev_high_s2": 1.412,
+      "pct_compression": 17.6,
+      "pct_expansion": 64.7,
+      "n_high_s2": 17
+    },
+    "Anonymous (KJV translation)": {
+      "mean_len_dev_high_s2": 1.222,
+      "pct_compression": 24.1,
+      "pct_expansion": 68.5,
+      "n_high_s2": 54
+    },
+    "Kenneth Koch": {
+      "mean_len_dev_high_s2": 0.556,
+      "pct_compression": 33.3,
+      "pct_expansion": 51.9,
+      "n_high_s2": 27
+    },
+    "Harryette Mullen": {
+      "mean_len_dev_high_s2": 1.184,
+      "pct_compression": 20.4,
+      "pct_expansion": 65.3,
+      "n_high_s2": 49
+    },
+    "Barrett Watten": {
+      "mean_len_dev_high_s2": 2.429,
+      "pct_compression": 7.1,
+      "pct_expansion": 85.7,
+      "n_high_s2": 14
+    },
+    "Wis\u0142awa Szymborska": {
+      "mean_len_dev_high_s2": 1.585,
+      "pct_compression": 30.2,
+      "pct_expansion": 62.3,
+      "n_high_s2": 53
+    },
+    "Synthetic (scientific register test case)": {
+      "mean_len_dev_high_s2": 2.081,
+      "pct_compression": 19.8,
+      "pct_expansion": 68.6,
+      "n_high_s2": 86
+    },
+    "Sonia Sanchez": {
+      "mean_len_dev_high_s2": 1.0,
+      "pct_compression": 20.0,
+      "pct_expansion": 60.0,
+      "n_high_s2": 15
+    },
+    "Synthetic (OuLiPo N+7 test case)": {
+      "mean_len_dev_high_s2": 1.206,
+      "pct_compression": 29.4,
+      "pct_expansion": 52.9,
+      "n_high_s2": 34
+    },
+    "Synthetic (cliche_control test case)": {
+      "mean_len_dev_high_s2": 0.739,
+      "pct_compression": 26.1,
+      "pct_expansion": 52.2,
+      "n_high_s2": 23
+    },
+    "Synthetic (shadow-divergence test case)": {
+      "mean_len_dev_high_s2": 1.414,
+      "pct_compression": 27.6,
+      "pct_expansion": 62.1,
+      "n_high_s2": 29
+    },
+    "Found (legal boilerplate, public domain)": {
+      "mean_len_dev_high_s2": 0.385,
+      "pct_compression": 46.2,
+      "pct_expansion": 46.2,
+      "n_high_s2": 13
+    },
+    "Synthetic (shadow-poem meta-poem)": {
+      "mean_len_dev_high_s2": 2.513,
+      "pct_compression": 17.9,
+      "pct_expansion": 69.2,
+      "n_high_s2": 39
+    },
+    "Barbara Guest": {
+      "mean_len_dev_high_s2": 2.4,
+      "pct_compression": 12.0,
+      "pct_expansion": 86.0,
+      "n_high_s2": 50
+    },
+    "Ted Berrigan": {
+      "mean_len_dev_high_s2": 1.469,
+      "pct_compression": 21.9,
+      "pct_expansion": 62.5,
+      "n_high_s2": 32
+    },
+    "James Schuyler": {
+      "mean_len_dev_high_s2": 1.36,
+      "pct_compression": 28.0,
+      "pct_expansion": 60.0,
+      "n_high_s2": 25
+    },
+    "Anne Waldman": {
+      "mean_len_dev_high_s2": 0.889,
+      "pct_compression": 27.8,
+      "pct_expansion": 66.7,
+      "n_high_s2": 18
+    },
+    "Robert Creeley": {
+      "mean_len_dev_high_s2": 0.714,
+      "pct_compression": 42.9,
+      "pct_expansion": 35.7,
+      "n_high_s2": 14
+    },
+    "William Stafford": {
+      "mean_len_dev_high_s2": 1.566,
+      "pct_compression": 18.4,
+      "pct_expansion": 64.5,
+      "n_high_s2": 76
+    },
+    "C.K. Williams": {
+      "mean_len_dev_high_s2": 1.723,
+      "pct_compression": 27.7,
+      "pct_expansion": 68.1,
+      "n_high_s2": 47
+    },
+    "George Oppen": {
+      "mean_len_dev_high_s2": 0.862,
+      "pct_compression": 36.2,
+      "pct_expansion": 58.6,
+      "n_high_s2": 58
+    },
+    "Galway Kinnell": {
+      "mean_len_dev_high_s2": 1.5,
+      "pct_compression": 15.0,
+      "pct_expansion": 67.5,
+      "n_high_s2": 40
+    },
+    "Jack Gilbert": {
+      "mean_len_dev_high_s2": 1.615,
+      "pct_compression": 23.1,
+      "pct_expansion": 69.2,
+      "n_high_s2": 26
+    },
+    "Henry Vaughan": {
+      "mean_len_dev_high_s2": 1.3,
+      "pct_compression": 30.0,
+      "pct_expansion": 63.3,
+      "n_high_s2": 30
+    },
+    "Thomas Traherne": {
+      "mean_len_dev_high_s2": 1.519,
+      "pct_compression": 18.5,
+      "pct_expansion": 63.0,
+      "n_high_s2": 27
+    },
+    "Richard Crashaw": {
+      "mean_len_dev_high_s2": 1.312,
+      "pct_compression": 18.8,
+      "pct_expansion": 68.8,
+      "n_high_s2": 16
+    },
+    "Francis Thompson": {
+      "mean_len_dev_high_s2": 0.72,
+      "pct_compression": 28.0,
+      "pct_expansion": 53.3,
+      "n_high_s2": 75
+    },
+    "Michael Drayton": {
+      "mean_len_dev_high_s2": 1.903,
+      "pct_compression": 19.4,
+      "pct_expansion": 71.0,
+      "n_high_s2": 31
+    },
+    "Anne Bradstreet": {
+      "mean_len_dev_high_s2": 0.742,
+      "pct_compression": 35.5,
+      "pct_expansion": 51.6,
+      "n_high_s2": 31
+    },
+    "Thomas Campion": {
+      "mean_len_dev_high_s2": 2.286,
+      "pct_compression": 7.1,
+      "pct_expansion": 89.3,
+      "n_high_s2": 28
+    },
+    "Samuel Daniel": {
+      "mean_len_dev_high_s2": 2.414,
+      "pct_compression": 13.8,
+      "pct_expansion": 82.8,
+      "n_high_s2": 29
+    },
+    "Synthetic (procedural test case)": {
+      "mean_len_dev_high_s2": 1.49,
+      "pct_compression": 20.4,
+      "pct_expansion": 67.3,
+      "n_high_s2": 49
+    },
+    "Hesiod (trans. Mair, 1908)": {
+      "mean_len_dev_high_s2": 1.038,
+      "pct_compression": 19.2,
+      "pct_expansion": 61.5,
+      "n_high_s2": 26
+    },
+    "Benjamin Franklin": {
+      "mean_len_dev_high_s2": 2.684,
+      "pct_compression": 5.3,
+      "pct_expansion": 89.5,
+      "n_high_s2": 19
+    },
+    "Horace (trans. Howes, 1849)": {
+      "mean_len_dev_high_s2": 1.972,
+      "pct_compression": 19.4,
+      "pct_expansion": 72.2,
+      "n_high_s2": 36
+    },
+    "Synthetic (OuLiPo lipogram test)": {
+      "mean_len_dev_high_s2": 0.909,
+      "pct_compression": 18.2,
+      "pct_expansion": 63.6,
+      "n_high_s2": 11
+    },
+    "Synthetic (OuLiPo N+7 of Dickinson)": {
+      "mean_len_dev_high_s2": 0.588,
+      "pct_compression": 23.5,
+      "pct_expansion": 70.6,
+      "n_high_s2": 17
+    },
+    "Synthetic (acrostic constraint test)": {
+      "mean_len_dev_high_s2": 2.583,
+      "pct_compression": 8.3,
+      "pct_expansion": 75.0,
+      "n_high_s2": 12
+    },
+    "Synthetic (homophonic translation test)": {
+      "mean_len_dev_high_s2": -0.636,
+      "pct_compression": 45.5,
+      "pct_expansion": 27.3,
+      "n_high_s2": 11
+    },
+    "Synthetic (stanza-break \u03b1 inheritance test)": {
+      "mean_len_dev_high_s2": 2.244,
+      "pct_compression": 15.6,
+      "pct_expansion": 75.6,
+      "n_high_s2": 45
+    },
+    "Terrance Hayes": {
+      "mean_len_dev_high_s2": 1.739,
+      "pct_compression": 26.1,
+      "pct_expansion": 65.2,
+      "n_high_s2": 23
+    },
+    "Charles Reznikoff": {
+      "mean_len_dev_high_s2": 1.194,
+      "pct_compression": 32.3,
+      "pct_expansion": 58.1,
+      "n_high_s2": 31
+    },
+    "Louis Zukofsky": {
+      "mean_len_dev_high_s2": 0.645,
+      "pct_compression": 35.5,
+      "pct_expansion": 58.1,
+      "n_high_s2": 31
+    },
+    "James Weldon Johnson": {
+      "mean_len_dev_high_s2": 0.8,
+      "pct_compression": 33.3,
+      "pct_expansion": 46.7,
+      "n_high_s2": 15
+    },
+    "Sharon Olds": {
+      "mean_len_dev_high_s2": 0.71,
+      "pct_compression": 22.6,
+      "pct_expansion": 58.1,
+      "n_high_s2": 31
+    },
+    "Ada Lim\u00f3n": {
+      "mean_len_dev_high_s2": 2.556,
+      "pct_compression": 11.1,
+      "pct_expansion": 72.2,
+      "n_high_s2": 18
+    }
+  },
+  "top_compression_tokens": [
+    {
+      "actual": "\n",
+      "predicted": " agreement",
+      "len_dev": -9,
+      "s2": 5.01,
+      "era": "found_poetry",
+      "author": "Found (legal boilerplate, public domain)"
+    },
+    {
+      "actual": " D",
+      "predicted": " Francisco",
+      "len_dev": -8,
+      "s2": 7.89,
+      "era": "postcolonial",
+      "author": "Kamau Brathwaite"
+    },
+    {
+      "actual": " jar",
+      "predicted": " wilderness",
+      "len_dev": -7,
+      "s2": 6.35,
+      "era": "modernist",
+      "author": "Wallace Stevens"
+    },
+    {
+      "actual": "\u2014",
+      "predicted": " yourself",
+      "len_dev": -7,
+      "s2": 5.51,
+      "era": "prose_poetry",
+      "author": "Claudia Rankine"
+    },
+    {
+      "actual": " but",
+      "predicted": " variations",
+      "len_dev": -7,
+      "s2": 5.31,
+      "era": "found_poetry",
+      "author": "Charles Darwin (found text)"
+    },
+    {
+      "actual": "\n",
+      "predicted": " Liberty",
+      "len_dev": -7,
+      "s2": 14.95,
+      "era": "found_poetry",
+      "author": "Thomas Jefferson (found text)"
+    },
+    {
+      "actual": "L",
+      "predicted": "playing",
+      "len_dev": -6,
+      "s2": 17.73,
+      "era": "new_york_school",
+      "author": "John Ashbery"
+    },
+    {
+      "actual": "nu",
+      "predicted": "ceivable",
+      "len_dev": -6,
+      "s2": 7.41,
+      "era": "modernist",
+      "author": "Hart Crane"
+    },
+    {
+      "actual": " he",
+      "predicted": " universe",
+      "len_dev": -6,
+      "s2": 6.84,
+      "era": "oulipo",
+      "author": "Jean Lescure"
+    },
+    {
+      "actual": " 27",
+      "predicted": " thinking",
+      "len_dev": -6,
+      "s2": 6.26,
+      "era": "new_york_school",
+      "author": "Ted Berrigan"
+    },
+    {
+      "actual": " warm",
+      "predicted": " headlights",
+      "len_dev": -6,
+      "s2": 5.58,
+      "era": "mid_century",
+      "author": "William Stafford"
+    },
+    {
+      "actual": " av",
+      "predicted": " kitchen",
+      "len_dev": -5,
+      "s2": 6.67,
+      "era": "beat",
+      "author": "Allen Ginsberg"
+    },
+    {
+      "actual": " nic",
+      "predicted": " analysis",
+      "len_dev": -5,
+      "s2": 7.38,
+      "era": "new_york_school",
+      "author": "John Ashbery"
+    },
+    {
+      "actual": "\n",
+      "predicted": "Green",
+      "len_dev": -5,
+      "s2": 7.21,
+      "era": "surrealist",
+      "author": "Federico Garc\u00eda Lorca"
+    },
+    {
+      "actual": "\n",
+      "predicted": "hafte",
+      "len_dev": -5,
+      "s2": 10.48,
+      "era": "german_symbolist",
+      "author": "Stefan George"
+    },
+    {
+      "actual": " gl",
+      "predicted": " falling",
+      "len_dev": -5,
+      "s2": 5.93,
+      "era": "romantic",
+      "author": "Walt Whitman"
+    },
+    {
+      "actual": " \u2014",
+      "predicted": " around",
+      "len_dev": -5,
+      "s2": 6.55,
+      "era": "19th_century",
+      "author": "Emily Dickinson"
+    },
+    {
+      "actual": " wit",
+      "predicted": " personal",
+      "len_dev": -5,
+      "s2": 10.07,
+      "era": "haiku",
+      "author": "Matsuo Bash\u014d"
+    },
+    {
+      "actual": " by",
+      "predicted": " through",
+      "len_dev": -5,
+      "s2": 6.85,
+      "era": "fixed_form",
+      "author": "Oscar Wilde"
+    },
+    {
+      "actual": "\n",
+      "predicted": "Where",
+      "len_dev": -5,
+      "s2": 8.15,
+      "era": "fixed_form",
+      "author": "Dante Gabriel Rossetti"
+    }
+  ],
+  "top_expansion_tokens": [
+    {
+      "actual": " interrogation",
+      "predicted": ",",
+      "len_dev": 12,
+      "s2": 7.18,
+      "era": "contemporary",
+      "author": "Philip Larkin"
+    },
+    {
+      "actual": " consciousness",
+      "predicted": " a",
+      "len_dev": 12,
+      "s2": 11.04,
+      "era": "prose_poetry",
+      "author": "Louise Gluck"
+    },
+    {
+      "actual": " extraordinary",
+      "predicted": " my",
+      "len_dev": 11,
+      "s2": 5.96,
+      "era": "prose_poetry",
+      "author": "Charles Baudelaire"
+    },
+    {
+      "actual": " understanding",
+      "predicted": "'m",
+      "len_dev": 11,
+      "s2": 5.15,
+      "era": "beat",
+      "author": "Gregory Corso"
+    },
+    {
+      "actual": " consequences",
+      "predicted": " a",
+      "len_dev": 11,
+      "s2": 18.88,
+      "era": "mid_century",
+      "author": "William Stafford"
+    },
+    {
+      "actual": " extraordinary",
+      "predicted": " for",
+      "len_dev": 10,
+      "s2": 5.17,
+      "era": "new_york_school",
+      "author": "John Ashbery"
+    },
+    {
+      "actual": " international",
+      "predicted": "ing",
+      "len_dev": 10,
+      "s2": 10.91,
+      "era": "language",
+      "author": "Bruce Andrews"
+    },
+    {
+      "actual": " sentimental",
+      "predicted": ",",
+      "len_dev": 10,
+      "s2": 9.48,
+      "era": "surrealist",
+      "author": "Robert Desnos"
+    },
+    {
+      "actual": " approximately",
+      "predicted": " the",
+      "len_dev": 10,
+      "s2": 7.73,
+      "era": "found_poetry",
+      "author": "Anonymous (found text)"
+    },
+    {
+      "actual": " observation",
+      "predicted": ",",
+      "len_dev": 10,
+      "s2": 5.96,
+      "era": "18th_century",
+      "author": "Samuel Johnson"
+    },
+    {
+      "actual": " imagination",
+      "predicted": " a",
+      "len_dev": 10,
+      "s2": 5.34,
+      "era": "modernist",
+      "author": "W.B. Yeats"
+    },
+    {
+      "actual": " underneath",
+      "predicted": ",",
+      "len_dev": 9,
+      "s2": 9.45,
+      "era": "victorian",
+      "author": "Gerard Manley Hopkins"
+    },
+    {
+      "actual": " astronomer",
+      "predicted": ",",
+      "len_dev": 9,
+      "s2": 11.5,
+      "era": "romantic",
+      "author": "Walt Whitman"
+    },
+    {
+      "actual": " illustrations",
+      "predicted": " line",
+      "len_dev": 9,
+      "s2": 6.25,
+      "era": "contemporary",
+      "author": "Wislawa Szymborska"
+    },
+    {
+      "actual": " circumstance",
+      "predicted": " the",
+      "len_dev": 9,
+      "s2": 8.92,
+      "era": "victorian",
+      "author": "William Ernest Henley"
+    },
+    {
+      "actual": " passengers",
+      "predicted": " a",
+      "len_dev": 9,
+      "s2": 13.59,
+      "era": "modernist",
+      "author": "Carl Sandburg"
+    },
+    {
+      "actual": " discussing",
+      "predicted": ",",
+      "len_dev": 9,
+      "s2": 5.94,
+      "era": "language",
+      "author": "Charles Bernstein"
+    },
+    {
+      "actual": " conquering",
+      "predicted": " a",
+      "len_dev": 9,
+      "s2": 6.66,
+      "era": "protest_political",
+      "author": "Emma Lazarus"
+    },
+    {
+      "actual": " worshipped",
+      "predicted": ",",
+      "len_dev": 9,
+      "s2": 13.09,
+      "era": "dramatic_monologue",
+      "author": "Robert Browning"
+    },
+    {
+      "actual": " alternating",
+      "predicted": " he",
+      "len_dev": 9,
+      "s2": 11.82,
+      "era": "clerihew",
+      "author": "Synthetic (clerihew test case)"
+    }
+  ],
+  "metadata": {
+    "total_tokens_analyzed": 54849,
+    "total_high_s2": 11753,
+    "overall_mean_len_dev": 0.4473,
+    "overall_pct_compression": 21.75,
+    "overall_pct_expansion": 35.92,
+    "overall_pct_equal": 42.33
+  }
+}
