@@ -1,0 +1,269 @@
+{
+  "poems_analyzed": 267,
+  "rhyming_poems": 170,
+  "total_tokens": 14011,
+  "position_profiles": {
+    "pos_0_rhyme": {
+      "n": 840,
+      "avg_entropy": 3.7322698809523773,
+      "avg_surprisal": 2.1994161904761915,
+      "avg_s2": -1.5328547619047619
+    },
+    "pos_0_free": {
+      "n": 2050,
+      "avg_entropy": 4.641857951219509,
+      "avg_surprisal": 2.875112536585366,
+      "avg_s2": -1.7667454634146313
+    },
+    "pos_-1_rhyme": {
+      "n": 840,
+      "avg_entropy": 5.309495119047617,
+      "avg_surprisal": 4.985180119047615,
+      "avg_s2": -0.3243155952380952
+    },
+    "pos_-1_free": {
+      "n": 2050,
+      "avg_entropy": 6.05703824390244,
+      "avg_surprisal": 6.024610975609759,
+      "avg_s2": -0.032428975609756126
+    },
+    "pos_-2_rhyme": {
+      "n": 835,
+      "avg_entropy": 5.7073984431137665,
+      "avg_surprisal": 5.335280598802392,
+      "avg_s2": -0.3721194011976045
+    },
+    "pos_-2_free": {
+      "n": 1991,
+      "avg_entropy": 6.447121747865396,
+      "avg_surprisal": 6.554057006529377,
+      "avg_s2": 0.10693430436966343
+    },
+    "pos_-3_rhyme": {
+      "n": 825,
+      "avg_entropy": 5.8585300606060615,
+      "avg_surprisal": 5.648344242424242,
+      "avg_s2": -0.21018557575757568
+    },
+    "pos_-3_free": {
+      "n": 1918,
+      "avg_entropy": 6.453390875912389,
+      "avg_surprisal": 6.268167883211683,
+      "avg_s2": -0.1852234619395204
+    },
+    "pos_-4_rhyme": {
+      "n": 810,
+      "avg_entropy": 6.091971975308642,
+      "avg_surprisal": 5.831507283950622,
+      "avg_s2": -0.2604641975308644
+    },
+    "pos_-4_free": {
+      "n": 1852,
+      "avg_entropy": 6.518369924406037,
+      "avg_surprisal": 6.240258423326137,
+      "avg_s2": -0.2781110691144708
+    }
+  },
+  "era_results": [
+    {
+      "era": "song_lyrics",
+      "n_rhyme": 20,
+      "n_free": 12,
+      "rhyme_avg_entropy": 1.8861649999999996,
+      "free_avg_entropy": 4.680725000000001,
+      "delta": -2.794560000000001
+    },
+    {
+      "era": "ballad",
+      "n_rhyme": 29,
+      "n_free": 45,
+      "rhyme_avg_entropy": 3.056075862068965,
+      "free_avg_entropy": 5.256086666666666,
+      "delta": -2.2000108045977007
+    },
+    {
+      "era": "new_york_school",
+      "n_rhyme": 17,
+      "n_free": 55,
+      "rhyme_avg_entropy": 2.4452235294117646,
+      "free_avg_entropy": 4.394460000000001,
+      "delta": -1.9492364705882368
+    },
+    {
+      "era": "villanelle",
+      "n_rhyme": 29,
+      "n_free": 15,
+      "rhyme_avg_entropy": 3.0818896551724135,
+      "free_avg_entropy": 4.869806666666666,
+      "delta": -1.7879170114942529
+    },
+    {
+      "era": "ghazal",
+      "n_rhyme": 13,
+      "n_free": 14,
+      "rhyme_avg_entropy": 3.3710000000000004,
+      "free_avg_entropy": 5.106892857142857,
+      "delta": -1.735892857142857
+    },
+    {
+      "era": "nonsense",
+      "n_rhyme": 22,
+      "n_free": 18,
+      "rhyme_avg_entropy": 2.766909090909091,
+      "free_avg_entropy": 4.142894444444446,
+      "delta": -1.3759853535353548
+    },
+    {
+      "era": "parody_original",
+      "n_rhyme": 20,
+      "n_free": 19,
+      "rhyme_avg_entropy": 3.03249,
+      "free_avg_entropy": 4.045494736842105,
+      "delta": -1.0130047368421051
+    },
+    {
+      "era": "parody",
+      "n_rhyme": 20,
+      "n_free": 30,
+      "rhyme_avg_entropy": 3.4342549999999994,
+      "free_avg_entropy": 4.301089999999999,
+      "delta": -0.866835
+    },
+    {
+      "era": "19th_century",
+      "n_rhyme": 50,
+      "n_free": 84,
+      "rhyme_avg_entropy": 4.027382,
+      "free_avg_entropy": 4.889465476190476,
+      "delta": -0.8620834761904757
+    },
+    {
+      "era": "postcolonial",
+      "n_rhyme": 13,
+      "n_free": 47,
+      "rhyme_avg_entropy": 4.170623076923077,
+      "free_avg_entropy": 5.006751063829787,
+      "delta": -0.8361279869067104
+    },
+    {
+      "era": "ekphrastic",
+      "n_rhyme": 17,
+      "n_free": 59,
+      "rhyme_avg_entropy": 4.35135294117647,
+      "free_avg_entropy": 5.059703389830508,
+      "delta": -0.7083504486540377
+    },
+    {
+      "era": "victorian",
+      "n_rhyme": 112,
+      "n_free": 236,
+      "rhyme_avg_entropy": 3.8858035714285712,
+      "free_avg_entropy": 4.573471610169493,
+      "delta": -0.687668038740922
+    },
+    {
+      "era": "early_modern",
+      "n_rhyme": 32,
+      "n_free": 60,
+      "rhyme_avg_entropy": 4.068178125,
+      "free_avg_entropy": 4.695480000000001,
+      "delta": -0.6273018750000006
+    },
+    {
+      "era": "modernist",
+      "n_rhyme": 55,
+      "n_free": 201,
+      "rhyme_avg_entropy": 4.9592290909090915,
+      "free_avg_entropy": 5.542061194029849,
+      "delta": -0.582832103120758
+    },
+    {
+      "era": "cliche_control",
+      "n_rhyme": 14,
+      "n_free": 18,
+      "rhyme_avg_entropy": 2.805964285714286,
+      "free_avg_entropy": 3.348188888888889,
+      "delta": -0.5422246031746032
+    },
+    {
+      "era": "harlem_renaissance",
+      "n_rhyme": 10,
+      "n_free": 48,
+      "rhyme_avg_entropy": 3.8020000000000005,
+      "free_avg_entropy": 4.319589583333333,
+      "delta": -0.5175895833333328
+    },
+    {
+      "era": "elegy",
+      "n_rhyme": 27,
+      "n_free": 45,
+      "rhyme_avg_entropy": 3.9849814814814817,
+      "free_avg_entropy": 4.470951111111111,
+      "delta": -0.4859696296296292
+    },
+    {
+      "era": "war_poetry",
+      "n_rhyme": 13,
+      "n_free": 15,
+      "rhyme_avg_entropy": 4.364176923076924,
+      "free_avg_entropy": 4.811833333333334,
+      "delta": -0.44765641025641045
+    },
+    {
+      "era": "romantic",
+      "n_rhyme": 96,
+      "n_free": 160,
+      "rhyme_avg_entropy": 4.074323958333333,
+      "free_avg_entropy": 4.520760000000001,
+      "delta": -0.4464360416666677
+    },
+    {
+      "era": "fixed_form",
+      "n_rhyme": 32,
+      "n_free": 31,
+      "rhyme_avg_entropy": 3.9330875,
+      "free_avg_entropy": 4.30571935483871,
+      "delta": -0.3726318548387102
+    },
+    {
+      "era": "contemporary",
+      "n_rhyme": 20,
+      "n_free": 107,
+      "rhyme_avg_entropy": 3.3666450000000006,
+      "free_avg_entropy": 3.6618271028037377,
+      "delta": -0.29518210280373713
+    },
+    {
+      "era": "dramatic_monologue",
+      "n_rhyme": 26,
+      "n_free": 115,
+      "rhyme_avg_entropy": 3.921119230769231,
+      "free_avg_entropy": 4.094873043478262,
+      "delta": -0.17375381270903079
+    },
+    {
+      "era": "metaphysical",
+      "n_rhyme": 18,
+      "n_free": 17,
+      "rhyme_avg_entropy": 4.344799999999999,
+      "free_avg_entropy": 4.19300588235294,
+      "delta": 0.15179411764705897
+    },
+    {
+      "era": "mid_century",
+      "n_rhyme": 17,
+      "n_free": 22,
+      "rhyme_avg_entropy": 4.928023529411766,
+      "free_avg_entropy": 3.7889681818181824,
+      "delta": 1.1390553475935832
+    },
+    {
+      "era": "found_poetry",
+      "n_rhyme": 13,
+      "n_free": 33,
+      "rhyme_avg_entropy": 4.327707692307692,
+      "free_avg_entropy": 3.033627272727272,
+      "delta": 1.2940804195804203
+    }
+  ]
+}
