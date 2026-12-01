@@ -1,0 +1,526 @@
+{
+  "n_poems": 313,
+  "n_transitions": 2703,
+  "r_abs_delta_vs_s2": 0.008989614164175423,
+  "r_log_ratio_vs_s2": 0.011100777033657291,
+  "direction_stats": {
+    "expand": {
+      "n": 652,
+      "mean_s2": -0.24618420245398773,
+      "median_s2": -0.94455,
+      "std_s2": 3.6900532644171222,
+      "mean_h": 6.825656748466257,
+      "pct_positive_s2": 0.3696319018404908
+    },
+    "compress": {
+      "n": 578,
+      "mean_s2": -0.14320017301038063,
+      "median_s2": -0.8844000000000001,
+      "std_s2": 3.5892124504025604,
+      "mean_h": 6.847467128027682,
+      "pct_positive_s2": 0.38408304498269896
+    },
+    "stable": {
+      "n": 1473,
+      "mean_s2": -0.42060386965376784,
+      "median_s2": -0.9544,
+      "std_s2": 3.5661040510592144,
+      "mean_h": 6.765074134419552,
+      "pct_positive_s2": 0.3530210454854039
+    }
+  },
+  "combo_stats": {
+    "expand_dramatic": {
+      "n": 497,
+      "mean_s2": -0.13852595573440643,
+      "pct_positive_s2": 0.36217303822937624
+    },
+    "compress_moderate": {
+      "n": 537,
+      "mean_s2": -0.09397225325884544,
+      "pct_positive_s2": 0.3854748603351955
+    },
+    "stable_small": {
+      "n": 1185,
+      "mean_s2": -0.40354042194092826,
+      "pct_positive_s2": 0.34852320675105486
+    },
+    "stable_moderate": {
+      "n": 250,
+      "mean_s2": -0.4600536,
+      "pct_positive_s2": 0.356
+    },
+    "compress_small": {
+      "n": 41,
+      "mean_s2": -0.7879658536585366,
+      "pct_positive_s2": 0.36585365853658536
+    },
+    "stable_dramatic": {
+      "n": 38,
+      "mean_s2": -0.6931763157894737,
+      "pct_positive_s2": 0.47368421052631576
+    },
+    "expand_moderate": {
+      "n": 135,
+      "mean_s2": -0.6696414814814815,
+      "pct_positive_s2": 0.3851851851851852
+    },
+    "expand_small": {
+      "n": 20,
+      "mean_s2": -0.06315500000000002,
+      "pct_positive_s2": 0.45
+    }
+  },
+  "bin_stats": {
+    "very_compress (-10 or less)": {
+      "n": 378,
+      "mean_s2": -0.32529656084656083,
+      "pct_positive_s2": 0.35714285714285715
+    },
+    "compress (-4 to -10)": {
+      "n": 297,
+      "mean_s2": -0.13404915824915825,
+      "pct_positive_s2": 0.39730639730639733
+    },
+    "stable (-3 to +3)": {
+      "n": 1298,
+      "mean_s2": -0.35538959938366715,
+      "pct_positive_s2": 0.35901386748844377
+    },
+    "expand (+4 to +10)": {
+      "n": 293,
+      "mean_s2": -0.5005361774744027,
+      "pct_positive_s2": 0.3174061433447099
+    },
+    "very_expand (+10 or more)": {
+      "n": 437,
+      "mean_s2": -0.21076384439359266,
+      "pct_positive_s2": 0.391304347826087
+    }
+  },
+  "era_stats": {
+    "romantic": {
+      "n_total": 234,
+      "compress_mean_s2": 0.32616136363636367,
+      "expand_mean_s2": 0.1812625,
+      "stable_mean_s2": -0.39916619718309854,
+      "n_compress": 44,
+      "n_expand": 48,
+      "n_stable": 142
+    },
+    "19th_century": {
+      "n_total": 120,
+      "compress_mean_s2": -0.05991212121212121,
+      "expand_mean_s2": -0.4799722222222222,
+      "stable_mean_s2": -1.5016745098039215,
+      "n_compress": 33,
+      "n_expand": 36,
+      "n_stable": 51
+    },
+    "modernist": {
+      "n_total": 244,
+      "compress_mean_s2": 0.233984,
+      "expand_mean_s2": 1.147305357142857,
+      "stable_mean_s2": -0.9837442028985508,
+      "n_compress": 50,
+      "n_expand": 56,
+      "n_stable": 138
+    },
+    "confessional": {
+      "n_total": 14,
+      "compress_mean_s2": 0.8239,
+      "expand_mean_s2": -0.54756,
+      "stable_mean_s2": -0.9899333333333333,
+      "n_compress": 6,
+      "n_expand": 5,
+      "n_stable": 3
+    },
+    "mid_century": {
+      "n_total": 36,
+      "compress_mean_s2": 0.497675,
+      "expand_mean_s2": -1.009325,
+      "stable_mean_s2": -0.21461,
+      "n_compress": 8,
+      "n_expand": 8,
+      "n_stable": 20
+    },
+    "new_york_school": {
+      "n_total": 66,
+      "compress_mean_s2": -0.3902,
+      "expand_mean_s2": 0.81756,
+      "stable_mean_s2": -0.8770611111111111,
+      "n_compress": 15,
+      "n_expand": 15,
+      "n_stable": 36
+    },
+    "contemporary": {
+      "n_total": 127,
+      "compress_mean_s2": -1.4313947368421052,
+      "expand_mean_s2": -0.2032133333333333,
+      "stable_mean_s2": -0.23781153846153846,
+      "n_compress": 19,
+      "n_expand": 30,
+      "n_stable": 78
+    },
+    "harlem_renaissance": {
+      "n_total": 52,
+      "compress_mean_s2": -0.27545,
+      "expand_mean_s2": -1.6983333333333333,
+      "stable_mean_s2": -1.3158625,
+      "n_compress": 6,
+      "n_expand": 6,
+      "n_stable": 40
+    },
+    "surrealist": {
+      "n_total": 52,
+      "compress_mean_s2": 1.3560846153846153,
+      "expand_mean_s2": 0.1190428571428572,
+      "stable_mean_s2": -0.8680199999999999,
+      "n_compress": 13,
+      "n_expand": 14,
+      "n_stable": 25
+    },
+    "victorian": {
+      "n_total": 319,
+      "compress_mean_s2": 0.29628227848101263,
+      "expand_mean_s2": -0.06373218390804597,
+      "stable_mean_s2": 0.40552614379084967,
+      "n_compress": 79,
+      "n_expand": 87,
+      "n_stable": 153
+    },
+    "haiku": {
+      "n_total": 22,
+      "compress_mean_s2": -1.7180999999999997,
+      "expand_mean_s2": -0.6590000000000001,
+      "stable_mean_s2": -0.35811249999999994,
+      "n_compress": 3,
+      "n_expand": 3,
+      "n_stable": 16
+    },
+    "ancient": {
+      "n_total": 14,
+      "compress_mean_s2": null,
+      "expand_mean_s2": 1.8147,
+      "stable_mean_s2": -0.21937500000000007,
+      "n_compress": 2,
+      "n_expand": 4,
+      "n_stable": 8
+    },
+    "prose_poetry": {
+      "n_total": 27,
+      "compress_mean_s2": 1.30532,
+      "expand_mean_s2": 0.34099999999999986,
+      "stable_mean_s2": 0.24853125000000004,
+      "n_compress": 5,
+      "n_expand": 6,
+      "n_stable": 16
+    },
+    "ballad": {
+      "n_total": 67,
+      "compress_mean_s2": -0.40690000000000015,
+      "expand_mean_s2": -3.0618,
+      "stable_mean_s2": 0.14000465116279068,
+      "n_compress": 13,
+      "n_expand": 11,
+      "n_stable": 43
+    },
+    "song_lyrics": {
+      "n_total": 29,
+      "compress_mean_s2": -1.6177142857142857,
+      "expand_mean_s2": -0.959025,
+      "stable_mean_s2": -0.048207142857142816,
+      "n_compress": 7,
+      "n_expand": 8,
+      "n_stable": 14
+    },
+    "nursery_rhyme": {
+      "n_total": 14,
+      "compress_mean_s2": null,
+      "expand_mean_s2": -0.8436,
+      "stable_mean_s2": 0.9935777777777779,
+      "n_compress": 2,
+      "n_expand": 3,
+      "n_stable": 9
+    },
+    "metaphysical": {
+      "n_total": 31,
+      "compress_mean_s2": -1.8115555555555556,
+      "expand_mean_s2": -1.3094454545454546,
+      "stable_mean_s2": -1.8295636363636363,
+      "n_compress": 9,
+      "n_expand": 11,
+      "n_stable": 11
+    },
+    "early_modern": {
+      "n_total": 85,
+      "compress_mean_s2": 0.37208095238095246,
+      "expand_mean_s2": -1.1473263157894737,
+      "stable_mean_s2": 0.015742222222222258,
+      "n_compress": 21,
+      "n_expand": 19,
+      "n_stable": 45
+    },
+    "found_poetry": {
+      "n_total": 40,
+      "compress_mean_s2": -0.9742285714285713,
+      "expand_mean_s2": -0.42349285714285706,
+      "stable_mean_s2": 0.18358947368421052,
+      "n_compress": 7,
+      "n_expand": 14,
+      "n_stable": 19
+    },
+    "fixed_form": {
+      "n_total": 58,
+      "compress_mean_s2": 0.4815416666666667,
+      "expand_mean_s2": -2.835875,
+      "stable_mean_s2": -1.4822029411764706,
+      "n_compress": 12,
+      "n_expand": 12,
+      "n_stable": 34
+    },
+    "cliche_control": {
+      "n_total": 28,
+      "compress_mean_s2": -1.7903428571428572,
+      "expand_mean_s2": -0.3628375,
+      "stable_mean_s2": -1.3201615384615384,
+      "n_compress": 7,
+      "n_expand": 8,
+      "n_stable": 13
+    },
+    "18th_century": {
+      "n_total": 48,
+      "compress_mean_s2": -0.94009375,
+      "expand_mean_s2": -0.09897000000000003,
+      "stable_mean_s2": -0.1685590909090909,
+      "n_compress": 16,
+      "n_expand": 10,
+      "n_stable": 22
+    },
+    "biblical": {
+      "n_total": 26,
+      "compress_mean_s2": -2.2112,
+      "expand_mean_s2": 0.5907857142857144,
+      "stable_mean_s2": -0.6750999999999999,
+      "n_compress": 4,
+      "n_expand": 7,
+      "n_stable": 15
+    },
+    "concrete": {
+      "n_total": 20,
+      "compress_mean_s2": null,
+      "expand_mean_s2": 2.7107666666666668,
+      "stable_mean_s2": -1.0015533333333333,
+      "n_compress": 2,
+      "n_expand": 3,
+      "n_stable": 15
+    },
+    "latin_american": {
+      "n_total": 18,
+      "compress_mean_s2": 0.27164999999999984,
+      "expand_mean_s2": -0.86825,
+      "stable_mean_s2": 2.29392,
+      "n_compress": 4,
+      "n_expand": 4,
+      "n_stable": 10
+    },
+    "black_arts": {
+      "n_total": 28,
+      "compress_mean_s2": -1.3315,
+      "expand_mean_s2": -1.7646,
+      "stable_mean_s2": -0.9892636363636363,
+      "n_compress": 3,
+      "n_expand": 3,
+      "n_stable": 22
+    },
+    "imagist": {
+      "n_total": 15,
+      "compress_mean_s2": -2.609925,
+      "expand_mean_s2": -0.6659666666666666,
+      "stable_mean_s2": 2.145925,
+      "n_compress": 4,
+      "n_expand": 3,
+      "n_stable": 8
+    },
+    "german_expressionist": {
+      "n_total": 16,
+      "compress_mean_s2": -1.8306,
+      "expand_mean_s2": -1.3271,
+      "stable_mean_s2": 2.33628,
+      "n_compress": 5,
+      "n_expand": 6,
+      "n_stable": 5
+    },
+    "parody_original": {
+      "n_total": 36,
+      "compress_mean_s2": 2.0477833333333333,
+      "expand_mean_s2": 3.138525,
+      "stable_mean_s2": -1.2776115384615385,
+      "n_compress": 6,
+      "n_expand": 4,
+      "n_stable": 26
+    },
+    "parody": {
+      "n_total": 46,
+      "compress_mean_s2": 2.038825,
+      "expand_mean_s2": -2.2482866666666665,
+      "stable_mean_s2": -0.34463684210526313,
+      "n_compress": 12,
+      "n_expand": 15,
+      "n_stable": 19
+    },
+    "oulipo": {
+      "n_total": 23,
+      "compress_mean_s2": -0.9590666666666667,
+      "expand_mean_s2": 2.1787666666666667,
+      "stable_mean_s2": 0.8048545454545454,
+      "n_compress": 6,
+      "n_expand": 6,
+      "n_stable": 11
+    },
+    "persian": {
+      "n_total": 24,
+      "compress_mean_s2": 0.45677499999999993,
+      "expand_mean_s2": 0.5706500000000001,
+      "stable_mean_s2": -0.22415,
+      "n_compress": 4,
+      "n_expand": 4,
+      "n_stable": 16
+    },
+    "limerick": {
+      "n_total": 10,
+      "compress_mean_s2": null,
+      "expand_mean_s2": 4.088425,
+      "stable_mean_s2": 1.2587833333333331,
+      "n_compress": 0,
+      "n_expand": 4,
+      "n_stable": 6
+    },
+    "protest_political": {
+      "n_total": 14,
+      "compress_mean_s2": 1.4619,
+      "expand_mean_s2": 1.431,
+      "stable_mean_s2": -2.5200875,
+      "n_compress": 3,
+      "n_expand": 3,
+      "n_stable": 8
+    },
+    "ghazal": {
+      "n_total": 24,
+      "compress_mean_s2": -0.67995,
+      "expand_mean_s2": -3.006075,
+      "stable_mean_s2": 0.28839375,
+      "n_compress": 4,
+      "n_expand": 4,
+      "n_stable": 16
+    },
+    "war_poetry": {
+      "n_total": 25,
+      "compress_mean_s2": 1.1454375,
+      "expand_mean_s2": -1.7951,
+      "stable_mean_s2": -0.40889166666666665,
+      "n_compress": 8,
+      "n_expand": 5,
+      "n_stable": 12
+    },
+    "postcolonial": {
+      "n_total": 57,
+      "compress_mean_s2": -0.21737500000000004,
+      "expand_mean_s2": -1.0440222222222222,
+      "stable_mean_s2": 0.247265,
+      "n_compress": 8,
+      "n_expand": 9,
+      "n_stable": 40
+    },
+    "dramatic_monologue": {
+      "n_total": 130,
+      "compress_mean_s2": -0.4484791666666667,
+      "expand_mean_s2": -0.4045234042553191,
+      "stable_mean_s2": -0.08664857142857146,
+      "n_compress": 48,
+      "n_expand": 47,
+      "n_stable": 35
+    },
+    "elegy": {
+      "n_total": 62,
+      "compress_mean_s2": -0.934425,
+      "expand_mean_s2": -0.15079999999999985,
+      "stable_mean_s2": 0.18840270270270273,
+      "n_compress": 12,
+      "n_expand": 13,
+      "n_stable": 37
+    },
+    "double_dactyl": {
+      "n_total": 21,
+      "compress_mean_s2": -0.57062,
+      "expand_mean_s2": -0.9056599999999999,
+      "stable_mean_s2": -0.07691818181818186,
+      "n_compress": 5,
+      "n_expand": 5,
+      "n_stable": 11
+    },
+    "ekphrastic": {
+      "n_total": 71,
+      "compress_mean_s2": -1.37358125,
+      "expand_mean_s2": -0.3756434782608696,
+      "stable_mean_s2": -0.36133750000000003,
+      "n_compress": 16,
+      "n_expand": 23,
+      "n_stable": 32
+    },
+    "villanelle": {
+      "n_total": 38,
+      "compress_mean_s2": -3.080766666666667,
+      "expand_mean_s2": -1.12002,
+      "stable_mean_s2": -1.9902166666666667,
+      "n_compress": 3,
+      "n_expand": 5,
+      "n_stable": 30
+    },
+    "pantoum": {
+      "n_total": 16,
+      "compress_mean_s2": 1.277966666666667,
+      "expand_mean_s2": -1.449775,
+      "stable_mean_s2": -1.710411111111111,
+      "n_compress": 3,
+      "n_expand": 4,
+      "n_stable": 9
+    },
+    "nonsense": {
+      "n_total": 38,
+      "compress_mean_s2": 0.4555125,
+      "expand_mean_s2": 0.6643699999999999,
+      "stable_mean_s2": -0.8578799999999999,
+      "n_compress": 8,
+      "n_expand": 10,
+      "n_stable": 20
+    },
+    "beat": {
+      "n_total": 30,
+      "compress_mean_s2": null,
+      "expand_mean_s2": null,
+      "stable_mean_s2": 0.24678461538461532,
+      "n_compress": 2,
+      "n_expand": 2,
+      "n_stable": 26
+    },
+    "social_media_poetry": {
+      "n_total": 10,
+      "compress_mean_s2": -0.8069999999999999,
+      "expand_mean_s2": -4.7030666666666665,
+      "stable_mean_s2": -0.17700000000000005,
+      "n_compress": 3,
+      "n_expand": 3,
+      "n_stable": 4
+    },
+    "objectivist": {
+      "n_total": 131,
+      "compress_mean_s2": -0.32209444444444446,
+      "expand_mean_s2": -0.10991199999999998,
+      "stable_mean_s2": -0.8297522727272727,
+      "n_compress": 18,
+      "n_expand": 25,
+      "n_stable": 88
+    }
+  }
+}
