@@ -1,0 +1,988 @@
+{
+  "total_cliche_tokens": 1362,
+  "total_reactivations": 209,
+  "global_reactivation_rate": 0.1535,
+  "word_summary": [
+    {
+      "word": "silence",
+      "total": 18,
+      "reactivated": 8,
+      "rate": 0.4444,
+      "avg_reactivated_s2": 5.851
+    },
+    {
+      "word": "water",
+      "total": 32,
+      "reactivated": 12,
+      "rate": 0.375,
+      "avg_reactivated_s2": 5.492
+    },
+    {
+      "word": "death",
+      "total": 41,
+      "reactivated": 14,
+      "rate": 0.3415,
+      "avg_reactivated_s2": 4.748
+    },
+    {
+      "word": "shadow",
+      "total": 16,
+      "reactivated": 5,
+      "rate": 0.3125,
+      "avg_reactivated_s2": 4.419
+    },
+    {
+      "word": "life",
+      "total": 52,
+      "reactivated": 14,
+      "rate": 0.2692,
+      "avg_reactivated_s2": 4.589
+    },
+    {
+      "word": "wind",
+      "total": 45,
+      "reactivated": 12,
+      "rate": 0.2667,
+      "avg_reactivated_s2": 6.017
+    },
+    {
+      "word": "dark",
+      "total": 39,
+      "reactivated": 9,
+      "rate": 0.2308,
+      "avg_reactivated_s2": 6.056
+    },
+    {
+      "word": "voice",
+      "total": 23,
+      "reactivated": 5,
+      "rate": 0.2174,
+      "avg_reactivated_s2": 3.387
+    },
+    {
+      "word": "fire",
+      "total": 28,
+      "reactivated": 6,
+      "rate": 0.2143,
+      "avg_reactivated_s2": 3.977
+    },
+    {
+      "word": "love",
+      "total": 97,
+      "reactivated": 20,
+      "rate": 0.2062,
+      "avg_reactivated_s2": 4.619
+    },
+    {
+      "word": "dream",
+      "total": 15,
+      "reactivated": 3,
+      "rate": 0.2,
+      "avg_reactivated_s2": 7.403
+    },
+    {
+      "word": "earth",
+      "total": 38,
+      "reactivated": 7,
+      "rate": 0.1842,
+      "avg_reactivated_s2": 5.016
+    },
+    {
+      "word": "sea",
+      "total": 58,
+      "reactivated": 9,
+      "rate": 0.1552,
+      "avg_reactivated_s2": 5.789
+    },
+    {
+      "word": "light",
+      "total": 60,
+      "reactivated": 9,
+      "rate": 0.15,
+      "avg_reactivated_s2": 5.117
+    },
+    {
+      "word": "time",
+      "total": 60,
+      "reactivated": 9,
+      "rate": 0.15,
+      "avg_reactivated_s2": 6.19
+    },
+    {
+      "word": "stone",
+      "total": 14,
+      "reactivated": 2,
+      "rate": 0.1429,
+      "avg_reactivated_s2": 2.386
+    },
+    {
+      "word": "eyes",
+      "total": 65,
+      "reactivated": 9,
+      "rate": 0.1385,
+      "avg_reactivated_s2": 5.124
+    },
+    {
+      "word": "sky",
+      "total": 30,
+      "reactivated": 4,
+      "rate": 0.1333,
+      "avg_reactivated_s2": 3.289
+    },
+    {
+      "word": "sun",
+      "total": 45,
+      "reactivated": 6,
+      "rate": 0.1333,
+      "avg_reactivated_s2": 4.319
+    },
+    {
+      "word": "night",
+      "total": 76,
+      "reactivated": 10,
+      "rate": 0.1316,
+      "avg_reactivated_s2": 4.848
+    },
+    {
+      "word": "moon",
+      "total": 31,
+      "reactivated": 4,
+      "rate": 0.129,
+      "avg_reactivated_s2": 8.27
+    },
+    {
+      "word": "mind",
+      "total": 16,
+      "reactivated": 2,
+      "rate": 0.125,
+      "avg_reactivated_s2": 4.737
+    },
+    {
+      "word": "blood",
+      "total": 16,
+      "reactivated": 2,
+      "rate": 0.125,
+      "avg_reactivated_s2": 3.92
+    },
+    {
+      "word": "word",
+      "total": 29,
+      "reactivated": 3,
+      "rate": 0.1034,
+      "avg_reactivated_s2": 7.756
+    },
+    {
+      "word": "hair",
+      "total": 30,
+      "reactivated": 3,
+      "rate": 0.1,
+      "avg_reactivated_s2": 5.056
+    },
+    {
+      "word": "face",
+      "total": 31,
+      "reactivated": 3,
+      "rate": 0.0968,
+      "avg_reactivated_s2": 3.197
+    },
+    {
+      "word": "way",
+      "total": 54,
+      "reactivated": 4,
+      "rate": 0.0741,
+      "avg_reactivated_s2": 4.691
+    },
+    {
+      "word": "hand",
+      "total": 59,
+      "reactivated": 4,
+      "rate": 0.0678,
+      "avg_reactivated_s2": 3.225
+    },
+    {
+      "word": "world",
+      "total": 74,
+      "reactivated": 5,
+      "rate": 0.0676,
+      "avg_reactivated_s2": 5.667
+    },
+    {
+      "word": "soul",
+      "total": 30,
+      "reactivated": 2,
+      "rate": 0.0667,
+      "avg_reactivated_s2": 3.874
+    },
+    {
+      "word": "heart",
+      "total": 55,
+      "reactivated": 3,
+      "rate": 0.0545,
+      "avg_reactivated_s2": 4.156
+    },
+    {
+      "word": "door",
+      "total": 31,
+      "reactivated": 1,
+      "rate": 0.0323,
+      "avg_reactivated_s2": 12.326
+    },
+    {
+      "word": "thing",
+      "total": 27,
+      "reactivated": 0,
+      "rate": 0.0,
+      "avg_reactivated_s2": 0
+    },
+    {
+      "word": "hands",
+      "total": 27,
+      "reactivated": 0,
+      "rate": 0.0,
+      "avg_reactivated_s2": 0
+    }
+  ],
+  "poet_table": [
+    {
+      "author": "Lorine Niedecker",
+      "total_cliche": 10,
+      "reactivations": 5,
+      "rate": 0.5
+    },
+    {
+      "author": "Christina Rossetti",
+      "total_cliche": 12,
+      "reactivations": 4,
+      "rate": 0.3333
+    },
+    {
+      "author": "Algernon Charles Swinburne",
+      "total_cliche": 19,
+      "reactivations": 6,
+      "rate": 0.3158
+    },
+    {
+      "author": "Federico Garc\u00eda Lorca",
+      "total_cliche": 11,
+      "reactivations": 3,
+      "rate": 0.2727
+    },
+    {
+      "author": "Walt Whitman",
+      "total_cliche": 39,
+      "reactivations": 10,
+      "rate": 0.2564
+    },
+    {
+      "author": "T.S. Eliot",
+      "total_cliche": 26,
+      "reactivations": 6,
+      "rate": 0.2308
+    },
+    {
+      "author": "Alfred Lord Tennyson",
+      "total_cliche": 35,
+      "reactivations": 8,
+      "rate": 0.2286
+    },
+    {
+      "author": "Robert Desnos",
+      "total_cliche": 10,
+      "reactivations": 2,
+      "rate": 0.2
+    },
+    {
+      "author": "William Shakespeare",
+      "total_cliche": 15,
+      "reactivations": 3,
+      "rate": 0.2
+    },
+    {
+      "author": "Traditional (American sea chanty)",
+      "total_cliche": 10,
+      "reactivations": 2,
+      "rate": 0.2
+    },
+    {
+      "author": "Lewis Carroll",
+      "total_cliche": 10,
+      "reactivations": 2,
+      "rate": 0.2
+    },
+    {
+      "author": "Alfred, Lord Tennyson",
+      "total_cliche": 27,
+      "reactivations": 5,
+      "rate": 0.1852
+    },
+    {
+      "author": "Synthetic (scientific register test case)",
+      "total_cliche": 11,
+      "reactivations": 2,
+      "rate": 0.1818
+    },
+    {
+      "author": "Joy Harjo",
+      "total_cliche": 28,
+      "reactivations": 5,
+      "rate": 0.1786
+    },
+    {
+      "author": "Agha Shahid Ali",
+      "total_cliche": 12,
+      "reactivations": 2,
+      "rate": 0.1667
+    },
+    {
+      "author": "Kamau Brathwaite",
+      "total_cliche": 12,
+      "reactivations": 2,
+      "rate": 0.1667
+    },
+    {
+      "author": "Thomas Hardy",
+      "total_cliche": 25,
+      "reactivations": 4,
+      "rate": 0.16
+    },
+    {
+      "author": "John Donne",
+      "total_cliche": 14,
+      "reactivations": 2,
+      "rate": 0.1429
+    },
+    {
+      "author": "John Ashbery",
+      "total_cliche": 23,
+      "reactivations": 3,
+      "rate": 0.1304
+    },
+    {
+      "author": "W.B. Yeats",
+      "total_cliche": 16,
+      "reactivations": 2,
+      "rate": 0.125
+    }
+  ],
+  "era_table": [
+    {
+      "era": "old_english",
+      "total_cliche": 12,
+      "reactivations": 5,
+      "rate": 0.4167
+    },
+    {
+      "era": "objectivist",
+      "total_cliche": 17,
+      "reactivations": 7,
+      "rate": 0.4118
+    },
+    {
+      "era": "latin_american",
+      "total_cliche": 14,
+      "reactivations": 4,
+      "rate": 0.2857
+    },
+    {
+      "era": "confessional",
+      "total_cliche": 11,
+      "reactivations": 3,
+      "rate": 0.2727
+    },
+    {
+      "era": "elegy",
+      "total_cliche": 31,
+      "reactivations": 8,
+      "rate": 0.2581
+    },
+    {
+      "era": "oulipo",
+      "total_cliche": 20,
+      "reactivations": 5,
+      "rate": 0.25
+    },
+    {
+      "era": "18th_century",
+      "total_cliche": 13,
+      "reactivations": 3,
+      "rate": 0.2308
+    },
+    {
+      "era": "metaphysical",
+      "total_cliche": 33,
+      "reactivations": 7,
+      "rate": 0.2121
+    },
+    {
+      "era": "victorian",
+      "total_cliche": 133,
+      "reactivations": 28,
+      "rate": 0.2105
+    },
+    {
+      "era": "language",
+      "total_cliche": 15,
+      "reactivations": 3,
+      "rate": 0.2
+    },
+    {
+      "era": "haiku",
+      "total_cliche": 15,
+      "reactivations": 3,
+      "rate": 0.2
+    },
+    {
+      "era": "modernist",
+      "total_cliche": 57,
+      "reactivations": 11,
+      "rate": 0.193
+    },
+    {
+      "era": "19th_century",
+      "total_cliche": 68,
+      "reactivations": 12,
+      "rate": 0.1765
+    },
+    {
+      "era": "surrealist",
+      "total_cliche": 53,
+      "reactivations": 9,
+      "rate": 0.1698
+    },
+    {
+      "era": "new_york_school",
+      "total_cliche": 48,
+      "reactivations": 8,
+      "rate": 0.1667
+    },
+    {
+      "era": "ballad",
+      "total_cliche": 12,
+      "reactivations": 2,
+      "rate": 0.1667
+    },
+    {
+      "era": "contemporary",
+      "total_cliche": 80,
+      "reactivations": 13,
+      "rate": 0.1625
+    },
+    {
+      "era": "prose_poetry",
+      "total_cliche": 39,
+      "reactivations": 6,
+      "rate": 0.1538
+    },
+    {
+      "era": "postcolonial",
+      "total_cliche": 46,
+      "reactivations": 7,
+      "rate": 0.1522
+    },
+    {
+      "era": "beat",
+      "total_cliche": 14,
+      "reactivations": 2,
+      "rate": 0.1429
+    },
+    {
+      "era": "song_lyrics",
+      "total_cliche": 15,
+      "reactivations": 2,
+      "rate": 0.1333
+    },
+    {
+      "era": "ekphrastic",
+      "total_cliche": 38,
+      "reactivations": 5,
+      "rate": 0.1316
+    },
+    {
+      "era": "ghazal",
+      "total_cliche": 16,
+      "reactivations": 2,
+      "rate": 0.125
+    },
+    {
+      "era": "cliche_control",
+      "total_cliche": 25,
+      "reactivations": 3,
+      "rate": 0.12
+    },
+    {
+      "era": "dramatic_monologue",
+      "total_cliche": 113,
+      "reactivations": 13,
+      "rate": 0.115
+    },
+    {
+      "era": "romantic",
+      "total_cliche": 95,
+      "reactivations": 9,
+      "rate": 0.0947
+    },
+    {
+      "era": "german_expressionist",
+      "total_cliche": 11,
+      "reactivations": 1,
+      "rate": 0.0909
+    },
+    {
+      "era": "biblical",
+      "total_cliche": 34,
+      "reactivations": 3,
+      "rate": 0.0882
+    },
+    {
+      "era": "pantoum",
+      "total_cliche": 13,
+      "reactivations": 1,
+      "rate": 0.0769
+    },
+    {
+      "era": "black_arts",
+      "total_cliche": 14,
+      "reactivations": 1,
+      "rate": 0.0714
+    },
+    {
+      "era": "war_poetry",
+      "total_cliche": 17,
+      "reactivations": 1,
+      "rate": 0.0588
+    },
+    {
+      "era": "found_poetry",
+      "total_cliche": 18,
+      "reactivations": 1,
+      "rate": 0.0556
+    },
+    {
+      "era": "fixed_form",
+      "total_cliche": 21,
+      "reactivations": 1,
+      "rate": 0.0476
+    },
+    {
+      "era": "harlem_renaissance",
+      "total_cliche": 22,
+      "reactivations": 1,
+      "rate": 0.0455
+    },
+    {
+      "era": "early_modern",
+      "total_cliche": 55,
+      "reactivations": 2,
+      "rate": 0.0364
+    }
+  ],
+  "mechanism_counts": {
+    "MODERATE_ESCAPE": 106,
+    "LEXICAL_ESCAPE": 41,
+    "CONTEXT_DISRUPTION": 57,
+    "LOW_ENTROPY_TRAP": 2,
+    "LINE_OPENING_RESCUE": 3
+  },
+  "top_instances": [
+    {
+      "word": "moon",
+      "token": " moon",
+      "s2": 14.903,
+      "surprisal": 16.905,
+      "entropy": 2.002,
+      "rank": 1556,
+      "p_newline": 0.0,
+      "author": "Walter de la Mare",
+      "era": "19th_century",
+      "title": "The Listeners",
+      "context_before": "\nKnocking on the",
+      "context_after": "lit door;",
+      "top_alternatives": [
+        " door",
+        " window",
+        " doors"
+      ],
+      "mechanism": "LEXICAL_ESCAPE"
+    },
+    {
+      "word": "light",
+      "token": "light",
+      "s2": 13.752,
+      "surprisal": 15.725,
+      "entropy": 1.973,
+      "rank": 932,
+      "p_newline": 0.863,
+      "author": "Synthetic (concrete poetry test)",
+      "era": "concrete",
+      "title": "Diamond Concrete Poem (shape poem)",
+      "context_before": "\nsee\n",
+      "context_after": "\nfalling",
+      "top_alternatives": [
+        "\n",
+        "I",
+        "The"
+      ],
+      "mechanism": "LINE_OPENING_RESCUE"
+    },
+    {
+      "word": "word",
+      "token": " word",
+      "s2": 13.051,
+      "surprisal": 15.846,
+      "entropy": 2.795,
+      "rank": 1570,
+      "p_newline": 0.007,
+      "author": "Ocean Vuong",
+      "era": "contemporary",
+      "title": "Night Sky with Exit Wounds (excerpt)",
+      "context_before": " price, I was a",
+      "context_after": "\nno one",
+      "top_alternatives": [
+        " begg",
+        " fist",
+        "\n"
+      ],
+      "mechanism": "LEXICAL_ESCAPE"
+    },
+    {
+      "word": "death",
+      "token": " Death",
+      "s2": 12.856,
+      "surprisal": 18.043,
+      "entropy": 5.187,
+      "rank": 2758,
+      "p_newline": 0.0,
+      "author": "Emily Dickinson",
+      "era": "19th_century",
+      "title": "Because I could not stop for Death",
+      "context_before": " I could not stop for",
+      "context_after": " \u2013\nHe",
+      "top_alternatives": [
+        " a",
+        " long",
+        " any"
+      ],
+      "mechanism": "LEXICAL_ESCAPE"
+    },
+    {
+      "word": "death",
+      "token": " Death",
+      "s2": 12.856,
+      "surprisal": 18.043,
+      "entropy": 5.187,
+      "rank": 2758,
+      "p_newline": 0.0,
+      "author": "Emily Dickinson",
+      "era": "19th_century",
+      "title": "Because I could not stop for Death",
+      "context_before": " I could not stop for",
+      "context_after": " \u2013\nHe",
+      "top_alternatives": [
+        " a",
+        " long",
+        " any"
+      ],
+      "mechanism": "LEXICAL_ESCAPE"
+    },
+    {
+      "word": "door",
+      "token": " door",
+      "s2": 12.326,
+      "surprisal": 19.881,
+      "entropy": 7.555,
+      "rank": 8939,
+      "p_newline": 0.006,
+      "author": "Elizabeth Bishop",
+      "era": "mid_century",
+      "title": "One Art",
+      "context_before": " fluster\nof lost",
+      "context_after": " keys, the",
+      "top_alternatives": [
+        " things",
+        ".",
+        "ness"
+      ],
+      "mechanism": "LEXICAL_ESCAPE"
+    },
+    {
+      "word": "time",
+      "token": "Time",
+      "s2": 12.299,
+      "surprisal": 13.761,
+      "entropy": 1.462,
+      "rank": 189,
+      "p_newline": 0.886,
+      "author": "T.S. Eliot",
+      "era": "dramatic_monologue",
+      "title": "The Love Song of J. Alfred Prufrock (middle)",
+      "context_before": "Do I dare?\"\n",
+      "context_after": " to turn back",
+      "top_alternatives": [
+        "\n",
+        "The",
+        "I"
+      ],
+      "mechanism": "LINE_OPENING_RESCUE"
+    },
+    {
+      "word": "moon",
+      "token": " moon",
+      "s2": 12.197,
+      "surprisal": 16.547,
+      "entropy": 4.351,
+      "rank": 1593,
+      "p_newline": 0.001,
+      "author": "Synthetic (shadow-poem meta-poem)",
+      "era": "villanelle",
+      "title": "Villanelle of the Unsaid",
+      "context_before": "', I wrote 'this",
+      "context_after": "'.\nIt",
+      "top_alternatives": [
+        "',",
+        "'",
+        "'."
+      ],
+      "mechanism": "LEXICAL_ESCAPE"
+    },
+    {
+      "word": "water",
+      "token": " water",
+      "s2": 10.584,
+      "surprisal": 15.438,
+      "entropy": 4.855,
+      "rank": 2127,
+      "p_newline": 0.0,
+      "author": "Jean Lescure",
+      "era": "oulipo",
+      "title": "S+7: Genesis (N+7 variant)",
+      "context_before": " upon the facet of the",
+      "context_after": "colors.",
+      "top_alternatives": [
+        " def",
+        " he",
+        " respect"
+      ],
+      "mechanism": "LEXICAL_ESCAPE"
+    },
+    {
+      "word": "love",
+      "token": " love",
+      "s2": 10.387,
+      "surprisal": 10.929,
+      "entropy": 0.542,
+      "rank": 15,
+      "p_newline": 0.0,
+      "author": "Traditional (American sea chanty)",
+      "era": "song_lyrics",
+      "title": "Oh Shenandoah",
+      "context_before": " Shenandoah, I",
+      "context_after": " your daughter,",
+      "top_alternatives": [
+        " long",
+        " have",
+        " short"
+      ],
+      "mechanism": "LOW_ENTROPY_TRAP"
+    },
+    {
+      "word": "dark",
+      "token": " dark",
+      "s2": 10.164,
+      "surprisal": 13.468,
+      "entropy": 3.304,
+      "rank": 294,
+      "p_newline": 0.0,
+      "author": "Terrance Hayes",
+      "era": "contemporary",
+      "title": "Wind in a Box (excerpt)",
+      "context_before": "I want to be the",
+      "context_after": " voice in a",
+      "top_alternatives": [
+        " last",
+        " first",
+        " one"
+      ],
+      "mechanism": "MODERATE_ESCAPE"
+    },
+    {
+      "word": "love",
+      "token": " Love",
+      "s2": 10.018,
+      "surprisal": 12.303,
+      "entropy": 2.285,
+      "rank": 116,
+      "p_newline": 0.0,
+      "author": "William Blake",
+      "era": "romantic",
+      "title": "The Garden of Love",
+      "context_before": " went to the Garden of",
+      "context_after": ",\nAnd",
+      "top_alternatives": [
+        " Eden",
+        " G",
+        " Zhou"
+      ],
+      "mechanism": "MODERATE_ESCAPE"
+    },
+    {
+      "word": "silence",
+      "token": " silence",
+      "s2": 10.015,
+      "surprisal": 15.249,
+      "entropy": 5.234,
+      "rank": 1471,
+      "p_newline": 0.0,
+      "author": "John Ashbery",
+      "era": "new_york_school",
+      "title": "The Painter",
+      "context_before": " a prayer\nIs merely",
+      "context_after": ", he expected",
+      "top_alternatives": [
+        " a",
+        " an",
+        " to"
+      ],
+      "mechanism": "LEXICAL_ESCAPE"
+    },
+    {
+      "word": "night",
+      "token": " night",
+      "s2": 9.906,
+      "surprisal": 13.858,
+      "entropy": 3.952,
+      "rank": 312,
+      "p_newline": 0.0,
+      "author": "Synthetic (stanza-break \u03b1 inheritance test)",
+      "era": "ghazal",
+      "title": "Synthetic Ghazal of Night (\u03b1 inheritance test)",
+      "context_before": " the bramble into",
+      "context_after": ".\nI",
+      "top_alternatives": [
+        " the",
+        " a",
+        " an"
+      ],
+      "mechanism": "MODERATE_ESCAPE"
+    },
+    {
+      "word": "time",
+      "token": " Time",
+      "s2": 9.9,
+      "surprisal": 15.738,
+      "entropy": 5.839,
+      "rank": 1597,
+      "p_newline": 0.001,
+      "author": "Thomas Hardy",
+      "era": "victorian",
+      "title": "After a Journey",
+      "context_before": "'s closed now, despite",
+      "context_after": "'s derision",
+      "top_alternatives": [
+        " the",
+        " all",
+        " your"
+      ],
+      "mechanism": "LEXICAL_ESCAPE"
+    },
+    {
+      "word": "wind",
+      "token": " wind",
+      "s2": 9.874,
+      "surprisal": 13.464,
+      "entropy": 3.59,
+      "rank": 268,
+      "p_newline": 0.003,
+      "author": "Pablo Neruda (trans. W.S. Merwin)",
+      "era": "latin_american",
+      "title": "Tonight I Can Write (excerpt)",
+      "context_before": ".'\n\nThe night",
+      "context_after": " revolves in the",
+      "top_alternatives": [
+        " is",
+        " will",
+        ","
+      ],
+      "mechanism": "MODERATE_ESCAPE"
+    },
+    {
+      "word": "wind",
+      "token": " wind",
+      "s2": 9.632,
+      "surprisal": 15.719,
+      "entropy": 6.088,
+      "rank": 2649,
+      "p_newline": 0.005,
+      "author": "Federico Garc\u00eda Lorca",
+      "era": "surrealist",
+      "title": "Somnambule Ballad",
+      "context_before": " you green.\nGreen",
+      "context_after": ". Green branches",
+      "top_alternatives": [
+        ",",
+        ":",
+        " is"
+      ],
+      "mechanism": "LEXICAL_ESCAPE"
+    },
+    {
+      "word": "wind",
+      "token": " wind",
+      "s2": 9.632,
+      "surprisal": 15.719,
+      "entropy": 6.088,
+      "rank": 2649,
+      "p_newline": 0.005,
+      "author": "Federico Garc\u00eda Lorca (trans. Stephen Spender & J.L. Gili)",
+      "era": "latin_american",
+      "title": "Somnambulistic Ballad (excerpt)",
+      "context_before": " you green.\nGreen",
+      "context_after": ". Green branches",
+      "top_alternatives": [
+        ",",
+        ":",
+        " is"
+      ],
+      "mechanism": "LEXICAL_ESCAPE"
+    },
+    {
+      "word": "dream",
+      "token": "dream",
+      "s2": 9.408,
+      "surprisal": 11.572,
+      "entropy": 2.163,
+      "rank": 78,
+      "p_newline": 0.001,
+      "author": "Federico Garc\u00eda Lorca",
+      "era": "surrealist",
+      "title": "Somnambule Ballad",
+      "context_before": " her hair green,\n",
+      "context_after": "ing in the",
+      "top_alternatives": [
+        "with",
+        "With",
+        "and"
+      ],
+      "mechanism": "CONTEXT_DISRUPTION"
+    },
+    {
+      "word": "time",
+      "token": "time",
+      "s2": 9.008,
+      "surprisal": 11.279,
+      "entropy": 2.27,
+      "rank": 69,
+      "p_newline": 0.819,
+      "author": "Charles Bernstein",
+      "era": "language",
+      "title": "Dysraphism (excerpt)",
+      "context_before": " the large amounts of\n",
+      "context_after": " the nurses spent",
+      "top_alternatives": [
+        "\n",
+        "\"",
+        "her"
+      ],
+      "mechanism": "LINE_OPENING_RESCUE"
+    }
+  ]
+}
