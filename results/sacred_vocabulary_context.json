@@ -1,0 +1,79 @@
+{
+  "group_summary": {
+    "biblical": {
+      "n": 73,
+      "avg_s2": -0.5713164383561644,
+      "med_s2": -0.1434,
+      "avg_ent": 3.892845205479452,
+      "avg_rank": 198.5068493150685
+    },
+    "mystical": {
+      "n": 6,
+      "avg_s2": -0.7681,
+      "med_s2": -1.4345999999999999,
+      "avg_ent": 6.226633333333333,
+      "avg_rank": 1037.1666666666667
+    },
+    "pre_modern_religious": {
+      "n": 42,
+      "avg_s2": -1.0156095238095237,
+      "med_s2": -1.81855,
+      "avg_ent": 7.610290476190476,
+      "avg_rank": 79.57142857142857
+    },
+    "romantic_secular": {
+      "n": 88,
+      "avg_s2": -0.29902500000000004,
+      "med_s2": -0.4293,
+      "avg_ent": 6.322380681818182,
+      "avg_rank": 383.64772727272725
+    },
+    "victorian_secular": {
+      "n": 46,
+      "avg_s2": -0.22865652173913045,
+      "med_s2": -0.5222,
+      "avg_ent": 8.11061304347826,
+      "avg_rank": 392.1304347826087
+    },
+    "modernist_secular": {
+      "n": 10,
+      "avg_s2": 2.79938,
+      "med_s2": 3.1517999999999997,
+      "avg_ent": 8.97716,
+      "avg_rank": 3263.8
+    },
+    "contemporary_secular": {
+      "n": 14,
+      "avg_s2": 1.3358642857142857,
+      "med_s2": 1.58005,
+      "avg_ent": 9.4431,
+      "avg_rank": 1008.6428571428571
+    }
+  },
+  "per_token_deltas": [
+    {
+      "token": "holy",
+      "biblical_n": 1,
+      "biblical_avg_s2": -2.663,
+      "modern_n": 1,
+      "modern_avg_s2": 1.7797,
+      "delta": 4.4427
+    },
+    {
+      "token": "soul",
+      "biblical_n": 2,
+      "biblical_avg_s2": -4.5716,
+      "modern_n": 1,
+      "modern_avg_s2": 3.6527,
+      "delta": 8.2243
+    },
+    {
+      "token": "thou",
+      "biblical_n": 4,
+      "biblical_avg_s2": -0.44,
+      "modern_n": 4,
+      "modern_avg_s2": 3.4312,
+      "delta": 3.8712
+    }
+  ]
+}

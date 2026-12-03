@@ -10608,6 +10608,121 @@ In the forests of the night:
 What immortal hand or eye,
 Dare frame thy fearful symmetry?""",
     },
+    # ── Mystical / Sufi / Bhakti tradition ──────────────────────────────────
+    {
+        "title": "The Reed's Lament (from Masnavi, Book I)",
+        "author": "Jalāl ad-Dīn Rūmī",
+        "year": 1258,
+        "era": "mystical",
+        "text": """Hearken to this reed how it complains,
+Telling tales of separations' pains.
+Since from the reed-bed they cut me free,
+Man and woman have mourned along with me.
+I want a heart that is torn by severance,
+To tell the pain of love's deliverance.
+Every one who stays far from his source
+Seeks again the time of its discourse.
+I have made my plaint in every throng,
+I have kept company with grief in song.
+Each became my friend from his own thought,
+From within me no one my secrets sought.
+My secret is not far from my complaint,
+But eye and ear lack light to see this saint.""",
+    },
+    {
+        "title": "O Servant (Songs of Kabir, I.3)",
+        "author": "Kabir",
+        "year": 1500,
+        "era": "mystical",
+        "text": """O servant, where dost thou seek Me?
+Lo! I am beside thee.
+I am neither in temple nor in mosque:
+I am neither in Kaaba nor in Kailash:
+Neither am I in rites and ceremonies,
+nor in Yoga and renunciation.
+If thou art a true seeker, thou shalt at once see Me:
+thou shalt meet Me in a moment of time.
+Kabir says, O Sadhu! God is the breath of all breath.""",
+    },
+    {
+        "title": "The Lamp Aflame (Songs of Kabir, II.56)",
+        "author": "Kabir",
+        "year": 1500,
+        "era": "mystical",
+        "text": """The flute of the Infinite is played without ceasing,
+and its sound is love:
+When love renounces all limits, it reaches truth.
+How widely the fragrance spreads! It has no end,
+nothing stands in its way.
+The form of this melody is bright like a million suns:
+incomparably sounds the vina, the vina of the notes of truth.""",
+    },
+    {
+        "title": "Dark Night of the Soul",
+        "author": "St. John of the Cross",
+        "year": 1578,
+        "era": "mystical",
+        "text": """On a dark night, kindled in love with yearnings—
+oh, happy chance!—
+I went forth without being observed,
+My house being now at rest.
+In darkness and secure, by the secret ladder, disguised—
+oh, happy chance!—
+In darkness and in concealment, my house being now at rest.
+On that glad night, in secret, for no one saw me,
+Nor I beheld aught, without other light and guide
+Save that which burned in my heart.
+This light guided me more surely than the light of noonday
+To the place where he was awaiting me—
+whom I knew well—
+and in a place where no one appeared.""",
+    },
+    {
+        "title": "Love Bade Me Welcome",
+        "author": "George Herbert",
+        "year": 1633,
+        "era": "metaphysical",
+        "text": """Love bade me welcome: yet my soul drew back,
+Guilty of dust and sin.
+But quick-eyed Love, observing me grow slack
+From my first entrance in,
+Drew nearer to me, sweetly questioning,
+If I lacked anything.
+
+A guest, I answered, worthy to be here:
+Love said, You shall be he.
+I the unkind, ungrateful? Ah my dear,
+I cannot look on thee.
+Love took my hand, and smiling did reply,
+Who made the eyes but I?
+
+Truth Lord, but I have marred them: let my shame
+Go where it doth deserve.
+And know you not, says Love, who bore the blame?
+My dear, then I will serve.
+You must sit down, says Love, and taste my meat:
+So I did sit and eat.""",
+    },
+    {
+        "title": "The Infinite (L'Infinito)",
+        "author": "Giacomo Leopardi",
+        "year": 1819,
+        "era": "romantic",
+        "text": """Always dear to me was this solitary hill,
+And this hedge, which cuts off so large a part
+Of the far horizon from my view.
+But sitting here and gazing, I discover
+Interminable spaces far beyond,
+And more than human silences, and deepest
+Quiet—so that the heart is almost overwhelmed.
+And hearing the wind blow through the trees,
+I compare that infinite silence
+With this voice: and remember the eternal,
+The dead seasons and the present living one,
+And all its sounds. So in this immensity
+My thought is drowned; and shipwreck in this sea
+Is sweet to me.""",
+    },
 ]
 
 # Quick stats

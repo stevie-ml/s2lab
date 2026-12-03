@@ -1,6 +1,6 @@
 # S₂ Lab Research Report
-**Generated:** 2026-12-02 18:46:21
-**Corpus:** 457 texts analyzed with GPT-2
+**Generated:** 2026-12-03 00:52:45
+**Corpus:** 469 texts analyzed with GPT-2
 **Model:** gpt2 (117M parameters)
 
 ---
@@ -25,9 +25,9 @@ Do different literary movements produce systematically different information-the
 | concrete | 5 | 0.92 | **-0.58** | 28% | 30.95 |
 | persian | 2 | 0.84 | **-0.23** | 40% | 30.32 |
 | ballad | 6 | 0.81 | **-0.42** | 32% | 32.75 |
-| modernist | 31 | 0.81 | **-0.36** | 39% | 39.17 |
 | parody | 4 | 0.80 | **-0.29** | 39% | 38.37 |
 | villanelle | 3 | 0.79 | **-0.49** | 29% | 30.18 |
+| modernist | 32 | 0.78 | **-0.37** | 38% | 39.17 |
 | korean_modernist | 1 | 0.75 | **-0.69** | 31% | 30.95 |
 | imagist | 5 | 0.70 | **-0.52** | 42% | 28.35 |
 | parody_original | 3 | 0.65 | **-0.45** | 36% | 29.30 |
@@ -41,14 +41,14 @@ Do different literary movements produce systematically different information-the
 | rondeau | 1 | 0.39 | **-0.40** | 37% | 25.08 |
 | victorian | 34 | 0.38 | **-0.29** | 38% | 34.00 |
 | protest_political | 2 | 0.36 | **-0.75** | 36% | 34.25 |
-| confessional | 7 | 0.32 | **-0.47** | 39% | 35.23 |
 | elegy | 8 | 0.29 | **-0.45** | 36% | 34.93 |
-| contemporary | 22 | 0.27 | **-0.48** | 36% | 33.21 |
+| contemporary | 25 | 0.26 | **-0.44** | 36% | 33.21 |
+| confessional | 8 | 0.26 | **-0.48** | 39% | 35.23 |
 | deep_image | 1 | 0.25 | **0.07** | 45% | 12.62 |
 | 19th_century | 19 | 0.20 | **-0.49** | 38% | 35.25 |
 | war_poetry | 3 | 0.19 | **-0.34** | 41% | 33.05 |
 | ancient | 4 | 0.18 | **-0.33** | 41% | 24.76 |
-| romantic | 23 | 0.18 | **-0.43** | 36% | 33.80 |
+| romantic | 25 | 0.17 | **-0.46** | 36% | 33.80 |
 | surrealist | 8 | 0.16 | **-0.50** | 34% | 37.05 |
 | oulipo | 13 | 0.13 | **-0.18** | 37% | 31.24 |
 | nursery_rhyme | 1 | 0.10 | **-0.82** | 32% | 26.92 |
@@ -57,10 +57,10 @@ Do different literary movements produce systematically different information-the
 | early_modern | 11 | 0.06 | **-0.37** | 38% | 31.07 |
 | ekphrastic | 8 | -0.04 | **-0.51** | 38% | 33.65 |
 | pantoum | 2 | -0.05 | **-0.43** | 30% | 20.85 |
+| metaphysical | 8 | -0.06 | **-0.61** | 37% | 32.93 |
 | limerick | 10 | -0.06 | **-0.66** | 32% | 22.11 |
 | old_english | 5 | -0.07 | **-0.31** | 40% | 34.24 |
 | found_poetry | 9 | -0.08 | **-0.62** | 29% | 36.23 |
-| metaphysical | 7 | -0.08 | **-0.59** | 37% | 32.93 |
 | new_york_school | 26 | -0.12 | **-0.59** | 35% | 29.70 |
 | japanese_classical | 2 | -0.15 | **-0.71** | 38% | 17.39 |
 | dramatic_monologue | 12 | -0.15 | **-0.47** | 35% | 33.40 |
@@ -73,11 +73,12 @@ Do different literary movements produce systematically different information-the
 | procedural | 8 | -0.32 | **-0.46** | 32% | 22.27 |
 | biblical | 8 | -0.39 | **-0.45** | 31% | 21.23 |
 | triolet | 2 | -0.44 | **-0.75** | 25% | 16.00 |
+| mystical | 4 | -0.48 | **-0.67** | 34% | 26.52 |
 | control | 5 | -1.66 | **-1.72** | 20% | 12.11 |
 
 ### Finding
 After removing stanza-break artifact positions, **german_modernist** has the highest artifact-free avg S₂ (0.63), while **social_media_poetry** is lowest among poetry (-0.97). Prose control: -1.72.
-Only 6 of 60 poetry eras have positive artifact-free avg S₂ — **most era averages are negative once cleaned** (the artifact inflated them).
+Only 6 of 61 poetry eras have positive artifact-free avg S₂ — **most era averages are negative once cleaned** (the artifact inflated them).
 The core claim survives: **poetry is less statistically conformist than prose** (gap = 1.29 bits artifact-free), but the absolute positive-S₂ framing does not hold.
 
 ---
@@ -199,23 +200,23 @@ Do high-S₂ moments cluster at beginnings, endings, or enjambments?
 
 | Position in poem | Avg S₂ | Median S₂ | n tokens |
 |---|---|---|---|
-| first_10% | 0.88 | -0.64 | 6316 |
-| 10-25% | 0.12 | -1.14 | 9796 |
-| 25-50% | 0.10 | -1.06 | 16364 |
-| 50-75% | 0.14 | -1.00 | 16242 |
-| 75-90% | 0.32 | -0.92 | 9742 |
-| last_10% | 0.15 | -1.03 | 6721 |
+| first_10% | 0.87 | -0.64 | 6498 |
+| 10-25% | 0.12 | -1.14 | 10080 |
+| 25-50% | 0.09 | -1.06 | 16836 |
+| 50-75% | 0.13 | -1.00 | 16711 |
+| 75-90% | 0.31 | -0.93 | 10022 |
+| last_10% | 0.15 | -1.03 | 6915 |
 
 ### Line break analysis:
-- Avg S₂ at newline tokens: **-1.69** (n=6405)
-- Avg S₂ at tokens immediately after newline (raw): **6.50** (n=6405)
-- Avg S₂ at tokens immediately after newline (**artifact-free**): **0.12** (n=3995)
-- Avg S₂ at all other tokens: **0.44** (n=58776)
+- Avg S₂ at newline tokens: **-1.70** (n=6589)
+- Avg S₂ at tokens immediately after newline (raw): **6.48** (n=6589)
+- Avg S₂ at tokens immediately after newline (**artifact-free**): **0.14** (n=4118)
+- Avg S₂ at all other tokens: **0.43** (n=60473)
 
 > ⚠️ The raw post-newline figure is dominated by the stanza-break artifact (see `findings/stanza_break_artifact.md`). The artifact-free value is near-zero. **The enjambment finding does not survive artifact removal.**
 
 ### Finding
-Artifact-free post-newline S₂ = 0.12 vs other tokens = 0.44. Line-head tokens are at or below baseline once artifact positions are removed. The Straussian gap is distributed throughout the poem, not concentrated at line breaks.
+Artifact-free post-newline S₂ = 0.14 vs other tokens = 0.43. Line-head tokens are at or below baseline once artifact positions are removed. The Straussian gap is distributed throughout the poem, not concentrated at line breaks.
 
 ---
 
@@ -247,7 +248,6 @@ Does each poet have a distinctive information-theoretic fingerprint?
 | Christian Bök | 2 | 1.05 | 5.13 | 48% | 15.55 | consistently deviant |
 | Thomas Hardy | 6 | 1.04 | 5.92 | 44% | 28.64 | consistently deviant |
 | Allen Ginsberg | 2 | 1.03 | 5.23 | 47% | 19.80 | consistently deviant |
-| Sylvia Plath | 2 | 0.95 | 6.92 | 38% | 25.82 | high spikes, volatile |
 | Agha Shahid Ali | 2 | 0.89 | 6.44 | 40% | 29.66 | high spikes, volatile |
 | Marianne Moore | 3 | 0.85 | 5.99 | 39% | 30.92 | consistently deviant |
 | Omar Khayyam (trans. FitzGerald, 1859) | 2 | 0.84 | 6.13 | 40% | 30.17 | high spikes, volatile |
@@ -259,6 +259,7 @@ Does each poet have a distinctive information-theoretic fingerprint?
 | George Oppen | 3 | 0.63 | 6.64 | 29% | 29.20 | high spikes, volatile |
 | Georg Trakl | 2 | 0.62 | 3.97 | 45% | 14.57 | consistently deviant |
 | Heather McHugh | 2 | 0.58 | 6.24 | 34% | 32.85 | high spikes, volatile |
+| Sylvia Plath | 3 | 0.58 | 5.98 | 37% | 22.75 | consistently deviant |
 | Francis Thompson | 2 | 0.57 | 4.51 | 39% | 17.91 | consistently deviant |
 | Yosa Buson | 2 | 0.56 | 5.42 | 43% | 16.78 | consistently deviant |
 | Joy Harjo | 3 | 0.56 | 5.72 | 28% | 29.51 | consistently deviant |
@@ -275,16 +276,17 @@ Does each poet have a distinctive information-theoretic fingerprint?
 | Barbara Guest | 2 | 0.32 | 5.20 | 31% | 22.30 | selective spikes |
 | Synthetic (stanza-break α inheritance test) | 2 | 0.31 | 4.29 | 32% | 18.48 | mild deviation |
 | Gottfried Benn | 2 | 0.29 | 4.95 | 35% | 25.66 | mild deviation |
+| Ted Hughes | 2 | 0.29 | 4.85 | 41% | 21.69 | mild deviation |
 | Claude McKay | 2 | 0.28 | 4.83 | 40% | 25.57 | mild deviation |
 | Sappho | 2 | 0.28 | 4.76 | 39% | 23.29 | mild deviation |
 | Dante Gabriel Rossetti | 2 | 0.27 | 4.96 | 41% | 23.02 | mild deviation |
 | Algernon Charles Swinburne | 3 | 0.26 | 4.75 | 39% | 24.33 | mild deviation |
-| George Herbert | 2 | 0.26 | 5.01 | 39% | 21.56 | selective spikes |
 | Adelaide Crapsey | 2 | 0.24 | 5.31 | 44% | 20.89 | selective spikes |
+| William Blake | 8 | 0.23 | 5.49 | 31% | 24.96 | selective spikes |
 | Alfred, Lord Tennyson | 5 | 0.19 | 5.20 | 33% | 28.62 | selective spikes |
+| George Herbert | 3 | 0.19 | 4.97 | 39% | 22.58 | mild deviation |
 | Pablo Neruda | 2 | 0.16 | 4.55 | 35% | 19.17 | mild deviation |
 | Paul Laurence Dunbar | 2 | 0.15 | 4.71 | 37% | 24.82 | mild deviation |
-| William Blake | 7 | 0.13 | 5.26 | 32% | 23.97 | selective spikes |
 | Alfred Lord Tennyson | 5 | 0.13 | 4.94 | 36% | 25.85 | mild deviation |
 | John Keats | 9 | 0.13 | 4.84 | 38% | 24.11 | mild deviation |
 | Wallace Stevens | 3 | 0.13 | 4.98 | 36% | 21.37 | mild deviation |
@@ -317,11 +319,13 @@ Does each poet have a distinctive information-theoretic fingerprint?
 | Georges Perec | 2 | -0.31 | 3.59 | 34% | 13.39 | smooth/conventional |
 | Lucille Clifton | 4 | -0.34 | 4.04 | 33% | 20.85 | smooth/conventional |
 | Christopher Smart | 2 | -0.35 | 3.37 | 30% | 22.07 | smooth/conventional |
+| Mary Oliver | 2 | -0.35 | 3.72 | 30% | 19.11 | smooth/conventional |
 | Ben Jonson | 2 | -0.37 | 3.84 | 36% | 18.29 | smooth/conventional |
 | Russell Edson | 2 | -0.39 | 3.20 | 30% | 12.25 | smooth/conventional |
 | Anonymous (Hebrew Bible) | 7 | -0.42 | 3.60 | 32% | 16.15 | smooth/conventional |
 | Synthetic (procedural test case) | 5 | -0.43 | 4.05 | 29% | 16.29 | smooth/conventional |
 | Anonymous (limerick tradition) | 3 | -0.49 | 4.51 | 25% | 19.40 | smooth/conventional |
+| Kabir | 2 | -0.54 | 4.07 | 35% | 22.41 | smooth/conventional |
 | Charles Bernstein | 2 | -0.61 | 3.73 | 30% | 17.25 | smooth/conventional |
 | William Shakespeare | 3 | -0.62 | 3.51 | 30% | 19.15 | smooth/conventional |
 
@@ -336,13 +340,13 @@ Do 'great' poems have distinctive S₂ profiles?
 
 > ⚠️ **Stanza-break artifact:** Raw S₂ numbers are inflated by layout positions. See `findings/stanza_break_artifact.md` for details.
 
-- Poetry avg S₂ (raw): **0.37** (σ=0.90, n=452)
+- Poetry avg S₂ (raw): **0.35** (σ=0.90, n=464)
 - Control prose avg S₂ (raw): **-1.66** (σ=0.67, n=5)
-- Gap (raw): **2.03**
+- Gap (raw): **2.02**
 
-- Poetry avg S₂ (artifact-free): **-0.420**
+- Poetry avg S₂ (artifact-free): **-0.423**
 - Control prose avg S₂ (artifact-free): **-1.721**
-- Gap (artifact-free): **1.301** (64% of raw gap survives)
+- Gap (artifact-free): **1.297** (64% of raw gap survives)
 
 - Poetry: 36% of tokens have positive S₂ (raw)
 - Control prose: 20% of tokens have positive S₂ (raw)
