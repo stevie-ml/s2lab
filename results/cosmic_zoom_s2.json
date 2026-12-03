@@ -1,0 +1,1513 @@
+{
+  "macro_s2_baseline": {
+    "n": 401,
+    "avg": -0.40564738154613417
+  },
+  "micro_s2_baseline": {
+    "n": 261,
+    "avg": 1.0963980842911873
+  },
+  "macro_to_micro_zoom": {
+    "n": 36,
+    "avg": 0.4271361111111111
+  },
+  "micro_to_macro_zoom": {
+    "n": 41,
+    "avg": -0.7391707317073173
+  },
+  "best_macro_to_micro": [
+    {
+      "title": "A Noiseless Patient Spider",
+      "author": "Walt Whitman",
+      "era": "19th_century",
+      "from_token": " vast",
+      "to_token": " filament",
+      "distance": 8,
+      "to_s2": 11.3723
+    },
+    {
+      "title": "Psalm",
+      "author": "George Oppen",
+      "era": "modernist",
+      "from_token": " earth",
+      "to_token": " small",
+      "distance": 6,
+      "to_s2": 8.4144
+    },
+    {
+      "title": "Synthetic Pantoum (\u03b1 inheritance test)",
+      "author": "Synthetic (stanza-break \u03b1 inheritance test)",
+      "era": "pantoum",
+      "from_token": " silence",
+      "to_token": " leaves",
+      "distance": 15,
+      "to_s2": 8.0127
+    },
+    {
+      "title": "Synthetic Pantoum (\u03b1 inheritance test)",
+      "author": "Synthetic (stanza-break \u03b1 inheritance test)",
+      "era": "pantoum",
+      "from_token": " sea",
+      "to_token": " leaves",
+      "distance": 11,
+      "to_s2": 8.0127
+    },
+    {
+      "title": "The Second Coming",
+      "author": "W.B. Yeats",
+      "era": "modernist",
+      "from_token": " darkness",
+      "to_token": " drops",
+      "distance": 1,
+      "to_s2": 4.9228
+    },
+    {
+      "title": "Dream Song 14 (opening)",
+      "author": "John Berryman",
+      "era": "confessional",
+      "from_token": " sky",
+      "to_token": " flash",
+      "distance": 12,
+      "to_s2": 4.4176
+    },
+    {
+      "title": "Dream Song 14 (opening)",
+      "author": "John Berryman",
+      "era": "confessional",
+      "from_token": " sea",
+      "to_token": " flash",
+      "distance": 7,
+      "to_s2": 4.4176
+    },
+    {
+      "title": "The Soldier",
+      "author": "Rupert Brooke",
+      "era": "war_poetry",
+      "from_token": " earth",
+      "to_token": " dust",
+      "distance": 3,
+      "to_s2": 4.1152
+    },
+    {
+      "title": "Kubla Khan (opening stanzas)",
+      "author": "Samuel Taylor Coleridge",
+      "era": "romantic",
+      "from_token": " earth",
+      "to_token": " breathing",
+      "distance": 6,
+      "to_s2": 1.8026
+    },
+    {
+      "title": "O Servant (Songs of Kabir, I.3)",
+      "author": "Kabir",
+      "era": "mystical",
+      "from_token": " God",
+      "to_token": " breath",
+      "distance": 3,
+      "to_s2": 1.7112
+    },
+    {
+      "title": "In After Days (rondeau)",
+      "author": "Austin Dobson",
+      "era": "fixed_form",
+      "from_token": " world",
+      "to_token": " dust",
+      "distance": 8,
+      "to_s2": 1.4607
+    },
+    {
+      "title": "Possibilities",
+      "author": "Wislawa Szymborska",
+      "era": "contemporary",
+      "from_token": "sky",
+      "to_token": " needle",
+      "distance": 19,
+      "to_s2": 1.4314
+    },
+    {
+      "title": "Possibilities",
+      "author": "Wislawa Szymborska",
+      "era": "contemporary",
+      "from_token": " mankind",
+      "to_token": " needle",
+      "distance": 7,
+      "to_s2": 1.4314
+    },
+    {
+      "title": "O Servant (Songs of Kabir, I.3)",
+      "author": "Kabir",
+      "era": "mystical",
+      "from_token": " God",
+      "to_token": " breath",
+      "distance": 6,
+      "to_s2": 1.245
+    },
+    {
+      "title": "Ozymandias",
+      "author": "Percy Bysshe Shelley",
+      "era": "romantic",
+      "from_token": "age",
+      "to_token": " lip",
+      "distance": 10,
+      "to_s2": 0.6771
+    },
+    {
+      "title": "Pi (Szymborska)",
+      "author": "Wis\u0142awa Szymborska",
+      "era": "contemporary",
+      "from_token": " history",
+      "to_token": " small",
+      "distance": 18,
+      "to_s2": 0.3073
+    },
+    {
+      "title": "Pi (Szymborska)",
+      "author": "Wis\u0142awa Szymborska",
+      "era": "contemporary",
+      "from_token": " earth",
+      "to_token": " small",
+      "distance": 2,
+      "to_s2": 0.3073
+    },
+    {
+      "title": "A Noiseless Patient Spider",
+      "author": "Walt Whitman",
+      "era": "19th_century",
+      "from_token": " vast",
+      "to_token": " filament",
+      "distance": 10,
+      "to_s2": 0.2916
+    },
+    {
+      "title": "The Death of the Hired Man (opening)",
+      "author": "Robert Frost",
+      "era": "early_modern",
+      "from_token": " age",
+      "to_token": " little",
+      "distance": 3,
+      "to_s2": 0.2013
+    },
+    {
+      "title": "Break, Break, Break",
+      "author": "Alfred, Lord Tennyson",
+      "era": "victorian",
+      "from_token": " Sea",
+      "to_token": " tender",
+      "distance": 5,
+      "to_s2": 0.0045
+    }
+  ],
+  "best_micro_to_macro": [
+    {
+      "title": "Carmel Point",
+      "author": "Robinson Jeffers",
+      "era": "contemporary",
+      "from_token": " little",
+      "to_token": " ocean",
+      "distance": 10,
+      "to_s2": 6.7815
+    },
+    {
+      "title": "At the Bomb Testing Site",
+      "author": "William Stafford",
+      "era": "mid_century",
+      "from_token": " stone",
+      "to_token": " continent",
+      "distance": 19,
+      "to_s2": 5.9317
+    },
+    {
+      "title": "At the Bomb Testing Site",
+      "author": "William Stafford",
+      "era": "mid_century",
+      "from_token": " little",
+      "to_token": " continent",
+      "distance": 17,
+      "to_s2": 5.9317
+    },
+    {
+      "title": "Break, Break, Break",
+      "author": "Alfred, Lord Tennyson",
+      "era": "victorian",
+      "from_token": " stones",
+      "to_token": " Sea",
+      "distance": 3,
+      "to_s2": 5.2887
+    },
+    {
+      "title": "The Lamb",
+      "author": "William Blake",
+      "era": "romantic",
+      "from_token": "Little",
+      "to_token": " God",
+      "distance": 3,
+      "to_s2": 4.7457
+    },
+    {
+      "title": "Elegy Written in a Country Churchyard (opening)",
+      "author": "Thomas Gray",
+      "era": "elegy",
+      "from_token": " leaves",
+      "to_token": " darkness",
+      "distance": 4,
+      "to_s2": 2.8266
+    },
+    {
+      "title": "Ode to My Socks",
+      "author": "Pablo Neruda",
+      "era": "latin_american",
+      "from_token": " thread",
+      "to_token": " immense",
+      "distance": 4,
+      "to_s2": 2.7033
+    },
+    {
+      "title": "A Noiseless Patient Spider",
+      "author": "Walt Whitman",
+      "era": "19th_century",
+      "from_token": " little",
+      "to_token": " vast",
+      "distance": 16,
+      "to_s2": 2.5709
+    },
+    {
+      "title": "The Soldier",
+      "author": "Rupert Brooke",
+      "era": "war_poetry",
+      "from_token": " pulse",
+      "to_token": " eternal",
+      "distance": 3,
+      "to_s2": 2.1233
+    },
+    {
+      "title": "Ulysses",
+      "author": "Alfred Lord Tennyson",
+      "era": "dramatic_monologue",
+      "from_token": " tender",
+      "to_token": " gods",
+      "distance": 12,
+      "to_s2": 1.8463
+    },
+    {
+      "title": "O Servant (Songs of Kabir, I.3)",
+      "author": "Kabir",
+      "era": "mystical",
+      "from_token": " moment",
+      "to_token": " God",
+      "distance": 14,
+      "to_s2": 1.4476
+    },
+    {
+      "title": "The Second Coming",
+      "author": "W.B. Yeats",
+      "era": "modernist",
+      "from_token": " drops",
+      "to_token": " centuries",
+      "distance": 10,
+      "to_s2": 1.1989
+    },
+    {
+      "title": "The Eve of St. Agnes (stanzas 1-5)",
+      "author": "John Keats",
+      "era": "romantic",
+      "from_token": " breath",
+      "to_token": " heaven",
+      "distance": 20,
+      "to_s2": 1.1652
+    },
+    {
+      "title": "The Garden of Proserpine (stanzas 1-5)",
+      "author": "Algernon Charles Swinburne",
+      "era": "victorian",
+      "from_token": " leaves",
+      "to_token": " god",
+      "distance": 17,
+      "to_s2": 0.309
+    },
+    {
+      "title": "The Second Coming",
+      "author": "W.B. Yeats",
+      "era": "modernist",
+      "from_token": " Second",
+      "to_token": " vast",
+      "distance": 20,
+      "to_s2": -0.759
+    },
+    {
+      "title": "The Second Coming",
+      "author": "W.B. Yeats",
+      "era": "modernist",
+      "from_token": " Second",
+      "to_token": " vast",
+      "distance": 12,
+      "to_s2": -0.759
+    },
+    {
+      "title": "Psalm",
+      "author": "George Oppen",
+      "era": "modernist",
+      "from_token": " small",
+      "to_token": " earth",
+      "distance": 14,
+      "to_s2": -0.7923
+    },
+    {
+      "title": "Psalm",
+      "author": "George Oppen",
+      "era": "modernist",
+      "from_token": " small",
+      "to_token": " earth",
+      "distance": 5,
+      "to_s2": -0.7923
+    },
+    {
+      "title": "Elegy Written in a Country Churchyard (opening)",
+      "author": "Thomas Gray",
+      "era": "elegy",
+      "from_token": " leaves",
+      "to_token": " world",
+      "distance": 2,
+      "to_s2": -1.0703
+    },
+    {
+      "title": "Ulysses",
+      "author": "Alfred Lord Tennyson",
+      "era": "dramatic_monologue",
+      "from_token": " little",
+      "to_token": " silence",
+      "distance": 20,
+      "to_s2": -1.3545
+    }
+  ],
+  "era_zoom_stats": {
+    "romantic": {
+      "poems": 25,
+      "poems_with_zoom": 4,
+      "zoom_freq": 0.16,
+      "zoom_avg_s2": -0.9823500000000001,
+      "n_zooms": 8
+    },
+    "19th_century": {
+      "poems": 19,
+      "poems_with_zoom": 1,
+      "zoom_freq": 0.05263157894736842,
+      "zoom_avg_s2": 2.1324,
+      "n_zooms": 4
+    },
+    "modernist": {
+      "poems": 32,
+      "poems_with_zoom": 3,
+      "zoom_freq": 0.09375,
+      "zoom_avg_s2": -0.17067999999999994,
+      "n_zooms": 10
+    },
+    "beat": {
+      "poems": 8,
+      "poems_with_zoom": 2,
+      "zoom_freq": 0.25,
+      "zoom_avg_s2": -1.88735,
+      "n_zooms": 2
+    },
+    "confessional": {
+      "poems": 8,
+      "poems_with_zoom": 2,
+      "zoom_freq": 0.25,
+      "zoom_avg_s2": -0.17910000000000004,
+      "n_zooms": 4
+    },
+    "mid_century": {
+      "poems": 6,
+      "poems_with_zoom": 1,
+      "zoom_freq": 0.16666666666666666,
+      "zoom_avg_s2": 5.9317,
+      "n_zooms": 2
+    },
+    "new_york_school": {
+      "poems": 26,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "language": {
+      "poems": 6,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "contemporary": {
+      "poems": 25,
+      "poems_with_zoom": 4,
+      "zoom_freq": 0.16,
+      "zoom_avg_s2": -0.2970222222222222,
+      "n_zooms": 9
+    },
+    "harlem_renaissance": {
+      "poems": 8,
+      "poems_with_zoom": 1,
+      "zoom_freq": 0.125,
+      "zoom_avg_s2": -4.0552,
+      "n_zooms": 1
+    },
+    "oulipo": {
+      "poems": 13,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "surrealist": {
+      "poems": 8,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "control": {
+      "poems": 5,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "german_symbolist": {
+      "poems": 3,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "german_expressionist": {
+      "poems": 6,
+      "poems_with_zoom": 1,
+      "zoom_freq": 0.16666666666666666,
+      "zoom_avg_s2": -1.2976,
+      "n_zooms": 2
+    },
+    "german_modernist": {
+      "poems": 2,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "victorian": {
+      "poems": 34,
+      "poems_with_zoom": 5,
+      "zoom_freq": 0.14705882352941177,
+      "zoom_avg_s2": -0.6072857142857142,
+      "n_zooms": 7
+    },
+    "haiku": {
+      "poems": 14,
+      "poems_with_zoom": 1,
+      "zoom_freq": 0.07142857142857142,
+      "zoom_avg_s2": -4.7284,
+      "n_zooms": 1
+    },
+    "ancient": {
+      "poems": 4,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "prose_poetry": {
+      "poems": 12,
+      "poems_with_zoom": 1,
+      "zoom_freq": 0.08333333333333333,
+      "zoom_avg_s2": -5.3708,
+      "n_zooms": 1
+    },
+    "ballad": {
+      "poems": 6,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "song_lyrics": {
+      "poems": 3,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "metaphysical": {
+      "poems": 8,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "early_modern": {
+      "poems": 11,
+      "poems_with_zoom": 1,
+      "zoom_freq": 0.09090909090909091,
+      "zoom_avg_s2": 0.2013,
+      "n_zooms": 1
+    },
+    "spoken_word": {
+      "poems": 3,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "found_poetry": {
+      "poems": 9,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "fixed_form": {
+      "poems": 8,
+      "poems_with_zoom": 1,
+      "zoom_freq": 0.125,
+      "zoom_avg_s2": -1.8408,
+      "n_zooms": 3
+    },
+    "cliche_control": {
+      "poems": 4,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "18th_century": {
+      "poems": 8,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "biblical": {
+      "poems": 8,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "concrete": {
+      "poems": 5,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "latin_american": {
+      "poems": 4,
+      "poems_with_zoom": 1,
+      "zoom_freq": 0.25,
+      "zoom_avg_s2": 0.6328,
+      "n_zooms": 2
+    },
+    "black_arts": {
+      "poems": 2,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "imagist": {
+      "poems": 5,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "parody_original": {
+      "poems": 3,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "parody": {
+      "poems": 4,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "classical_chinese": {
+      "poems": 4,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "persian": {
+      "poems": 2,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "japanese_classical": {
+      "poems": 2,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "limerick": {
+      "poems": 10,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "old_english": {
+      "poems": 5,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "protest_political": {
+      "poems": 2,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "ghazal": {
+      "poems": 3,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "war_poetry": {
+      "poems": 3,
+      "poems_with_zoom": 1,
+      "zoom_freq": 0.3333333333333333,
+      "zoom_avg_s2": 1.0636666666666665,
+      "n_zooms": 3
+    },
+    "postcolonial": {
+      "poems": 6,
+      "poems_with_zoom": 1,
+      "zoom_freq": 0.16666666666666666,
+      "zoom_avg_s2": -2.5833,
+      "n_zooms": 1
+    },
+    "dramatic_monologue": {
+      "poems": 12,
+      "poems_with_zoom": 2,
+      "zoom_freq": 0.16666666666666666,
+      "zoom_avg_s2": -1.3388166666666665,
+      "n_zooms": 6
+    },
+    "elegy": {
+      "poems": 8,
+      "poems_with_zoom": 1,
+      "zoom_freq": 0.125,
+      "zoom_avg_s2": 0.87815,
+      "n_zooms": 2
+    },
+    "clerihew": {
+      "poems": 10,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "double_dactyl": {
+      "poems": 5,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "ekphrastic": {
+      "poems": 8,
+      "poems_with_zoom": 1,
+      "zoom_freq": 0.125,
+      "zoom_avg_s2": -2.6218500000000002,
+      "n_zooms": 2
+    },
+    "villanelle": {
+      "poems": 3,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "pantoum": {
+      "poems": 2,
+      "poems_with_zoom": 1,
+      "zoom_freq": 0.5,
+      "zoom_avg_s2": 8.0127,
+      "n_zooms": 2
+    },
+    "triolet": {
+      "poems": 2,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "nonsense": {
+      "poems": 2,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "procedural": {
+      "poems": 8,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "social_media_poetry": {
+      "poems": 3,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "objectivist": {
+      "poems": 6,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "mystical": {
+      "poems": 4,
+      "poems_with_zoom": 1,
+      "zoom_freq": 0.25,
+      "zoom_avg_s2": 1.4679333333333335,
+      "n_zooms": 3
+    }
+  },
+  "poet_zoom_stats": {
+    "William Wordsworth": {
+      "poems": 2,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "John Keats": {
+      "poems": 9,
+      "poems_with_zoom": 2,
+      "zoom_freq": 0.2222222222222222,
+      "zoom_avg_s2": -1.3595,
+      "n_zooms": 3
+    },
+    "Emily Dickinson": {
+      "poems": 7,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Walt Whitman": {
+      "poems": 10,
+      "poems_with_zoom": 1,
+      "zoom_freq": 0.1,
+      "zoom_avg_s2": 2.1324,
+      "n_zooms": 4
+    },
+    "Matthew Arnold": {
+      "poems": 3,
+      "poems_with_zoom": 1,
+      "zoom_freq": 0.3333333333333333,
+      "zoom_avg_s2": -1.9278,
+      "n_zooms": 1
+    },
+    "Percy Bysshe Shelley": {
+      "poems": 4,
+      "poems_with_zoom": 1,
+      "zoom_freq": 0.25,
+      "zoom_avg_s2": -1.2652,
+      "n_zooms": 2
+    },
+    "T.S. Eliot": {
+      "poems": 5,
+      "poems_with_zoom": 1,
+      "zoom_freq": 0.2,
+      "zoom_avg_s2": -5.3927,
+      "n_zooms": 1
+    },
+    "William Carlos Williams": {
+      "poems": 4,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Wallace Stevens": {
+      "poems": 3,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Allen Ginsberg": {
+      "poems": 2,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Sylvia Plath": {
+      "poems": 3,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "John Ashbery": {
+      "poems": 17,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Frank O'Hara": {
+      "poems": 3,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Claudia Rankine": {
+      "poems": 2,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Lucille Clifton": {
+      "poems": 4,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Langston Hughes": {
+      "poems": 3,
+      "poems_with_zoom": 1,
+      "zoom_freq": 0.3333333333333333,
+      "zoom_avg_s2": -4.0552,
+      "n_zooms": 1
+    },
+    "Gwendolyn Brooks": {
+      "poems": 2,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Georges Perec": {
+      "poems": 2,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Pablo Neruda": {
+      "poems": 2,
+      "poems_with_zoom": 1,
+      "zoom_freq": 0.5,
+      "zoom_avg_s2": 0.6328,
+      "n_zooms": 2
+    },
+    "Control": {
+      "poems": 5,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Stefan George": {
+      "poems": 3,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Georg Trakl": {
+      "poems": 2,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Rainer Maria Rilke": {
+      "poems": 2,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Gerard Manley Hopkins": {
+      "poems": 6,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Alfred Lord Tennyson": {
+      "poems": 5,
+      "poems_with_zoom": 1,
+      "zoom_freq": 0.2,
+      "zoom_avg_s2": -1.2210199999999998,
+      "n_zooms": 5
+    },
+    "Paul Laurence Dunbar": {
+      "poems": 2,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Thomas Hardy": {
+      "poems": 6,
+      "poems_with_zoom": 2,
+      "zoom_freq": 0.3333333333333333,
+      "zoom_avg_s2": -2.9487666666666663,
+      "n_zooms": 3
+    },
+    "Robert Browning": {
+      "poems": 9,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Anne Sexton": {
+      "poems": 2,
+      "poems_with_zoom": 1,
+      "zoom_freq": 0.5,
+      "zoom_avg_s2": -4.7758,
+      "n_zooms": 2
+    },
+    "Marianne Moore": {
+      "poems": 3,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Gertrude Stein": {
+      "poems": 4,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "E.E. Cummings": {
+      "poems": 3,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Kobayashi Issa": {
+      "poems": 3,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Sappho": {
+      "poems": 2,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "William Blake": {
+      "poems": 8,
+      "poems_with_zoom": 1,
+      "zoom_freq": 0.125,
+      "zoom_avg_s2": -2.0740499999999997,
+      "n_zooms": 4
+    },
+    "Edgar Allan Poe": {
+      "poems": 3,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Christina Rossetti": {
+      "poems": 4,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Claude McKay": {
+      "poems": 2,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Countee Cullen": {
+      "poems": 2,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Robert Burns": {
+      "poems": 2,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Mary Oliver": {
+      "poems": 2,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "W.B. Yeats": {
+      "poems": 3,
+      "poems_with_zoom": 1,
+      "zoom_freq": 0.3333333333333333,
+      "zoom_avg_s2": 1.150925,
+      "n_zooms": 4
+    },
+    "Robert Frost": {
+      "poems": 3,
+      "poems_with_zoom": 1,
+      "zoom_freq": 0.3333333333333333,
+      "zoom_avg_s2": 0.2013,
+      "n_zooms": 1
+    },
+    "Traditional (Scottish ballad)": {
+      "poems": 5,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Russell Edson": {
+      "poems": 2,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "William Shakespeare": {
+      "poems": 3,
+      "poems_with_zoom": 1,
+      "zoom_freq": 0.3333333333333333,
+      "zoom_avg_s2": -1.0069,
+      "n_zooms": 1
+    },
+    "John Milton": {
+      "poems": 2,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "John Donne": {
+      "poems": 2,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "George Herbert": {
+      "poems": 3,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Thomas Wyatt": {
+      "poems": 2,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Matsuo Bash\u014d": {
+      "poems": 4,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Masaoka Shiki": {
+      "poems": 2,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Yosa Buson": {
+      "poems": 2,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Anonymous (found text)": {
+      "poems": 4,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Ben Jonson": {
+      "poems": 2,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Edwin Arlington Robinson": {
+      "poems": 2,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Ernest Dowson": {
+      "poems": 2,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "William Ernest Henley": {
+      "poems": 2,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Dante Gabriel Rossetti": {
+      "poems": 2,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Austin Dobson": {
+      "poems": 2,
+      "poems_with_zoom": 1,
+      "zoom_freq": 0.5,
+      "zoom_avg_s2": -1.8408,
+      "n_zooms": 3
+    },
+    "Rudyard Kipling": {
+      "poems": 2,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Alfred, Lord Tennyson": {
+      "poems": 5,
+      "poems_with_zoom": 1,
+      "zoom_freq": 0.2,
+      "zoom_avg_s2": 2.6466000000000003,
+      "n_zooms": 2
+    },
+    "Synthetic (research test case)": {
+      "poems": 3,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Christopher Smart": {
+      "poems": 2,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Carl Sandburg": {
+      "poems": 2,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Hart Crane": {
+      "poems": 2,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Anonymous (Hebrew Bible)": {
+      "poems": 7,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Amy Lowell": {
+      "poems": 2,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Gregory Corso": {
+      "poems": 2,
+      "poems_with_zoom": 1,
+      "zoom_freq": 0.5,
+      "zoom_avg_s2": -3.0976,
+      "n_zooms": 1
+    },
+    "Lawrence Ferlinghetti": {
+      "poems": 2,
+      "poems_with_zoom": 1,
+      "zoom_freq": 0.5,
+      "zoom_avg_s2": -0.6771,
+      "n_zooms": 1
+    },
+    "Gottfried Benn": {
+      "poems": 2,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Georg Heym": {
+      "poems": 2,
+      "poems_with_zoom": 1,
+      "zoom_freq": 0.5,
+      "zoom_avg_s2": -1.2976,
+      "n_zooms": 2
+    },
+    "Isaac Watts": {
+      "poems": 2,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Lewis Carroll": {
+      "poems": 5,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Alexander Pope": {
+      "poems": 4,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Christian B\u00f6k": {
+      "poems": 2,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Charles Bernstein": {
+      "poems": 2,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Lorine Niedecker": {
+      "poems": 3,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Omar Khayyam (trans. FitzGerald, 1859)": {
+      "poems": 2,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Anonymous (limerick tradition)": {
+      "poems": 3,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Heather McHugh": {
+      "poems": 2,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Anonymous": {
+      "poems": 3,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Edward Lear": {
+      "poems": 3,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Wilfred Owen": {
+      "poems": 2,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Anonymous (trans. Hall)": {
+      "poems": 2,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Joy Harjo": {
+      "poems": 3,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Agha Shahid Ali": {
+      "poems": 2,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Edmund Clerihew Bentley": {
+      "poems": 3,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Synthetic (clerihew test case)": {
+      "poems": 7,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Synthetic (double dactyl test case)": {
+      "poems": 5,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Algernon Charles Swinburne": {
+      "poems": 3,
+      "poems_with_zoom": 1,
+      "zoom_freq": 0.3333333333333333,
+      "zoom_avg_s2": 0.309,
+      "n_zooms": 1
+    },
+    "Adelaide Crapsey": {
+      "poems": 2,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Synthetic (scientific register test case)": {
+      "poems": 3,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Barbara Guest": {
+      "poems": 2,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Robert Creeley": {
+      "poems": 2,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "William Stafford": {
+      "poems": 2,
+      "poems_with_zoom": 1,
+      "zoom_freq": 0.5,
+      "zoom_avg_s2": 5.9317,
+      "n_zooms": 2
+    },
+    "George Oppen": {
+      "poems": 3,
+      "poems_with_zoom": 1,
+      "zoom_freq": 0.3333333333333333,
+      "zoom_avg_s2": -0.18355999999999995,
+      "n_zooms": 5
+    },
+    "Francis Thompson": {
+      "poems": 2,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Synthetic (procedural test case)": {
+      "poems": 5,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Synthetic (Instagram poetry style)": {
+      "poems": 3,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Synthetic (stanza-break \u03b1 inheritance test)": {
+      "poems": 2,
+      "poems_with_zoom": 1,
+      "zoom_freq": 0.5,
+      "zoom_avg_s2": 8.0127,
+      "n_zooms": 2
+    },
+    "Ted Hughes": {
+      "poems": 2,
+      "poems_with_zoom": 0,
+      "zoom_freq": 0.0,
+      "zoom_avg_s2": 0.0,
+      "n_zooms": 0
+    },
+    "Kabir": {
+      "poems": 2,
+      "poems_with_zoom": 1,
+      "zoom_freq": 0.5,
+      "zoom_avg_s2": 1.4679333333333335,
+      "n_zooms": 3
+    }
+  }
+}
