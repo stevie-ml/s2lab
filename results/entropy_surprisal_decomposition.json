@@ -1,0 +1,2084 @@
+{
+  "n_poems": 347,
+  "global_quintile_profile": [
+    {
+      "quintile": 1,
+      "n_poems": 347,
+      "mean_s2": -0.0175,
+      "mean_surprisal": 6.8614,
+      "mean_entropy": 6.8789
+    },
+    {
+      "quintile": 2,
+      "n_poems": 347,
+      "mean_s2": -0.222,
+      "mean_surprisal": 6.2343,
+      "mean_entropy": 6.4563
+    },
+    {
+      "quintile": 3,
+      "n_poems": 347,
+      "mean_s2": -0.3411,
+      "mean_surprisal": 5.9781,
+      "mean_entropy": 6.3192
+    },
+    {
+      "quintile": 4,
+      "n_poems": 347,
+      "mean_s2": -0.3386,
+      "mean_surprisal": 5.9267,
+      "mean_entropy": 6.2654
+    },
+    {
+      "quintile": 5,
+      "n_poems": 347,
+      "mean_s2": -0.4232,
+      "mean_surprisal": 5.6933,
+      "mean_entropy": 6.1165
+    }
+  ],
+  "era_results": {
+    "romantic": {
+      "n": 23,
+      "s2_arc": -0.158,
+      "surp_arc": -1.067,
+      "ent_arc": -0.909,
+      "driver": "surprisal-led",
+      "quintiles": [
+        {
+          "quintile": 1,
+          "n_poems": 23,
+          "mean_s2": -0.104,
+          "mean_surprisal": 7.0877,
+          "mean_entropy": 7.1917
+        },
+        {
+          "quintile": 2,
+          "n_poems": 23,
+          "mean_s2": -0.2821,
+          "mean_surprisal": 6.477,
+          "mean_entropy": 6.7591
+        },
+        {
+          "quintile": 3,
+          "n_poems": 23,
+          "mean_s2": -0.6839,
+          "mean_surprisal": 5.9574,
+          "mean_entropy": 6.6413
+        },
+        {
+          "quintile": 4,
+          "n_poems": 23,
+          "mean_s2": -0.4705,
+          "mean_surprisal": 6.319,
+          "mean_entropy": 6.7895
+        },
+        {
+          "quintile": 5,
+          "n_poems": 23,
+          "mean_s2": -0.2623,
+          "mean_surprisal": 6.0207,
+          "mean_entropy": 6.283
+        }
+      ]
+    },
+    "19th_century": {
+      "n": 14,
+      "s2_arc": -0.807,
+      "surp_arc": -1.2,
+      "ent_arc": -0.393,
+      "driver": "surprisal-led",
+      "quintiles": [
+        {
+          "quintile": 1,
+          "n_poems": 14,
+          "mean_s2": 0.2986,
+          "mean_surprisal": 7.2371,
+          "mean_entropy": 6.9384
+        },
+        {
+          "quintile": 2,
+          "n_poems": 14,
+          "mean_s2": -0.2715,
+          "mean_surprisal": 6.3242,
+          "mean_entropy": 6.5957
+        },
+        {
+          "quintile": 3,
+          "n_poems": 14,
+          "mean_s2": -0.3931,
+          "mean_surprisal": 6.1162,
+          "mean_entropy": 6.5093
+        },
+        {
+          "quintile": 4,
+          "n_poems": 14,
+          "mean_s2": -0.3786,
+          "mean_surprisal": 6.0506,
+          "mean_entropy": 6.4292
+        },
+        {
+          "quintile": 5,
+          "n_poems": 14,
+          "mean_s2": -0.508,
+          "mean_surprisal": 6.0371,
+          "mean_entropy": 6.5451
+        }
+      ]
+    },
+    "modernist": {
+      "n": 21,
+      "s2_arc": -0.682,
+      "surp_arc": -1.659,
+      "ent_arc": -0.977,
+      "driver": "surprisal-led",
+      "quintiles": [
+        {
+          "quintile": 1,
+          "n_poems": 21,
+          "mean_s2": 0.0295,
+          "mean_surprisal": 7.3829,
+          "mean_entropy": 7.3534
+        },
+        {
+          "quintile": 2,
+          "n_poems": 21,
+          "mean_s2": -0.0471,
+          "mean_surprisal": 6.8644,
+          "mean_entropy": 6.9115
+        },
+        {
+          "quintile": 3,
+          "n_poems": 21,
+          "mean_s2": -0.0089,
+          "mean_surprisal": 6.5466,
+          "mean_entropy": 6.5554
+        },
+        {
+          "quintile": 4,
+          "n_poems": 21,
+          "mean_s2": -0.1996,
+          "mean_surprisal": 6.7844,
+          "mean_entropy": 6.9841
+        },
+        {
+          "quintile": 5,
+          "n_poems": 21,
+          "mean_s2": -0.6527,
+          "mean_surprisal": 5.7238,
+          "mean_entropy": 6.3765
+        }
+      ]
+    },
+    "confessional": {
+      "n": 5,
+      "s2_arc": 0.308,
+      "surp_arc": -0.662,
+      "ent_arc": -0.97,
+      "driver": "entropy-led",
+      "quintiles": [
+        {
+          "quintile": 1,
+          "n_poems": 5,
+          "mean_s2": -0.6066,
+          "mean_surprisal": 6.6998,
+          "mean_entropy": 7.3063
+        },
+        {
+          "quintile": 2,
+          "n_poems": 5,
+          "mean_s2": -0.5088,
+          "mean_surprisal": 6.4652,
+          "mean_entropy": 6.974
+        },
+        {
+          "quintile": 3,
+          "n_poems": 5,
+          "mean_s2": 0.1431,
+          "mean_surprisal": 6.8186,
+          "mean_entropy": 6.6755
+        },
+        {
+          "quintile": 4,
+          "n_poems": 5,
+          "mean_s2": 0.3137,
+          "mean_surprisal": 6.9003,
+          "mean_entropy": 6.5866
+        },
+        {
+          "quintile": 5,
+          "n_poems": 5,
+          "mean_s2": -0.2991,
+          "mean_surprisal": 6.0374,
+          "mean_entropy": 6.3365
+        }
+      ]
+    },
+    "beat": {
+      "n": 5,
+      "s2_arc": -0.61,
+      "surp_arc": -1.009,
+      "ent_arc": -0.4,
+      "driver": "surprisal-led",
+      "quintiles": [
+        {
+          "quintile": 1,
+          "n_poems": 5,
+          "mean_s2": 0.99,
+          "mean_surprisal": 8.1323,
+          "mean_entropy": 7.1423
+        },
+        {
+          "quintile": 2,
+          "n_poems": 5,
+          "mean_s2": 0.5919,
+          "mean_surprisal": 7.0589,
+          "mean_entropy": 6.467
+        },
+        {
+          "quintile": 3,
+          "n_poems": 5,
+          "mean_s2": 0.8934,
+          "mean_surprisal": 7.3493,
+          "mean_entropy": 6.4558
+        },
+        {
+          "quintile": 4,
+          "n_poems": 5,
+          "mean_s2": 2.0859,
+          "mean_surprisal": 8.4065,
+          "mean_entropy": 6.3206
+        },
+        {
+          "quintile": 5,
+          "n_poems": 5,
+          "mean_s2": 0.3803,
+          "mean_surprisal": 7.1229,
+          "mean_entropy": 6.7426
+        }
+      ]
+    },
+    "new_york_school": {
+      "n": 22,
+      "s2_arc": -0.782,
+      "surp_arc": -1.729,
+      "ent_arc": -0.947,
+      "driver": "surprisal-led",
+      "quintiles": [
+        {
+          "quintile": 1,
+          "n_poems": 22,
+          "mean_s2": -0.0615,
+          "mean_surprisal": 6.7185,
+          "mean_entropy": 6.78
+        },
+        {
+          "quintile": 2,
+          "n_poems": 22,
+          "mean_s2": -0.2462,
+          "mean_surprisal": 6.3266,
+          "mean_entropy": 6.5729
+        },
+        {
+          "quintile": 3,
+          "n_poems": 22,
+          "mean_s2": -0.4952,
+          "mean_surprisal": 5.7781,
+          "mean_entropy": 6.2733
+        },
+        {
+          "quintile": 4,
+          "n_poems": 22,
+          "mean_s2": -0.7788,
+          "mean_surprisal": 5.4272,
+          "mean_entropy": 6.206
+        },
+        {
+          "quintile": 5,
+          "n_poems": 22,
+          "mean_s2": -0.844,
+          "mean_surprisal": 4.9892,
+          "mean_entropy": 5.8331
+        }
+      ]
+    },
+    "harlem_renaissance": {
+      "n": 6,
+      "s2_arc": -1.088,
+      "surp_arc": -1.016,
+      "ent_arc": 0.071,
+      "driver": "surprisal-led",
+      "quintiles": [
+        {
+          "quintile": 1,
+          "n_poems": 6,
+          "mean_s2": 0.3008,
+          "mean_surprisal": 6.9912,
+          "mean_entropy": 6.6904
+        },
+        {
+          "quintile": 2,
+          "n_poems": 6,
+          "mean_s2": 0.094,
+          "mean_surprisal": 6.7132,
+          "mean_entropy": 6.6192
+        },
+        {
+          "quintile": 3,
+          "n_poems": 6,
+          "mean_s2": -0.3834,
+          "mean_surprisal": 6.1214,
+          "mean_entropy": 6.5048
+        },
+        {
+          "quintile": 4,
+          "n_poems": 6,
+          "mean_s2": -0.2911,
+          "mean_surprisal": 6.2972,
+          "mean_entropy": 6.5883
+        },
+        {
+          "quintile": 5,
+          "n_poems": 6,
+          "mean_s2": -0.7869,
+          "mean_surprisal": 5.975,
+          "mean_entropy": 6.7619
+        }
+      ]
+    },
+    "surrealist": {
+      "n": 6,
+      "s2_arc": -0.774,
+      "surp_arc": -1.114,
+      "ent_arc": -0.34,
+      "driver": "surprisal-led",
+      "quintiles": [
+        {
+          "quintile": 1,
+          "n_poems": 6,
+          "mean_s2": 0.1536,
+          "mean_surprisal": 6.5849,
+          "mean_entropy": 6.4313
+        },
+        {
+          "quintile": 2,
+          "n_poems": 6,
+          "mean_s2": -0.4769,
+          "mean_surprisal": 5.4762,
+          "mean_entropy": 5.9532
+        },
+        {
+          "quintile": 3,
+          "n_poems": 6,
+          "mean_s2": -0.2665,
+          "mean_surprisal": 5.507,
+          "mean_entropy": 5.7735
+        },
+        {
+          "quintile": 4,
+          "n_poems": 6,
+          "mean_s2": -0.5882,
+          "mean_surprisal": 5.4243,
+          "mean_entropy": 6.0125
+        },
+        {
+          "quintile": 5,
+          "n_poems": 6,
+          "mean_s2": -0.6208,
+          "mean_surprisal": 5.4705,
+          "mean_entropy": 6.0913
+        }
+      ]
+    },
+    "victorian": {
+      "n": 34,
+      "s2_arc": 0.031,
+      "surp_arc": -0.221,
+      "ent_arc": -0.253,
+      "driver": "entropy-led",
+      "quintiles": [
+        {
+          "quintile": 1,
+          "n_poems": 34,
+          "mean_s2": -0.097,
+          "mean_surprisal": 6.913,
+          "mean_entropy": 7.01
+        },
+        {
+          "quintile": 2,
+          "n_poems": 34,
+          "mean_s2": 0.1139,
+          "mean_surprisal": 7.0355,
+          "mean_entropy": 6.9215
+        },
+        {
+          "quintile": 3,
+          "n_poems": 34,
+          "mean_s2": -0.0651,
+          "mean_surprisal": 6.7304,
+          "mean_entropy": 6.7955
+        },
+        {
+          "quintile": 4,
+          "n_poems": 34,
+          "mean_s2": -0.2185,
+          "mean_surprisal": 6.3654,
+          "mean_entropy": 6.5839
+        },
+        {
+          "quintile": 5,
+          "n_poems": 34,
+          "mean_s2": -0.0656,
+          "mean_surprisal": 6.6916,
+          "mean_entropy": 6.7572
+        }
+      ]
+    },
+    "ancient": {
+      "n": 4,
+      "s2_arc": -0.316,
+      "surp_arc": -1.647,
+      "ent_arc": -1.331,
+      "driver": "surprisal-led",
+      "quintiles": [
+        {
+          "quintile": 1,
+          "n_poems": 4,
+          "mean_s2": -0.3111,
+          "mean_surprisal": 7.3812,
+          "mean_entropy": 7.6923
+        },
+        {
+          "quintile": 2,
+          "n_poems": 4,
+          "mean_s2": 0.5974,
+          "mean_surprisal": 7.517,
+          "mean_entropy": 6.9195
+        },
+        {
+          "quintile": 3,
+          "n_poems": 4,
+          "mean_s2": -0.7184,
+          "mean_surprisal": 5.7925,
+          "mean_entropy": 6.5109
+        },
+        {
+          "quintile": 4,
+          "n_poems": 4,
+          "mean_s2": -0.0265,
+          "mean_surprisal": 6.4889,
+          "mean_entropy": 6.5154
+        },
+        {
+          "quintile": 5,
+          "n_poems": 4,
+          "mean_s2": -0.6275,
+          "mean_surprisal": 5.7341,
+          "mean_entropy": 6.3617
+        }
+      ]
+    },
+    "prose_poetry": {
+      "n": 11,
+      "s2_arc": 0.242,
+      "surp_arc": -0.928,
+      "ent_arc": -1.17,
+      "driver": "entropy-led",
+      "quintiles": [
+        {
+          "quintile": 1,
+          "n_poems": 11,
+          "mean_s2": -0.5131,
+          "mean_surprisal": 5.8169,
+          "mean_entropy": 6.33
+        },
+        {
+          "quintile": 2,
+          "n_poems": 11,
+          "mean_s2": -0.3105,
+          "mean_surprisal": 5.4408,
+          "mean_entropy": 5.7513
+        },
+        {
+          "quintile": 3,
+          "n_poems": 11,
+          "mean_s2": -0.6853,
+          "mean_surprisal": 4.7826,
+          "mean_entropy": 5.4679
+        },
+        {
+          "quintile": 4,
+          "n_poems": 11,
+          "mean_s2": -0.3944,
+          "mean_surprisal": 4.9259,
+          "mean_entropy": 5.3203
+        },
+        {
+          "quintile": 5,
+          "n_poems": 11,
+          "mean_s2": -0.2711,
+          "mean_surprisal": 4.8889,
+          "mean_entropy": 5.16
+        }
+      ]
+    },
+    "contemporary": {
+      "n": 20,
+      "s2_arc": -0.194,
+      "surp_arc": -0.614,
+      "ent_arc": -0.42,
+      "driver": "surprisal-led",
+      "quintiles": [
+        {
+          "quintile": 1,
+          "n_poems": 20,
+          "mean_s2": -0.0355,
+          "mean_surprisal": 6.5024,
+          "mean_entropy": 6.5379
+        },
+        {
+          "quintile": 2,
+          "n_poems": 20,
+          "mean_s2": -0.1273,
+          "mean_surprisal": 6.0605,
+          "mean_entropy": 6.1878
+        },
+        {
+          "quintile": 3,
+          "n_poems": 20,
+          "mean_s2": -0.3427,
+          "mean_surprisal": 5.7543,
+          "mean_entropy": 6.097
+        },
+        {
+          "quintile": 4,
+          "n_poems": 20,
+          "mean_s2": -0.4847,
+          "mean_surprisal": 5.6901,
+          "mean_entropy": 6.1748
+        },
+        {
+          "quintile": 5,
+          "n_poems": 20,
+          "mean_s2": -0.2294,
+          "mean_surprisal": 5.888,
+          "mean_entropy": 6.1174
+        }
+      ]
+    },
+    "ballad": {
+      "n": 6,
+      "s2_arc": -1.423,
+      "surp_arc": -2.991,
+      "ent_arc": -1.568,
+      "driver": "surprisal-led",
+      "quintiles": [
+        {
+          "quintile": 1,
+          "n_poems": 6,
+          "mean_s2": 0.6156,
+          "mean_surprisal": 7.5162,
+          "mean_entropy": 6.9006
+        },
+        {
+          "quintile": 2,
+          "n_poems": 6,
+          "mean_s2": -0.141,
+          "mean_surprisal": 6.8617,
+          "mean_entropy": 7.0027
+        },
+        {
+          "quintile": 3,
+          "n_poems": 6,
+          "mean_s2": -0.8227,
+          "mean_surprisal": 5.2407,
+          "mean_entropy": 6.0635
+        },
+        {
+          "quintile": 4,
+          "n_poems": 6,
+          "mean_s2": -0.4164,
+          "mean_surprisal": 4.387,
+          "mean_entropy": 4.8034
+        },
+        {
+          "quintile": 5,
+          "n_poems": 6,
+          "mean_s2": -0.8075,
+          "mean_surprisal": 4.5253,
+          "mean_entropy": 5.3328
+        }
+      ]
+    },
+    "mid_century": {
+      "n": 3,
+      "s2_arc": -0.761,
+      "surp_arc": -0.791,
+      "ent_arc": -0.03,
+      "driver": "surprisal-led",
+      "quintiles": [
+        {
+          "quintile": 1,
+          "n_poems": 3,
+          "mean_s2": 0.265,
+          "mean_surprisal": 6.8425,
+          "mean_entropy": 6.5775
+        },
+        {
+          "quintile": 2,
+          "n_poems": 3,
+          "mean_s2": -0.2456,
+          "mean_surprisal": 6.5464,
+          "mean_entropy": 6.792
+        },
+        {
+          "quintile": 3,
+          "n_poems": 3,
+          "mean_s2": 0.2943,
+          "mean_surprisal": 6.7634,
+          "mean_entropy": 6.469
+        },
+        {
+          "quintile": 4,
+          "n_poems": 3,
+          "mean_s2": 0.1462,
+          "mean_surprisal": 6.4903,
+          "mean_entropy": 6.3441
+        },
+        {
+          "quintile": 5,
+          "n_poems": 3,
+          "mean_s2": -0.496,
+          "mean_surprisal": 6.0518,
+          "mean_entropy": 6.5479
+        }
+      ]
+    },
+    "song_lyrics": {
+      "n": 3,
+      "s2_arc": 0.398,
+      "surp_arc": -2.417,
+      "ent_arc": -2.816,
+      "driver": "entropy-led",
+      "quintiles": [
+        {
+          "quintile": 1,
+          "n_poems": 3,
+          "mean_s2": -0.6135,
+          "mean_surprisal": 5.5444,
+          "mean_entropy": 6.1579
+        },
+        {
+          "quintile": 2,
+          "n_poems": 3,
+          "mean_s2": -0.7533,
+          "mean_surprisal": 3.9418,
+          "mean_entropy": 4.6951
+        },
+        {
+          "quintile": 3,
+          "n_poems": 3,
+          "mean_s2": -0.9896,
+          "mean_surprisal": 2.7164,
+          "mean_entropy": 3.706
+        },
+        {
+          "quintile": 4,
+          "n_poems": 3,
+          "mean_s2": -0.2106,
+          "mean_surprisal": 4.2456,
+          "mean_entropy": 4.4562
+        },
+        {
+          "quintile": 5,
+          "n_poems": 3,
+          "mean_s2": -0.2151,
+          "mean_surprisal": 3.1272,
+          "mean_entropy": 3.3422
+        }
+      ]
+    },
+    "metaphysical": {
+      "n": 8,
+      "s2_arc": -1.025,
+      "surp_arc": -1.775,
+      "ent_arc": -0.75,
+      "driver": "surprisal-led",
+      "quintiles": [
+        {
+          "quintile": 1,
+          "n_poems": 8,
+          "mean_s2": 0.1324,
+          "mean_surprisal": 7.4458,
+          "mean_entropy": 7.3135
+        },
+        {
+          "quintile": 2,
+          "n_poems": 8,
+          "mean_s2": -0.56,
+          "mean_surprisal": 6.7228,
+          "mean_entropy": 7.2828
+        },
+        {
+          "quintile": 3,
+          "n_poems": 8,
+          "mean_s2": -0.4913,
+          "mean_surprisal": 6.4326,
+          "mean_entropy": 6.9239
+        },
+        {
+          "quintile": 4,
+          "n_poems": 8,
+          "mean_s2": -0.4222,
+          "mean_surprisal": 6.3476,
+          "mean_entropy": 6.7698
+        },
+        {
+          "quintile": 5,
+          "n_poems": 8,
+          "mean_s2": -0.8926,
+          "mean_surprisal": 5.6705,
+          "mean_entropy": 6.5631
+        }
+      ]
+    },
+    "early_modern": {
+      "n": 10,
+      "s2_arc": -0.745,
+      "surp_arc": -0.883,
+      "ent_arc": -0.139,
+      "driver": "surprisal-led",
+      "quintiles": [
+        {
+          "quintile": 1,
+          "n_poems": 10,
+          "mean_s2": 0.0875,
+          "mean_surprisal": 6.989,
+          "mean_entropy": 6.9015
+        },
+        {
+          "quintile": 2,
+          "n_poems": 10,
+          "mean_s2": -0.4049,
+          "mean_surprisal": 6.2198,
+          "mean_entropy": 6.6247
+        },
+        {
+          "quintile": 3,
+          "n_poems": 10,
+          "mean_s2": -0.4413,
+          "mean_surprisal": 6.5404,
+          "mean_entropy": 6.9817
+        },
+        {
+          "quintile": 4,
+          "n_poems": 10,
+          "mean_s2": 0.2311,
+          "mean_surprisal": 7.0531,
+          "mean_entropy": 6.822
+        },
+        {
+          "quintile": 5,
+          "n_poems": 10,
+          "mean_s2": -0.6572,
+          "mean_surprisal": 6.1057,
+          "mean_entropy": 6.7629
+        }
+      ]
+    },
+    "spoken_word": {
+      "n": 3,
+      "s2_arc": 0.686,
+      "surp_arc": 0.066,
+      "ent_arc": -0.621,
+      "driver": "entropy-led",
+      "quintiles": [
+        {
+          "quintile": 1,
+          "n_poems": 3,
+          "mean_s2": -0.8425,
+          "mean_surprisal": 5.8247,
+          "mean_entropy": 6.6672
+        },
+        {
+          "quintile": 2,
+          "n_poems": 3,
+          "mean_s2": -0.8136,
+          "mean_surprisal": 5.4325,
+          "mean_entropy": 6.2461
+        },
+        {
+          "quintile": 3,
+          "n_poems": 3,
+          "mean_s2": -0.6367,
+          "mean_surprisal": 4.4104,
+          "mean_entropy": 5.0471
+        },
+        {
+          "quintile": 4,
+          "n_poems": 3,
+          "mean_s2": 0.557,
+          "mean_surprisal": 5.6971,
+          "mean_entropy": 5.1401
+        },
+        {
+          "quintile": 5,
+          "n_poems": 3,
+          "mean_s2": -0.1561,
+          "mean_surprisal": 5.8902,
+          "mean_entropy": 6.0463
+        }
+      ]
+    },
+    "found_poetry": {
+      "n": 9,
+      "s2_arc": -0.413,
+      "surp_arc": -1.117,
+      "ent_arc": -0.704,
+      "driver": "surprisal-led",
+      "quintiles": [
+        {
+          "quintile": 1,
+          "n_poems": 9,
+          "mean_s2": -0.5383,
+          "mean_surprisal": 4.8929,
+          "mean_entropy": 5.4312
+        },
+        {
+          "quintile": 2,
+          "n_poems": 9,
+          "mean_s2": -0.7033,
+          "mean_surprisal": 4.0501,
+          "mean_entropy": 4.7534
+        },
+        {
+          "quintile": 3,
+          "n_poems": 9,
+          "mean_s2": -0.5014,
+          "mean_surprisal": 4.4484,
+          "mean_entropy": 4.9499
+        },
+        {
+          "quintile": 4,
+          "n_poems": 9,
+          "mean_s2": -0.1624,
+          "mean_surprisal": 4.6157,
+          "mean_entropy": 4.7781
+        },
+        {
+          "quintile": 5,
+          "n_poems": 9,
+          "mean_s2": -0.951,
+          "mean_surprisal": 3.7758,
+          "mean_entropy": 4.7268
+        }
+      ]
+    },
+    "fixed_form": {
+      "n": 8,
+      "s2_arc": -0.228,
+      "surp_arc": -2.311,
+      "ent_arc": -2.083,
+      "driver": "surprisal-led",
+      "quintiles": [
+        {
+          "quintile": 1,
+          "n_poems": 8,
+          "mean_s2": -0.0405,
+          "mean_surprisal": 7.3851,
+          "mean_entropy": 7.4256
+        },
+        {
+          "quintile": 2,
+          "n_poems": 8,
+          "mean_s2": -0.1067,
+          "mean_surprisal": 6.5997,
+          "mean_entropy": 6.7064
+        },
+        {
+          "quintile": 3,
+          "n_poems": 8,
+          "mean_s2": -1.0213,
+          "mean_surprisal": 5.0309,
+          "mean_entropy": 6.0522
+        },
+        {
+          "quintile": 4,
+          "n_poems": 8,
+          "mean_s2": -0.7887,
+          "mean_surprisal": 5.2997,
+          "mean_entropy": 6.0883
+        },
+        {
+          "quintile": 5,
+          "n_poems": 8,
+          "mean_s2": -0.268,
+          "mean_surprisal": 5.0741,
+          "mean_entropy": 5.3421
+        }
+      ]
+    },
+    "cliche_control": {
+      "n": 4,
+      "s2_arc": 0.235,
+      "surp_arc": -0.801,
+      "ent_arc": -1.036,
+      "driver": "entropy-led",
+      "quintiles": [
+        {
+          "quintile": 1,
+          "n_poems": 4,
+          "mean_s2": -1.0858,
+          "mean_surprisal": 5.1805,
+          "mean_entropy": 6.2663
+        },
+        {
+          "quintile": 2,
+          "n_poems": 4,
+          "mean_s2": -0.5995,
+          "mean_surprisal": 4.8886,
+          "mean_entropy": 5.4881
+        },
+        {
+          "quintile": 3,
+          "n_poems": 4,
+          "mean_s2": -0.5569,
+          "mean_surprisal": 4.8527,
+          "mean_entropy": 5.4096
+        },
+        {
+          "quintile": 4,
+          "n_poems": 4,
+          "mean_s2": -1.4065,
+          "mean_surprisal": 4.1178,
+          "mean_entropy": 5.5243
+        },
+        {
+          "quintile": 5,
+          "n_poems": 4,
+          "mean_s2": -0.8508,
+          "mean_surprisal": 4.3793,
+          "mean_entropy": 5.2301
+        }
+      ]
+    },
+    "18th_century": {
+      "n": 8,
+      "s2_arc": -0.368,
+      "surp_arc": -0.825,
+      "ent_arc": -0.457,
+      "driver": "surprisal-led",
+      "quintiles": [
+        {
+          "quintile": 1,
+          "n_poems": 8,
+          "mean_s2": 0.2937,
+          "mean_surprisal": 7.3082,
+          "mean_entropy": 7.0144
+        },
+        {
+          "quintile": 2,
+          "n_poems": 8,
+          "mean_s2": -0.2464,
+          "mean_surprisal": 6.4745,
+          "mean_entropy": 6.7208
+        },
+        {
+          "quintile": 3,
+          "n_poems": 8,
+          "mean_s2": -0.2915,
+          "mean_surprisal": 6.5875,
+          "mean_entropy": 6.879
+        },
+        {
+          "quintile": 4,
+          "n_poems": 8,
+          "mean_s2": -0.3875,
+          "mean_surprisal": 6.1575,
+          "mean_entropy": 6.545
+        },
+        {
+          "quintile": 5,
+          "n_poems": 8,
+          "mean_s2": -0.0746,
+          "mean_surprisal": 6.4829,
+          "mean_entropy": 6.5575
+        }
+      ]
+    },
+    "biblical": {
+      "n": 8,
+      "s2_arc": -0.309,
+      "surp_arc": -1.547,
+      "ent_arc": -1.239,
+      "driver": "surprisal-led",
+      "quintiles": [
+        {
+          "quintile": 1,
+          "n_poems": 8,
+          "mean_s2": -0.3145,
+          "mean_surprisal": 5.4859,
+          "mean_entropy": 5.8004
+        },
+        {
+          "quintile": 2,
+          "n_poems": 8,
+          "mean_s2": -0.4484,
+          "mean_surprisal": 4.4088,
+          "mean_entropy": 4.8572
+        },
+        {
+          "quintile": 3,
+          "n_poems": 8,
+          "mean_s2": -0.542,
+          "mean_surprisal": 4.5413,
+          "mean_entropy": 5.0833
+        },
+        {
+          "quintile": 4,
+          "n_poems": 8,
+          "mean_s2": -0.2757,
+          "mean_surprisal": 4.4566,
+          "mean_entropy": 4.7323
+        },
+        {
+          "quintile": 5,
+          "n_poems": 8,
+          "mean_s2": -0.6231,
+          "mean_surprisal": 3.9386,
+          "mean_entropy": 4.5617
+        }
+      ]
+    },
+    "latin_american": {
+      "n": 4,
+      "s2_arc": -1.005,
+      "surp_arc": -1.285,
+      "ent_arc": -0.28,
+      "driver": "surprisal-led",
+      "quintiles": [
+        {
+          "quintile": 1,
+          "n_poems": 4,
+          "mean_s2": 0.2141,
+          "mean_surprisal": 6.6675,
+          "mean_entropy": 6.4534
+        },
+        {
+          "quintile": 2,
+          "n_poems": 4,
+          "mean_s2": -0.362,
+          "mean_surprisal": 5.7795,
+          "mean_entropy": 6.1415
+        },
+        {
+          "quintile": 3,
+          "n_poems": 4,
+          "mean_s2": -0.3414,
+          "mean_surprisal": 5.8281,
+          "mean_entropy": 6.1695
+        },
+        {
+          "quintile": 4,
+          "n_poems": 4,
+          "mean_s2": -0.3777,
+          "mean_surprisal": 5.1987,
+          "mean_entropy": 5.5764
+        },
+        {
+          "quintile": 5,
+          "n_poems": 4,
+          "mean_s2": -0.7912,
+          "mean_surprisal": 5.3822,
+          "mean_entropy": 6.1734
+        }
+      ]
+    },
+    "german_expressionist": {
+      "n": 4,
+      "s2_arc": -1.044,
+      "surp_arc": -1.097,
+      "ent_arc": -0.052,
+      "driver": "surprisal-led",
+      "quintiles": [
+        {
+          "quintile": 1,
+          "n_poems": 4,
+          "mean_s2": 0.9358,
+          "mean_surprisal": 7.5597,
+          "mean_entropy": 6.6239
+        },
+        {
+          "quintile": 2,
+          "n_poems": 4,
+          "mean_s2": 0.1083,
+          "mean_surprisal": 6.5244,
+          "mean_entropy": 6.4161
+        },
+        {
+          "quintile": 3,
+          "n_poems": 4,
+          "mean_s2": -0.723,
+          "mean_surprisal": 6.1326,
+          "mean_entropy": 6.8556
+        },
+        {
+          "quintile": 4,
+          "n_poems": 4,
+          "mean_s2": -0.3036,
+          "mean_surprisal": 6.0217,
+          "mean_entropy": 6.3254
+        },
+        {
+          "quintile": 5,
+          "n_poems": 4,
+          "mean_s2": -0.1086,
+          "mean_surprisal": 6.463,
+          "mean_entropy": 6.5715
+        }
+      ]
+    },
+    "parody_original": {
+      "n": 3,
+      "s2_arc": 0.237,
+      "surp_arc": -1.477,
+      "ent_arc": -1.714,
+      "driver": "entropy-led",
+      "quintiles": [
+        {
+          "quintile": 1,
+          "n_poems": 3,
+          "mean_s2": -0.5826,
+          "mean_surprisal": 6.7268,
+          "mean_entropy": 7.3094
+        },
+        {
+          "quintile": 2,
+          "n_poems": 3,
+          "mean_s2": -0.1756,
+          "mean_surprisal": 5.8061,
+          "mean_entropy": 5.9817
+        },
+        {
+          "quintile": 3,
+          "n_poems": 3,
+          "mean_s2": -0.9564,
+          "mean_surprisal": 4.9734,
+          "mean_entropy": 5.9299
+        },
+        {
+          "quintile": 4,
+          "n_poems": 3,
+          "mean_s2": -0.4158,
+          "mean_surprisal": 5.1982,
+          "mean_entropy": 5.6139
+        },
+        {
+          "quintile": 5,
+          "n_poems": 3,
+          "mean_s2": -0.3458,
+          "mean_surprisal": 5.2494,
+          "mean_entropy": 5.5952
+        }
+      ]
+    },
+    "parody": {
+      "n": 3,
+      "s2_arc": -0.943,
+      "surp_arc": -1.398,
+      "ent_arc": -0.455,
+      "driver": "surprisal-led",
+      "quintiles": [
+        {
+          "quintile": 1,
+          "n_poems": 3,
+          "mean_s2": 0.3793,
+          "mean_surprisal": 7.5218,
+          "mean_entropy": 7.1425
+        },
+        {
+          "quintile": 2,
+          "n_poems": 3,
+          "mean_s2": -0.5105,
+          "mean_surprisal": 6.0157,
+          "mean_entropy": 6.5262
+        },
+        {
+          "quintile": 3,
+          "n_poems": 3,
+          "mean_s2": -0.6329,
+          "mean_surprisal": 6.2801,
+          "mean_entropy": 6.913
+        },
+        {
+          "quintile": 4,
+          "n_poems": 3,
+          "mean_s2": -0.2803,
+          "mean_surprisal": 6.1305,
+          "mean_entropy": 6.4108
+        },
+        {
+          "quintile": 5,
+          "n_poems": 3,
+          "mean_s2": -0.5633,
+          "mean_surprisal": 6.1239,
+          "mean_entropy": 6.6872
+        }
+      ]
+    },
+    "oulipo": {
+      "n": 8,
+      "s2_arc": 0.041,
+      "surp_arc": -1.042,
+      "ent_arc": -1.083,
+      "driver": "entropy-led",
+      "quintiles": [
+        {
+          "quintile": 1,
+          "n_poems": 8,
+          "mean_s2": 0.3654,
+          "mean_surprisal": 7.2877,
+          "mean_entropy": 6.9223
+        },
+        {
+          "quintile": 2,
+          "n_poems": 8,
+          "mean_s2": -0.3201,
+          "mean_surprisal": 5.7883,
+          "mean_entropy": 6.1084
+        },
+        {
+          "quintile": 3,
+          "n_poems": 8,
+          "mean_s2": -0.0227,
+          "mean_surprisal": 6.3549,
+          "mean_entropy": 6.3776
+        },
+        {
+          "quintile": 4,
+          "n_poems": 8,
+          "mean_s2": -0.2419,
+          "mean_surprisal": 5.7961,
+          "mean_entropy": 6.038
+        },
+        {
+          "quintile": 5,
+          "n_poems": 8,
+          "mean_s2": 0.4061,
+          "mean_surprisal": 6.2453,
+          "mean_entropy": 5.8392
+        }
+      ]
+    },
+    "language": {
+      "n": 3,
+      "s2_arc": 0.049,
+      "surp_arc": -1.399,
+      "ent_arc": -1.448,
+      "driver": "entropy-led",
+      "quintiles": [
+        {
+          "quintile": 1,
+          "n_poems": 3,
+          "mean_s2": -0.5944,
+          "mean_surprisal": 6.2199,
+          "mean_entropy": 6.8143
+        },
+        {
+          "quintile": 2,
+          "n_poems": 3,
+          "mean_s2": -1.4584,
+          "mean_surprisal": 4.3774,
+          "mean_entropy": 5.8358
+        },
+        {
+          "quintile": 3,
+          "n_poems": 3,
+          "mean_s2": -0.63,
+          "mean_surprisal": 5.1461,
+          "mean_entropy": 5.7761
+        },
+        {
+          "quintile": 4,
+          "n_poems": 3,
+          "mean_s2": -0.7458,
+          "mean_surprisal": 4.7914,
+          "mean_entropy": 5.5372
+        },
+        {
+          "quintile": 5,
+          "n_poems": 3,
+          "mean_s2": -0.5451,
+          "mean_surprisal": 4.8207,
+          "mean_entropy": 5.3659
+        }
+      ]
+    },
+    "old_english": {
+      "n": 5,
+      "s2_arc": 0.186,
+      "surp_arc": -0.081,
+      "ent_arc": -0.267,
+      "driver": "entropy-led",
+      "quintiles": [
+        {
+          "quintile": 1,
+          "n_poems": 5,
+          "mean_s2": -0.2513,
+          "mean_surprisal": 6.7136,
+          "mean_entropy": 6.9649
+        },
+        {
+          "quintile": 2,
+          "n_poems": 5,
+          "mean_s2": -0.0803,
+          "mean_surprisal": 6.494,
+          "mean_entropy": 6.5743
+        },
+        {
+          "quintile": 3,
+          "n_poems": 5,
+          "mean_s2": 0.2538,
+          "mean_surprisal": 7.0807,
+          "mean_entropy": 6.8268
+        },
+        {
+          "quintile": 4,
+          "n_poems": 5,
+          "mean_s2": -0.4537,
+          "mean_surprisal": 6.0909,
+          "mean_entropy": 6.5446
+        },
+        {
+          "quintile": 5,
+          "n_poems": 5,
+          "mean_s2": -0.0654,
+          "mean_surprisal": 6.6328,
+          "mean_entropy": 6.6983
+        }
+      ]
+    },
+    "ghazal": {
+      "n": 3,
+      "s2_arc": -0.424,
+      "surp_arc": -1.562,
+      "ent_arc": -1.138,
+      "driver": "surprisal-led",
+      "quintiles": [
+        {
+          "quintile": 1,
+          "n_poems": 3,
+          "mean_s2": 0.145,
+          "mean_surprisal": 6.4521,
+          "mean_entropy": 6.3071
+        },
+        {
+          "quintile": 2,
+          "n_poems": 3,
+          "mean_s2": 0.0458,
+          "mean_surprisal": 6.4302,
+          "mean_entropy": 6.3844
+        },
+        {
+          "quintile": 3,
+          "n_poems": 3,
+          "mean_s2": 0.023,
+          "mean_surprisal": 6.2187,
+          "mean_entropy": 6.1957
+        },
+        {
+          "quintile": 4,
+          "n_poems": 3,
+          "mean_s2": -0.5299,
+          "mean_surprisal": 5.51,
+          "mean_entropy": 6.04
+        },
+        {
+          "quintile": 5,
+          "n_poems": 3,
+          "mean_s2": -0.2795,
+          "mean_surprisal": 4.89,
+          "mean_entropy": 5.1695
+        }
+      ]
+    },
+    "war_poetry": {
+      "n": 3,
+      "s2_arc": -0.681,
+      "surp_arc": -0.684,
+      "ent_arc": -0.003,
+      "driver": "surprisal-led",
+      "quintiles": [
+        {
+          "quintile": 1,
+          "n_poems": 3,
+          "mean_s2": 0.2057,
+          "mean_surprisal": 7.4649,
+          "mean_entropy": 7.2592
+        },
+        {
+          "quintile": 2,
+          "n_poems": 3,
+          "mean_s2": -0.0342,
+          "mean_surprisal": 7.2522,
+          "mean_entropy": 7.2863
+        },
+        {
+          "quintile": 3,
+          "n_poems": 3,
+          "mean_s2": -0.5819,
+          "mean_surprisal": 6.4747,
+          "mean_entropy": 7.0566
+        },
+        {
+          "quintile": 4,
+          "n_poems": 3,
+          "mean_s2": 0.0312,
+          "mean_surprisal": 6.5917,
+          "mean_entropy": 6.5606
+        },
+        {
+          "quintile": 5,
+          "n_poems": 3,
+          "mean_s2": -0.4749,
+          "mean_surprisal": 6.7812,
+          "mean_entropy": 7.2561
+        }
+      ]
+    },
+    "postcolonial": {
+      "n": 6,
+      "s2_arc": -0.752,
+      "surp_arc": -1.601,
+      "ent_arc": -0.849,
+      "driver": "surprisal-led",
+      "quintiles": [
+        {
+          "quintile": 1,
+          "n_poems": 6,
+          "mean_s2": 0.3532,
+          "mean_surprisal": 6.8592,
+          "mean_entropy": 6.506
+        },
+        {
+          "quintile": 2,
+          "n_poems": 6,
+          "mean_s2": -0.0729,
+          "mean_surprisal": 5.5213,
+          "mean_entropy": 5.5942
+        },
+        {
+          "quintile": 3,
+          "n_poems": 6,
+          "mean_s2": -0.3142,
+          "mean_surprisal": 5.3105,
+          "mean_entropy": 5.6247
+        },
+        {
+          "quintile": 4,
+          "n_poems": 6,
+          "mean_s2": -0.2857,
+          "mean_surprisal": 5.4632,
+          "mean_entropy": 5.7489
+        },
+        {
+          "quintile": 5,
+          "n_poems": 6,
+          "mean_s2": -0.3984,
+          "mean_surprisal": 5.2586,
+          "mean_entropy": 5.6569
+        }
+      ]
+    },
+    "dramatic_monologue": {
+      "n": 12,
+      "s2_arc": -0.485,
+      "surp_arc": -0.483,
+      "ent_arc": 0.003,
+      "driver": "surprisal-led",
+      "quintiles": [
+        {
+          "quintile": 1,
+          "n_poems": 12,
+          "mean_s2": -0.0189,
+          "mean_surprisal": 6.8261,
+          "mean_entropy": 6.845
+        },
+        {
+          "quintile": 2,
+          "n_poems": 12,
+          "mean_s2": -0.2487,
+          "mean_surprisal": 6.4739,
+          "mean_entropy": 6.7226
+        },
+        {
+          "quintile": 3,
+          "n_poems": 12,
+          "mean_s2": -0.3133,
+          "mean_surprisal": 6.3276,
+          "mean_entropy": 6.6409
+        },
+        {
+          "quintile": 4,
+          "n_poems": 12,
+          "mean_s2": -0.4255,
+          "mean_surprisal": 6.4264,
+          "mean_entropy": 6.8519
+        },
+        {
+          "quintile": 5,
+          "n_poems": 12,
+          "mean_s2": -0.5043,
+          "mean_surprisal": 6.3434,
+          "mean_entropy": 6.8477
+        }
+      ]
+    },
+    "elegy": {
+      "n": 8,
+      "s2_arc": -0.766,
+      "surp_arc": -0.812,
+      "ent_arc": -0.046,
+      "driver": "surprisal-led",
+      "quintiles": [
+        {
+          "quintile": 1,
+          "n_poems": 8,
+          "mean_s2": 0.315,
+          "mean_surprisal": 7.4591,
+          "mean_entropy": 7.144
+        },
+        {
+          "quintile": 2,
+          "n_poems": 8,
+          "mean_s2": -0.472,
+          "mean_surprisal": 6.6091,
+          "mean_entropy": 7.0811
+        },
+        {
+          "quintile": 3,
+          "n_poems": 8,
+          "mean_s2": -0.4976,
+          "mean_surprisal": 6.2914,
+          "mean_entropy": 6.789
+        },
+        {
+          "quintile": 4,
+          "n_poems": 8,
+          "mean_s2": -0.5079,
+          "mean_surprisal": 6.6293,
+          "mean_entropy": 7.1372
+        },
+        {
+          "quintile": 5,
+          "n_poems": 8,
+          "mean_s2": -0.4507,
+          "mean_surprisal": 6.6475,
+          "mean_entropy": 7.0982
+        }
+      ]
+    },
+    "ekphrastic": {
+      "n": 8,
+      "s2_arc": -0.355,
+      "surp_arc": -0.663,
+      "ent_arc": -0.308,
+      "driver": "surprisal-led",
+      "quintiles": [
+        {
+          "quintile": 1,
+          "n_poems": 8,
+          "mean_s2": 0.1101,
+          "mean_surprisal": 7.3014,
+          "mean_entropy": 7.1913
+        },
+        {
+          "quintile": 2,
+          "n_poems": 8,
+          "mean_s2": -0.2523,
+          "mean_surprisal": 6.8566,
+          "mean_entropy": 7.1089
+        },
+        {
+          "quintile": 3,
+          "n_poems": 8,
+          "mean_s2": -0.0918,
+          "mean_surprisal": 6.9843,
+          "mean_entropy": 7.0761
+        },
+        {
+          "quintile": 4,
+          "n_poems": 8,
+          "mean_s2": -0.4604,
+          "mean_surprisal": 6.6018,
+          "mean_entropy": 7.0622
+        },
+        {
+          "quintile": 5,
+          "n_poems": 8,
+          "mean_s2": -0.2451,
+          "mean_surprisal": 6.6387,
+          "mean_entropy": 6.8838
+        }
+      ]
+    },
+    "villanelle": {
+      "n": 3,
+      "s2_arc": -0.255,
+      "surp_arc": -4.543,
+      "ent_arc": -4.289,
+      "driver": "surprisal-led",
+      "quintiles": [
+        {
+          "quintile": 1,
+          "n_poems": 3,
+          "mean_s2": -0.1567,
+          "mean_surprisal": 6.9806,
+          "mean_entropy": 7.1374
+        },
+        {
+          "quintile": 2,
+          "n_poems": 3,
+          "mean_s2": -0.2257,
+          "mean_surprisal": 5.3056,
+          "mean_entropy": 5.5313
+        },
+        {
+          "quintile": 3,
+          "n_poems": 3,
+          "mean_s2": -0.332,
+          "mean_surprisal": 5.2998,
+          "mean_entropy": 5.6318
+        },
+        {
+          "quintile": 4,
+          "n_poems": 3,
+          "mean_s2": -0.877,
+          "mean_surprisal": 3.8029,
+          "mean_entropy": 4.6798
+        },
+        {
+          "quintile": 5,
+          "n_poems": 3,
+          "mean_s2": -0.4114,
+          "mean_surprisal": 2.4375,
+          "mean_entropy": 2.8489
+        }
+      ]
+    },
+    "procedural": {
+      "n": 4,
+      "s2_arc": -1.573,
+      "surp_arc": -2.761,
+      "ent_arc": -1.188,
+      "driver": "surprisal-led",
+      "quintiles": [
+        {
+          "quintile": 1,
+          "n_poems": 4,
+          "mean_s2": 0.5946,
+          "mean_surprisal": 7.9966,
+          "mean_entropy": 7.402
+        },
+        {
+          "quintile": 2,
+          "n_poems": 4,
+          "mean_s2": -0.4577,
+          "mean_surprisal": 6.3562,
+          "mean_entropy": 6.8139
+        },
+        {
+          "quintile": 3,
+          "n_poems": 4,
+          "mean_s2": 0.4842,
+          "mean_surprisal": 6.5747,
+          "mean_entropy": 6.0905
+        },
+        {
+          "quintile": 4,
+          "n_poems": 4,
+          "mean_s2": -0.5973,
+          "mean_surprisal": 6.3447,
+          "mean_entropy": 6.942
+        },
+        {
+          "quintile": 5,
+          "n_poems": 4,
+          "mean_s2": -0.9782,
+          "mean_surprisal": 5.2357,
+          "mean_entropy": 6.2139
+        }
+      ]
+    },
+    "objectivist": {
+      "n": 6,
+      "s2_arc": -0.909,
+      "surp_arc": -1.229,
+      "ent_arc": -0.32,
+      "driver": "surprisal-led",
+      "quintiles": [
+        {
+          "quintile": 1,
+          "n_poems": 6,
+          "mean_s2": 0.6382,
+          "mean_surprisal": 7.8039,
+          "mean_entropy": 7.1657
+        },
+        {
+          "quintile": 2,
+          "n_poems": 6,
+          "mean_s2": -0.0701,
+          "mean_surprisal": 6.654,
+          "mean_entropy": 6.7242
+        },
+        {
+          "quintile": 3,
+          "n_poems": 6,
+          "mean_s2": 0.3709,
+          "mean_surprisal": 6.9488,
+          "mean_entropy": 6.5779
+        },
+        {
+          "quintile": 4,
+          "n_poems": 6,
+          "mean_s2": 0.5693,
+          "mean_surprisal": 6.8796,
+          "mean_entropy": 6.3103
+        },
+        {
+          "quintile": 5,
+          "n_poems": 6,
+          "mean_s2": -0.2711,
+          "mean_surprisal": 6.5751,
+          "mean_entropy": 6.8462
+        }
+      ]
+    },
+    "mystical": {
+      "n": 4,
+      "s2_arc": -0.288,
+      "surp_arc": -1.165,
+      "ent_arc": -0.877,
+      "driver": "surprisal-led",
+      "quintiles": [
+        {
+          "quintile": 1,
+          "n_poems": 4,
+          "mean_s2": -0.3664,
+          "mean_surprisal": 6.9735,
+          "mean_entropy": 7.34
+        },
+        {
+          "quintile": 2,
+          "n_poems": 4,
+          "mean_s2": -0.3302,
+          "mean_surprisal": 5.7689,
+          "mean_entropy": 6.0991
+        },
+        {
+          "quintile": 3,
+          "n_poems": 4,
+          "mean_s2": -0.8252,
+          "mean_surprisal": 5.2301,
+          "mean_entropy": 6.0554
+        },
+        {
+          "quintile": 4,
+          "n_poems": 4,
+          "mean_s2": -0.4186,
+          "mean_surprisal": 5.8192,
+          "mean_entropy": 6.2378
+        },
+        {
+          "quintile": 5,
+          "n_poems": 4,
+          "mean_s2": -0.6548,
+          "mean_surprisal": 5.8086,
+          "mean_entropy": 6.4633
+        }
+      ]
+    }
+  },
+  "divergence_ranking": [
+    {
+      "era": "procedural",
+      "s2_arc": -1.573,
+      "surp_arc": -2.761,
+      "ent_arc": -1.188,
+      "divergence": -1.573
+    },
+    {
+      "era": "ballad",
+      "s2_arc": -1.423,
+      "surp_arc": -2.991,
+      "ent_arc": -1.568,
+      "divergence": -1.423
+    },
+    {
+      "era": "harlem_renaissance",
+      "s2_arc": -1.088,
+      "surp_arc": -1.016,
+      "ent_arc": 0.071,
+      "divergence": -1.087
+    },
+    {
+      "era": "german_expressionist",
+      "s2_arc": -1.044,
+      "surp_arc": -1.097,
+      "ent_arc": -0.052,
+      "divergence": -1.045
+    },
+    {
+      "era": "metaphysical",
+      "s2_arc": -1.025,
+      "surp_arc": -1.775,
+      "ent_arc": -0.75,
+      "divergence": -1.025
+    },
+    {
+      "era": "latin_american",
+      "s2_arc": -1.005,
+      "surp_arc": -1.285,
+      "ent_arc": -0.28,
+      "divergence": -1.005
+    },
+    {
+      "era": "parody",
+      "s2_arc": -0.943,
+      "surp_arc": -1.398,
+      "ent_arc": -0.455,
+      "divergence": -0.943
+    },
+    {
+      "era": "objectivist",
+      "s2_arc": -0.909,
+      "surp_arc": -1.229,
+      "ent_arc": -0.32,
+      "divergence": -0.909
+    },
+    {
+      "era": "19th_century",
+      "s2_arc": -0.807,
+      "surp_arc": -1.2,
+      "ent_arc": -0.393,
+      "divergence": -0.807
+    },
+    {
+      "era": "new_york_school",
+      "s2_arc": -0.782,
+      "surp_arc": -1.729,
+      "ent_arc": -0.947,
+      "divergence": -0.782
+    },
+    {
+      "era": "surrealist",
+      "s2_arc": -0.774,
+      "surp_arc": -1.114,
+      "ent_arc": -0.34,
+      "divergence": -0.774
+    },
+    {
+      "era": "elegy",
+      "s2_arc": -0.766,
+      "surp_arc": -0.812,
+      "ent_arc": -0.046,
+      "divergence": -0.766
+    },
+    {
+      "era": "mid_century",
+      "s2_arc": -0.761,
+      "surp_arc": -0.791,
+      "ent_arc": -0.03,
+      "divergence": -0.761
+    },
+    {
+      "era": "postcolonial",
+      "s2_arc": -0.752,
+      "surp_arc": -1.601,
+      "ent_arc": -0.849,
+      "divergence": -0.752
+    },
+    {
+      "era": "early_modern",
+      "s2_arc": -0.745,
+      "surp_arc": -0.883,
+      "ent_arc": -0.139,
+      "divergence": -0.744
+    },
+    {
+      "era": "modernist",
+      "s2_arc": -0.682,
+      "surp_arc": -1.659,
+      "ent_arc": -0.977,
+      "divergence": -0.682
+    },
+    {
+      "era": "war_poetry",
+      "s2_arc": -0.681,
+      "surp_arc": -0.684,
+      "ent_arc": -0.003,
+      "divergence": -0.681
+    },
+    {
+      "era": "beat",
+      "s2_arc": -0.61,
+      "surp_arc": -1.009,
+      "ent_arc": -0.4,
+      "divergence": -0.609
+    },
+    {
+      "era": "dramatic_monologue",
+      "s2_arc": -0.485,
+      "surp_arc": -0.483,
+      "ent_arc": 0.003,
+      "divergence": -0.486
+    },
+    {
+      "era": "ghazal",
+      "s2_arc": -0.424,
+      "surp_arc": -1.562,
+      "ent_arc": -1.138,
+      "divergence": -0.424
+    },
+    {
+      "era": "found_poetry",
+      "s2_arc": -0.413,
+      "surp_arc": -1.117,
+      "ent_arc": -0.704,
+      "divergence": -0.413
+    },
+    {
+      "era": "18th_century",
+      "s2_arc": -0.368,
+      "surp_arc": -0.825,
+      "ent_arc": -0.457,
+      "divergence": -0.368
+    },
+    {
+      "era": "ekphrastic",
+      "s2_arc": -0.355,
+      "surp_arc": -0.663,
+      "ent_arc": -0.308,
+      "divergence": -0.355
+    },
+    {
+      "era": "ancient",
+      "s2_arc": -0.316,
+      "surp_arc": -1.647,
+      "ent_arc": -1.331,
+      "divergence": -0.316
+    },
+    {
+      "era": "biblical",
+      "s2_arc": -0.309,
+      "surp_arc": -1.547,
+      "ent_arc": -1.239,
+      "divergence": -0.308
+    },
+    {
+      "era": "mystical",
+      "s2_arc": -0.288,
+      "surp_arc": -1.165,
+      "ent_arc": -0.877,
+      "divergence": -0.288
+    },
+    {
+      "era": "villanelle",
+      "s2_arc": -0.255,
+      "surp_arc": -4.543,
+      "ent_arc": -4.289,
+      "divergence": -0.254
+    },
+    {
+      "era": "fixed_form",
+      "s2_arc": -0.228,
+      "surp_arc": -2.311,
+      "ent_arc": -2.083,
+      "divergence": -0.228
+    },
+    {
+      "era": "contemporary",
+      "s2_arc": -0.194,
+      "surp_arc": -0.614,
+      "ent_arc": -0.42,
+      "divergence": -0.194
+    },
+    {
+      "era": "romantic",
+      "s2_arc": -0.158,
+      "surp_arc": -1.067,
+      "ent_arc": -0.909,
+      "divergence": -0.158
+    },
+    {
+      "era": "victorian",
+      "s2_arc": 0.031,
+      "surp_arc": -0.221,
+      "ent_arc": -0.253,
+      "divergence": 0.032
+    },
+    {
+      "era": "oulipo",
+      "s2_arc": 0.041,
+      "surp_arc": -1.042,
+      "ent_arc": -1.083,
+      "divergence": 0.041
+    },
+    {
+      "era": "language",
+      "s2_arc": 0.049,
+      "surp_arc": -1.399,
+      "ent_arc": -1.448,
+      "divergence": 0.049
+    },
+    {
+      "era": "old_english",
+      "s2_arc": 0.186,
+      "surp_arc": -0.081,
+      "ent_arc": -0.267,
+      "divergence": 0.186
+    },
+    {
+      "era": "cliche_control",
+      "s2_arc": 0.235,
+      "surp_arc": -0.801,
+      "ent_arc": -1.036,
+      "divergence": 0.235
+    },
+    {
+      "era": "parody_original",
+      "s2_arc": 0.237,
+      "surp_arc": -1.477,
+      "ent_arc": -1.714,
+      "divergence": 0.237
+    },
+    {
+      "era": "prose_poetry",
+      "s2_arc": 0.242,
+      "surp_arc": -0.928,
+      "ent_arc": -1.17,
+      "divergence": 0.242
+    },
+    {
+      "era": "confessional",
+      "s2_arc": 0.308,
+      "surp_arc": -0.662,
+      "ent_arc": -0.97,
+      "divergence": 0.308
+    },
+    {
+      "era": "song_lyrics",
+      "s2_arc": 0.398,
+      "surp_arc": -2.417,
+      "ent_arc": -2.816,
+      "divergence": 0.399
+    },
+    {
+      "era": "spoken_word",
+      "s2_arc": 0.686,
+      "surp_arc": 0.066,
+      "ent_arc": -0.621,
+      "divergence": 0.687
+    }
+  ]
+}
