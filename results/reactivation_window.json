@@ -1,0 +1,779 @@
+{
+  "group_summaries": {
+    "reactivated": {
+      "n": 215,
+      "mean_pos_norm": 0.4712249457358846,
+      "mean_avg_pre_s2": -0.6120613643410853,
+      "mean_avg_pre_ent": 6.488644759689922,
+      "mean_ent_trend": -0.2798632558139535,
+      "mean_own_entropy": 6.859749302325581
+    },
+    "dead": {
+      "n": 1048,
+      "mean_pos_norm": 0.5262569681615352,
+      "mean_avg_pre_s2": -0.5845063915394402,
+      "mean_avg_pre_ent": 6.203749467239186,
+      "mean_ent_trend": -0.07302118320610688,
+      "mean_own_entropy": 8.394246087786259
+    },
+    "medium": {
+      "n": 155,
+      "mean_pos_norm": 0.4684576842797878,
+      "mean_avg_pre_s2": -0.7187035913978495,
+      "mean_avg_pre_ent": 6.6074970967741935,
+      "mean_ent_trend": -0.2470367741935484,
+      "mean_own_entropy": 8.482104516129032
+    }
+  },
+  "pos_decile_reac_rate": {
+    "0": {
+      "reactivated": 35,
+      "dead": 84,
+      "total": 119,
+      "reac_rate": 0.29411764705882354
+    },
+    "1": {
+      "reactivated": 18,
+      "dead": 95,
+      "total": 113,
+      "reac_rate": 0.1592920353982301
+    },
+    "2": {
+      "reactivated": 18,
+      "dead": 93,
+      "total": 111,
+      "reac_rate": 0.16216216216216217
+    },
+    "3": {
+      "reactivated": 22,
+      "dead": 107,
+      "total": 129,
+      "reac_rate": 0.17054263565891473
+    },
+    "4": {
+      "reactivated": 20,
+      "dead": 110,
+      "total": 130,
+      "reac_rate": 0.15384615384615385
+    },
+    "5": {
+      "reactivated": 24,
+      "dead": 110,
+      "total": 134,
+      "reac_rate": 0.1791044776119403
+    },
+    "6": {
+      "reactivated": 18,
+      "dead": 93,
+      "total": 111,
+      "reac_rate": 0.16216216216216217
+    },
+    "7": {
+      "reactivated": 22,
+      "dead": 117,
+      "total": 139,
+      "reac_rate": 0.15827338129496402
+    },
+    "8": {
+      "reactivated": 15,
+      "dead": 109,
+      "total": 124,
+      "reac_rate": 0.12096774193548387
+    },
+    "9": {
+      "reactivated": 23,
+      "dead": 130,
+      "total": 153,
+      "reac_rate": 0.1503267973856209
+    }
+  },
+  "word_breakdown": {
+    "water": {
+      "total": 34,
+      "reactivated": 14,
+      "reac_rate": 0.4117647058823529
+    },
+    "silence": {
+      "total": 18,
+      "reactivated": 7,
+      "reac_rate": 0.3888888888888889
+    },
+    "death": {
+      "total": 41,
+      "reactivated": 14,
+      "reac_rate": 0.34146341463414637
+    },
+    "shadow": {
+      "total": 16,
+      "reactivated": 5,
+      "reac_rate": 0.3125
+    },
+    "wind": {
+      "total": 48,
+      "reactivated": 13,
+      "reac_rate": 0.2708333333333333
+    },
+    "life": {
+      "total": 52,
+      "reactivated": 14,
+      "reac_rate": 0.2692307692307692
+    },
+    "dark": {
+      "total": 41,
+      "reactivated": 9,
+      "reac_rate": 0.21951219512195122
+    },
+    "love": {
+      "total": 106,
+      "reactivated": 23,
+      "reac_rate": 0.2169811320754717
+    },
+    "voice": {
+      "total": 24,
+      "reactivated": 5,
+      "reac_rate": 0.20833333333333334
+    },
+    "fire": {
+      "total": 30,
+      "reactivated": 6,
+      "reac_rate": 0.2
+    },
+    "dream": {
+      "total": 15,
+      "reactivated": 3,
+      "reac_rate": 0.2
+    },
+    "earth": {
+      "total": 40,
+      "reactivated": 7,
+      "reac_rate": 0.175
+    },
+    "blood": {
+      "total": 18,
+      "reactivated": 3,
+      "reac_rate": 0.16666666666666666
+    },
+    "sea": {
+      "total": 60,
+      "reactivated": 9,
+      "reac_rate": 0.15
+    },
+    "time": {
+      "total": 63,
+      "reactivated": 9,
+      "reac_rate": 0.14285714285714285
+    },
+    "light": {
+      "total": 64,
+      "reactivated": 9,
+      "reac_rate": 0.140625
+    },
+    "eyes": {
+      "total": 68,
+      "reactivated": 9,
+      "reac_rate": 0.1323529411764706
+    },
+    "sun": {
+      "total": 46,
+      "reactivated": 6,
+      "reac_rate": 0.13043478260869565
+    },
+    "moon": {
+      "total": 31,
+      "reactivated": 4,
+      "reac_rate": 0.12903225806451613
+    },
+    "night": {
+      "total": 79,
+      "reactivated": 10,
+      "reac_rate": 0.12658227848101267
+    },
+    "mind": {
+      "total": 16,
+      "reactivated": 2,
+      "reac_rate": 0.125
+    },
+    "stone": {
+      "total": 16,
+      "reactivated": 2,
+      "reac_rate": 0.125
+    },
+    "sky": {
+      "total": 29,
+      "reactivated": 3,
+      "reac_rate": 0.10344827586206896
+    },
+    "word": {
+      "total": 29,
+      "reactivated": 3,
+      "reac_rate": 0.10344827586206896
+    },
+    "hair": {
+      "total": 30,
+      "reactivated": 3,
+      "reac_rate": 0.1
+    },
+    "face": {
+      "total": 31,
+      "reactivated": 3,
+      "reac_rate": 0.0967741935483871
+    },
+    "hand": {
+      "total": 65,
+      "reactivated": 5,
+      "reac_rate": 0.07692307692307693
+    },
+    "way": {
+      "total": 56,
+      "reactivated": 4,
+      "reac_rate": 0.07142857142857142
+    },
+    "world": {
+      "total": 74,
+      "reactivated": 5,
+      "reac_rate": 0.06756756756756757
+    },
+    "soul": {
+      "total": 31,
+      "reactivated": 2,
+      "reac_rate": 0.06451612903225806
+    },
+    "heart": {
+      "total": 62,
+      "reactivated": 3,
+      "reac_rate": 0.04838709677419355
+    },
+    "door": {
+      "total": 31,
+      "reactivated": 1,
+      "reac_rate": 0.03225806451612903
+    },
+    "thing": {
+      "total": 27,
+      "reactivated": 0,
+      "reac_rate": 0.0
+    },
+    "hands": {
+      "total": 27,
+      "reactivated": 0,
+      "reac_rate": 0.0
+    }
+  },
+  "entropy_conditions_reactivated": {
+    "MED_RISING": 37,
+    "HIGH_ENTROPY": 75,
+    "LOW_RISING": 32,
+    "MED_DROPPING": 40,
+    "LOW_DROPPING": 21,
+    "MED_STABLE": 8,
+    "LOW_STABLE": 2
+  },
+  "entropy_conditions_dead": {
+    "HIGH_ENTROPY": 317,
+    "LOW_STABLE": 22,
+    "MED_DROPPING": 203,
+    "MED_RISING": 203,
+    "LOW_RISING": 138,
+    "MED_STABLE": 36,
+    "LOW_DROPPING": 129
+  },
+  "top_reactivated_examples": [
+    {
+      "word": "moon",
+      "era": "19th_century",
+      "s2": 14.9029,
+      "entropy": 2.0022,
+      "pos_norm": 0.11666666666666667,
+      "pos_decile": 1,
+      "avg_pre_s2": -1.6151,
+      "avg_pre_ent": 5.23164,
+      "ent_trend": -0.08720000000000017,
+      "rank": 1556
+    },
+    {
+      "word": "light",
+      "era": "concrete",
+      "s2": 13.7517,
+      "entropy": 1.973,
+      "pos_norm": 0.08,
+      "pos_decile": 0,
+      "avg_pre_s2": -4.3919999999999995,
+      "avg_pre_ent": 9.688600000000001,
+      "ent_trend": -2.8574,
+      "rank": 932
+    },
+    {
+      "word": "word",
+      "era": "contemporary",
+      "s2": 13.0508,
+      "entropy": 2.7954,
+      "pos_norm": 0.825,
+      "pos_decile": 8,
+      "avg_pre_s2": -2.0218599999999998,
+      "avg_pre_ent": 2.52652,
+      "ent_trend": 2.2718,
+      "rank": 1570
+    },
+    {
+      "word": "death",
+      "era": "19th_century",
+      "s2": 12.8561,
+      "entropy": 5.1871,
+      "pos_norm": 0.08620689655172414,
+      "pos_decile": 0,
+      "avg_pre_s2": -0.94758,
+      "avg_pre_ent": 7.4606200000000005,
+      "ent_trend": -2.7992,
+      "rank": 2758
+    },
+    {
+      "word": "death",
+      "era": "19th_century",
+      "s2": 12.8561,
+      "entropy": 5.1871,
+      "pos_norm": 0.027472527472527472,
+      "pos_decile": 0,
+      "avg_pre_s2": -0.94758,
+      "avg_pre_ent": 7.4606200000000005,
+      "ent_trend": -2.7992,
+      "rank": 2758
+    },
+    {
+      "word": "door",
+      "era": "mid_century",
+      "s2": 12.3256,
+      "entropy": 7.5553,
+      "pos_norm": 0.7,
+      "pos_decile": 7,
+      "avg_pre_s2": 1.00282,
+      "avg_pre_ent": 6.11264,
+      "ent_trend": 1.3593000000000002,
+      "rank": 8939
+    },
+    {
+      "word": "time",
+      "era": "dramatic_monologue",
+      "s2": 12.2989,
+      "entropy": 1.4618,
+      "pos_norm": 0.07894736842105263,
+      "pos_decile": 0,
+      "avg_pre_s2": -3.2518000000000002,
+      "avg_pre_ent": 5.03452,
+      "ent_trend": 1.5108999999999995,
+      "rank": 189
+    },
+    {
+      "word": "moon",
+      "era": "villanelle",
+      "s2": 12.1966,
+      "entropy": 4.3507,
+      "pos_norm": 0.046153846153846156,
+      "pos_decile": 0,
+      "avg_pre_s2": 0.22238,
+      "avg_pre_ent": 7.39196,
+      "ent_trend": -4.2771,
+      "rank": 1593
+    },
+    {
+      "word": "water",
+      "era": "oulipo",
+      "s2": 10.5837,
+      "entropy": 4.8546,
+      "pos_norm": 0.39849624060150374,
+      "pos_decile": 3,
+      "avg_pre_s2": -2.3409999999999997,
+      "avg_pre_ent": 5.1049,
+      "ent_trend": -3.6798,
+      "rank": 2127
+    },
+    {
+      "word": "love",
+      "era": "song_lyrics",
+      "s2": 10.3871,
+      "entropy": 0.5417,
+      "pos_norm": 0.30357142857142855,
+      "pos_decile": 3,
+      "avg_pre_s2": -0.78198,
+      "avg_pre_ent": 0.91242,
+      "ent_trend": -0.7088000000000001,
+      "rank": 15
+    },
+    {
+      "word": "dark",
+      "era": "contemporary",
+      "s2": 10.1637,
+      "entropy": 3.3043,
+      "pos_norm": 0.32075471698113206,
+      "pos_decile": 3,
+      "avg_pre_s2": -3.3826799999999997,
+      "avg_pre_ent": 4.7622,
+      "ent_trend": -1.7629000000000001,
+      "rank": 294
+    },
+    {
+      "word": "love",
+      "era": "romantic",
+      "s2": 10.018,
+      "entropy": 2.2846,
+      "pos_norm": 0.046296296296296294,
+      "pos_decile": 0,
+      "avg_pre_s2": -2.36928,
+      "avg_pre_ent": 7.75162,
+      "ent_trend": -6.7421,
+      "rank": 116
+    },
+    {
+      "word": "silence",
+      "era": "new_york_school",
+      "s2": 10.0148,
+      "entropy": 5.2344,
+      "pos_norm": 0.37142857142857144,
+      "pos_decile": 3,
+      "avg_pre_s2": 2.56884,
+      "avg_pre_ent": 7.62388,
+      "ent_trend": 0.11850000000000005,
+      "rank": 1471
+    },
+    {
+      "word": "night",
+      "era": "ghazal",
+      "s2": 9.9063,
+      "entropy": 3.9518,
+      "pos_norm": 0.07692307692307693,
+      "pos_decile": 0,
+      "avg_pre_s2": -0.20011999999999996,
+      "avg_pre_ent": 4.98508,
+      "ent_trend": 1.6368999999999998,
+      "rank": 312
+    },
+    {
+      "word": "time",
+      "era": "victorian",
+      "s2": 9.8996,
+      "entropy": 5.8388,
+      "pos_norm": 0.9722222222222222,
+      "pos_decile": 9,
+      "avg_pre_s2": 1.66754,
+      "avg_pre_ent": 6.06858,
+      "ent_trend": 1.0413999999999994,
+      "rank": 1597
+    },
+    {
+      "word": "wind",
+      "era": "latin_american",
+      "s2": 9.874,
+      "entropy": 3.5903,
+      "pos_norm": 0.3394495412844037,
+      "pos_decile": 3,
+      "avg_pre_s2": -2.2737600000000002,
+      "avg_pre_ent": 6.3532399999999996,
+      "ent_trend": 5.848600000000001,
+      "rank": 268
+    },
+    {
+      "word": "wind",
+      "era": "surrealist",
+      "s2": 9.6315,
+      "entropy": 6.0875,
+      "pos_norm": 0.044444444444444446,
+      "pos_decile": 0,
+      "avg_pre_s2": 0.72104,
+      "avg_pre_ent": 5.64734,
+      "ent_trend": -0.10100000000000087,
+      "rank": 2649
+    },
+    {
+      "word": "wind",
+      "era": "latin_american",
+      "s2": 9.6315,
+      "entropy": 6.0875,
+      "pos_norm": 0.09302325581395349,
+      "pos_decile": 0,
+      "avg_pre_s2": 0.72104,
+      "avg_pre_ent": 5.64734,
+      "ent_trend": -0.10100000000000087,
+      "rank": 2649
+    },
+    {
+      "word": "dream",
+      "era": "surrealist",
+      "s2": 9.4084,
+      "entropy": 2.1634,
+      "pos_norm": 0.9611111111111111,
+      "pos_decile": 9,
+      "avg_pre_s2": -1.24168,
+      "avg_pre_ent": 1.66032,
+      "ent_trend": -1.6052,
+      "rank": 78
+    },
+    {
+      "word": "time",
+      "era": "language",
+      "s2": 9.0083,
+      "entropy": 2.2704,
+      "pos_norm": 0.13114754098360656,
+      "pos_decile": 1,
+      "avg_pre_s2": -2.7952000000000004,
+      "avg_pre_ent": 7.26032,
+      "ent_trend": 3.1414999999999997,
+      "rank": 69
+    }
+  ],
+  "era_reac_rates": {
+    "parody_original": {
+      "reac_rate": 0.42857142857142855,
+      "reac": 3,
+      "total": 7
+    },
+    "old_english": {
+      "reac_rate": 0.4166666666666667,
+      "reac": 5,
+      "total": 12
+    },
+    "objectivist": {
+      "reac_rate": 0.4117647058823529,
+      "reac": 7,
+      "total": 17
+    },
+    "confessional": {
+      "reac_rate": 0.2857142857142857,
+      "reac": 4,
+      "total": 14
+    },
+    "mid_century": {
+      "reac_rate": 0.2857142857142857,
+      "reac": 2,
+      "total": 7
+    },
+    "latin_american": {
+      "reac_rate": 0.2857142857142857,
+      "reac": 4,
+      "total": 14
+    },
+    "elegy": {
+      "reac_rate": 0.25806451612903225,
+      "reac": 8,
+      "total": 31
+    },
+    "oulipo": {
+      "reac_rate": 0.25,
+      "reac": 5,
+      "total": 20
+    },
+    "18th_century": {
+      "reac_rate": 0.23076923076923078,
+      "reac": 3,
+      "total": 13
+    },
+    "classical_chinese": {
+      "reac_rate": 0.2222222222222222,
+      "reac": 2,
+      "total": 9
+    },
+    "victorian": {
+      "reac_rate": 0.21052631578947367,
+      "reac": 28,
+      "total": 133
+    },
+    "metaphysical": {
+      "reac_rate": 0.20512820512820512,
+      "reac": 8,
+      "total": 39
+    },
+    "language": {
+      "reac_rate": 0.2,
+      "reac": 3,
+      "total": 15
+    },
+    "double_dactyl": {
+      "reac_rate": 0.2,
+      "reac": 1,
+      "total": 5
+    },
+    "modernist": {
+      "reac_rate": 0.19047619047619047,
+      "reac": 12,
+      "total": 63
+    },
+    "19th_century": {
+      "reac_rate": 0.17647058823529413,
+      "reac": 12,
+      "total": 68
+    },
+    "surrealist": {
+      "reac_rate": 0.16981132075471697,
+      "reac": 9,
+      "total": 53
+    },
+    "new_york_school": {
+      "reac_rate": 0.16666666666666666,
+      "reac": 8,
+      "total": 48
+    },
+    "haiku": {
+      "reac_rate": 0.16666666666666666,
+      "reac": 1,
+      "total": 6
+    },
+    "ballad": {
+      "reac_rate": 0.16666666666666666,
+      "reac": 2,
+      "total": 12
+    },
+    "limerick": {
+      "reac_rate": 0.16666666666666666,
+      "reac": 1,
+      "total": 6
+    },
+    "protest_political": {
+      "reac_rate": 0.16666666666666666,
+      "reac": 1,
+      "total": 6
+    },
+    "contemporary": {
+      "reac_rate": 0.15625,
+      "reac": 15,
+      "total": 96
+    },
+    "prose_poetry": {
+      "reac_rate": 0.15384615384615385,
+      "reac": 6,
+      "total": 39
+    },
+    "postcolonial": {
+      "reac_rate": 0.15217391304347827,
+      "reac": 7,
+      "total": 46
+    },
+    "beat": {
+      "reac_rate": 0.14285714285714285,
+      "reac": 2,
+      "total": 14
+    },
+    "persian": {
+      "reac_rate": 0.14285714285714285,
+      "reac": 1,
+      "total": 7
+    },
+    "song_lyrics": {
+      "reac_rate": 0.13333333333333333,
+      "reac": 2,
+      "total": 15
+    },
+    "ekphrastic": {
+      "reac_rate": 0.13157894736842105,
+      "reac": 5,
+      "total": 38
+    },
+    "parody": {
+      "reac_rate": 0.125,
+      "reac": 1,
+      "total": 8
+    },
+    "ghazal": {
+      "reac_rate": 0.125,
+      "reac": 2,
+      "total": 16
+    },
+    "villanelle": {
+      "reac_rate": 0.125,
+      "reac": 1,
+      "total": 8
+    },
+    "concrete": {
+      "reac_rate": 0.125,
+      "reac": 1,
+      "total": 8
+    },
+    "cliche_control": {
+      "reac_rate": 0.12,
+      "reac": 3,
+      "total": 25
+    },
+    "mystical": {
+      "reac_rate": 0.11764705882352941,
+      "reac": 2,
+      "total": 17
+    },
+    "dramatic_monologue": {
+      "reac_rate": 0.11504424778761062,
+      "reac": 13,
+      "total": 113
+    },
+    "ancient": {
+      "reac_rate": 0.1111111111111111,
+      "reac": 1,
+      "total": 9
+    },
+    "procedural": {
+      "reac_rate": 0.1111111111111111,
+      "reac": 1,
+      "total": 9
+    },
+    "german_expressionist": {
+      "reac_rate": 0.09090909090909091,
+      "reac": 1,
+      "total": 11
+    },
+    "romantic": {
+      "reac_rate": 0.08928571428571429,
+      "reac": 10,
+      "total": 112
+    },
+    "biblical": {
+      "reac_rate": 0.08823529411764706,
+      "reac": 3,
+      "total": 34
+    },
+    "pantoum": {
+      "reac_rate": 0.07692307692307693,
+      "reac": 1,
+      "total": 13
+    },
+    "black_arts": {
+      "reac_rate": 0.07142857142857142,
+      "reac": 1,
+      "total": 14
+    },
+    "war_poetry": {
+      "reac_rate": 0.058823529411764705,
+      "reac": 1,
+      "total": 17
+    },
+    "found_poetry": {
+      "reac_rate": 0.05555555555555555,
+      "reac": 1,
+      "total": 18
+    },
+    "fixed_form": {
+      "reac_rate": 0.047619047619047616,
+      "reac": 1,
+      "total": 21
+    },
+    "harlem_renaissance": {
+      "reac_rate": 0.045454545454545456,
+      "reac": 1,
+      "total": 22
+    },
+    "early_modern": {
+      "reac_rate": 0.03636363636363636,
+      "reac": 2,
+      "total": 55
+    },
+    "nursery_rhyme": {
+      "reac_rate": 0.0,
+      "reac": 0,
+      "total": 6
+    },
+    "spoken_word": {
+      "reac_rate": 0.0,
+      "reac": 0,
+      "total": 5
+    },
+    "imagist": {
+      "reac_rate": 0.0,
+      "reac": 0,
+      "total": 6
+    }
+  }
+}
