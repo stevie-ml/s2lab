@@ -1,0 +1,6960 @@
+{
+  "global_stats": {
+    "line_initial": {
+      "n": 4180,
+      "mean": 0.0177,
+      "median": -0.687,
+      "pos_pct": 42.8,
+      "std": 3.6843
+    },
+    "other": {
+      "n": 45739,
+      "mean": -0.1356,
+      "median": -0.8838,
+      "pos_pct": 37.3,
+      "std": 3.7417
+    },
+    "post_caesura": {
+      "n": 2170,
+      "mean": -0.0071,
+      "median": -0.7301,
+      "pos_pct": 42.5,
+      "std": 4.1249
+    }
+  },
+  "poet_stats": {
+    "William Wordsworth": {
+      "line_initial": {
+        "n": 18,
+        "mean": -0.2227,
+        "median": -0.2928,
+        "pos_pct": 44.4,
+        "std": 2.9186
+      },
+      "other": {
+        "n": 162,
+        "mean": -0.1592,
+        "median": -0.6073,
+        "pos_pct": 42.6,
+        "std": 3.6876
+      },
+      "post_caesura": {
+        "n": 7,
+        "mean": 1.2347,
+        "median": 1.8549,
+        "pos_pct": 57.1,
+        "std": 4.8689
+      }
+    },
+    "John Keats": {
+      "line_initial": {
+        "n": 123,
+        "mean": -0.4405,
+        "median": -0.8215,
+        "pos_pct": 34.1,
+        "std": 3.3924
+      },
+      "other": {
+        "n": 1930,
+        "mean": -0.0726,
+        "median": -0.75,
+        "pos_pct": 40.6,
+        "std": 3.7977
+      },
+      "post_caesura": {
+        "n": 95,
+        "mean": -1.228,
+        "median": -2.4173,
+        "pos_pct": 35.8,
+        "std": 3.8743
+      }
+    },
+    "Emily Dickinson": {
+      "line_initial": {
+        "n": 52,
+        "mean": -0.0595,
+        "median": -1.1084,
+        "pos_pct": 38.5,
+        "std": 3.6746
+      },
+      "other": {
+        "n": 375,
+        "mean": 0.5618,
+        "median": -0.6449,
+        "pos_pct": 44.3,
+        "std": 4.5044
+      },
+      "post_caesura": {
+        "n": 32,
+        "mean": 2.0474,
+        "median": 0.8503,
+        "pos_pct": 62.5,
+        "std": 4.7429
+      }
+    },
+    "Walt Whitman": {
+      "line_initial": {
+        "n": 99,
+        "mean": -0.5687,
+        "median": -2.7027,
+        "pos_pct": 34.3,
+        "std": 4.1344
+      },
+      "other": {
+        "n": 1556,
+        "mean": -0.0999,
+        "median": -0.842,
+        "pos_pct": 39.3,
+        "std": 3.7886
+      },
+      "post_caesura": {
+        "n": 89,
+        "mean": -0.4911,
+        "median": -0.9735,
+        "pos_pct": 42.7,
+        "std": 4.0308
+      }
+    },
+    "Matthew Arnold": {
+      "line_initial": {
+        "n": 42,
+        "mean": 2.2673,
+        "median": 1.7548,
+        "pos_pct": 73.8,
+        "std": 4.1748
+      },
+      "other": {
+        "n": 392,
+        "mean": -0.4342,
+        "median": -0.8015,
+        "pos_pct": 36.0,
+        "std": 3.223
+      },
+      "post_caesura": {
+        "n": 40,
+        "mean": -1.3702,
+        "median": -1.0366,
+        "pos_pct": 25.0,
+        "std": 2.8275
+      }
+    },
+    "Percy Bysshe Shelley": {
+      "line_initial": {
+        "n": 46,
+        "mean": 0.4203,
+        "median": -0.1031,
+        "pos_pct": 47.8,
+        "std": 3.3764
+      },
+      "other": {
+        "n": 434,
+        "mean": 0.1155,
+        "median": -0.5264,
+        "pos_pct": 41.2,
+        "std": 3.5896
+      },
+      "post_caesura": {
+        "n": 38,
+        "mean": -0.0292,
+        "median": 0.4726,
+        "pos_pct": 52.6,
+        "std": 4.0615
+      }
+    },
+    "T.S. Eliot": {
+      "line_initial": {
+        "n": 65,
+        "mean": 0.3888,
+        "median": -0.6437,
+        "pos_pct": 41.5,
+        "std": 4.1313
+      },
+      "other": {
+        "n": 556,
+        "mean": -0.2293,
+        "median": -0.9168,
+        "pos_pct": 39.2,
+        "std": 3.7717
+      },
+      "post_caesura": {
+        "n": 42,
+        "mean": 2.3282,
+        "median": 2.2995,
+        "pos_pct": 66.7,
+        "std": 4.6166
+      }
+    },
+    "Ezra Pound": {
+      "line_initial": {
+        "n": 1,
+        "mean": 5.2793,
+        "median": 5.2793,
+        "pos_pct": 100.0,
+        "std": 0
+      },
+      "other": {
+        "n": 14,
+        "mean": -1.4529,
+        "median": -1.6156,
+        "pos_pct": 28.6,
+        "std": 2.4939
+      },
+      "post_caesura": {
+        "n": 1,
+        "mean": -4.112,
+        "median": -4.112,
+        "pos_pct": 0.0,
+        "std": 0
+      }
+    },
+    "William Carlos Williams": {
+      "line_initial": {
+        "n": 18,
+        "mean": -0.7846,
+        "median": 0.0592,
+        "pos_pct": 55.6,
+        "std": 3.3851
+      },
+      "other": {
+        "n": 62,
+        "mean": -0.4645,
+        "median": -0.2541,
+        "pos_pct": 41.9,
+        "std": 2.4851
+      }
+    },
+    "Wallace Stevens": {
+      "line_initial": {
+        "n": 17,
+        "mean": -1.0956,
+        "median": -0.8284,
+        "pos_pct": 41.2,
+        "std": 2.5377
+      },
+      "other": {
+        "n": 180,
+        "mean": -0.207,
+        "median": -0.9257,
+        "pos_pct": 35.0,
+        "std": 3.8561
+      },
+      "post_caesura": {
+        "n": 6,
+        "mean": -1.7254,
+        "median": -2.9219,
+        "pos_pct": 33.3,
+        "std": 4.0904
+      }
+    },
+    "Allen Ginsberg": {
+      "line_initial": {
+        "n": 4,
+        "mean": 3.7028,
+        "median": 1.8156,
+        "pos_pct": 50.0,
+        "std": 5.978
+      },
+      "other": {
+        "n": 125,
+        "mean": 0.9063,
+        "median": -0.1667,
+        "pos_pct": 48.8,
+        "std": 4.7065
+      },
+      "post_caesura": {
+        "n": 5,
+        "mean": 0.6078,
+        "median": -1.9074,
+        "pos_pct": 40.0,
+        "std": 5.0057
+      }
+    },
+    "Sylvia Plath": {
+      "line_initial": {
+        "n": 22,
+        "mean": 0.6115,
+        "median": -0.9842,
+        "pos_pct": 36.4,
+        "std": 5.3291
+      },
+      "other": {
+        "n": 181,
+        "mean": -0.0374,
+        "median": -0.7353,
+        "pos_pct": 38.7,
+        "std": 3.879
+      },
+      "post_caesura": {
+        "n": 11,
+        "mean": 0.2532,
+        "median": -1.7091,
+        "pos_pct": 45.5,
+        "std": 3.9753
+      }
+    },
+    "Elizabeth Bishop": {
+      "line_initial": {
+        "n": 3,
+        "mean": 0.0907,
+        "median": -0.0526,
+        "pos_pct": 33.3,
+        "std": 0.761
+      },
+      "other": {
+        "n": 48,
+        "mean": 0.4241,
+        "median": -0.3942,
+        "pos_pct": 39.6,
+        "std": 5.0578
+      },
+      "post_caesura": {
+        "n": 1,
+        "mean": -3.4048,
+        "median": -3.4048,
+        "pos_pct": 0.0,
+        "std": 0
+      }
+    },
+    "John Ashbery": {
+      "line_initial": {
+        "n": 105,
+        "mean": -0.8195,
+        "median": -1.2434,
+        "pos_pct": 37.1,
+        "std": 3.4672
+      },
+      "other": {
+        "n": 1054,
+        "mean": -0.309,
+        "median": -1.1692,
+        "pos_pct": 36.8,
+        "std": 3.6739
+      },
+      "post_caesura": {
+        "n": 60,
+        "mean": -0.884,
+        "median": -1.6781,
+        "pos_pct": 40.0,
+        "std": 3.6436
+      }
+    },
+    "Frank O'Hara": {
+      "line_initial": {
+        "n": 18,
+        "mean": -1.2188,
+        "median": -1.0714,
+        "pos_pct": 33.3,
+        "std": 3.454
+      },
+      "other": {
+        "n": 290,
+        "mean": -0.4207,
+        "median": -1.1339,
+        "pos_pct": 33.4,
+        "std": 3.4516
+      },
+      "post_caesura": {
+        "n": 13,
+        "mean": 3.0974,
+        "median": 2.5223,
+        "pos_pct": 61.5,
+        "std": 4.3906
+      }
+    },
+    "Lyn Hejinian": {
+      "line_initial": {
+        "n": 5,
+        "mean": 2.1465,
+        "median": 5.0296,
+        "pos_pct": 60.0,
+        "std": 5.0812
+      },
+      "other": {
+        "n": 30,
+        "mean": -1.0463,
+        "median": -2.2352,
+        "pos_pct": 23.3,
+        "std": 4.3606
+      },
+      "post_caesura": {
+        "n": 4,
+        "mean": 1.1438,
+        "median": 1.1184,
+        "pos_pct": 75.0,
+        "std": 1.1225
+      }
+    },
+    "Ron Silliman": {
+      "line_initial": {
+        "n": 4,
+        "mean": 0.3902,
+        "median": 1.2624,
+        "pos_pct": 75.0,
+        "std": 4.5593
+      },
+      "other": {
+        "n": 40,
+        "mean": -0.6101,
+        "median": -1.676,
+        "pos_pct": 32.5,
+        "std": 3.1747
+      },
+      "post_caesura": {
+        "n": 1,
+        "mean": 5.9976,
+        "median": 5.9976,
+        "pos_pct": 100.0,
+        "std": 0
+      }
+    },
+    "Bruce Andrews": {
+      "line_initial": {
+        "n": 4,
+        "mean": 2.6147,
+        "median": 4.245,
+        "pos_pct": 75.0,
+        "std": 5.2184
+      },
+      "other": {
+        "n": 33,
+        "mean": 0.5937,
+        "median": -0.4254,
+        "pos_pct": 42.4,
+        "std": 4.301
+      },
+      "post_caesura": {
+        "n": 1,
+        "mean": -2.8423,
+        "median": -2.8423,
+        "pos_pct": 0.0,
+        "std": 0
+      }
+    },
+    "Claudia Rankine": {
+      "line_initial": {
+        "n": 2,
+        "mean": -4.9112,
+        "median": -4.9112,
+        "pos_pct": 0.0,
+        "std": 0.0
+      },
+      "other": {
+        "n": 129,
+        "mean": 0.2047,
+        "median": -0.6123,
+        "pos_pct": 38.8,
+        "std": 4.2516
+      },
+      "post_caesura": {
+        "n": 2,
+        "mean": -4.8313,
+        "median": -4.8313,
+        "pos_pct": 0.0,
+        "std": 0.0347
+      }
+    },
+    "Ross Gay": {
+      "other": {
+        "n": 42,
+        "mean": -0.8201,
+        "median": -1.3573,
+        "pos_pct": 33.3,
+        "std": 3.0518
+      },
+      "line_initial": {
+        "n": 4,
+        "mean": -0.4911,
+        "median": -1.4509,
+        "pos_pct": 25.0,
+        "std": 2.8205
+      }
+    },
+    "Layli Long Soldier": {
+      "line_initial": {
+        "n": 5,
+        "mean": -0.0629,
+        "median": -0.8004,
+        "pos_pct": 40.0,
+        "std": 4.2274
+      },
+      "other": {
+        "n": 44,
+        "mean": 0.4392,
+        "median": 0.8216,
+        "pos_pct": 52.3,
+        "std": 4.5301
+      },
+      "post_caesura": {
+        "n": 1,
+        "mean": -1.1961,
+        "median": -1.1961,
+        "pos_pct": 0.0,
+        "std": 0
+      }
+    },
+    "Ocean Vuong": {
+      "line_initial": {
+        "n": 3,
+        "mean": -1.2807,
+        "median": -3.9655,
+        "pos_pct": 33.3,
+        "std": 8.0517
+      },
+      "other": {
+        "n": 28,
+        "mean": -0.723,
+        "median": -1.7167,
+        "pos_pct": 25.0,
+        "std": 3.5503
+      },
+      "post_caesura": {
+        "n": 2,
+        "mean": -2.1014,
+        "median": -2.1014,
+        "pos_pct": 0.0,
+        "std": 1.1701
+      }
+    },
+    "Lucille Clifton": {
+      "line_initial": {
+        "n": 47,
+        "mean": -1.201,
+        "median": -2.0092,
+        "pos_pct": 31.9,
+        "std": 3.1271
+      },
+      "other": {
+        "n": 232,
+        "mean": -0.2979,
+        "median": -1.4523,
+        "pos_pct": 34.9,
+        "std": 3.4007
+      },
+      "post_caesura": {
+        "n": 3,
+        "mean": 5.8879,
+        "median": 8.1537,
+        "pos_pct": 100.0,
+        "std": 3.9244
+      }
+    },
+    "Langston Hughes": {
+      "line_initial": {
+        "n": 11,
+        "mean": -0.8501,
+        "median": -0.1567,
+        "pos_pct": 36.4,
+        "std": 2.3332
+      },
+      "other": {
+        "n": 197,
+        "mean": -0.6005,
+        "median": -1.2496,
+        "pos_pct": 33.5,
+        "std": 3.6079
+      },
+      "post_caesura": {
+        "n": 1,
+        "mean": -4.6696,
+        "median": -4.6696,
+        "pos_pct": 0.0,
+        "std": 0
+      }
+    },
+    "Gwendolyn Brooks": {
+      "line_initial": {
+        "n": 8,
+        "mean": 0.5191,
+        "median": 0.913,
+        "pos_pct": 75.0,
+        "std": 2.1281
+      },
+      "other": {
+        "n": 54,
+        "mean": -0.3496,
+        "median": -1.6157,
+        "pos_pct": 33.3,
+        "std": 4.4261
+      }
+    },
+    "Georges Perec": {
+      "line_initial": {
+        "n": 11,
+        "mean": 0.4918,
+        "median": 0.0937,
+        "pos_pct": 63.6,
+        "std": 2.8759
+      },
+      "other": {
+        "n": 110,
+        "mean": 0.0674,
+        "median": -0.6662,
+        "pos_pct": 39.1,
+        "std": 3.1406
+      },
+      "post_caesura": {
+        "n": 15,
+        "mean": -2.3116,
+        "median": -3.6539,
+        "pos_pct": 26.7,
+        "std": 2.9147
+      }
+    },
+    "Andr\u00e9 Breton": {
+      "line_initial": {
+        "n": 4,
+        "mean": -2.9776,
+        "median": -3.1619,
+        "pos_pct": 0.0,
+        "std": 1.4537
+      },
+      "other": {
+        "n": 49,
+        "mean": -0.3138,
+        "median": -0.8495,
+        "pos_pct": 34.7,
+        "std": 3.6538
+      }
+    },
+    "Robert Desnos": {
+      "line_initial": {
+        "n": 9,
+        "mean": -1.5882,
+        "median": -1.8018,
+        "pos_pct": 33.3,
+        "std": 2.8799
+      },
+      "other": {
+        "n": 121,
+        "mean": -0.2681,
+        "median": -0.9067,
+        "pos_pct": 33.1,
+        "std": 3.1542
+      },
+      "post_caesura": {
+        "n": 6,
+        "mean": 0.2002,
+        "median": 0.0548,
+        "pos_pct": 50.0,
+        "std": 4.16
+      }
+    },
+    "Federico Garc\u00eda Lorca": {
+      "other": {
+        "n": 122,
+        "mean": -0.4095,
+        "median": -0.9423,
+        "pos_pct": 34.4,
+        "std": 3.4022
+      },
+      "line_initial": {
+        "n": 22,
+        "mean": 0.0117,
+        "median": -0.9788,
+        "pos_pct": 36.4,
+        "std": 4.2238
+      },
+      "post_caesura": {
+        "n": 3,
+        "mean": 1.5478,
+        "median": -2.7842,
+        "pos_pct": 33.3,
+        "std": 7.6467
+      }
+    },
+    "C\u00e9sar Vallejo": {
+      "line_initial": {
+        "n": 7,
+        "mean": 0.8048,
+        "median": 0.2835,
+        "pos_pct": 57.1,
+        "std": 3.9776
+      },
+      "other": {
+        "n": 95,
+        "mean": 0.6303,
+        "median": -0.6369,
+        "pos_pct": 45.3,
+        "std": 4.3769
+      },
+      "post_caesura": {
+        "n": 14,
+        "mean": -0.0218,
+        "median": -0.9434,
+        "pos_pct": 42.9,
+        "std": 2.5644
+      }
+    },
+    "Paul \u00c9luard": {
+      "line_initial": {
+        "n": 6,
+        "mean": 2.1242,
+        "median": 2.5355,
+        "pos_pct": 83.3,
+        "std": 2.9635
+      },
+      "other": {
+        "n": 100,
+        "mean": -0.7941,
+        "median": -1.7043,
+        "pos_pct": 30.0,
+        "std": 3.7081
+      },
+      "post_caesura": {
+        "n": 2,
+        "mean": 6.4107,
+        "median": 6.4107,
+        "pos_pct": 100.0,
+        "std": 2.4686
+      }
+    },
+    "Pablo Neruda": {
+      "line_initial": {
+        "n": 23,
+        "mean": 1.7156,
+        "median": -0.0914,
+        "pos_pct": 43.5,
+        "std": 4.7226
+      },
+      "other": {
+        "n": 230,
+        "mean": -0.162,
+        "median": -1.1032,
+        "pos_pct": 35.7,
+        "std": 3.9977
+      },
+      "post_caesura": {
+        "n": 6,
+        "mean": 1.5561,
+        "median": -1.792,
+        "pos_pct": 33.3,
+        "std": 5.7248
+      }
+    },
+    "Pierre Reverdy": {
+      "line_initial": {
+        "n": 5,
+        "mean": -1.4009,
+        "median": -2.5082,
+        "pos_pct": 40.0,
+        "std": 4.1686
+      },
+      "other": {
+        "n": 45,
+        "mean": -1.516,
+        "median": -1.8267,
+        "pos_pct": 26.7,
+        "std": 2.52
+      }
+    },
+    "Arthur Rimbaud": {
+      "line_initial": {
+        "n": 6,
+        "mean": -1.9799,
+        "median": -2.6313,
+        "pos_pct": 16.7,
+        "std": 2.1821
+      },
+      "other": {
+        "n": 127,
+        "mean": -0.4387,
+        "median": -1.4416,
+        "pos_pct": 33.1,
+        "std": 3.5944
+      },
+      "post_caesura": {
+        "n": 8,
+        "mean": 0.3329,
+        "median": 0.2115,
+        "pos_pct": 50.0,
+        "std": 3.9274
+      }
+    },
+    "Robert Bly": {
+      "line_initial": {
+        "n": 5,
+        "mean": -2.1231,
+        "median": -3.3159,
+        "pos_pct": 20.0,
+        "std": 3.3803
+      },
+      "other": {
+        "n": 46,
+        "mean": 0.1886,
+        "median": -0.149,
+        "pos_pct": 47.8,
+        "std": 3.4902
+      },
+      "post_caesura": {
+        "n": 2,
+        "mean": 5.5008,
+        "median": 5.5008,
+        "pos_pct": 50.0,
+        "std": 10.0715
+      }
+    },
+    "Control": {
+      "line_initial": {
+        "n": 5,
+        "mean": 0.132,
+        "median": 0.5396,
+        "pos_pct": 60.0,
+        "std": 1.5722
+      },
+      "other": {
+        "n": 151,
+        "mean": -1.7555,
+        "median": -1.9883,
+        "pos_pct": 19.9,
+        "std": 2.3653
+      },
+      "post_caesura": {
+        "n": 3,
+        "mean": -2.5761,
+        "median": -3.0429,
+        "pos_pct": 0.0,
+        "std": 0.9598
+      }
+    },
+    "Stefan George": {
+      "line_initial": {
+        "n": 34,
+        "mean": -0.9814,
+        "median": -1.2679,
+        "pos_pct": 29.4,
+        "std": 2.7282
+      },
+      "other": {
+        "n": 273,
+        "mean": 0.6289,
+        "median": -0.1591,
+        "pos_pct": 49.1,
+        "std": 3.6544
+      },
+      "post_caesura": {
+        "n": 4,
+        "mean": 1.2498,
+        "median": 1.2629,
+        "pos_pct": 75.0,
+        "std": 2.2801
+      }
+    },
+    "Georg Trakl": {
+      "line_initial": {
+        "n": 29,
+        "mean": -0.2062,
+        "median": -0.6445,
+        "pos_pct": 34.5,
+        "std": 2.7975
+      },
+      "other": {
+        "n": 212,
+        "mean": 0.8537,
+        "median": 0.1058,
+        "pos_pct": 50.5,
+        "std": 3.8576
+      },
+      "post_caesura": {
+        "n": 8,
+        "mean": 2.1142,
+        "median": 1.0596,
+        "pos_pct": 62.5,
+        "std": 6.9288
+      }
+    },
+    "Rainer Maria Rilke": {
+      "other": {
+        "n": 166,
+        "mean": 0.9499,
+        "median": -0.107,
+        "pos_pct": 48.2,
+        "std": 3.7141
+      },
+      "post_caesura": {
+        "n": 9,
+        "mean": 1.3719,
+        "median": 0.9565,
+        "pos_pct": 55.6,
+        "std": 3.128
+      },
+      "line_initial": {
+        "n": 20,
+        "mean": 0.3496,
+        "median": -0.5362,
+        "pos_pct": 40.0,
+        "std": 4.5482
+      }
+    },
+    "Gerard Manley Hopkins": {
+      "line_initial": {
+        "n": 39,
+        "mean": 0.2693,
+        "median": -0.9381,
+        "pos_pct": 38.5,
+        "std": 5.0131
+      },
+      "other": {
+        "n": 691,
+        "mean": 0.5627,
+        "median": -0.5885,
+        "pos_pct": 45.0,
+        "std": 4.5004
+      },
+      "post_caesura": {
+        "n": 70,
+        "mean": 0.9523,
+        "median": 0.6845,
+        "pos_pct": 58.6,
+        "std": 4.0613
+      }
+    },
+    "Alfred Lord Tennyson": {
+      "line_initial": {
+        "n": 130,
+        "mean": 0.1634,
+        "median": -0.1084,
+        "pos_pct": 48.5,
+        "std": 3.3344
+      },
+      "other": {
+        "n": 1235,
+        "mean": -0.2958,
+        "median": -0.897,
+        "pos_pct": 38.8,
+        "std": 3.5136
+      },
+      "post_caesura": {
+        "n": 80,
+        "mean": -0.6524,
+        "median": -1.2807,
+        "pos_pct": 38.8,
+        "std": 3.8267
+      }
+    },
+    "Paul Laurence Dunbar": {
+      "line_initial": {
+        "n": 20,
+        "mean": -1.0241,
+        "median": -2.2612,
+        "pos_pct": 35.0,
+        "std": 2.826
+      },
+      "other": {
+        "n": 247,
+        "mean": -0.4475,
+        "median": -0.9303,
+        "pos_pct": 35.2,
+        "std": 3.2997
+      },
+      "post_caesura": {
+        "n": 6,
+        "mean": 1.8581,
+        "median": 1.0095,
+        "pos_pct": 50.0,
+        "std": 6.3514
+      }
+    },
+    "Thomas Hardy": {
+      "line_initial": {
+        "n": 53,
+        "mean": 0.6933,
+        "median": 0.6183,
+        "pos_pct": 54.7,
+        "std": 3.7746
+      },
+      "other": {
+        "n": 686,
+        "mean": 0.3981,
+        "median": -0.4146,
+        "pos_pct": 45.2,
+        "std": 4.0197
+      },
+      "post_caesura": {
+        "n": 30,
+        "mean": -0.2443,
+        "median": -0.7515,
+        "pos_pct": 46.7,
+        "std": 4.2616
+      }
+    },
+    "Robert Browning": {
+      "line_initial": {
+        "n": 264,
+        "mean": -0.34,
+        "median": -0.9665,
+        "pos_pct": 36.0,
+        "std": 3.207
+      },
+      "other": {
+        "n": 2345,
+        "mean": 0.0366,
+        "median": -0.6137,
+        "pos_pct": 41.2,
+        "std": 3.7127
+      },
+      "post_caesura": {
+        "n": 157,
+        "mean": 0.1889,
+        "median": -0.73,
+        "pos_pct": 42.0,
+        "std": 4.2107
+      }
+    },
+    "Anne Sexton": {
+      "line_initial": {
+        "n": 6,
+        "mean": -0.5869,
+        "median": -1.3926,
+        "pos_pct": 33.3,
+        "std": 2.9684
+      },
+      "other": {
+        "n": 67,
+        "mean": -0.8361,
+        "median": -1.3661,
+        "pos_pct": 37.3,
+        "std": 3.3397
+      },
+      "post_caesura": {
+        "n": 2,
+        "mean": 8.0125,
+        "median": 8.0125,
+        "pos_pct": 100.0,
+        "std": 9.7625
+      }
+    },
+    "H.D. (Hilda Doolittle)": {
+      "line_initial": {
+        "n": 5,
+        "mean": 4.6114,
+        "median": 1.7449,
+        "pos_pct": 60.0,
+        "std": 6.1281
+      },
+      "other": {
+        "n": 25,
+        "mean": -0.2375,
+        "median": -1.008,
+        "pos_pct": 44.0,
+        "std": 3.7172
+      },
+      "post_caesura": {
+        "n": 1,
+        "mean": 2.575,
+        "median": 2.575,
+        "pos_pct": 100.0,
+        "std": 0
+      }
+    },
+    "Marianne Moore": {
+      "line_initial": {
+        "n": 17,
+        "mean": -0.6703,
+        "median": -1.1783,
+        "pos_pct": 17.6,
+        "std": 2.182
+      },
+      "other": {
+        "n": 377,
+        "mean": 0.9892,
+        "median": -0.2557,
+        "pos_pct": 47.2,
+        "std": 4.8554
+      },
+      "post_caesura": {
+        "n": 33,
+        "mean": 2.6187,
+        "median": 2.9863,
+        "pos_pct": 75.8,
+        "std": 3.992
+      }
+    },
+    "Gertrude Stein": {
+      "line_initial": {
+        "n": 47,
+        "mean": -0.0573,
+        "median": -1.4353,
+        "pos_pct": 44.7,
+        "std": 4.1576
+      },
+      "other": {
+        "n": 449,
+        "mean": -0.1613,
+        "median": -1.0085,
+        "pos_pct": 34.3,
+        "std": 3.7887
+      },
+      "post_caesura": {
+        "n": 3,
+        "mean": -3.7262,
+        "median": -3.6612,
+        "pos_pct": 0.0,
+        "std": 0.1211
+      }
+    },
+    "E.E. Cummings": {
+      "line_initial": {
+        "n": 13,
+        "mean": 3.0317,
+        "median": 0.7371,
+        "pos_pct": 61.5,
+        "std": 5.0409
+      },
+      "other": {
+        "n": 124,
+        "mean": 0.7734,
+        "median": -0.3936,
+        "pos_pct": 46.0,
+        "std": 5.0836
+      }
+    },
+    "Matsuo Basho": {
+      "line_initial": {
+        "n": 3,
+        "mean": 0.1672,
+        "median": -1.8799,
+        "pos_pct": 33.3,
+        "std": 6.1658
+      },
+      "other": {
+        "n": 35,
+        "mean": 0.3048,
+        "median": -0.3362,
+        "pos_pct": 42.9,
+        "std": 3.399
+      }
+    },
+    "Kobayashi Issa": {
+      "line_initial": {
+        "n": 6,
+        "mean": 0.3829,
+        "median": -0.5382,
+        "pos_pct": 33.3,
+        "std": 5.3894
+      },
+      "other": {
+        "n": 47,
+        "mean": -0.696,
+        "median": -1.3667,
+        "pos_pct": 34.0,
+        "std": 3.7158
+      },
+      "post_caesura": {
+        "n": 3,
+        "mean": 0.4646,
+        "median": 0.0236,
+        "pos_pct": 66.7,
+        "std": 6.0061
+      }
+    },
+    "Vachel Lindsay": {
+      "line_initial": {
+        "n": 8,
+        "mean": -1.0216,
+        "median": -1.2709,
+        "pos_pct": 37.5,
+        "std": 2.3905
+      },
+      "other": {
+        "n": 57,
+        "mean": -0.8284,
+        "median": -1.4729,
+        "pos_pct": 24.6,
+        "std": 4.2925
+      },
+      "post_caesura": {
+        "n": 6,
+        "mean": -1.2871,
+        "median": -3.3337,
+        "pos_pct": 16.7,
+        "std": 5.8551
+      }
+    },
+    "Sappho": {
+      "line_initial": {
+        "n": 9,
+        "mean": 1.3852,
+        "median": 0.4184,
+        "pos_pct": 66.7,
+        "std": 3.7026
+      },
+      "other": {
+        "n": 146,
+        "mean": -0.4484,
+        "median": -1.0616,
+        "pos_pct": 40.4,
+        "std": 3.1487
+      },
+      "post_caesura": {
+        "n": 9,
+        "mean": 0.2534,
+        "median": -0.5545,
+        "pos_pct": 44.4,
+        "std": 3.3325
+      }
+    },
+    "Charles Baudelaire": {
+      "line_initial": {
+        "n": 1,
+        "mean": 3.8512,
+        "median": 3.8512,
+        "pos_pct": 100.0,
+        "std": 0
+      },
+      "other": {
+        "n": 97,
+        "mean": -0.3909,
+        "median": -1.4133,
+        "pos_pct": 35.1,
+        "std": 3.3272
+      },
+      "post_caesura": {
+        "n": 14,
+        "mean": 0.4938,
+        "median": -1.4877,
+        "pos_pct": 35.7,
+        "std": 4.7119
+      }
+    },
+    "William Blake": {
+      "line_initial": {
+        "n": 73,
+        "mean": -0.2665,
+        "median": -0.7105,
+        "pos_pct": 37.0,
+        "std": 3.1774
+      },
+      "other": {
+        "n": 880,
+        "mean": -0.6707,
+        "median": -1.0208,
+        "pos_pct": 29.7,
+        "std": 3.4489
+      },
+      "post_caesura": {
+        "n": 26,
+        "mean": 0.9733,
+        "median": 0.8273,
+        "pos_pct": 57.7,
+        "std": 4.3889
+      }
+    },
+    "Edgar Allan Poe": {
+      "line_initial": {
+        "n": 26,
+        "mean": 0.8547,
+        "median": 0.355,
+        "pos_pct": 50.0,
+        "std": 3.5462
+      },
+      "other": {
+        "n": 673,
+        "mean": -0.6102,
+        "median": -1.3138,
+        "pos_pct": 33.3,
+        "std": 3.5033
+      },
+      "post_caesura": {
+        "n": 40,
+        "mean": -0.2979,
+        "median": -0.8137,
+        "pos_pct": 42.5,
+        "std": 3.6994
+      }
+    },
+    "Christina Rossetti": {
+      "line_initial": {
+        "n": 94,
+        "mean": -0.1678,
+        "median": -0.5859,
+        "pos_pct": 44.7,
+        "std": 3.1778
+      },
+      "other": {
+        "n": 651,
+        "mean": -0.0177,
+        "median": -0.7635,
+        "pos_pct": 38.9,
+        "std": 3.3933
+      },
+      "post_caesura": {
+        "n": 19,
+        "mean": -0.8975,
+        "median": -1.0148,
+        "pos_pct": 21.1,
+        "std": 2.9651
+      }
+    },
+    "Walter de la Mare": {
+      "line_initial": {
+        "n": 10,
+        "mean": 0.4207,
+        "median": 0.4911,
+        "pos_pct": 60.0,
+        "std": 3.2154
+      },
+      "other": {
+        "n": 93,
+        "mean": -0.3672,
+        "median": -1.0881,
+        "pos_pct": 32.3,
+        "std": 3.5578
+      }
+    },
+    "Claude McKay": {
+      "line_initial": {
+        "n": 18,
+        "mean": 0.5405,
+        "median": 0.3406,
+        "pos_pct": 55.6,
+        "std": 3.7848
+      },
+      "other": {
+        "n": 209,
+        "mean": -0.0728,
+        "median": -0.5338,
+        "pos_pct": 42.1,
+        "std": 3.5667
+      },
+      "post_caesura": {
+        "n": 11,
+        "mean": 0.7899,
+        "median": 1.5942,
+        "pos_pct": 54.5,
+        "std": 5.5401
+      }
+    },
+    "Countee Cullen": {
+      "line_initial": {
+        "n": 30,
+        "mean": -0.475,
+        "median": -0.022,
+        "pos_pct": 50.0,
+        "std": 2.4158
+      },
+      "other": {
+        "n": 196,
+        "mean": 0.2553,
+        "median": -0.3372,
+        "pos_pct": 45.9,
+        "std": 3.9652
+      },
+      "post_caesura": {
+        "n": 8,
+        "mean": 1.5854,
+        "median": 0.6947,
+        "pos_pct": 62.5,
+        "std": 5.5152
+      }
+    },
+    "Robert Burns": {
+      "line_initial": {
+        "n": 15,
+        "mean": 1.0983,
+        "median": 0.7226,
+        "pos_pct": 66.7,
+        "std": 3.4371
+      },
+      "other": {
+        "n": 182,
+        "mean": -0.0473,
+        "median": -0.8194,
+        "pos_pct": 39.6,
+        "std": 4.4615
+      },
+      "post_caesura": {
+        "n": 10,
+        "mean": -0.254,
+        "median": -3.0255,
+        "pos_pct": 20.0,
+        "std": 6.4254
+      }
+    },
+    "Philip Larkin": {
+      "line_initial": {
+        "n": 9,
+        "mean": 0.4154,
+        "median": 0.3213,
+        "pos_pct": 55.6,
+        "std": 2.8323
+      },
+      "other": {
+        "n": 74,
+        "mean": 0.5752,
+        "median": -0.2457,
+        "pos_pct": 45.9,
+        "std": 3.6006
+      },
+      "post_caesura": {
+        "n": 5,
+        "mean": -3.7274,
+        "median": -4.8793,
+        "pos_pct": 20.0,
+        "std": 2.5035
+      }
+    },
+    "Seamus Heaney": {
+      "line_initial": {
+        "n": 4,
+        "mean": -0.5019,
+        "median": -0.5407,
+        "pos_pct": 50.0,
+        "std": 2.9932
+      },
+      "other": {
+        "n": 97,
+        "mean": 0.393,
+        "median": -0.2021,
+        "pos_pct": 46.4,
+        "std": 3.7034
+      },
+      "post_caesura": {
+        "n": 6,
+        "mean": 2.1121,
+        "median": 2.2224,
+        "pos_pct": 83.3,
+        "std": 3.8839
+      }
+    },
+    "Wislawa Szymborska": {
+      "line_initial": {
+        "n": 15,
+        "mean": -1.4279,
+        "median": -1.331,
+        "pos_pct": 13.3,
+        "std": 1.5915
+      },
+      "other": {
+        "n": 95,
+        "mean": -0.2494,
+        "median": -1.567,
+        "pos_pct": 33.7,
+        "std": 4.0049
+      },
+      "post_caesura": {
+        "n": 1,
+        "mean": 1.5486,
+        "median": 1.5486,
+        "pos_pct": 100.0,
+        "std": 0
+      }
+    },
+    "Mary Oliver": {
+      "line_initial": {
+        "n": 33,
+        "mean": 0.6739,
+        "median": -0.5766,
+        "pos_pct": 42.4,
+        "std": 4.3458
+      },
+      "other": {
+        "n": 264,
+        "mean": -0.4283,
+        "median": -1.2351,
+        "pos_pct": 29.5,
+        "std": 3.5854
+      },
+      "post_caesura": {
+        "n": 12,
+        "mean": -0.8309,
+        "median": -1.9777,
+        "pos_pct": 25.0,
+        "std": 4.1692
+      }
+    },
+    "W.B. Yeats": {
+      "line_initial": {
+        "n": 47,
+        "mean": 1.1508,
+        "median": 0.7447,
+        "pos_pct": 55.3,
+        "std": 4.5113
+      },
+      "other": {
+        "n": 478,
+        "mean": -0.2848,
+        "median": -0.8098,
+        "pos_pct": 37.9,
+        "std": 3.594
+      },
+      "post_caesura": {
+        "n": 22,
+        "mean": 1.0584,
+        "median": 0.5424,
+        "pos_pct": 59.1,
+        "std": 4.6233
+      }
+    },
+    "Robert Frost": {
+      "line_initial": {
+        "n": 30,
+        "mean": -0.9946,
+        "median": -2.3196,
+        "pos_pct": 30.0,
+        "std": 3.1624
+      },
+      "other": {
+        "n": 486,
+        "mean": -0.2214,
+        "median": -1.1732,
+        "pos_pct": 36.2,
+        "std": 3.5401
+      },
+      "post_caesura": {
+        "n": 12,
+        "mean": -0.723,
+        "median": -0.1876,
+        "pos_pct": 50.0,
+        "std": 2.7146
+      }
+    },
+    "Traditional (Scottish ballad)": {
+      "line_initial": {
+        "n": 27,
+        "mean": 0.7424,
+        "median": -0.7228,
+        "pos_pct": 44.4,
+        "std": 5.0021
+      },
+      "other": {
+        "n": 578,
+        "mean": -0.0627,
+        "median": -0.7513,
+        "pos_pct": 32.2,
+        "std": 4.058
+      },
+      "post_caesura": {
+        "n": 26,
+        "mean": -1.3246,
+        "median": -2.2942,
+        "pos_pct": 23.1,
+        "std": 3.1979
+      }
+    },
+    "Traditional (English/Scottish ballad)": {
+      "line_initial": {
+        "n": 6,
+        "mean": 1.8544,
+        "median": 0.2958,
+        "pos_pct": 50.0,
+        "std": 4.2391
+      },
+      "other": {
+        "n": 107,
+        "mean": 0.1056,
+        "median": -0.7016,
+        "pos_pct": 41.1,
+        "std": 4.0382
+      },
+      "post_caesura": {
+        "n": 3,
+        "mean": -2.5775,
+        "median": -3.7744,
+        "pos_pct": 33.3,
+        "std": 2.5393
+      }
+    },
+    "Carolyn Forch\u00e9": {
+      "line_initial": {
+        "n": 1,
+        "mean": -4.3083,
+        "median": -4.3083,
+        "pos_pct": 0.0,
+        "std": 0
+      },
+      "other": {
+        "n": 57,
+        "mean": -0.1387,
+        "median": -1.3487,
+        "pos_pct": 40.4,
+        "std": 3.4298
+      },
+      "post_caesura": {
+        "n": 3,
+        "mean": -0.5193,
+        "median": -2.9425,
+        "pos_pct": 33.3,
+        "std": 5.6319
+      }
+    },
+    "Russell Edson": {
+      "line_initial": {
+        "n": 8,
+        "mean": -0.3113,
+        "median": -1.5419,
+        "pos_pct": 25.0,
+        "std": 4.0298
+      },
+      "other": {
+        "n": 208,
+        "mean": -0.4029,
+        "median": -1.3368,
+        "pos_pct": 31.7,
+        "std": 3.2966
+      },
+      "post_caesura": {
+        "n": 9,
+        "mean": 2.5366,
+        "median": 3.3034,
+        "pos_pct": 66.7,
+        "std": 3.8473
+      }
+    },
+    "W.S. Merwin": {
+      "line_initial": {
+        "n": 1,
+        "mean": -2.1277,
+        "median": -2.1277,
+        "pos_pct": 0.0,
+        "std": 0
+      },
+      "other": {
+        "n": 59,
+        "mean": -1.0069,
+        "median": -1.7271,
+        "pos_pct": 28.8,
+        "std": 2.7683
+      }
+    },
+    "James Wright": {
+      "line_initial": {
+        "n": 6,
+        "mean": -1.4733,
+        "median": -1.537,
+        "pos_pct": 16.7,
+        "std": 2.2538
+      },
+      "other": {
+        "n": 37,
+        "mean": 0.1464,
+        "median": 0.2449,
+        "pos_pct": 51.4,
+        "std": 2.5838
+      },
+      "post_caesura": {
+        "n": 1,
+        "mean": -5.1544,
+        "median": -5.1544,
+        "pos_pct": 0.0,
+        "std": 0
+      }
+    },
+    "William Shakespeare": {
+      "line_initial": {
+        "n": 39,
+        "mean": -1.2098,
+        "median": -1.9146,
+        "pos_pct": 30.8,
+        "std": 2.5942
+      },
+      "other": {
+        "n": 360,
+        "mean": -0.4183,
+        "median": -1.0032,
+        "pos_pct": 33.9,
+        "std": 3.4254
+      },
+      "post_caesura": {
+        "n": 14,
+        "mean": -1.0332,
+        "median": -0.7212,
+        "pos_pct": 42.9,
+        "std": 2.7888
+      }
+    },
+    "John Milton": {
+      "line_initial": {
+        "n": 26,
+        "mean": -0.0514,
+        "median": 0.254,
+        "pos_pct": 53.8,
+        "std": 3.3286
+      },
+      "other": {
+        "n": 226,
+        "mean": 0.4245,
+        "median": -0.3894,
+        "pos_pct": 42.9,
+        "std": 4.1032
+      },
+      "post_caesura": {
+        "n": 18,
+        "mean": -0.0967,
+        "median": 0.2495,
+        "pos_pct": 50.0,
+        "std": 4.0131
+      }
+    },
+    "Edna St. Vincent Millay": {
+      "line_initial": {
+        "n": 13,
+        "mean": -0.0715,
+        "median": 0.1145,
+        "pos_pct": 53.8,
+        "std": 2.7877
+      },
+      "other": {
+        "n": 104,
+        "mean": -0.6254,
+        "median": -0.9516,
+        "pos_pct": 34.6,
+        "std": 3.0418
+      },
+      "post_caesura": {
+        "n": 6,
+        "mean": -2.1145,
+        "median": -3.0553,
+        "pos_pct": 33.3,
+        "std": 2.7955
+      }
+    },
+    "Traditional (American folk)": {
+      "line_initial": {
+        "n": 12,
+        "mean": -0.0438,
+        "median": -1.5433,
+        "pos_pct": 33.3,
+        "std": 3.1168
+      },
+      "other": {
+        "n": 161,
+        "mean": -0.8877,
+        "median": -1.1438,
+        "pos_pct": 23.6,
+        "std": 3.1839
+      },
+      "post_caesura": {
+        "n": 12,
+        "mean": 0.3149,
+        "median": -0.4165,
+        "pos_pct": 25.0,
+        "std": 3.7772
+      }
+    },
+    "Traditional (American sea chanty)": {
+      "line_initial": {
+        "n": 5,
+        "mean": -0.96,
+        "median": -3.0793,
+        "pos_pct": 20.0,
+        "std": 4.6841
+      },
+      "other": {
+        "n": 117,
+        "mean": -0.0085,
+        "median": -0.3907,
+        "pos_pct": 21.4,
+        "std": 3.0283
+      },
+      "post_caesura": {
+        "n": 5,
+        "mean": -2.487,
+        "median": -2.4604,
+        "pos_pct": 0.0,
+        "std": 1.7173
+      }
+    },
+    "Brewster Higley": {
+      "other": {
+        "n": 119,
+        "mean": -0.2813,
+        "median": -0.5176,
+        "pos_pct": 33.6,
+        "std": 3.5364
+      },
+      "line_initial": {
+        "n": 5,
+        "mean": -0.7104,
+        "median": -1.9682,
+        "pos_pct": 20.0,
+        "std": 2.4541
+      },
+      "post_caesura": {
+        "n": 1,
+        "mean": -0.8209,
+        "median": -0.8209,
+        "pos_pct": 0.0,
+        "std": 0
+      }
+    },
+    "Traditional (English)": {
+      "line_initial": {
+        "n": 7,
+        "mean": 3.1118,
+        "median": 3.3093,
+        "pos_pct": 85.7,
+        "std": 4.7351
+      },
+      "other": {
+        "n": 171,
+        "mean": -0.8866,
+        "median": -1.6291,
+        "pos_pct": 29.8,
+        "std": 3.087
+      },
+      "post_caesura": {
+        "n": 12,
+        "mean": 0.4854,
+        "median": -0.1637,
+        "pos_pct": 41.7,
+        "std": 3.5513
+      }
+    },
+    "Killarney Clary": {
+      "line_initial": {
+        "n": 9,
+        "mean": -0.667,
+        "median": 0.6213,
+        "pos_pct": 55.6,
+        "std": 3.2038
+      },
+      "other": {
+        "n": 152,
+        "mean": -0.9798,
+        "median": -1.7436,
+        "pos_pct": 27.0,
+        "std": 2.5313
+      }
+    },
+    "Rae Armantrout": {
+      "line_initial": {
+        "n": 15,
+        "mean": -0.6379,
+        "median": 0.2578,
+        "pos_pct": 53.3,
+        "std": 3.1533
+      },
+      "other": {
+        "n": 93,
+        "mean": -0.8087,
+        "median": -1.4876,
+        "pos_pct": 32.3,
+        "std": 2.7349
+      },
+      "post_caesura": {
+        "n": 3,
+        "mean": 2.5842,
+        "median": 1.9297,
+        "pos_pct": 66.7,
+        "std": 6.2466
+      }
+    },
+    "David Antin": {
+      "line_initial": {
+        "n": 16,
+        "mean": -0.4954,
+        "median": -1.7442,
+        "pos_pct": 31.2,
+        "std": 3.2477
+      },
+      "other": {
+        "n": 73,
+        "mean": -1.2518,
+        "median": -1.9995,
+        "pos_pct": 20.5,
+        "std": 3.1399
+      }
+    },
+    "John Donne": {
+      "other": {
+        "n": 359,
+        "mean": -0.1982,
+        "median": -0.7908,
+        "pos_pct": 39.3,
+        "std": 3.6968
+      },
+      "post_caesura": {
+        "n": 33,
+        "mean": -0.9405,
+        "median": -2.0846,
+        "pos_pct": 33.3,
+        "std": 3.8018
+      },
+      "line_initial": {
+        "n": 21,
+        "mean": -0.1497,
+        "median": -1.4962,
+        "pos_pct": 42.9,
+        "std": 4.1458
+      }
+    },
+    "George Herbert": {
+      "line_initial": {
+        "n": 27,
+        "mean": 0.2525,
+        "median": 0.598,
+        "pos_pct": 59.3,
+        "std": 2.415
+      },
+      "other": {
+        "n": 285,
+        "mean": -0.2196,
+        "median": -0.8157,
+        "pos_pct": 39.3,
+        "std": 3.4943
+      },
+      "post_caesura": {
+        "n": 31,
+        "mean": 0.3232,
+        "median": -0.0205,
+        "pos_pct": 48.4,
+        "std": 3.9586
+      }
+    },
+    "Thomas Wyatt": {
+      "line_initial": {
+        "n": 23,
+        "mean": 1.1198,
+        "median": 0.5577,
+        "pos_pct": 56.5,
+        "std": 3.4791
+      },
+      "other": {
+        "n": 273,
+        "mean": 0.4305,
+        "median": -0.0727,
+        "pos_pct": 49.1,
+        "std": 3.8225
+      },
+      "post_caesura": {
+        "n": 15,
+        "mean": -1.4186,
+        "median": -1.4488,
+        "pos_pct": 26.7,
+        "std": 3.1181
+      }
+    },
+    "Matsuo Bash\u014d": {
+      "line_initial": {
+        "n": 7,
+        "mean": 3.4669,
+        "median": 0.8332,
+        "pos_pct": 57.1,
+        "std": 7.8051
+      },
+      "other": {
+        "n": 42,
+        "mean": -0.2037,
+        "median": -1.1627,
+        "pos_pct": 28.6,
+        "std": 3.7432
+      }
+    },
+    "Masaoka Shiki": {
+      "line_initial": {
+        "n": 3,
+        "mean": 0.5903,
+        "median": 4.0412,
+        "pos_pct": 66.7,
+        "std": 6.2825
+      },
+      "other": {
+        "n": 24,
+        "mean": 0.0666,
+        "median": -0.2569,
+        "pos_pct": 33.3,
+        "std": 3.4262
+      },
+      "post_caesura": {
+        "n": 1,
+        "mean": 6.0536,
+        "median": 6.0536,
+        "pos_pct": 100.0,
+        "std": 0
+      }
+    },
+    "Yosa Buson": {
+      "line_initial": {
+        "n": 4,
+        "mean": 0.0458,
+        "median": -0.9298,
+        "pos_pct": 25.0,
+        "std": 3.2342
+      },
+      "other": {
+        "n": 26,
+        "mean": 0.3524,
+        "median": -0.088,
+        "pos_pct": 46.2,
+        "std": 3.9377
+      }
+    },
+    "Richard Wright": {
+      "line_initial": {
+        "n": 2,
+        "mean": 0.7864,
+        "median": 0.7864,
+        "pos_pct": 50.0,
+        "std": 3.878
+      },
+      "other": {
+        "n": 11,
+        "mean": 1.8795,
+        "median": 0.03,
+        "pos_pct": 54.5,
+        "std": 4.4999
+      }
+    },
+    "Charles Darwin (found text)": {
+      "line_initial": {
+        "n": 15,
+        "mean": -1.9358,
+        "median": -2.1324,
+        "pos_pct": 13.3,
+        "std": 2.8805
+      },
+      "other": {
+        "n": 90,
+        "mean": -0.3779,
+        "median": -1.1571,
+        "pos_pct": 32.2,
+        "std": 3.3753
+      },
+      "post_caesura": {
+        "n": 1,
+        "mean": -3.3366,
+        "median": -3.3366,
+        "pos_pct": 0.0,
+        "std": 0
+      }
+    },
+    "Anonymous (KJV, found text)": {
+      "line_initial": {
+        "n": 19,
+        "mean": 0.4543,
+        "median": 0.1117,
+        "pos_pct": 52.6,
+        "std": 4.7379
+      },
+      "other": {
+        "n": 102,
+        "mean": -0.8592,
+        "median": -1.6008,
+        "pos_pct": 29.4,
+        "std": 3.5301
+      }
+    },
+    "Thomas Jefferson (found text)": {
+      "line_initial": {
+        "n": 18,
+        "mean": 1.9611,
+        "median": 0.1649,
+        "pos_pct": 55.6,
+        "std": 5.3174
+      },
+      "other": {
+        "n": 99,
+        "mean": -1.113,
+        "median": -0.9111,
+        "pos_pct": 4.0,
+        "std": 1.5279
+      }
+    },
+    "Anonymous (found text)": {
+      "line_initial": {
+        "n": 67,
+        "mean": -0.2937,
+        "median": -0.8293,
+        "pos_pct": 41.8,
+        "std": 3.1884
+      },
+      "other": {
+        "n": 372,
+        "mean": -0.5296,
+        "median": -1.2328,
+        "pos_pct": 25.5,
+        "std": 3.1179
+      }
+    },
+    "Isaac Newton (found text)": {
+      "line_initial": {
+        "n": 19,
+        "mean": -1.7525,
+        "median": -2.7614,
+        "pos_pct": 21.1,
+        "std": 2.4099
+      },
+      "other": {
+        "n": 85,
+        "mean": 0.0331,
+        "median": -0.6874,
+        "pos_pct": 42.4,
+        "std": 3.1696
+      }
+    },
+    "John Berryman": {
+      "other": {
+        "n": 59,
+        "mean": 0.9534,
+        "median": 0.2,
+        "pos_pct": 54.2,
+        "std": 3.9538
+      },
+      "post_caesura": {
+        "n": 2,
+        "mean": -1.8331,
+        "median": -1.8331,
+        "pos_pct": 0.0,
+        "std": 2.0739
+      },
+      "line_initial": {
+        "n": 4,
+        "mean": 1.2021,
+        "median": 1.8464,
+        "pos_pct": 75.0,
+        "std": 3.8567
+      }
+    },
+    "Robert Lowell": {
+      "line_initial": {
+        "n": 10,
+        "mean": -1.1915,
+        "median": -1.7963,
+        "pos_pct": 40.0,
+        "std": 3.6076
+      },
+      "other": {
+        "n": 63,
+        "mean": 0.2038,
+        "median": -0.7832,
+        "pos_pct": 41.3,
+        "std": 3.7779
+      }
+    },
+    "Andrew Marvell": {
+      "line_initial": {
+        "n": 9,
+        "mean": -1.2765,
+        "median": -1.7648,
+        "pos_pct": 44.4,
+        "std": 2.4057
+      },
+      "other": {
+        "n": 62,
+        "mean": -0.4478,
+        "median": -1.2712,
+        "pos_pct": 41.9,
+        "std": 3.5651
+      },
+      "post_caesura": {
+        "n": 7,
+        "mean": -0.6524,
+        "median": -1.5706,
+        "pos_pct": 42.9,
+        "std": 4.2502
+      }
+    },
+    "Ben Jonson": {
+      "line_initial": {
+        "n": 18,
+        "mean": 0.5147,
+        "median": -0.4365,
+        "pos_pct": 44.4,
+        "std": 3.8089
+      },
+      "other": {
+        "n": 156,
+        "mean": -0.0744,
+        "median": -0.5722,
+        "pos_pct": 42.9,
+        "std": 3.6072
+      },
+      "post_caesura": {
+        "n": 9,
+        "mean": 0.0762,
+        "median": -1.2465,
+        "pos_pct": 33.3,
+        "std": 5.8053
+      }
+    },
+    "Edmund Spenser": {
+      "line_initial": {
+        "n": 7,
+        "mean": 0.1981,
+        "median": -0.6752,
+        "pos_pct": 42.9,
+        "std": 3.4813
+      },
+      "other": {
+        "n": 60,
+        "mean": 0.0234,
+        "median": -0.3064,
+        "pos_pct": 48.3,
+        "std": 3.4149
+      },
+      "post_caesura": {
+        "n": 3,
+        "mean": -1.0565,
+        "median": -0.9261,
+        "pos_pct": 33.3,
+        "std": 3.1505
+      }
+    },
+    "Oscar Wilde": {
+      "line_initial": {
+        "n": 6,
+        "mean": 2.6229,
+        "median": 1.1809,
+        "pos_pct": 83.3,
+        "std": 5.5424
+      },
+      "other": {
+        "n": 73,
+        "mean": 0.1346,
+        "median": -0.2691,
+        "pos_pct": 41.1,
+        "std": 3.9114
+      }
+    },
+    "Edwin Arlington Robinson": {
+      "line_initial": {
+        "n": 13,
+        "mean": 0.0118,
+        "median": -0.8943,
+        "pos_pct": 46.2,
+        "std": 3.3111
+      },
+      "other": {
+        "n": 169,
+        "mean": -0.1141,
+        "median": -0.8281,
+        "pos_pct": 32.0,
+        "std": 3.4891
+      }
+    },
+    "Ernest Dowson": {
+      "line_initial": {
+        "n": 12,
+        "mean": 0.1258,
+        "median": -0.5055,
+        "pos_pct": 33.3,
+        "std": 3.6758
+      },
+      "other": {
+        "n": 146,
+        "mean": -1.006,
+        "median": -1.3771,
+        "pos_pct": 19.9,
+        "std": 2.7795
+      },
+      "post_caesura": {
+        "n": 2,
+        "mean": 1.1486,
+        "median": 1.1486,
+        "pos_pct": 100.0,
+        "std": 0.0
+      }
+    },
+    "William Ernest Henley": {
+      "line_initial": {
+        "n": 12,
+        "mean": -1.0883,
+        "median": -1.663,
+        "pos_pct": 25.0,
+        "std": 3.0185
+      },
+      "other": {
+        "n": 189,
+        "mean": -0.3034,
+        "median": -0.9212,
+        "pos_pct": 33.9,
+        "std": 3.9074
+      },
+      "post_caesura": {
+        "n": 3,
+        "mean": -0.9559,
+        "median": -3.1402,
+        "pos_pct": 33.3,
+        "std": 4.8265
+      }
+    },
+    "Dante Gabriel Rossetti": {
+      "line_initial": {
+        "n": 20,
+        "mean": 0.1805,
+        "median": -0.6856,
+        "pos_pct": 40.0,
+        "std": 3.7268
+      },
+      "other": {
+        "n": 238,
+        "mean": 0.2248,
+        "median": -0.3328,
+        "pos_pct": 45.4,
+        "std": 3.9323
+      },
+      "post_caesura": {
+        "n": 11,
+        "mean": -1.7666,
+        "median": -1.4515,
+        "pos_pct": 18.2,
+        "std": 3.1461
+      }
+    },
+    "Austin Dobson": {
+      "line_initial": {
+        "n": 12,
+        "mean": -0.2512,
+        "median": -0.9915,
+        "pos_pct": 41.7,
+        "std": 3.6344
+      },
+      "other": {
+        "n": 99,
+        "mean": -0.4045,
+        "median": -1.154,
+        "pos_pct": 27.3,
+        "std": 3.6619
+      },
+      "post_caesura": {
+        "n": 1,
+        "mean": -3.1494,
+        "median": -3.1494,
+        "pos_pct": 0.0,
+        "std": 0
+      }
+    },
+    "Rudyard Kipling": {
+      "line_initial": {
+        "n": 18,
+        "mean": 1.1977,
+        "median": 1.5113,
+        "pos_pct": 66.7,
+        "std": 3.5556
+      },
+      "other": {
+        "n": 194,
+        "mean": -0.3123,
+        "median": -0.8319,
+        "pos_pct": 34.5,
+        "std": 3.9086
+      },
+      "post_caesura": {
+        "n": 11,
+        "mean": -0.3642,
+        "median": -0.1796,
+        "pos_pct": 36.4,
+        "std": 2.9678
+      }
+    },
+    "Alfred, Lord Tennyson": {
+      "line_initial": {
+        "n": 98,
+        "mean": 0.8318,
+        "median": 0.1028,
+        "pos_pct": 52.0,
+        "std": 4.0898
+      },
+      "other": {
+        "n": 879,
+        "mean": -0.3337,
+        "median": -0.8663,
+        "pos_pct": 35.7,
+        "std": 3.5978
+      },
+      "post_caesura": {
+        "n": 25,
+        "mean": -1.1634,
+        "median": -1.9157,
+        "pos_pct": 20.0,
+        "std": 3.5895
+      }
+    },
+    "Synthetic (research test case)": {
+      "line_initial": {
+        "n": 22,
+        "mean": -1.3916,
+        "median": -1.6483,
+        "pos_pct": 27.3,
+        "std": 2.9081
+      },
+      "other": {
+        "n": 247,
+        "mean": -0.8031,
+        "median": -1.5115,
+        "pos_pct": 29.1,
+        "std": 3.2013
+      },
+      "post_caesura": {
+        "n": 9,
+        "mean": 1.7251,
+        "median": -0.0152,
+        "pos_pct": 44.4,
+        "std": 4.8172
+      }
+    },
+    "Christopher Smart": {
+      "line_initial": {
+        "n": 40,
+        "mean": -1.2924,
+        "median": -1.6367,
+        "pos_pct": 5.0,
+        "std": 2.3801
+      },
+      "other": {
+        "n": 469,
+        "mean": -0.2298,
+        "median": -0.9985,
+        "pos_pct": 33.9,
+        "std": 3.5128
+      },
+      "post_caesura": {
+        "n": 6,
+        "mean": 2.0145,
+        "median": -1.2494,
+        "pos_pct": 33.3,
+        "std": 6.0797
+      }
+    },
+    "Samuel Taylor Coleridge": {
+      "line_initial": {
+        "n": 21,
+        "mean": 0.2883,
+        "median": -0.1655,
+        "pos_pct": 42.9,
+        "std": 3.4751
+      },
+      "other": {
+        "n": 190,
+        "mean": 0.3468,
+        "median": -0.4764,
+        "pos_pct": 41.1,
+        "std": 3.8669
+      },
+      "post_caesura": {
+        "n": 3,
+        "mean": -3.8181,
+        "median": -2.708,
+        "pos_pct": 0.0,
+        "std": 2.5983
+      }
+    },
+    "Felicia Hemans": {
+      "line_initial": {
+        "n": 10,
+        "mean": 0.1206,
+        "median": -0.1316,
+        "pos_pct": 40.0,
+        "std": 3.3972
+      },
+      "other": {
+        "n": 135,
+        "mean": -0.1105,
+        "median": -0.9183,
+        "pos_pct": 41.5,
+        "std": 3.5041
+      },
+      "post_caesura": {
+        "n": 6,
+        "mean": -0.9615,
+        "median": -2.1529,
+        "pos_pct": 33.3,
+        "std": 4.4889
+      }
+    },
+    "Carl Sandburg": {
+      "line_initial": {
+        "n": 6,
+        "mean": -1.8078,
+        "median": -3.2277,
+        "pos_pct": 33.3,
+        "std": 2.9462
+      },
+      "other": {
+        "n": 89,
+        "mean": -0.0232,
+        "median": -0.7638,
+        "pos_pct": 34.8,
+        "std": 3.8748
+      },
+      "post_caesura": {
+        "n": 2,
+        "mean": -2.3649,
+        "median": -2.3649,
+        "pos_pct": 0.0,
+        "std": 0.9204
+      }
+    },
+    "Hart Crane": {
+      "line_initial": {
+        "n": 15,
+        "mean": 0.3832,
+        "median": -0.3598,
+        "pos_pct": 46.7,
+        "std": 2.8374
+      },
+      "other": {
+        "n": 264,
+        "mean": 1.1094,
+        "median": -0.0434,
+        "pos_pct": 48.9,
+        "std": 4.2807
+      },
+      "post_caesura": {
+        "n": 9,
+        "mean": 2.8745,
+        "median": 4.5893,
+        "pos_pct": 66.7,
+        "std": 5.2897
+      }
+    },
+    "Anonymous (Hebrew Bible)": {
+      "line_initial": {
+        "n": 36,
+        "mean": -0.207,
+        "median": -0.7752,
+        "pos_pct": 41.7,
+        "std": 3.5023
+      },
+      "other": {
+        "n": 696,
+        "mean": -0.408,
+        "median": -1.2151,
+        "pos_pct": 33.6,
+        "std": 3.3992
+      },
+      "post_caesura": {
+        "n": 54,
+        "mean": -0.9076,
+        "median": -1.8981,
+        "pos_pct": 25.9,
+        "std": 3.3183
+      }
+    },
+    "Eugen Gomringer": {
+      "line_initial": {
+        "n": 4,
+        "mean": -0.6521,
+        "median": -0.8492,
+        "pos_pct": 50.0,
+        "std": 2.2166
+      },
+      "other": {
+        "n": 39,
+        "mean": -0.6285,
+        "median": -0.0431,
+        "pos_pct": 2.6,
+        "std": 2.122
+      }
+    },
+    "Emmett Williams": {
+      "line_initial": {
+        "n": 12,
+        "mean": 1.6378,
+        "median": 0.0729,
+        "pos_pct": 50.0,
+        "std": 5.6402
+      },
+      "other": {
+        "n": 29,
+        "mean": -0.0626,
+        "median": -1.2443,
+        "pos_pct": 27.6,
+        "std": 4.6671
+      }
+    },
+    "Pablo Neruda (trans. W.S. Merwin)": {
+      "line_initial": {
+        "n": 4,
+        "mean": 0.688,
+        "median": 0.554,
+        "pos_pct": 50.0,
+        "std": 3.4395
+      },
+      "other": {
+        "n": 84,
+        "mean": -0.5376,
+        "median": -1.5604,
+        "pos_pct": 25.0,
+        "std": 3.4534
+      },
+      "post_caesura": {
+        "n": 4,
+        "mean": 0.2563,
+        "median": 1.0776,
+        "pos_pct": 50.0,
+        "std": 2.9
+      }
+    },
+    "Federico Garc\u00eda Lorca (trans. Stephen Spender & J.L. Gili)": {
+      "other": {
+        "n": 58,
+        "mean": -0.5229,
+        "median": -1.2245,
+        "pos_pct": 32.8,
+        "std": 3.7316
+      },
+      "line_initial": {
+        "n": 10,
+        "mean": 1.2222,
+        "median": 1.5251,
+        "pos_pct": 70.0,
+        "std": 4.1941
+      },
+      "post_caesura": {
+        "n": 1,
+        "mean": -3.0623,
+        "median": -3.0623,
+        "pos_pct": 0.0,
+        "std": 0
+      }
+    },
+    "C\u00e9sar Vallejo (trans. Thomas Merton)": {
+      "line_initial": {
+        "n": 6,
+        "mean": 0.6834,
+        "median": 1.2802,
+        "pos_pct": 50.0,
+        "std": 3.0321
+      },
+      "other": {
+        "n": 109,
+        "mean": -0.2017,
+        "median": -1.2486,
+        "pos_pct": 36.7,
+        "std": 3.9107
+      },
+      "post_caesura": {
+        "n": 10,
+        "mean": 0.8192,
+        "median": 0.2498,
+        "pos_pct": 50.0,
+        "std": 4.2416
+      }
+    },
+    "Amiri Baraka (LeRoi Jones)": {
+      "line_initial": {
+        "n": 8,
+        "mean": 1.3354,
+        "median": 1.9321,
+        "pos_pct": 62.5,
+        "std": 3.7551
+      },
+      "other": {
+        "n": 112,
+        "mean": -0.5261,
+        "median": -1.2937,
+        "pos_pct": 31.2,
+        "std": 3.2366
+      },
+      "post_caesura": {
+        "n": 4,
+        "mean": 0.3867,
+        "median": 1.2315,
+        "pos_pct": 75.0,
+        "std": 2.9425
+      }
+    },
+    "Ko Un (trans. Brother Anthony of Taiz\u00e9)": {
+      "line_initial": {
+        "n": 8,
+        "mean": 1.2717,
+        "median": 1.0132,
+        "pos_pct": 50.0,
+        "std": 4.0508
+      },
+      "other": {
+        "n": 77,
+        "mean": -0.6638,
+        "median": -1.6576,
+        "pos_pct": 26.0,
+        "std": 3.8516
+      },
+      "post_caesura": {
+        "n": 1,
+        "mean": -0.1901,
+        "median": -0.1901,
+        "pos_pct": 0.0,
+        "std": 0
+      }
+    },
+    "Amy Lowell": {
+      "line_initial": {
+        "n": 21,
+        "mean": -0.5382,
+        "median": -0.8091,
+        "pos_pct": 42.9,
+        "std": 3.3525
+      },
+      "other": {
+        "n": 172,
+        "mean": -0.3981,
+        "median": -0.9993,
+        "pos_pct": 36.6,
+        "std": 3.715
+      },
+      "post_caesura": {
+        "n": 4,
+        "mean": -1.4487,
+        "median": -2.5238,
+        "pos_pct": 25.0,
+        "std": 4.3779
+      }
+    },
+    "Homer (trans. Alexander Pope)": {
+      "line_initial": {
+        "n": 6,
+        "mean": 2.0392,
+        "median": 2.1319,
+        "pos_pct": 83.3,
+        "std": 3.2244
+      },
+      "other": {
+        "n": 64,
+        "mean": 0.34,
+        "median": 0.1847,
+        "pos_pct": 51.6,
+        "std": 2.9882
+      },
+      "post_caesura": {
+        "n": 4,
+        "mean": -0.1317,
+        "median": -0.1647,
+        "pos_pct": 50.0,
+        "std": 3.7533
+      }
+    },
+    "Anonymous (trans. Francis B. Gummere)": {
+      "other": {
+        "n": 95,
+        "mean": 0.4424,
+        "median": -0.7207,
+        "pos_pct": 45.3,
+        "std": 4.2243
+      },
+      "post_caesura": {
+        "n": 8,
+        "mean": -1.1855,
+        "median": -1.8722,
+        "pos_pct": 25.0,
+        "std": 2.9137
+      },
+      "line_initial": {
+        "n": 9,
+        "mean": 0.6941,
+        "median": -0.619,
+        "pos_pct": 33.3,
+        "std": 2.6277
+      }
+    },
+    "Phillis Wheatley": {
+      "line_initial": {
+        "n": 6,
+        "mean": 2.1963,
+        "median": 3.1868,
+        "pos_pct": 83.3,
+        "std": 2.5822
+      },
+      "other": {
+        "n": 63,
+        "mean": 0.4416,
+        "median": -0.7488,
+        "pos_pct": 42.9,
+        "std": 4.1431
+      },
+      "post_caesura": {
+        "n": 4,
+        "mean": -0.4614,
+        "median": -1.6716,
+        "pos_pct": 25.0,
+        "std": 5.3517
+      }
+    },
+    "Anonymous (English, c. 1500)": {
+      "line_initial": {
+        "n": 3,
+        "mean": 2.0828,
+        "median": 1.845,
+        "pos_pct": 66.7,
+        "std": 5.641
+      },
+      "other": {
+        "n": 24,
+        "mean": -0.2262,
+        "median": -0.5835,
+        "pos_pct": 45.8,
+        "std": 2.9057
+      }
+    },
+    "Gregory Corso": {
+      "line_initial": {
+        "n": 15,
+        "mean": -0.6482,
+        "median": -0.9898,
+        "pos_pct": 20.0,
+        "std": 3.6994
+      },
+      "other": {
+        "n": 200,
+        "mean": 0.6269,
+        "median": -0.3576,
+        "pos_pct": 42.0,
+        "std": 4.414
+      }
+    },
+    "Lawrence Ferlinghetti": {
+      "line_initial": {
+        "n": 9,
+        "mean": 2.872,
+        "median": 1.7657,
+        "pos_pct": 77.8,
+        "std": 4.0705
+      },
+      "other": {
+        "n": 113,
+        "mean": 2.914,
+        "median": -0.0248,
+        "pos_pct": 49.6,
+        "std": 8.0549
+      }
+    },
+    "Gottfried Benn": {
+      "line_initial": {
+        "n": 17,
+        "mean": 0.1754,
+        "median": -0.4187,
+        "pos_pct": 47.1,
+        "std": 3.5313
+      },
+      "other": {
+        "n": 179,
+        "mean": 0.1128,
+        "median": -0.9868,
+        "pos_pct": 36.3,
+        "std": 3.7982
+      },
+      "post_caesura": {
+        "n": 7,
+        "mean": -1.8162,
+        "median": -1.7238,
+        "pos_pct": 14.3,
+        "std": 2.9795
+      }
+    },
+    "Georg Heym": {
+      "line_initial": {
+        "n": 16,
+        "mean": -1.3399,
+        "median": -2.2245,
+        "pos_pct": 43.8,
+        "std": 3.1564
+      },
+      "other": {
+        "n": 198,
+        "mean": 0.0742,
+        "median": -0.9028,
+        "pos_pct": 42.9,
+        "std": 3.8809
+      },
+      "post_caesura": {
+        "n": 7,
+        "mean": 1.1119,
+        "median": 0.0213,
+        "pos_pct": 57.1,
+        "std": 2.9009
+      }
+    },
+    "Isaac Watts": {
+      "line_initial": {
+        "n": 11,
+        "mean": -0.5655,
+        "median": -1.516,
+        "pos_pct": 36.4,
+        "std": 2.3609
+      },
+      "other": {
+        "n": 163,
+        "mean": -0.3419,
+        "median": -0.8856,
+        "pos_pct": 41.1,
+        "std": 3.4787
+      },
+      "post_caesura": {
+        "n": 8,
+        "mean": -3.8436,
+        "median": -4.4008,
+        "pos_pct": 0.0,
+        "std": 1.2228
+      }
+    },
+    "Lewis Carroll": {
+      "line_initial": {
+        "n": 32,
+        "mean": -0.6475,
+        "median": -1.2186,
+        "pos_pct": 43.8,
+        "std": 3.0871
+      },
+      "other": {
+        "n": 754,
+        "mean": -0.4201,
+        "median": -1.0231,
+        "pos_pct": 33.3,
+        "std": 3.3699
+      },
+      "post_caesura": {
+        "n": 41,
+        "mean": -0.0042,
+        "median": -1.308,
+        "pos_pct": 41.5,
+        "std": 3.7731
+      }
+    },
+    "Robert Southey": {
+      "line_initial": {
+        "n": 8,
+        "mean": -1.4099,
+        "median": -1.6334,
+        "pos_pct": 25.0,
+        "std": 2.7461
+      },
+      "other": {
+        "n": 170,
+        "mean": 0.0625,
+        "median": -0.3081,
+        "pos_pct": 36.5,
+        "std": 3.3866
+      },
+      "post_caesura": {
+        "n": 12,
+        "mean": 0.5661,
+        "median": -0.2838,
+        "pos_pct": 41.7,
+        "std": 3.1469
+      }
+    },
+    "Alexander Pope": {
+      "line_initial": {
+        "n": 45,
+        "mean": 0.8045,
+        "median": -0.4408,
+        "pos_pct": 46.7,
+        "std": 3.2213
+      },
+      "other": {
+        "n": 468,
+        "mean": 0.2874,
+        "median": -0.5713,
+        "pos_pct": 45.7,
+        "std": 3.843
+      },
+      "post_caesura": {
+        "n": 34,
+        "mean": -0.1722,
+        "median": -0.7629,
+        "pos_pct": 38.2,
+        "std": 4.7194
+      }
+    },
+    "Louise Gluck": {
+      "line_initial": {
+        "n": 1,
+        "mean": -7.6985,
+        "median": -7.6985,
+        "pos_pct": 0.0,
+        "std": 0
+      },
+      "other": {
+        "n": 118,
+        "mean": 0.5461,
+        "median": -0.6047,
+        "pos_pct": 43.2,
+        "std": 3.8913
+      },
+      "post_caesura": {
+        "n": 4,
+        "mean": 0.4713,
+        "median": 0.8773,
+        "pos_pct": 50.0,
+        "std": 4.0878
+      }
+    },
+    "Carolyn Forche": {
+      "line_initial": {
+        "n": 1,
+        "mean": -4.3083,
+        "median": -4.3083,
+        "pos_pct": 0.0,
+        "std": 0
+      },
+      "other": {
+        "n": 203,
+        "mean": -0.255,
+        "median": -1.3155,
+        "pos_pct": 32.0,
+        "std": 3.5991
+      },
+      "post_caesura": {
+        "n": 5,
+        "mean": 1.7062,
+        "median": 0.5015,
+        "pos_pct": 60.0,
+        "std": 8.397
+      }
+    },
+    "Christian B\u00f6k": {
+      "line_initial": {
+        "n": 6,
+        "mean": 0.4215,
+        "median": -1.01,
+        "pos_pct": 50.0,
+        "std": 4.5369
+      },
+      "other": {
+        "n": 168,
+        "mean": 1.3606,
+        "median": 0.3363,
+        "pos_pct": 51.8,
+        "std": 5.1034
+      },
+      "post_caesura": {
+        "n": 14,
+        "mean": 0.0449,
+        "median": -0.5859,
+        "pos_pct": 42.9,
+        "std": 4.6569
+      }
+    },
+    "Raymond Queneau": {
+      "line_initial": {
+        "n": 4,
+        "mean": -0.4152,
+        "median": -0.9105,
+        "pos_pct": 50.0,
+        "std": 2.4886
+      },
+      "other": {
+        "n": 116,
+        "mean": -0.6304,
+        "median": -1.213,
+        "pos_pct": 29.3,
+        "std": 3.07
+      }
+    },
+    "Jean Lescure": {
+      "line_initial": {
+        "n": 5,
+        "mean": -3.1982,
+        "median": -2.0567,
+        "pos_pct": 0.0,
+        "std": 2.6445
+      },
+      "other": {
+        "n": 112,
+        "mean": 0.0832,
+        "median": -1.6806,
+        "pos_pct": 32.1,
+        "std": 5.0206
+      },
+      "post_caesura": {
+        "n": 5,
+        "mean": -2.3007,
+        "median": -3.4567,
+        "pos_pct": 20.0,
+        "std": 3.3457
+      }
+    },
+    "Charles Bernstein": {
+      "line_initial": {
+        "n": 20,
+        "mean": 0.4283,
+        "median": -0.8275,
+        "pos_pct": 30.0,
+        "std": 3.9459
+      },
+      "other": {
+        "n": 193,
+        "mean": -0.805,
+        "median": -1.6208,
+        "pos_pct": 30.6,
+        "std": 3.2174
+      },
+      "post_caesura": {
+        "n": 1,
+        "mean": 0.5735,
+        "median": 0.5735,
+        "pos_pct": 100.0,
+        "std": 0
+      }
+    },
+    "Lorine Niedecker": {
+      "line_initial": {
+        "n": 22,
+        "mean": 0.482,
+        "median": -0.1408,
+        "pos_pct": 45.5,
+        "std": 5.4273
+      },
+      "other": {
+        "n": 138,
+        "mean": 1.3729,
+        "median": 0.7874,
+        "pos_pct": 54.3,
+        "std": 5.044
+      },
+      "post_caesura": {
+        "n": 1,
+        "mean": 2.2538,
+        "median": 2.2538,
+        "pos_pct": 100.0,
+        "std": 0
+      }
+    },
+    "Du Fu": {
+      "line_initial": {
+        "n": 7,
+        "mean": -0.4763,
+        "median": -0.0919,
+        "pos_pct": 28.6,
+        "std": 2.677
+      },
+      "other": {
+        "n": 59,
+        "mean": -0.478,
+        "median": -1.7667,
+        "pos_pct": 37.3,
+        "std": 3.771
+      },
+      "post_caesura": {
+        "n": 5,
+        "mean": 2.4388,
+        "median": 0.1998,
+        "pos_pct": 60.0,
+        "std": 4.5013
+      }
+    },
+    "Li Bai": {
+      "line_initial": {
+        "n": 2,
+        "mean": -3.4581,
+        "median": -3.4581,
+        "pos_pct": 0.0,
+        "std": 1.6045
+      },
+      "other": {
+        "n": 27,
+        "mean": -0.1321,
+        "median": -1.4784,
+        "pos_pct": 29.6,
+        "std": 4.3662
+      },
+      "post_caesura": {
+        "n": 1,
+        "mean": 8.9274,
+        "median": 8.9274,
+        "pos_pct": 100.0,
+        "std": 0
+      }
+    },
+    "Wang Wei": {
+      "line_initial": {
+        "n": 3,
+        "mean": 4.1152,
+        "median": 3.5932,
+        "pos_pct": 100.0,
+        "std": 2.2892
+      },
+      "other": {
+        "n": 25,
+        "mean": -1.4374,
+        "median": -1.9644,
+        "pos_pct": 24.0,
+        "std": 2.8826
+      }
+    },
+    "Cui Hao": {
+      "line_initial": {
+        "n": 7,
+        "mean": 0.7906,
+        "median": 0.737,
+        "pos_pct": 71.4,
+        "std": 3.6158
+      },
+      "other": {
+        "n": 59,
+        "mean": -0.4407,
+        "median": -0.639,
+        "pos_pct": 40.7,
+        "std": 3.7363
+      },
+      "post_caesura": {
+        "n": 6,
+        "mean": 1.9288,
+        "median": -0.3994,
+        "pos_pct": 33.3,
+        "std": 4.9382
+      }
+    },
+    "Omar Khayyam (trans. FitzGerald, 1859)": {
+      "other": {
+        "n": 289,
+        "mean": 0.012,
+        "median": -0.7109,
+        "pos_pct": 42.2,
+        "std": 3.8718
+      },
+      "post_caesura": {
+        "n": 10,
+        "mean": 0.3619,
+        "median": -1.5034,
+        "pos_pct": 40.0,
+        "std": 6.1923
+      },
+      "line_initial": {
+        "n": 9,
+        "mean": -0.2779,
+        "median": 1.0031,
+        "pos_pct": 55.6,
+        "std": 2.8296
+      }
+    },
+    "Ki no Tsurayuki": {
+      "line_initial": {
+        "n": 4,
+        "mean": 1.7602,
+        "median": 2.9566,
+        "pos_pct": 75.0,
+        "std": 5.0447
+      },
+      "other": {
+        "n": 22,
+        "mean": -1.3125,
+        "median": -1.7026,
+        "pos_pct": 27.3,
+        "std": 3.2753
+      }
+    },
+    "Ariwara no Narihira": {
+      "line_initial": {
+        "n": 4,
+        "mean": 0.1165,
+        "median": 0.0231,
+        "pos_pct": 50.0,
+        "std": 2.5632
+      },
+      "other": {
+        "n": 18,
+        "mean": -0.7269,
+        "median": -1.2176,
+        "pos_pct": 33.3,
+        "std": 2.9818
+      }
+    },
+    "Anonymous (limerick tradition)": {
+      "line_initial": {
+        "n": 11,
+        "mean": -1.4931,
+        "median": -2.2674,
+        "pos_pct": 18.2,
+        "std": 2.466
+      },
+      "other": {
+        "n": 87,
+        "mean": -0.9925,
+        "median": -1.5367,
+        "pos_pct": 25.3,
+        "std": 2.9214
+      }
+    },
+    "Caedmon (trans. anon.)": {
+      "line_initial": {
+        "n": 6,
+        "mean": -0.8781,
+        "median": 0.1513,
+        "pos_pct": 50.0,
+        "std": 2.5254
+      },
+      "other": {
+        "n": 51,
+        "mean": 0.5234,
+        "median": 0.1872,
+        "pos_pct": 51.0,
+        "std": 4.0628
+      },
+      "post_caesura": {
+        "n": 4,
+        "mean": 1.6145,
+        "median": 1.3821,
+        "pos_pct": 100.0,
+        "std": 1.0707
+      }
+    },
+    "Anonymous (Old English, trans. anon.)": {
+      "line_initial": {
+        "n": 6,
+        "mean": 0.1856,
+        "median": 0.2883,
+        "pos_pct": 50.0,
+        "std": 4.6137
+      },
+      "other": {
+        "n": 55,
+        "mean": -0.1587,
+        "median": -0.8038,
+        "pos_pct": 40.0,
+        "std": 3.8966
+      },
+      "post_caesura": {
+        "n": 4,
+        "mean": 2.1463,
+        "median": 3.3626,
+        "pos_pct": 75.0,
+        "std": 4.641
+      }
+    },
+    "Emma Lazarus": {
+      "line_initial": {
+        "n": 7,
+        "mean": -0.2965,
+        "median": -1.1406,
+        "pos_pct": 42.9,
+        "std": 2.7849
+      },
+      "other": {
+        "n": 111,
+        "mean": -0.5094,
+        "median": -1.1677,
+        "pos_pct": 37.8,
+        "std": 3.4998
+      },
+      "post_caesura": {
+        "n": 7,
+        "mean": -0.9496,
+        "median": -1.3431,
+        "pos_pct": 42.9,
+        "std": 3.8681
+      }
+    },
+    "Maya Angelou": {
+      "line_initial": {
+        "n": 5,
+        "mean": -0.1757,
+        "median": -0.3081,
+        "pos_pct": 40.0,
+        "std": 2.5127
+      },
+      "other": {
+        "n": 69,
+        "mean": -0.135,
+        "median": -1.1818,
+        "pos_pct": 39.1,
+        "std": 3.3833
+      },
+      "post_caesura": {
+        "n": 3,
+        "mean": -2.3235,
+        "median": -2.1181,
+        "pos_pct": 0.0,
+        "std": 2.2601
+      }
+    },
+    "Charles Bukowski": {
+      "line_initial": {
+        "n": 10,
+        "mean": 2.1971,
+        "median": -0.212,
+        "pos_pct": 50.0,
+        "std": 7.7659
+      },
+      "other": {
+        "n": 64,
+        "mean": -0.6025,
+        "median": -1.5149,
+        "pos_pct": 21.9,
+        "std": 4.4945
+      },
+      "post_caesura": {
+        "n": 1,
+        "mean": -3.3041,
+        "median": -3.3041,
+        "pos_pct": 0.0,
+        "std": 0
+      }
+    },
+    "Heather McHugh": {
+      "line_initial": {
+        "n": 10,
+        "mean": 1.1701,
+        "median": -0.0351,
+        "pos_pct": 50.0,
+        "std": 3.2767
+      },
+      "other": {
+        "n": 173,
+        "mean": -0.2866,
+        "median": -1.6694,
+        "pos_pct": 34.1,
+        "std": 3.8405
+      },
+      "post_caesura": {
+        "n": 10,
+        "mean": -1.334,
+        "median": -2.4167,
+        "pos_pct": 20.0,
+        "std": 3.1321
+      }
+    },
+    "Carolyn Wells": {
+      "line_initial": {
+        "n": 3,
+        "mean": 1.0283,
+        "median": 0.6831,
+        "pos_pct": 66.7,
+        "std": 5.3392
+      },
+      "other": {
+        "n": 35,
+        "mean": -0.2899,
+        "median": -1.6411,
+        "pos_pct": 34.3,
+        "std": 3.3628
+      },
+      "post_caesura": {
+        "n": 1,
+        "mean": -3.9778,
+        "median": -3.9778,
+        "pos_pct": 0.0,
+        "std": 0
+      }
+    },
+    "Anonymous": {
+      "line_initial": {
+        "n": 10,
+        "mean": -1.2323,
+        "median": -2.418,
+        "pos_pct": 30.0,
+        "std": 3.2892
+      },
+      "other": {
+        "n": 106,
+        "mean": -0.4685,
+        "median": -1.4038,
+        "pos_pct": 32.1,
+        "std": 3.5347
+      },
+      "post_caesura": {
+        "n": 1,
+        "mean": -0.7624,
+        "median": -0.7624,
+        "pos_pct": 0.0,
+        "std": 0
+      }
+    },
+    "Edward Lear": {
+      "line_initial": {
+        "n": 8,
+        "mean": -1.4727,
+        "median": -2.9731,
+        "pos_pct": 37.5,
+        "std": 3.0244
+      },
+      "other": {
+        "n": 92,
+        "mean": -0.0677,
+        "median": -0.8894,
+        "pos_pct": 34.8,
+        "std": 3.9517
+      }
+    },
+    "Wilfred Owen": {
+      "line_initial": {
+        "n": 24,
+        "mean": 0.1593,
+        "median": -0.4265,
+        "pos_pct": 45.8,
+        "std": 3.2683
+      },
+      "other": {
+        "n": 358,
+        "mean": -0.1959,
+        "median": -0.9969,
+        "pos_pct": 39.7,
+        "std": 3.5514
+      },
+      "post_caesura": {
+        "n": 20,
+        "mean": 0.0501,
+        "median": -0.4619,
+        "pos_pct": 40.0,
+        "std": 3.2122
+      }
+    },
+    "Rupert Brooke": {
+      "line_initial": {
+        "n": 9,
+        "mean": -0.7588,
+        "median": -1.8009,
+        "pos_pct": 44.4,
+        "std": 3.5834
+      },
+      "other": {
+        "n": 99,
+        "mean": 0.6059,
+        "median": 0.3459,
+        "pos_pct": 52.5,
+        "std": 3.6374
+      },
+      "post_caesura": {
+        "n": 12,
+        "mean": 1.8888,
+        "median": 0.9787,
+        "pos_pct": 75.0,
+        "std": 3.8575
+      }
+    },
+    "Anonymous (trans. Hall)": {
+      "other": {
+        "n": 192,
+        "mean": 0.1613,
+        "median": -0.799,
+        "pos_pct": 43.2,
+        "std": 4.0771
+      },
+      "post_caesura": {
+        "n": 9,
+        "mean": -1.283,
+        "median": -2.0324,
+        "pos_pct": 22.2,
+        "std": 2.7411
+      },
+      "line_initial": {
+        "n": 20,
+        "mean": -0.3397,
+        "median": -0.977,
+        "pos_pct": 35.0,
+        "std": 2.9642
+      }
+    },
+    "John Dryden": {
+      "line_initial": {
+        "n": 13,
+        "mean": -0.9573,
+        "median": -1.3675,
+        "pos_pct": 30.8,
+        "std": 1.9755
+      },
+      "other": {
+        "n": 91,
+        "mean": 0.3717,
+        "median": -0.4133,
+        "pos_pct": 45.1,
+        "std": 3.5912
+      },
+      "post_caesura": {
+        "n": 14,
+        "mean": 1.6378,
+        "median": 1.1483,
+        "pos_pct": 64.3,
+        "std": 4.6791
+      }
+    },
+    "Samuel Johnson": {
+      "line_initial": {
+        "n": 13,
+        "mean": 0.3708,
+        "median": -0.8536,
+        "pos_pct": 30.8,
+        "std": 3.8925
+      },
+      "other": {
+        "n": 105,
+        "mean": 0.4646,
+        "median": -0.5974,
+        "pos_pct": 42.9,
+        "std": 4.5088
+      },
+      "post_caesura": {
+        "n": 7,
+        "mean": -0.8222,
+        "median": -1.224,
+        "pos_pct": 28.6,
+        "std": 3.3708
+      }
+    },
+    "Joy Harjo": {
+      "line_initial": {
+        "n": 27,
+        "mean": -1.5858,
+        "median": -2.472,
+        "pos_pct": 18.5,
+        "std": 3.5602
+      },
+      "other": {
+        "n": 479,
+        "mean": -0.4492,
+        "median": -1.1625,
+        "pos_pct": 26.7,
+        "std": 3.2704
+      },
+      "post_caesura": {
+        "n": 15,
+        "mean": 0.9875,
+        "median": 0.1171,
+        "pos_pct": 53.3,
+        "std": 4.0726
+      }
+    },
+    "Derek Walcott": {
+      "line_initial": {
+        "n": 10,
+        "mean": -1.4149,
+        "median": -1.7641,
+        "pos_pct": 40.0,
+        "std": 2.3388
+      },
+      "other": {
+        "n": 120,
+        "mean": -0.7415,
+        "median": -1.3268,
+        "pos_pct": 28.3,
+        "std": 3.3046
+      },
+      "post_caesura": {
+        "n": 8,
+        "mean": 2.8655,
+        "median": 0.9325,
+        "pos_pct": 62.5,
+        "std": 6.6816
+      }
+    },
+    "Agha Shahid Ali": {
+      "line_initial": {
+        "n": 10,
+        "mean": -0.4879,
+        "median": -0.1659,
+        "pos_pct": 50.0,
+        "std": 2.4768
+      },
+      "other": {
+        "n": 248,
+        "mean": -0.0821,
+        "median": -1.056,
+        "pos_pct": 39.5,
+        "std": 3.9139
+      },
+      "post_caesura": {
+        "n": 14,
+        "mean": -0.7399,
+        "median": -0.7842,
+        "pos_pct": 42.9,
+        "std": 2.9905
+      }
+    },
+    "Kamau Brathwaite": {
+      "line_initial": {
+        "n": 9,
+        "mean": 0.9518,
+        "median": -0.679,
+        "pos_pct": 33.3,
+        "std": 5.4293
+      },
+      "other": {
+        "n": 96,
+        "mean": 1.2821,
+        "median": -0.1205,
+        "pos_pct": 45.8,
+        "std": 6.1992
+      }
+    },
+    "Thomas Gray": {
+      "line_initial": {
+        "n": 8,
+        "mean": -0.3318,
+        "median": -0.1728,
+        "pos_pct": 50.0,
+        "std": 2.9428
+      },
+      "other": {
+        "n": 145,
+        "mean": -0.3207,
+        "median": -0.7438,
+        "pos_pct": 38.6,
+        "std": 3.58
+      },
+      "post_caesura": {
+        "n": 2,
+        "mean": -1.2739,
+        "median": -1.2739,
+        "pos_pct": 50.0,
+        "std": 2.8549
+      }
+    },
+    "A.E. Housman": {
+      "line_initial": {
+        "n": 6,
+        "mean": 1.7566,
+        "median": 2.1449,
+        "pos_pct": 50.0,
+        "std": 5.4074
+      },
+      "other": {
+        "n": 78,
+        "mean": 0.2926,
+        "median": -0.4723,
+        "pos_pct": 42.3,
+        "std": 3.8335
+      },
+      "post_caesura": {
+        "n": 2,
+        "mean": -3.5404,
+        "median": -3.5404,
+        "pos_pct": 0.0,
+        "std": 1.0954
+      }
+    },
+    "Edmund Clerihew Bentley": {
+      "line_initial": {
+        "n": 8,
+        "mean": -0.4776,
+        "median": -1.6676,
+        "pos_pct": 25.0,
+        "std": 3.3982
+      },
+      "other": {
+        "n": 47,
+        "mean": 0.6725,
+        "median": -0.3597,
+        "pos_pct": 40.4,
+        "std": 4.9316
+      },
+      "post_caesura": {
+        "n": 1,
+        "mean": -4.7226,
+        "median": -4.7226,
+        "pos_pct": 0.0,
+        "std": 0
+      }
+    },
+    "Synthetic (clerihew test case)": {
+      "line_initial": {
+        "n": 21,
+        "mean": -0.0657,
+        "median": -1.2637,
+        "pos_pct": 38.1,
+        "std": 2.8506
+      },
+      "other": {
+        "n": 113,
+        "mean": 1.3759,
+        "median": 0.056,
+        "pos_pct": 51.3,
+        "std": 4.8559
+      },
+      "post_caesura": {
+        "n": 2,
+        "mean": 1.3071,
+        "median": 1.3071,
+        "pos_pct": 50.0,
+        "std": 7.2179
+      }
+    },
+    "Synthetic (double dactyl test case)": {
+      "line_initial": {
+        "n": 19,
+        "mean": 2.4146,
+        "median": 2.1792,
+        "pos_pct": 73.7,
+        "std": 2.8217
+      },
+      "other": {
+        "n": 162,
+        "mean": -0.5899,
+        "median": -1.2262,
+        "pos_pct": 33.3,
+        "std": 3.1985
+      },
+      "post_caesura": {
+        "n": 4,
+        "mean": 1.1907,
+        "median": 0.0965,
+        "pos_pct": 50.0,
+        "std": 4.4798
+      }
+    },
+    "Robinson Jeffers": {
+      "line_initial": {
+        "n": 4,
+        "mean": 0.7108,
+        "median": 0.1854,
+        "pos_pct": 50.0,
+        "std": 2.3668
+      },
+      "other": {
+        "n": 129,
+        "mean": -0.2309,
+        "median": -1.1717,
+        "pos_pct": 35.7,
+        "std": 4.231
+      },
+      "post_caesura": {
+        "n": 9,
+        "mean": -1.7959,
+        "median": -2.0489,
+        "pos_pct": 11.1,
+        "std": 1.4051
+      }
+    },
+    "Anne Carson": {
+      "line_initial": {
+        "n": 6,
+        "mean": -0.3717,
+        "median": -1.2641,
+        "pos_pct": 33.3,
+        "std": 3.8924
+      },
+      "other": {
+        "n": 57,
+        "mean": -0.047,
+        "median": -0.776,
+        "pos_pct": 42.1,
+        "std": 3.6525
+      }
+    },
+    "Algernon Charles Swinburne": {
+      "line_initial": {
+        "n": 53,
+        "mean": 1.7306,
+        "median": 0.7087,
+        "pos_pct": 66.0,
+        "std": 4.5732
+      },
+      "other": {
+        "n": 544,
+        "mean": -0.2945,
+        "median": -0.7402,
+        "pos_pct": 39.7,
+        "std": 3.4622
+      },
+      "post_caesura": {
+        "n": 4,
+        "mean": -2.2223,
+        "median": -4.5027,
+        "pos_pct": 25.0,
+        "std": 6.0571
+      }
+    },
+    "Anonymous (trans. E.V. Gordon)": {
+      "line_initial": {
+        "n": 17,
+        "mean": 0.9155,
+        "median": -1.3179,
+        "pos_pct": 41.2,
+        "std": 4.2365
+      },
+      "other": {
+        "n": 149,
+        "mean": -0.2016,
+        "median": -0.9446,
+        "pos_pct": 38.9,
+        "std": 4.0117
+      },
+      "post_caesura": {
+        "n": 7,
+        "mean": 4.3149,
+        "median": 4.4762,
+        "pos_pct": 85.7,
+        "std": 4.082
+      }
+    },
+    "Arthur Symons": {
+      "line_initial": {
+        "n": 7,
+        "mean": -2.7119,
+        "median": -2.753,
+        "pos_pct": 0.0,
+        "std": 1.2274
+      },
+      "other": {
+        "n": 52,
+        "mean": -0.6926,
+        "median": -0.6212,
+        "pos_pct": 25.0,
+        "std": 2.4239
+      }
+    },
+    "John McCrae": {
+      "line_initial": {
+        "n": 8,
+        "mean": -1.0236,
+        "median": -1.6784,
+        "pos_pct": 25.0,
+        "std": 3.1498
+      },
+      "other": {
+        "n": 88,
+        "mean": -0.0442,
+        "median": -0.7424,
+        "pos_pct": 36.4,
+        "std": 4.0351
+      },
+      "post_caesura": {
+        "n": 9,
+        "mean": 1.6719,
+        "median": 2.4891,
+        "pos_pct": 77.8,
+        "std": 3.845
+      }
+    },
+    "Adelaide Crapsey": {
+      "line_initial": {
+        "n": 8,
+        "mean": -1.0843,
+        "median": -0.8361,
+        "pos_pct": 50.0,
+        "std": 2.6627
+      },
+      "other": {
+        "n": 35,
+        "mean": 0.3101,
+        "median": -0.3875,
+        "pos_pct": 45.7,
+        "std": 3.8722
+      },
+      "post_caesura": {
+        "n": 1,
+        "mean": 2.282,
+        "median": 2.282,
+        "pos_pct": 100.0,
+        "std": 0
+      }
+    },
+    "Anonymous (KJV translation)": {
+      "line_initial": {
+        "n": 25,
+        "mean": -0.0698,
+        "median": -0.9166,
+        "pos_pct": 40.0,
+        "std": 3.0116
+      },
+      "other": {
+        "n": 361,
+        "mean": -0.0262,
+        "median": -0.0736,
+        "pos_pct": 21.3,
+        "std": 2.5449
+      },
+      "post_caesura": {
+        "n": 28,
+        "mean": -1.1959,
+        "median": -0.6139,
+        "pos_pct": 0.0,
+        "std": 1.3497
+      }
+    },
+    "Kenneth Koch": {
+      "line_initial": {
+        "n": 9,
+        "mean": -0.692,
+        "median": -1.3763,
+        "pos_pct": 11.1,
+        "std": 2.8651
+      },
+      "other": {
+        "n": 136,
+        "mean": -0.3077,
+        "median": -1.0408,
+        "pos_pct": 34.6,
+        "std": 3.6226
+      },
+      "post_caesura": {
+        "n": 6,
+        "mean": -0.4776,
+        "median": 0.1003,
+        "pos_pct": 50.0,
+        "std": 1.6599
+      }
+    },
+    "Harryette Mullen": {
+      "line_initial": {
+        "n": 11,
+        "mean": -0.1178,
+        "median": 0.549,
+        "pos_pct": 54.5,
+        "std": 3.4954
+      },
+      "other": {
+        "n": 167,
+        "mean": 0.1623,
+        "median": -1.1458,
+        "pos_pct": 38.3,
+        "std": 4.514
+      },
+      "post_caesura": {
+        "n": 4,
+        "mean": -1.6578,
+        "median": -1.9771,
+        "pos_pct": 50.0,
+        "std": 4.1447
+      }
+    },
+    "Barrett Watten": {
+      "line_initial": {
+        "n": 9,
+        "mean": -2.2296,
+        "median": -2.8116,
+        "pos_pct": 22.2,
+        "std": 2.6349
+      },
+      "other": {
+        "n": 82,
+        "mean": -0.8365,
+        "median": -1.5123,
+        "pos_pct": 28.0,
+        "std": 3.3294
+      },
+      "post_caesura": {
+        "n": 7,
+        "mean": -1.8148,
+        "median": -3.4764,
+        "pos_pct": 28.6,
+        "std": 3.0428
+      }
+    },
+    "Wis\u0142awa Szymborska": {
+      "line_initial": {
+        "n": 33,
+        "mean": -0.3752,
+        "median": -1.7991,
+        "pos_pct": 36.4,
+        "std": 3.5766
+      },
+      "other": {
+        "n": 219,
+        "mean": -0.5808,
+        "median": -1.584,
+        "pos_pct": 33.3,
+        "std": 3.825
+      },
+      "post_caesura": {
+        "n": 15,
+        "mean": 1.1324,
+        "median": -0.607,
+        "pos_pct": 46.7,
+        "std": 4.5153
+      }
+    },
+    "Synthetic (scientific register test case)": {
+      "line_initial": {
+        "n": 15,
+        "mean": -0.424,
+        "median": -0.9539,
+        "pos_pct": 46.7,
+        "std": 3.8209
+      },
+      "other": {
+        "n": 265,
+        "mean": 0.0623,
+        "median": -0.7495,
+        "pos_pct": 40.4,
+        "std": 3.8552
+      },
+      "post_caesura": {
+        "n": 5,
+        "mean": -0.4745,
+        "median": -3.3804,
+        "pos_pct": 20.0,
+        "std": 6.4995
+      }
+    },
+    "Sonia Sanchez": {
+      "line_initial": {
+        "n": 6,
+        "mean": 0.3556,
+        "median": -3.4839,
+        "pos_pct": 33.3,
+        "std": 7.6124
+      },
+      "other": {
+        "n": 76,
+        "mean": -0.3333,
+        "median": -1.0555,
+        "pos_pct": 31.6,
+        "std": 3.1179
+      },
+      "post_caesura": {
+        "n": 1,
+        "mean": 8.5973,
+        "median": 8.5973,
+        "pos_pct": 100.0,
+        "std": 0
+      }
+    },
+    "Synthetic (OuLiPo N+7 test case)": {
+      "line_initial": {
+        "n": 9,
+        "mean": 2.4641,
+        "median": 2.4562,
+        "pos_pct": 77.8,
+        "std": 3.7206
+      },
+      "other": {
+        "n": 113,
+        "mean": -0.1915,
+        "median": -0.7982,
+        "pos_pct": 34.5,
+        "std": 3.7753
+      },
+      "post_caesura": {
+        "n": 6,
+        "mean": -0.8987,
+        "median": -0.9129,
+        "pos_pct": 50.0,
+        "std": 3.4287
+      }
+    },
+    "Synthetic (cliche_control test case)": {
+      "line_initial": {
+        "n": 11,
+        "mean": -0.5054,
+        "median": -0.778,
+        "pos_pct": 27.3,
+        "std": 3.1173
+      },
+      "other": {
+        "n": 116,
+        "mean": -1.4268,
+        "median": -1.6687,
+        "pos_pct": 23.3,
+        "std": 2.6663
+      },
+      "post_caesura": {
+        "n": 9,
+        "mean": 1.9792,
+        "median": 2.1127,
+        "pos_pct": 77.8,
+        "std": 3.6127
+      }
+    },
+    "Synthetic (shadow-divergence test case)": {
+      "line_initial": {
+        "n": 17,
+        "mean": 0.6452,
+        "median": -0.3259,
+        "pos_pct": 47.1,
+        "std": 4.0598
+      },
+      "other": {
+        "n": 130,
+        "mean": -0.6606,
+        "median": -1.163,
+        "pos_pct": 26.9,
+        "std": 3.3585
+      },
+      "post_caesura": {
+        "n": 6,
+        "mean": -3.3054,
+        "median": -3.1831,
+        "pos_pct": 0.0,
+        "std": 1.7466
+      }
+    },
+    "Found (legal boilerplate, public domain)": {
+      "line_initial": {
+        "n": 9,
+        "mean": 2.2511,
+        "median": 0.7518,
+        "pos_pct": 66.7,
+        "std": 4.9336
+      },
+      "other": {
+        "n": 85,
+        "mean": -0.9266,
+        "median": -1.2014,
+        "pos_pct": 18.8,
+        "std": 2.1842
+      }
+    },
+    "Synthetic (shadow-poem meta-poem)": {
+      "line_initial": {
+        "n": 15,
+        "mean": 1.3663,
+        "median": 0.224,
+        "pos_pct": 53.3,
+        "std": 5.0135
+      },
+      "other": {
+        "n": 146,
+        "mean": 0.042,
+        "median": -0.1738,
+        "pos_pct": 33.6,
+        "std": 3.8681
+      },
+      "post_caesura": {
+        "n": 4,
+        "mean": -0.4457,
+        "median": -0.7024,
+        "pos_pct": 50.0,
+        "std": 5.3693
+      }
+    },
+    "Barbara Guest": {
+      "line_initial": {
+        "n": 28,
+        "mean": -0.0128,
+        "median": -0.2308,
+        "pos_pct": 42.9,
+        "std": 3.3991
+      },
+      "other": {
+        "n": 171,
+        "mean": -0.2379,
+        "median": -1.0076,
+        "pos_pct": 32.2,
+        "std": 3.7032
+      },
+      "post_caesura": {
+        "n": 7,
+        "mean": -0.1617,
+        "median": -1.324,
+        "pos_pct": 42.9,
+        "std": 4.1986
+      }
+    },
+    "Ted Berrigan": {
+      "line_initial": {
+        "n": 18,
+        "mean": -1.4253,
+        "median": -0.8087,
+        "pos_pct": 33.3,
+        "std": 2.808
+      },
+      "other": {
+        "n": 204,
+        "mean": -0.8013,
+        "median": -1.5069,
+        "pos_pct": 24.0,
+        "std": 2.9652
+      },
+      "post_caesura": {
+        "n": 4,
+        "mean": -1.2843,
+        "median": -1.9762,
+        "pos_pct": 25.0,
+        "std": 1.9003
+      }
+    },
+    "James Schuyler": {
+      "line_initial": {
+        "n": 12,
+        "mean": 1.699,
+        "median": 2.5039,
+        "pos_pct": 66.7,
+        "std": 3.1335
+      },
+      "other": {
+        "n": 99,
+        "mean": -0.9035,
+        "median": -2.0665,
+        "pos_pct": 32.3,
+        "std": 3.428
+      },
+      "post_caesura": {
+        "n": 3,
+        "mean": -0.3542,
+        "median": -2.4738,
+        "pos_pct": 33.3,
+        "std": 4.9288
+      }
+    },
+    "Anne Waldman": {
+      "line_initial": {
+        "n": 19,
+        "mean": -1.406,
+        "median": -1.3747,
+        "pos_pct": 31.6,
+        "std": 3.7112
+      },
+      "other": {
+        "n": 113,
+        "mean": -0.321,
+        "median": -0.3541,
+        "pos_pct": 28.3,
+        "std": 3.5586
+      }
+    },
+    "Robert Creeley": {
+      "line_initial": {
+        "n": 14,
+        "mean": 1.5007,
+        "median": 1.4844,
+        "pos_pct": 57.1,
+        "std": 5.4296
+      },
+      "other": {
+        "n": 72,
+        "mean": 1.6187,
+        "median": 0.3568,
+        "pos_pct": 51.4,
+        "std": 4.9291
+      },
+      "post_caesura": {
+        "n": 9,
+        "mean": 0.9422,
+        "median": 1.0008,
+        "pos_pct": 66.7,
+        "std": 2.8927
+      }
+    },
+    "William Stafford": {
+      "line_initial": {
+        "n": 15,
+        "mean": 0.1842,
+        "median": -0.1276,
+        "pos_pct": 46.7,
+        "std": 3.8994
+      },
+      "other": {
+        "n": 224,
+        "mean": 0.4209,
+        "median": -0.4551,
+        "pos_pct": 46.0,
+        "std": 4.0201
+      },
+      "post_caesura": {
+        "n": 12,
+        "mean": -1.1603,
+        "median": -1.5521,
+        "pos_pct": 41.7,
+        "std": 2.1622
+      }
+    },
+    "C.K. Williams": {
+      "line_initial": {
+        "n": 20,
+        "mean": -0.665,
+        "median": -1.6629,
+        "pos_pct": 25.0,
+        "std": 3.7972
+      },
+      "other": {
+        "n": 230,
+        "mean": -0.5919,
+        "median": -1.3729,
+        "pos_pct": 32.2,
+        "std": 3.2407
+      },
+      "post_caesura": {
+        "n": 19,
+        "mean": -1.0395,
+        "median": -1.3298,
+        "pos_pct": 31.6,
+        "std": 2.9594
+      }
+    },
+    "George Oppen": {
+      "line_initial": {
+        "n": 23,
+        "mean": 0.0421,
+        "median": -0.6886,
+        "pos_pct": 43.5,
+        "std": 3.7214
+      },
+      "other": {
+        "n": 267,
+        "mean": -0.6091,
+        "median": -1.4217,
+        "pos_pct": 31.8,
+        "std": 4.1321
+      },
+      "post_caesura": {
+        "n": 11,
+        "mean": -2.1645,
+        "median": -3.6284,
+        "pos_pct": 27.3,
+        "std": 3.2264
+      }
+    },
+    "Galway Kinnell": {
+      "line_initial": {
+        "n": 22,
+        "mean": -0.5584,
+        "median": -1.0799,
+        "pos_pct": 40.9,
+        "std": 3.1763
+      },
+      "other": {
+        "n": 161,
+        "mean": 0.1364,
+        "median": -0.7519,
+        "pos_pct": 39.8,
+        "std": 3.8999
+      },
+      "post_caesura": {
+        "n": 6,
+        "mean": 2.3567,
+        "median": 2.2984,
+        "pos_pct": 83.3,
+        "std": 2.3747
+      }
+    },
+    "Jack Gilbert": {
+      "line_initial": {
+        "n": 14,
+        "mean": -0.0407,
+        "median": 0.4691,
+        "pos_pct": 50.0,
+        "std": 2.7969
+      },
+      "other": {
+        "n": 98,
+        "mean": -0.3277,
+        "median": -1.376,
+        "pos_pct": 36.7,
+        "std": 3.6419
+      },
+      "post_caesura": {
+        "n": 2,
+        "mean": -4.7826,
+        "median": -4.7826,
+        "pos_pct": 0.0,
+        "std": 0.9693
+      }
+    },
+    "Henry Vaughan": {
+      "line_initial": {
+        "n": 14,
+        "mean": -0.1994,
+        "median": -0.2293,
+        "pos_pct": 35.7,
+        "std": 2.4038
+      },
+      "other": {
+        "n": 88,
+        "mean": 0.0966,
+        "median": -0.7068,
+        "pos_pct": 40.9,
+        "std": 4.0921
+      },
+      "post_caesura": {
+        "n": 9,
+        "mean": 0.9901,
+        "median": -0.2216,
+        "pos_pct": 44.4,
+        "std": 4.0913
+      }
+    },
+    "Thomas Traherne": {
+      "line_initial": {
+        "n": 13,
+        "mean": 0.2665,
+        "median": -0.5636,
+        "pos_pct": 38.5,
+        "std": 3.9919
+      },
+      "other": {
+        "n": 85,
+        "mean": -0.007,
+        "median": -0.255,
+        "pos_pct": 45.9,
+        "std": 3.2654
+      },
+      "post_caesura": {
+        "n": 5,
+        "mean": -0.2784,
+        "median": 0.0203,
+        "pos_pct": 60.0,
+        "std": 4.3416
+      }
+    },
+    "Richard Crashaw": {
+      "other": {
+        "n": 106,
+        "mean": -0.6427,
+        "median": -0.8413,
+        "pos_pct": 33.0,
+        "std": 3.1475
+      },
+      "post_caesura": {
+        "n": 2,
+        "mean": -0.9617,
+        "median": -0.9617,
+        "pos_pct": 50.0,
+        "std": 6.8676
+      },
+      "line_initial": {
+        "n": 5,
+        "mean": -0.5898,
+        "median": 0.8623,
+        "pos_pct": 60.0,
+        "std": 2.4271
+      }
+    },
+    "Francis Thompson": {
+      "line_initial": {
+        "n": 17,
+        "mean": 2.6268,
+        "median": 3.2514,
+        "pos_pct": 70.6,
+        "std": 4.0346
+      },
+      "other": {
+        "n": 200,
+        "mean": 1.1928,
+        "median": -0.4042,
+        "pos_pct": 47.0,
+        "std": 4.4307
+      },
+      "post_caesura": {
+        "n": 18,
+        "mean": 0.886,
+        "median": -0.5867,
+        "pos_pct": 38.9,
+        "std": 5.8144
+      }
+    },
+    "Michael Drayton": {
+      "line_initial": {
+        "n": 13,
+        "mean": -2.0051,
+        "median": -1.8935,
+        "pos_pct": 15.4,
+        "std": 1.9907
+      },
+      "other": {
+        "n": 112,
+        "mean": -0.1217,
+        "median": -1.057,
+        "pos_pct": 40.2,
+        "std": 3.782
+      },
+      "post_caesura": {
+        "n": 6,
+        "mean": 3.6415,
+        "median": 4.0317,
+        "pos_pct": 66.7,
+        "std": 4.4167
+      }
+    },
+    "Anne Bradstreet": {
+      "line_initial": {
+        "n": 11,
+        "mean": -0.1169,
+        "median": -0.8606,
+        "pos_pct": 36.4,
+        "std": 4.0142
+      },
+      "other": {
+        "n": 96,
+        "mean": 0.2539,
+        "median": -0.8131,
+        "pos_pct": 41.7,
+        "std": 4.2369
+      },
+      "post_caesura": {
+        "n": 7,
+        "mean": -1.516,
+        "median": -1.0737,
+        "pos_pct": 28.6,
+        "std": 1.9593
+      }
+    },
+    "Thomas Campion": {
+      "line_initial": {
+        "n": 7,
+        "mean": -0.1899,
+        "median": -0.3539,
+        "pos_pct": 42.9,
+        "std": 2.31
+      },
+      "other": {
+        "n": 98,
+        "mean": 0.8546,
+        "median": -0.0797,
+        "pos_pct": 48.0,
+        "std": 4.1268
+      },
+      "post_caesura": {
+        "n": 2,
+        "mean": -3.3958,
+        "median": -3.3958,
+        "pos_pct": 0.0,
+        "std": 3.0755
+      }
+    },
+    "Samuel Daniel": {
+      "line_initial": {
+        "n": 13,
+        "mean": -1.0849,
+        "median": -1.4873,
+        "pos_pct": 30.8,
+        "std": 3.1117
+      },
+      "other": {
+        "n": 112,
+        "mean": -0.4678,
+        "median": -1.3447,
+        "pos_pct": 34.8,
+        "std": 3.9884
+      },
+      "post_caesura": {
+        "n": 5,
+        "mean": 2.8532,
+        "median": 1.8551,
+        "pos_pct": 80.0,
+        "std": 3.7411
+      }
+    },
+    "Synthetic (procedural test case)": {
+      "line_initial": {
+        "n": 31,
+        "mean": -0.4204,
+        "median": -1.2398,
+        "pos_pct": 32.3,
+        "std": 3.924
+      },
+      "other": {
+        "n": 207,
+        "mean": -0.2487,
+        "median": -1.4526,
+        "pos_pct": 32.9,
+        "std": 3.5269
+      },
+      "post_caesura": {
+        "n": 6,
+        "mean": -1.3225,
+        "median": -2.0308,
+        "pos_pct": 33.3,
+        "std": 2.8765
+      }
+    },
+    "Hesiod (trans. Mair, 1908)": {
+      "line_initial": {
+        "n": 10,
+        "mean": 0.4654,
+        "median": 0.1851,
+        "pos_pct": 50.0,
+        "std": 3.2488
+      },
+      "other": {
+        "n": 93,
+        "mean": -0.0539,
+        "median": -0.4922,
+        "pos_pct": 41.9,
+        "std": 3.4364
+      },
+      "post_caesura": {
+        "n": 4,
+        "mean": 1.2812,
+        "median": 0.607,
+        "pos_pct": 50.0,
+        "std": 3.8457
+      }
+    },
+    "Benjamin Franklin": {
+      "line_initial": {
+        "n": 7,
+        "mean": 2.0465,
+        "median": 1.7185,
+        "pos_pct": 57.1,
+        "std": 4.605
+      },
+      "other": {
+        "n": 52,
+        "mean": 0.1603,
+        "median": -0.9397,
+        "pos_pct": 40.4,
+        "std": 3.7061
+      },
+      "post_caesura": {
+        "n": 5,
+        "mean": -1.5439,
+        "median": -4.4193,
+        "pos_pct": 40.0,
+        "std": 4.633
+      }
+    },
+    "Horace (trans. Howes, 1849)": {
+      "line_initial": {
+        "n": 12,
+        "mean": -0.3262,
+        "median": -1.6751,
+        "pos_pct": 41.7,
+        "std": 3.0034
+      },
+      "other": {
+        "n": 99,
+        "mean": 0.0011,
+        "median": -1.1407,
+        "pos_pct": 36.4,
+        "std": 3.8835
+      },
+      "post_caesura": {
+        "n": 11,
+        "mean": -0.1245,
+        "median": -1.0923,
+        "pos_pct": 27.3,
+        "std": 5.0502
+      }
+    },
+    "Synthetic (OuLiPo lipogram test)": {
+      "line_initial": {
+        "n": 6,
+        "mean": -0.4005,
+        "median": -0.3269,
+        "pos_pct": 50.0,
+        "std": 3.0647
+      },
+      "post_caesura": {
+        "n": 3,
+        "mean": 0.4992,
+        "median": -0.5878,
+        "pos_pct": 33.3,
+        "std": 4.3168
+      },
+      "other": {
+        "n": 34,
+        "mean": 0.1085,
+        "median": -0.3308,
+        "pos_pct": 47.1,
+        "std": 2.6626
+      }
+    },
+    "Synthetic (OuLiPo N+7 of Dickinson)": {
+      "line_initial": {
+        "n": 4,
+        "mean": -2.7089,
+        "median": -3.1009,
+        "pos_pct": 0.0,
+        "std": 1.4644
+      },
+      "other": {
+        "n": 38,
+        "mean": 1.0655,
+        "median": 0.1099,
+        "pos_pct": 52.6,
+        "std": 4.5088
+      },
+      "post_caesura": {
+        "n": 1,
+        "mean": 5.0368,
+        "median": 5.0368,
+        "pos_pct": 100.0,
+        "std": 0
+      }
+    },
+    "Synthetic (Instagram poetry style)": {
+      "other": {
+        "n": 29,
+        "mean": -1.2543,
+        "median": -1.5854,
+        "pos_pct": 20.7,
+        "std": 3.1256
+      },
+      "line_initial": {
+        "n": 9,
+        "mean": 3.0304,
+        "median": 0.8861,
+        "pos_pct": 88.9,
+        "std": 4.4962
+      }
+    },
+    "Synthetic (acrostic constraint test)": {
+      "line_initial": {
+        "n": 6,
+        "mean": 1.5864,
+        "median": 1.1732,
+        "pos_pct": 83.3,
+        "std": 1.5011
+      },
+      "other": {
+        "n": 53,
+        "mean": -0.884,
+        "median": -1.6771,
+        "pos_pct": 35.8,
+        "std": 3.2163
+      },
+      "post_caesura": {
+        "n": 5,
+        "mean": -0.1932,
+        "median": -1.0766,
+        "pos_pct": 40.0,
+        "std": 5.1457
+      }
+    },
+    "Synthetic (palindromic constraint test)": {
+      "line_initial": {
+        "n": 7,
+        "mean": 0.2964,
+        "median": -1.6164,
+        "pos_pct": 42.9,
+        "std": 4.9902
+      },
+      "other": {
+        "n": 39,
+        "mean": -1.5548,
+        "median": -1.8997,
+        "pos_pct": 10.3,
+        "std": 2.3429
+      }
+    },
+    "Synthetic (homophonic translation test)": {
+      "line_initial": {
+        "n": 3,
+        "mean": -0.6841,
+        "median": 0.4411,
+        "pos_pct": 66.7,
+        "std": 3.0535
+      },
+      "other": {
+        "n": 23,
+        "mean": -0.7058,
+        "median": -1.6471,
+        "pos_pct": 34.8,
+        "std": 3.9231
+      },
+      "post_caesura": {
+        "n": 5,
+        "mean": 2.382,
+        "median": 5.224,
+        "pos_pct": 60.0,
+        "std": 6.8882
+      }
+    },
+    "Synthetic (stanza-break \u03b1 inheritance test)": {
+      "line_initial": {
+        "n": 17,
+        "mean": 0.4113,
+        "median": -0.1338,
+        "pos_pct": 35.3,
+        "std": 4.1132
+      },
+      "other": {
+        "n": 217,
+        "mean": -0.1466,
+        "median": -0.9243,
+        "pos_pct": 30.0,
+        "std": 3.3914
+      }
+    },
+    "Terrance Hayes": {
+      "line_initial": {
+        "n": 6,
+        "mean": -1.4604,
+        "median": -2.5781,
+        "pos_pct": 16.7,
+        "std": 4.5105
+      },
+      "other": {
+        "n": 132,
+        "mean": -0.827,
+        "median": -1.4788,
+        "pos_pct": 26.5,
+        "std": 3.114
+      },
+      "post_caesura": {
+        "n": 1,
+        "mean": -0.0073,
+        "median": -0.0073,
+        "pos_pct": 0.0,
+        "std": 0
+      }
+    },
+    "Charles Reznikoff": {
+      "line_initial": {
+        "n": 13,
+        "mean": 0.2343,
+        "median": 0.7675,
+        "pos_pct": 61.5,
+        "std": 2.7894
+      },
+      "other": {
+        "n": 145,
+        "mean": -0.716,
+        "median": -1.4275,
+        "pos_pct": 28.3,
+        "std": 2.6849
+      },
+      "post_caesura": {
+        "n": 4,
+        "mean": 3.1341,
+        "median": 3.3386,
+        "pos_pct": 75.0,
+        "std": 5.5615
+      }
+    },
+    "Louis Zukofsky": {
+      "other": {
+        "n": 129,
+        "mean": 0.03,
+        "median": -1.056,
+        "pos_pct": 37.2,
+        "std": 4.6118
+      },
+      "line_initial": {
+        "n": 8,
+        "mean": 0.1668,
+        "median": 1.1039,
+        "pos_pct": 62.5,
+        "std": 4.0886
+      },
+      "post_caesura": {
+        "n": 5,
+        "mean": 0.1235,
+        "median": -3.1367,
+        "pos_pct": 40.0,
+        "std": 6.39
+      }
+    },
+    "James Weldon Johnson": {
+      "line_initial": {
+        "n": 7,
+        "mean": -0.6064,
+        "median": 0.0445,
+        "pos_pct": 57.1,
+        "std": 2.2196
+      },
+      "other": {
+        "n": 96,
+        "mean": -0.6846,
+        "median": -1.3026,
+        "pos_pct": 32.3,
+        "std": 2.851
+      },
+      "post_caesura": {
+        "n": 2,
+        "mean": 3.0944,
+        "median": 3.0944,
+        "pos_pct": 50.0,
+        "std": 9.0372
+      }
+    },
+    "Sharon Olds": {
+      "line_initial": {
+        "n": 23,
+        "mean": -1.1697,
+        "median": -1.2112,
+        "pos_pct": 34.8,
+        "std": 3.2311
+      },
+      "other": {
+        "n": 135,
+        "mean": -0.4547,
+        "median": -0.9235,
+        "pos_pct": 37.0,
+        "std": 3.2519
+      },
+      "post_caesura": {
+        "n": 9,
+        "mean": -1.5241,
+        "median": -1.3116,
+        "pos_pct": 22.2,
+        "std": 1.7532
+      }
+    },
+    "Ada Lim\u00f3n": {
+      "line_initial": {
+        "n": 7,
+        "mean": -0.1383,
+        "median": 0.2999,
+        "pos_pct": 57.1,
+        "std": 3.8914
+      },
+      "other": {
+        "n": 79,
+        "mean": -0.7834,
+        "median": -1.7193,
+        "pos_pct": 29.1,
+        "std": 3.4791
+      },
+      "post_caesura": {
+        "n": 3,
+        "mean": -1.644,
+        "median": -2.5276,
+        "pos_pct": 33.3,
+        "std": 3.6996
+      }
+    },
+    "Ted Hughes": {
+      "line_initial": {
+        "n": 18,
+        "mean": 2.0227,
+        "median": 0.995,
+        "pos_pct": 66.7,
+        "std": 4.3512
+      },
+      "other": {
+        "n": 267,
+        "mean": -0.1621,
+        "median": -0.8054,
+        "pos_pct": 40.8,
+        "std": 3.8946
+      },
+      "post_caesura": {
+        "n": 17,
+        "mean": 1.1284,
+        "median": 1.7983,
+        "pos_pct": 64.7,
+        "std": 4.6211
+      }
+    },
+    "D.H. Lawrence": {
+      "line_initial": {
+        "n": 9,
+        "mean": 0.7864,
+        "median": -1.2246,
+        "pos_pct": 33.3,
+        "std": 4.3319
+      },
+      "other": {
+        "n": 131,
+        "mean": -0.2923,
+        "median": -0.7736,
+        "pos_pct": 38.2,
+        "std": 3.2419
+      },
+      "post_caesura": {
+        "n": 5,
+        "mean": 0.1409,
+        "median": -0.8382,
+        "pos_pct": 40.0,
+        "std": 2.5968
+      }
+    },
+    "Jal\u0101l ad-D\u012bn R\u016bm\u012b": {
+      "line_initial": {
+        "n": 13,
+        "mean": -0.249,
+        "median": -1.2463,
+        "pos_pct": 46.2,
+        "std": 2.9345
+      },
+      "other": {
+        "n": 115,
+        "mean": -0.2576,
+        "median": -0.9135,
+        "pos_pct": 37.4,
+        "std": 3.7171
+      }
+    },
+    "Kabir": {
+      "line_initial": {
+        "n": 14,
+        "mean": 1.9345,
+        "median": 2.5213,
+        "pos_pct": 78.6,
+        "std": 3.8532
+      },
+      "other": {
+        "n": 137,
+        "mean": -0.9754,
+        "median": -1.604,
+        "pos_pct": 31.4,
+        "std": 3.2244
+      },
+      "post_caesura": {
+        "n": 4,
+        "mean": -0.5227,
+        "median": -0.6836,
+        "pos_pct": 50.0,
+        "std": 1.6269
+      }
+    },
+    "St. John of the Cross": {
+      "line_initial": {
+        "n": 12,
+        "mean": 0.3827,
+        "median": 0.0134,
+        "pos_pct": 50.0,
+        "std": 3.5842
+      },
+      "other": {
+        "n": 96,
+        "mean": -0.7486,
+        "median": -1.6038,
+        "pos_pct": 30.2,
+        "std": 3.3196
+      },
+      "post_caesura": {
+        "n": 7,
+        "mean": 3.4641,
+        "median": 1.3378,
+        "pos_pct": 71.4,
+        "std": 6.7942
+      }
+    },
+    "Giacomo Leopardi": {
+      "line_initial": {
+        "n": 13,
+        "mean": -0.6762,
+        "median": -1.7415,
+        "pos_pct": 30.8,
+        "std": 3.848
+      },
+      "other": {
+        "n": 90,
+        "mean": -0.466,
+        "median": -0.993,
+        "pos_pct": 41.1,
+        "std": 3.1526
+      },
+      "post_caesura": {
+        "n": 5,
+        "mean": -2.2757,
+        "median": -3.1637,
+        "pos_pct": 20.0,
+        "std": 2.4719
+      }
+    }
+  },
+  "era_stats": {
+    "romantic": {
+      "line_initial": {
+        "n": 259,
+        "mean": -0.0472,
+        "median": -0.5989,
+        "pos_pct": 40.5,
+        "std": 3.541
+      },
+      "other": {
+        "n": 3364,
+        "mean": -0.1413,
+        "median": -0.78,
+        "pos_pct": 38.5,
+        "std": 3.7441
+      },
+      "post_caesura": {
+        "n": 155,
+        "mean": -0.4009,
+        "median": -1.2254,
+        "pos_pct": 44.5,
+        "std": 4.2832
+      }
+    },
+    "19th_century": {
+      "line_initial": {
+        "n": 180,
+        "mean": -0.2853,
+        "median": -1.537,
+        "pos_pct": 40.0,
+        "std": 3.6811
+      },
+      "other": {
+        "n": 2443,
+        "mean": -0.1456,
+        "median": -0.8288,
+        "pos_pct": 38.6,
+        "std": 3.772
+      },
+      "post_caesura": {
+        "n": 140,
+        "mean": 0.219,
+        "median": -0.352,
+        "pos_pct": 47.1,
+        "std": 4.3253
+      }
+    },
+    "modernist": {
+      "line_initial": {
+        "n": 237,
+        "mean": 0.097,
+        "median": -0.6886,
+        "pos_pct": 43.0,
+        "std": 3.9172
+      },
+      "other": {
+        "n": 2551,
+        "mean": 0.0553,
+        "median": -0.7041,
+        "pos_pct": 39.9,
+        "std": 4.0532
+      },
+      "post_caesura": {
+        "n": 110,
+        "mean": 1.1968,
+        "median": 1.1892,
+        "pos_pct": 59.1,
+        "std": 4.4767
+      }
+    },
+    "beat": {
+      "line_initial": {
+        "n": 42,
+        "mean": 1.2368,
+        "median": -0.1412,
+        "pos_pct": 47.6,
+        "std": 4.73
+      },
+      "other": {
+        "n": 510,
+        "mean": 1.3421,
+        "median": -0.2153,
+        "pos_pct": 46.7,
+        "std": 5.6113
+      },
+      "post_caesura": {
+        "n": 14,
+        "mean": 0.8228,
+        "median": 0.7786,
+        "pos_pct": 57.1,
+        "std": 3.5898
+      }
+    },
+    "confessional": {
+      "line_initial": {
+        "n": 65,
+        "mean": -0.3704,
+        "median": -1.0549,
+        "pos_pct": 38.5,
+        "std": 4.1169
+      },
+      "other": {
+        "n": 505,
+        "mean": -0.1091,
+        "median": -0.7765,
+        "pos_pct": 40.2,
+        "std": 3.6673
+      },
+      "post_caesura": {
+        "n": 24,
+        "mean": 0.0595,
+        "median": -1.2445,
+        "pos_pct": 37.5,
+        "std": 4.3682
+      }
+    },
+    "mid_century": {
+      "line_initial": {
+        "n": 39,
+        "mean": 0.1605,
+        "median": 0.101,
+        "pos_pct": 53.8,
+        "std": 2.9945
+      },
+      "other": {
+        "n": 430,
+        "mean": 0.0714,
+        "median": -0.836,
+        "pos_pct": 40.9,
+        "std": 4.0078
+      },
+      "post_caesura": {
+        "n": 19,
+        "mean": -1.5798,
+        "median": -2.2284,
+        "pos_pct": 36.8,
+        "std": 2.3293
+      }
+    },
+    "new_york_school": {
+      "line_initial": {
+        "n": 209,
+        "mean": -0.7012,
+        "median": -1.0563,
+        "pos_pct": 37.3,
+        "std": 3.4167
+      },
+      "other": {
+        "n": 2067,
+        "mean": -0.3964,
+        "median": -1.1696,
+        "pos_pct": 33.9,
+        "std": 3.5602
+      },
+      "post_caesura": {
+        "n": 93,
+        "mean": -0.247,
+        "median": -0.9284,
+        "pos_pct": 43.0,
+        "std": 3.8561
+      }
+    },
+    "language": {
+      "line_initial": {
+        "n": 42,
+        "mean": 0.2679,
+        "median": -0.8275,
+        "pos_pct": 40.5,
+        "std": 4.1174
+      },
+      "other": {
+        "n": 378,
+        "mean": -0.6883,
+        "median": -1.551,
+        "pos_pct": 30.7,
+        "std": 3.449
+      },
+      "post_caesura": {
+        "n": 14,
+        "mean": -0.3142,
+        "median": 0.199,
+        "pos_pct": 50.0,
+        "std": 3.1697
+      }
+    },
+    "contemporary": {
+      "line_initial": {
+        "n": 254,
+        "mean": -0.3593,
+        "median": -1.2131,
+        "pos_pct": 37.8,
+        "std": 3.5259
+      },
+      "other": {
+        "n": 2759,
+        "mean": -0.2301,
+        "median": -1.121,
+        "pos_pct": 35.4,
+        "std": 3.7392
+      },
+      "post_caesura": {
+        "n": 114,
+        "mean": -0.2347,
+        "median": -0.8204,
+        "pos_pct": 41.2,
+        "std": 3.9555
+      }
+    },
+    "harlem_renaissance": {
+      "line_initial": {
+        "n": 66,
+        "mean": -0.2745,
+        "median": -0.0561,
+        "pos_pct": 50.0,
+        "std": 2.813
+      },
+      "other": {
+        "n": 698,
+        "mean": -0.2138,
+        "median": -0.8696,
+        "pos_pct": 39.4,
+        "std": 3.62
+      },
+      "post_caesura": {
+        "n": 22,
+        "mean": 1.0405,
+        "median": 0.6947,
+        "pos_pct": 54.5,
+        "std": 5.5448
+      }
+    },
+    "oulipo": {
+      "line_initial": {
+        "n": 74,
+        "mean": 0.3811,
+        "median": 0.0887,
+        "pos_pct": 52.7,
+        "std": 3.7674
+      },
+      "other": {
+        "n": 982,
+        "mean": 0.0946,
+        "median": -0.9219,
+        "pos_pct": 37.6,
+        "std": 4.011
+      },
+      "post_caesura": {
+        "n": 54,
+        "mean": -0.6197,
+        "median": -2.2179,
+        "pos_pct": 38.9,
+        "std": 4.3062
+      }
+    },
+    "surrealist": {
+      "line_initial": {
+        "n": 67,
+        "mean": 0.1168,
+        "median": -0.8815,
+        "pos_pct": 41.8,
+        "std": 4.038
+      },
+      "other": {
+        "n": 818,
+        "mean": -0.3518,
+        "median": -1.1374,
+        "pos_pct": 34.0,
+        "std": 3.6969
+      },
+      "post_caesura": {
+        "n": 38,
+        "mean": 0.5475,
+        "median": -0.5435,
+        "pos_pct": 44.7,
+        "std": 3.9224
+      }
+    },
+    "deep_image": {
+      "line_initial": {
+        "n": 5,
+        "mean": -2.1231,
+        "median": -3.3159,
+        "pos_pct": 20.0,
+        "std": 3.3803
+      },
+      "other": {
+        "n": 46,
+        "mean": 0.1886,
+        "median": -0.149,
+        "pos_pct": 47.8,
+        "std": 3.4902
+      },
+      "post_caesura": {
+        "n": 2,
+        "mean": 5.5008,
+        "median": 5.5008,
+        "pos_pct": 50.0,
+        "std": 10.0715
+      }
+    },
+    "control": {
+      "line_initial": {
+        "n": 5,
+        "mean": 0.132,
+        "median": 0.5396,
+        "pos_pct": 60.0,
+        "std": 1.5722
+      },
+      "other": {
+        "n": 151,
+        "mean": -1.7555,
+        "median": -1.9883,
+        "pos_pct": 19.9,
+        "std": 2.3653
+      },
+      "post_caesura": {
+        "n": 3,
+        "mean": -2.5761,
+        "median": -3.0429,
+        "pos_pct": 0.0,
+        "std": 0.9598
+      }
+    },
+    "german_symbolist": {
+      "line_initial": {
+        "n": 34,
+        "mean": -0.9814,
+        "median": -1.2679,
+        "pos_pct": 29.4,
+        "std": 2.7282
+      },
+      "other": {
+        "n": 273,
+        "mean": 0.6289,
+        "median": -0.1591,
+        "pos_pct": 49.1,
+        "std": 3.6544
+      },
+      "post_caesura": {
+        "n": 4,
+        "mean": 1.2498,
+        "median": 1.2629,
+        "pos_pct": 75.0,
+        "std": 2.2801
+      }
+    },
+    "german_expressionist": {
+      "line_initial": {
+        "n": 62,
+        "mean": -0.3941,
+        "median": -0.6485,
+        "pos_pct": 40.3,
+        "std": 3.1072
+      },
+      "other": {
+        "n": 589,
+        "mean": 0.3665,
+        "median": -0.6538,
+        "pos_pct": 43.6,
+        "std": 3.8584
+      },
+      "post_caesura": {
+        "n": 22,
+        "mean": 0.5447,
+        "median": -0.2813,
+        "pos_pct": 45.5,
+        "std": 4.8834
+      }
+    },
+    "german_modernist": {
+      "other": {
+        "n": 166,
+        "mean": 0.9499,
+        "median": -0.107,
+        "pos_pct": 48.2,
+        "std": 3.7141
+      },
+      "post_caesura": {
+        "n": 9,
+        "mean": 1.3719,
+        "median": 0.9565,
+        "pos_pct": 55.6,
+        "std": 3.128
+      },
+      "line_initial": {
+        "n": 20,
+        "mean": 0.3496,
+        "median": -0.5362,
+        "pos_pct": 40.0,
+        "std": 4.5482
+      }
+    },
+    "victorian": {
+      "line_initial": {
+        "n": 402,
+        "mean": 0.3768,
+        "median": -0.0891,
+        "pos_pct": 49.0,
+        "std": 3.9227
+      },
+      "other": {
+        "n": 4344,
+        "mean": 0.0791,
+        "median": -0.7326,
+        "pos_pct": 40.2,
+        "std": 3.8536
+      },
+      "post_caesura": {
+        "n": 223,
+        "mean": 0.1001,
+        "median": -0.628,
+        "pos_pct": 44.4,
+        "std": 4.0232
+      }
+    },
+    "haiku": {
+      "line_initial": {
+        "n": 26,
+        "mean": 1.4637,
+        "median": -0.1612,
+        "pos_pct": 46.2,
+        "std": 5.6551
+      },
+      "other": {
+        "n": 194,
+        "mean": 0.1259,
+        "median": -0.849,
+        "pos_pct": 38.1,
+        "std": 3.8965
+      },
+      "post_caesura": {
+        "n": 4,
+        "mean": 1.8619,
+        "median": 3.0386,
+        "pos_pct": 75.0,
+        "std": 5.6443
+      }
+    },
+    "ancient": {
+      "line_initial": {
+        "n": 24,
+        "mean": 1.2895,
+        "median": 0.5399,
+        "pos_pct": 58.3,
+        "std": 3.1176
+      },
+      "other": {
+        "n": 305,
+        "mean": -0.0055,
+        "median": -0.5723,
+        "pos_pct": 44.3,
+        "std": 3.5042
+      },
+      "post_caesura": {
+        "n": 21,
+        "mean": -0.3681,
+        "median": -1.2257,
+        "pos_pct": 38.1,
+        "std": 3.1589
+      }
+    },
+    "prose_poetry": {
+      "line_initial": {
+        "n": 60,
+        "mean": -0.9055,
+        "median": -1.7799,
+        "pos_pct": 36.7,
+        "std": 3.2861
+      },
+      "other": {
+        "n": 1173,
+        "mean": -0.4071,
+        "median": -1.3172,
+        "pos_pct": 33.3,
+        "std": 3.3203
+      },
+      "post_caesura": {
+        "n": 39,
+        "mean": 1.0564,
+        "median": -0.3626,
+        "pos_pct": 48.7,
+        "std": 5.0297
+      }
+    },
+    "ballad": {
+      "line_initial": {
+        "n": 33,
+        "mean": 0.9446,
+        "median": -0.5113,
+        "pos_pct": 45.5,
+        "std": 4.8298
+      },
+      "other": {
+        "n": 685,
+        "mean": -0.0364,
+        "median": -0.7511,
+        "pos_pct": 33.6,
+        "std": 4.0524
+      },
+      "post_caesura": {
+        "n": 29,
+        "mean": -1.4542,
+        "median": -2.3433,
+        "pos_pct": 24.1,
+        "std": 3.1213
+      }
+    },
+    "song_lyrics": {
+      "line_initial": {
+        "n": 22,
+        "mean": -0.4036,
+        "median": -1.9881,
+        "pos_pct": 27.3,
+        "std": 3.2534
+      },
+      "other": {
+        "n": 397,
+        "mean": -0.4468,
+        "median": -0.5697,
+        "pos_pct": 25.9,
+        "std": 3.2638
+      },
+      "post_caesura": {
+        "n": 18,
+        "mean": -0.5265,
+        "median": -1.1832,
+        "pos_pct": 16.7,
+        "std": 3.4002
+      }
+    },
+    "nursery_rhyme": {
+      "line_initial": {
+        "n": 7,
+        "mean": 3.1118,
+        "median": 3.3093,
+        "pos_pct": 85.7,
+        "std": 4.7351
+      },
+      "other": {
+        "n": 171,
+        "mean": -0.8866,
+        "median": -1.6291,
+        "pos_pct": 29.8,
+        "std": 3.087
+      },
+      "post_caesura": {
+        "n": 12,
+        "mean": 0.4854,
+        "median": -0.1637,
+        "pos_pct": 41.7,
+        "std": 3.5513
+      }
+    },
+    "metaphysical": {
+      "other": {
+        "n": 737,
+        "mean": -0.2328,
+        "median": -0.8338,
+        "pos_pct": 39.8,
+        "std": 3.4773
+      },
+      "post_caesura": {
+        "n": 68,
+        "mean": 0.1331,
+        "median": -0.121,
+        "pos_pct": 48.5,
+        "std": 4.0455
+      },
+      "line_initial": {
+        "n": 80,
+        "mean": -0.2007,
+        "median": -0.1142,
+        "pos_pct": 47.5,
+        "std": 2.9629
+      }
+    },
+    "early_modern": {
+      "line_initial": {
+        "n": 108,
+        "mean": -0.1573,
+        "median": -0.9053,
+        "pos_pct": 40.7,
+        "std": 3.3817
+      },
+      "other": {
+        "n": 1332,
+        "mean": 0.0207,
+        "median": -0.7263,
+        "pos_pct": 41.3,
+        "std": 3.7702
+      },
+      "post_caesura": {
+        "n": 65,
+        "mean": -0.747,
+        "median": -1.2571,
+        "pos_pct": 33.8,
+        "std": 3.5757
+      }
+    },
+    "spoken_word": {
+      "line_initial": {
+        "n": 37,
+        "mean": -0.0687,
+        "median": -1.8647,
+        "pos_pct": 37.8,
+        "std": 5.1256
+      },
+      "other": {
+        "n": 199,
+        "mean": -0.4804,
+        "median": -1.5706,
+        "pos_pct": 30.2,
+        "std": 3.7662
+      },
+      "post_caesura": {
+        "n": 2,
+        "mean": 2.4248,
+        "median": 2.4248,
+        "pos_pct": 50.0,
+        "std": 8.1019
+      }
+    },
+    "found_poetry": {
+      "line_initial": {
+        "n": 147,
+        "mean": -0.1212,
+        "median": -0.8946,
+        "pos_pct": 40.8,
+        "std": 3.8889
+      },
+      "other": {
+        "n": 833,
+        "mean": -0.606,
+        "median": -1.1381,
+        "pos_pct": 25.2,
+        "std": 2.9893
+      },
+      "post_caesura": {
+        "n": 1,
+        "mean": -3.3366,
+        "median": -3.3366,
+        "pos_pct": 0.0,
+        "std": 0
+      }
+    },
+    "fixed_form": {
+      "line_initial": {
+        "n": 49,
+        "mean": 0.2205,
+        "median": -0.3155,
+        "pos_pct": 42.9,
+        "std": 3.6317
+      },
+      "other": {
+        "n": 639,
+        "mean": -0.2976,
+        "median": -0.9552,
+        "pos_pct": 34.6,
+        "std": 3.77
+      },
+      "post_caesura": {
+        "n": 12,
+        "mean": -2.1602,
+        "median": -2.9326,
+        "pos_pct": 16.7,
+        "std": 2.75
+      }
+    },
+    "cliche_control": {
+      "line_initial": {
+        "n": 33,
+        "mean": -1.0962,
+        "median": -1.6233,
+        "pos_pct": 27.3,
+        "std": 2.9609
+      },
+      "other": {
+        "n": 363,
+        "mean": -1.0024,
+        "median": -1.5672,
+        "pos_pct": 27.3,
+        "std": 3.0508
+      },
+      "post_caesura": {
+        "n": 18,
+        "mean": 1.8522,
+        "median": 1.6165,
+        "pos_pct": 61.1,
+        "std": 4.1327
+      }
+    },
+    "18th_century": {
+      "line_initial": {
+        "n": 109,
+        "mean": -0.2814,
+        "median": -1.3675,
+        "pos_pct": 27.5,
+        "std": 2.9146
+      },
+      "other": {
+        "n": 1071,
+        "mean": 0.056,
+        "median": -0.8668,
+        "pos_pct": 39.7,
+        "std": 3.7966
+      },
+      "post_caesura": {
+        "n": 57,
+        "mean": 0.1668,
+        "median": -0.8699,
+        "pos_pct": 40.4,
+        "std": 4.577
+      }
+    },
+    "biblical": {
+      "line_initial": {
+        "n": 61,
+        "mean": -0.1507,
+        "median": -0.9166,
+        "pos_pct": 41.0,
+        "std": 3.2845
+      },
+      "other": {
+        "n": 1057,
+        "mean": -0.2776,
+        "median": -0.5193,
+        "pos_pct": 29.4,
+        "std": 3.1377
+      },
+      "post_caesura": {
+        "n": 82,
+        "mean": -1.006,
+        "median": -1.233,
+        "pos_pct": 17.1,
+        "std": 2.7984
+      }
+    },
+    "concrete": {
+      "line_initial": {
+        "n": 46,
+        "mean": 1.5308,
+        "median": 0.0897,
+        "pos_pct": 50.0,
+        "std": 5.074
+      },
+      "other": {
+        "n": 205,
+        "mean": -0.5755,
+        "median": -0.9729,
+        "pos_pct": 22.9,
+        "std": 3.3416
+      },
+      "post_caesura": {
+        "n": 6,
+        "mean": -3.3054,
+        "median": -3.1831,
+        "pos_pct": 0.0,
+        "std": 1.7466
+      }
+    },
+    "latin_american": {
+      "line_initial": {
+        "n": 35,
+        "mean": 0.693,
+        "median": -0.0061,
+        "pos_pct": 48.6,
+        "std": 3.9351
+      },
+      "other": {
+        "n": 322,
+        "mean": -0.274,
+        "median": -1.2354,
+        "pos_pct": 34.2,
+        "std": 3.7114
+      },
+      "post_caesura": {
+        "n": 16,
+        "mean": 0.9818,
+        "median": 0.5038,
+        "pos_pct": 50.0,
+        "std": 4.3156
+      }
+    },
+    "black_arts": {
+      "line_initial": {
+        "n": 14,
+        "mean": 0.9155,
+        "median": 0.1956,
+        "pos_pct": 50.0,
+        "std": 5.4894
+      },
+      "other": {
+        "n": 188,
+        "mean": -0.4481,
+        "median": -1.2167,
+        "pos_pct": 31.4,
+        "std": 3.1822
+      },
+      "post_caesura": {
+        "n": 5,
+        "mean": 2.0288,
+        "median": 2.0533,
+        "pos_pct": 80.0,
+        "std": 4.4695
+      }
+    },
+    "korean_modernist": {
+      "line_initial": {
+        "n": 8,
+        "mean": 1.2717,
+        "median": 1.0132,
+        "pos_pct": 50.0,
+        "std": 4.0508
+      },
+      "other": {
+        "n": 77,
+        "mean": -0.6638,
+        "median": -1.6576,
+        "pos_pct": 26.0,
+        "std": 3.8516
+      },
+      "post_caesura": {
+        "n": 1,
+        "mean": -0.1901,
+        "median": -0.1901,
+        "pos_pct": 0.0,
+        "std": 0
+      }
+    },
+    "imagist": {
+      "line_initial": {
+        "n": 33,
+        "mean": -0.1653,
+        "median": -0.571,
+        "pos_pct": 48.5,
+        "std": 4.313
+      },
+      "other": {
+        "n": 222,
+        "mean": -0.1869,
+        "median": -0.7952,
+        "pos_pct": 38.7,
+        "std": 3.7714
+      },
+      "post_caesura": {
+        "n": 5,
+        "mean": -0.7025,
+        "median": -0.2146,
+        "pos_pct": 40.0,
+        "std": 4.1422
+      }
+    },
+    "parody_original": {
+      "line_initial": {
+        "n": 19,
+        "mean": -0.921,
+        "median": -1.516,
+        "pos_pct": 31.6,
+        "std": 2.4926
+      },
+      "other": {
+        "n": 333,
+        "mean": -0.1354,
+        "median": -0.4704,
+        "pos_pct": 38.7,
+        "std": 3.4328
+      },
+      "post_caesura": {
+        "n": 20,
+        "mean": -1.1977,
+        "median": -1.4814,
+        "pos_pct": 25.0,
+        "std": 3.3461
+      }
+    },
+    "parody": {
+      "line_initial": {
+        "n": 26,
+        "mean": -0.1519,
+        "median": -0.7404,
+        "pos_pct": 46.2,
+        "std": 3.3393
+      },
+      "other": {
+        "n": 486,
+        "mean": -0.0554,
+        "median": -0.7345,
+        "pos_pct": 39.7,
+        "std": 3.444
+      },
+      "post_caesura": {
+        "n": 34,
+        "mean": 1.0074,
+        "median": 0.1767,
+        "pos_pct": 52.9,
+        "std": 4.1899
+      }
+    },
+    "classical_chinese": {
+      "line_initial": {
+        "n": 19,
+        "mean": 0.4016,
+        "median": 0.2439,
+        "pos_pct": 52.6,
+        "std": 3.4328
+      },
+      "other": {
+        "n": 170,
+        "mean": -0.5512,
+        "median": -1.2578,
+        "pos_pct": 35.3,
+        "std": 3.7329
+      },
+      "post_caesura": {
+        "n": 12,
+        "mean": 2.7245,
+        "median": 0.097,
+        "pos_pct": 50.0,
+        "std": 4.7257
+      }
+    },
+    "persian": {
+      "other": {
+        "n": 289,
+        "mean": 0.012,
+        "median": -0.7109,
+        "pos_pct": 42.2,
+        "std": 3.8718
+      },
+      "post_caesura": {
+        "n": 10,
+        "mean": 0.3619,
+        "median": -1.5034,
+        "pos_pct": 40.0,
+        "std": 6.1923
+      },
+      "line_initial": {
+        "n": 9,
+        "mean": -0.2779,
+        "median": 1.0031,
+        "pos_pct": 55.6,
+        "std": 2.8296
+      }
+    },
+    "japanese_classical": {
+      "line_initial": {
+        "n": 8,
+        "mean": 0.9384,
+        "median": 0.8821,
+        "pos_pct": 62.5,
+        "std": 3.8071
+      },
+      "other": {
+        "n": 40,
+        "mean": -1.049,
+        "median": -1.5198,
+        "pos_pct": 30.0,
+        "std": 3.1207
+      }
+    },
+    "limerick": {
+      "line_initial": {
+        "n": 32,
+        "mean": -1.1701,
+        "median": -2.3819,
+        "pos_pct": 31.2,
+        "std": 3.0882
+      },
+      "other": {
+        "n": 320,
+        "mean": -0.4762,
+        "median": -1.3558,
+        "pos_pct": 31.2,
+        "std": 3.4926
+      },
+      "post_caesura": {
+        "n": 2,
+        "mean": -2.3701,
+        "median": -2.3701,
+        "pos_pct": 0.0,
+        "std": 2.2736
+      }
+    },
+    "old_english": {
+      "line_initial": {
+        "n": 49,
+        "mean": 0.0941,
+        "median": -0.8452,
+        "pos_pct": 40.8,
+        "std": 3.5747
+      },
+      "other": {
+        "n": 447,
+        "mean": 0.0423,
+        "median": -0.7795,
+        "pos_pct": 42.3,
+        "std": 4.0256
+      },
+      "post_caesura": {
+        "n": 24,
+        "mean": 1.4042,
+        "median": 1.0655,
+        "pos_pct": 62.5,
+        "std": 3.9277
+      }
+    },
+    "protest_political": {
+      "line_initial": {
+        "n": 12,
+        "mean": -0.2462,
+        "median": -0.7244,
+        "pos_pct": 41.7,
+        "std": 2.5554
+      },
+      "other": {
+        "n": 180,
+        "mean": -0.3659,
+        "median": -1.1747,
+        "pos_pct": 38.3,
+        "std": 3.4509
+      },
+      "post_caesura": {
+        "n": 10,
+        "mean": -1.3618,
+        "median": -1.7206,
+        "pos_pct": 30.0,
+        "std": 3.3986
+      }
+    },
+    "ghazal": {
+      "line_initial": {
+        "n": 15,
+        "mean": 1.8914,
+        "median": 0.518,
+        "pos_pct": 53.3,
+        "std": 4.1227
+      },
+      "other": {
+        "n": 261,
+        "mean": -0.183,
+        "median": -1.4923,
+        "pos_pct": 35.6,
+        "std": 3.7929
+      },
+      "post_caesura": {
+        "n": 10,
+        "mean": -1.334,
+        "median": -2.4167,
+        "pos_pct": 20.0,
+        "std": 3.1321
+      }
+    },
+    "war_poetry": {
+      "line_initial": {
+        "n": 33,
+        "mean": -0.0911,
+        "median": -0.5034,
+        "pos_pct": 45.5,
+        "std": 3.3257
+      },
+      "other": {
+        "n": 457,
+        "mean": -0.0222,
+        "median": -0.7612,
+        "pos_pct": 42.5,
+        "std": 3.5815
+      },
+      "post_caesura": {
+        "n": 32,
+        "mean": 0.7396,
+        "median": 0.1984,
+        "pos_pct": 53.1,
+        "std": 3.5245
+      }
+    },
+    "postcolonial": {
+      "line_initial": {
+        "n": 46,
+        "mean": -0.7,
+        "median": -1.4594,
+        "pos_pct": 37.0,
+        "std": 3.9208
+      },
+      "other": {
+        "n": 685,
+        "mean": -0.0991,
+        "median": -1.136,
+        "pos_pct": 34.6,
+        "std": 4.1235
+      },
+      "post_caesura": {
+        "n": 34,
+        "mean": 0.8831,
+        "median": 0.1729,
+        "pos_pct": 52.9,
+        "std": 4.659
+      }
+    },
+    "dramatic_monologue": {
+      "line_initial": {
+        "n": 409,
+        "mean": 0.0282,
+        "median": -0.6987,
+        "pos_pct": 42.3,
+        "std": 3.4707
+      },
+      "other": {
+        "n": 3681,
+        "mean": -0.137,
+        "median": -0.7568,
+        "pos_pct": 39.6,
+        "std": 3.6296
+      },
+      "post_caesura": {
+        "n": 253,
+        "mean": -0.0455,
+        "median": -0.7531,
+        "pos_pct": 40.3,
+        "std": 4.1898
+      }
+    },
+    "elegy": {
+      "line_initial": {
+        "n": 75,
+        "mean": 0.4922,
+        "median": -0.3886,
+        "pos_pct": 45.3,
+        "std": 3.6199
+      },
+      "other": {
+        "n": 919,
+        "mean": -0.1498,
+        "median": -0.8264,
+        "pos_pct": 38.3,
+        "std": 3.7638
+      },
+      "post_caesura": {
+        "n": 50,
+        "mean": -0.7845,
+        "median": -2.0575,
+        "pos_pct": 36.0,
+        "std": 4.1842
+      }
+    },
+    "clerihew": {
+      "line_initial": {
+        "n": 29,
+        "mean": -0.1793,
+        "median": -1.2654,
+        "pos_pct": 34.5,
+        "std": 2.954
+      },
+      "other": {
+        "n": 160,
+        "mean": 1.1693,
+        "median": -0.0648,
+        "pos_pct": 48.1,
+        "std": 4.8733
+      },
+      "post_caesura": {
+        "n": 3,
+        "mean": -0.7028,
+        "median": -3.7967,
+        "pos_pct": 33.3,
+        "std": 6.178
+      }
+    },
+    "double_dactyl": {
+      "line_initial": {
+        "n": 19,
+        "mean": 2.4146,
+        "median": 2.1792,
+        "pos_pct": 73.7,
+        "std": 2.8217
+      },
+      "other": {
+        "n": 162,
+        "mean": -0.5899,
+        "median": -1.2262,
+        "pos_pct": 33.3,
+        "std": 3.1985
+      },
+      "post_caesura": {
+        "n": 4,
+        "mean": 1.1907,
+        "median": 0.0965,
+        "pos_pct": 50.0,
+        "std": 4.4798
+      }
+    },
+    "ekphrastic": {
+      "line_initial": {
+        "n": 135,
+        "mean": 0.356,
+        "median": -0.2552,
+        "pos_pct": 46.7,
+        "std": 3.5847
+      },
+      "other": {
+        "n": 1383,
+        "mean": -0.1533,
+        "median": -0.7636,
+        "pos_pct": 40.1,
+        "std": 3.6598
+      },
+      "post_caesura": {
+        "n": 63,
+        "mean": -0.7398,
+        "median": -1.4476,
+        "pos_pct": 34.9,
+        "std": 3.8356
+      }
+    },
+    "villanelle": {
+      "line_initial": {
+        "n": 29,
+        "mean": 0.6176,
+        "median": -0.7632,
+        "pos_pct": 44.8,
+        "std": 4.3
+      },
+      "other": {
+        "n": 328,
+        "mean": -0.3232,
+        "median": -0.7754,
+        "pos_pct": 28.0,
+        "std": 3.5017
+      },
+      "post_caesura": {
+        "n": 5,
+        "mean": -0.1268,
+        "median": 1.1486,
+        "pos_pct": 60.0,
+        "std": 4.7043
+      }
+    },
+    "pantoum": {
+      "line_initial": {
+        "n": 24,
+        "mean": 0.0506,
+        "median": -0.5015,
+        "pos_pct": 37.5,
+        "std": 3.135
+      },
+      "other": {
+        "n": 220,
+        "mean": -0.2409,
+        "median": -0.6139,
+        "pos_pct": 30.0,
+        "std": 3.4789
+      },
+      "post_caesura": {
+        "n": 5,
+        "mean": -2.8934,
+        "median": -2.5743,
+        "pos_pct": 20.0,
+        "std": 2.104
+      }
+    },
+    "triolet": {
+      "line_initial": {
+        "n": 14,
+        "mean": -1.0804,
+        "median": -2.2705,
+        "pos_pct": 28.6,
+        "std": 3.4606
+      },
+      "other": {
+        "n": 97,
+        "mean": -0.5769,
+        "median": -0.8085,
+        "pos_pct": 22.7,
+        "std": 2.8051
+      }
+    },
+    "rondeau": {
+      "line_initial": {
+        "n": 8,
+        "mean": -1.0236,
+        "median": -1.6784,
+        "pos_pct": 25.0,
+        "std": 3.1498
+      },
+      "other": {
+        "n": 88,
+        "mean": -0.0442,
+        "median": -0.7424,
+        "pos_pct": 36.4,
+        "std": 4.0351
+      },
+      "post_caesura": {
+        "n": 9,
+        "mean": 1.6719,
+        "median": 2.4891,
+        "pos_pct": 77.8,
+        "std": 3.845
+      }
+    },
+    "nonsense": {
+      "line_initial": {
+        "n": 14,
+        "mean": 0.2832,
+        "median": 0.0649,
+        "pos_pct": 57.1,
+        "std": 3.7245
+      },
+      "other": {
+        "n": 393,
+        "mean": -0.541,
+        "median": -0.9593,
+        "pos_pct": 30.3,
+        "std": 3.3922
+      },
+      "post_caesura": {
+        "n": 15,
+        "mean": -1.4915,
+        "median": -2.4999,
+        "pos_pct": 20.0,
+        "std": 3.5314
+      }
+    },
+    "procedural": {
+      "line_initial": {
+        "n": 60,
+        "mean": 0.0339,
+        "median": -1.0727,
+        "pos_pct": 40.0,
+        "std": 3.7316
+      },
+      "other": {
+        "n": 451,
+        "mean": -0.1065,
+        "median": -1.0851,
+        "pos_pct": 36.4,
+        "std": 3.6014
+      },
+      "post_caesura": {
+        "n": 26,
+        "mean": -0.4577,
+        "median": -1.3721,
+        "pos_pct": 34.6,
+        "std": 4.2443
+      }
+    },
+    "social_media_poetry": {
+      "other": {
+        "n": 29,
+        "mean": -1.2543,
+        "median": -1.5854,
+        "pos_pct": 20.7,
+        "std": 3.1256
+      },
+      "line_initial": {
+        "n": 9,
+        "mean": 3.0304,
+        "median": 0.8861,
+        "pos_pct": 88.9,
+        "std": 4.4962
+      }
+    },
+    "objectivist": {
+      "line_initial": {
+        "n": 54,
+        "mean": 0.0545,
+        "median": 0.2059,
+        "pos_pct": 50.0,
+        "std": 3.7856
+      },
+      "other": {
+        "n": 568,
+        "mean": 0.032,
+        "median": -1.0282,
+        "pos_pct": 37.7,
+        "std": 4.3469
+      },
+      "post_caesura": {
+        "n": 17,
+        "mean": 0.0634,
+        "median": -1.9054,
+        "pos_pct": 47.1,
+        "std": 4.909
+      }
+    },
+    "mystical": {
+      "line_initial": {
+        "n": 39,
+        "mean": 0.7292,
+        "median": 0.2886,
+        "pos_pct": 59.0,
+        "std": 3.5239
+      },
+      "other": {
+        "n": 348,
+        "mean": -0.6756,
+        "median": -1.5184,
+        "pos_pct": 33.0,
+        "std": 3.4243
+      },
+      "post_caesura": {
+        "n": 11,
+        "mean": 2.0144,
+        "median": 1.1215,
+        "pos_pct": 63.6,
+        "std": 5.7041
+      }
+    }
+  },
+  "top_post_caesura_examples": [
+    {
+      "title": "Dark Night of the Soul",
+      "author": "St. John of the Cross",
+      "line": "In darkness and secure, by the secret ladder, disguised\u2014",
+      "caesura_char": ",",
+      "post_caesura_token": " disguised",
+      "post_caesura_s2": 17.382,
+      "pre_context": " the secret ladder"
+    },
+    {
+      "title": "The Colonel",
+      "author": "Carolyn Forche",
+      "line": " you have heard is true. I was in his house. His wife carried a tray of coffee and sugar. His daughter filed her nails, his son went out for the night. There were daily papers, pet dogs, a pistol on the cushion beside him. The moon swung bare on its black cord over the house. On the television was a cop show. It was in Spanish. There was a brief commercial in English for Drive deodorant and Dove soap. We had dinner, rack of lamb, good wine, a gold bell was on the table for calling the maid. The maid brought green mangoes, salt, a type of bread. I was asked how I enjoyed the country. There was a brief commercial in English for Drive deodorant. Broken bottles were embedded in the walls around the house to scoop the kneecaps from a man's legs or cut his hands to lace. On the windows there were gratings like those in liquor stores. We had finished the wine, might have had a second. There were briefly a commercial in English for Drive deodorant.",
+      "caesura_char": ",",
+      "post_caesura_token": " rack",
+      "post_caesura_s2": 15.761,
+      "pre_context": " We had dinner"
+    },
+    {
+      "title": "The Truth the Dead Know (excerpt)",
+      "author": "Anne Sexton",
+      "line": "to be blessed, throat, eye and knucklebone.",
+      "caesura_char": ",",
+      "post_caesura_token": " throat",
+      "post_caesura_s2": 14.916,
+      "pre_context": "to be blessed"
+    },
+    {
+      "title": "A Route of Evanescence",
+      "author": "Emily Dickinson",
+      "line": "The Mail from Tunis, probably,",
+      "caesura_char": ",",
+      "post_caesura_token": " probably",
+      "post_caesura_s2": 14.859,
+      "pre_context": " Mail from Tunis"
+    },
+    {
+      "title": "Porphyria's Lover",
+      "author": "Robert Browning",
+      "line": "When glided in Porphyria; straight",
+      "caesura_char": ";",
+      "post_caesura_token": " straight",
+      "post_caesura_s2": 14.843,
+      "pre_context": " Porphyria"
+    },
+    {
+      "title": "The Love Song of J. Alfred Prufrock (middle)",
+      "author": "T.S. Eliot",
+      "line": "And when I am formulated, sprawling on a pin,",
+      "caesura_char": ",",
+      "post_caesura_token": " sprawling",
+      "post_caesura_s2": 14.176,
+      "pre_context": " I am formulated"
+    },
+    {
+      "title": "I Hear America Singing",
+      "author": "Walt Whitman",
+      "line": "The day what belongs to the day\u2014at night the party of young fellows, robust, friendly,",
+      "caesura_char": ",",
+      "post_caesura_token": " robust",
+      "post_caesura_s2": 13.713,
+      "pre_context": " of young fellows"
+    },
+    {
+      "title": "Rubaiyat of Omar Khayyam (stanzas 7\u201310)",
+      "author": "Omar Khayyam (trans. FitzGerald, 1859)",
+      "line": "Or H\u00e1tim call to Supper\u2014heed not you.",
+      "caesura_char": "\u2014",
+      "post_caesura_token": "heed",
+      "post_caesura_s2": 13.688,
+      "pre_context": " to Supper"
+    },
+    {
+      "title": "Soliloquy of the Spanish Cloister",
+      "author": "Robert Browning",
+      "line": "Not a plenteous cork-crop: scarcely",
+      "caesura_char": ":",
+      "post_caesura_token": " scarcely",
+      "post_caesura_s2": 13.245,
+      "pre_context": "ork-crop"
+    },
+    {
+      "title": "If We Must Die",
+      "author": "Claude McKay",
+      "line": "If we must die, O let us nobly die,",
+      "caesura_char": ",",
+      "post_caesura_token": " O",
+      "post_caesura_s2": 12.946,
+      "pre_context": " we must die"
+    },
+    {
+      "title": "My Last Duchess (complete)",
+      "author": "Robert Browning",
+      "line": "That piece a wonder, now; Fra Pandolf's hands",
+      "caesura_char": ";",
+      "post_caesura_token": " Fra",
+      "post_caesura_s2": 12.943,
+      "pre_context": " wonder, now"
+    },
+    {
+      "title": "The Season of Phantasmal Peace",
+      "author": "Derek Walcott",
+      "line": "of St. Lucia, broke from the sap of their branches",
+      "caesura_char": ",",
+      "post_caesura_token": " broke",
+      "post_caesura_s2": 12.941,
+      "pre_context": " St. Lucia"
+    },
+    {
+      "title": "Ars Poetica (opening, trans. Howes 1849)",
+      "author": "Horace (trans. Howes, 1849)",
+      "line": "Believe me, Pisos, to that picture like",
+      "caesura_char": ",",
+      "post_caesura_token": " Pis",
+      "post_caesura_s2": 12.88,
+      "pre_context": "Believe me"
+    },
+    {
+      "title": "Porphyria's Lover",
+      "author": "Robert Browning",
+      "line": "And laid her soiled gloves by, untied",
+      "caesura_char": ",",
+      "post_caesura_token": " unt",
+      "post_caesura_s2": 12.779,
+      "pre_context": "iled gloves by"
+    },
+    {
+      "title": "Driving Toward the Lac Qui Parle River",
+      "author": "Robert Bly",
+      "line": " am driving; it is dusk; Minnesota.",
+      "caesura_char": ";",
+      "post_caesura_token": " Minnesota",
+      "post_caesura_s2": 12.622,
+      "pre_context": " it is dusk"
+    },
+    {
+      "title": "To a Mouse (closing stanzas)",
+      "author": "Robert Burns",
+      "line": " Mousie, thou art no thy-lane,",
+      "caesura_char": ",",
+      "post_caesura_token": " thou",
+      "post_caesura_s2": 12.354,
+      "pre_context": " Mousie"
+    },
+    {
+      "title": "I heard a Fly buzz \u2014 when I died",
+      "author": "Emily Dickinson",
+      "line": "With Blue \u2014 uncertain \u2014 stumbling Buzz \u2014",
+      "caesura_char": " \u2014",
+      "post_caesura_token": " stumbling",
+      "post_caesura_s2": 12.256,
+      "pre_context": " Blue \u2014 uncertain"
+    },
+    {
+      "title": "God's Grandeur",
+      "author": "Gerard Manley Hopkins",
+      "line": "Oh, morning, at the brown brink eastward, springs\u2014",
+      "caesura_char": ",",
+      "post_caesura_token": " springs",
+      "post_caesura_s2": 12.086,
+      "pre_context": " brink eastward"
+    },
+    {
+      "title": "Isaiah 40:28-31 (KJV)",
+      "author": "Anonymous (Hebrew Bible)",
+      "line": "ast thou not known? hast thou not heard, that the everlasting God, the LORD, the Creator of the ends of the earth, fainteth not, neither is weary?",
+      "caesura_char": ",",
+      "post_caesura_token": " faint",
+      "post_caesura_s2": 11.854,
+      "pre_context": " of the earth"
+    },
+    {
+      "title": "The Raven (opening stanzas)",
+      "author": "Edgar Allan Poe",
+      "line": "Presently my soul grew stronger; hesitating then no longer,",
+      "caesura_char": ";",
+      "post_caesura_token": " hes",
+      "post_caesura_s2": 11.559,
+      "pre_context": " soul grew stronger"
+    },
+    {
+      "title": "On the Tower of Yellow Crane (literal trans.)",
+      "author": "Cui Hao",
+      "line": "and left this tower empty, Yellow Crane Tower.",
+      "caesura_char": ",",
+      "post_caesura_token": " Yellow",
+      "post_caesura_s2": 11.527,
+      "pre_context": " this tower empty"
+    },
+    {
+      "title": "Hound of Heaven (opening)",
+      "author": "Francis Thompson",
+      "line": "  From those strong Feet that followed, followed after.",
+      "caesura_char": ",",
+      "post_caesura_token": " followed",
+      "post_caesura_s2": 11.425,
+      "pre_context": " Feet that followed"
+    },
+    {
+      "title": "Black Stone Lying on a White Stone",
+      "author": "C\u00e9sar Vallejo (trans. Thomas Merton)",
+      "line": "It will be a Thursday, because today, Thursday, setting down",
+      "caesura_char": ",",
+      "post_caesura_token": " setting",
+      "post_caesura_s2": 11.411,
+      "pre_context": " today, Thursday"
+    },
+    {
+      "title": "Verkl\u00e4rter Herbst",
+      "author": "Georg Trakl",
+      "line": "Da sagt der Landmann: Es ist gut.",
+      "caesura_char": ":",
+      "post_caesura_token": " Es",
+      "post_caesura_s2": 11.363,
+      "pre_context": " der Landmann"
+    },
+    {
+      "title": "An Essay on Man (Epistle I, opening)",
+      "author": "Alexander Pope",
+      "line": "Or Garden, tempting with forbidden fruit.",
+      "caesura_char": ",",
+      "post_caesura_token": " tempting",
+      "post_caesura_s2": 11.361,
+      "pre_context": "Or Garden"
+    },
+    {
+      "title": "Andrea del Sarto",
+      "author": "Robert Browning",
+      "line": "The last monk leaves the garden; days decrease",
+      "caesura_char": ";",
+      "post_caesura_token": " days",
+      "post_caesura_s2": 11.342,
+      "pre_context": " leaves the garden"
+    },
+    {
+      "title": "A Dialogue of Self and Soul (Part I)",
+      "author": "W.B. Yeats",
+      "line": "Still like a looking-glass unscratched, unstained,",
+      "caesura_char": ",",
+      "post_caesura_token": " unst",
+      "post_caesura_s2": 11.331,
+      "pre_context": " unscratched"
+    },
+    {
+      "title": "The Rape of the Lock (Canto I, opening)",
+      "author": "Alexander Pope",
+      "line": "I sing \u2014 This verse to Caryll, Muse! is due:",
+      "caesura_char": ",",
+      "post_caesura_token": " Muse",
+      "post_caesura_s2": 11.327,
+      "pre_context": " to Caryll"
+    },
+    {
+      "title": "MacFlecknoe (opening)",
+      "author": "John Dryden",
+      "line": "And when fate summons, monarchs must obey.",
+      "caesura_char": ",",
+      "post_caesura_token": " monarch",
+      "post_caesura_s2": 11.292,
+      "pre_context": " when fate summons"
+    },
+    {
+      "title": "Sympathy",
+      "author": "Paul Laurence Dunbar",
+      "line": " know what the caged bird feels, alas!",
+      "caesura_char": ",",
+      "post_caesura_token": " alas",
+      "post_caesura_s2": 11.28,
+      "pre_context": "aged bird feels"
+    }
+  ],
+  "low_post_caesura_examples": [
+    {
+      "title": "Ulysses",
+      "author": "Alfred Lord Tennyson",
+      "line": "In offices of tenderness, and pay",
+      "caesura_char": ",",
+      "post_caesura_token": " and",
+      "post_caesura_s2": -6.048,
+      "pre_context": " of tenderness"
+    },
+    {
+      "title": "Tar",
+      "author": "C.K. Williams",
+      "line": "happening all day: the temperature keeps rising, or else it doesn't;",
+      "caesura_char": ":",
+      "post_caesura_token": " the",
+      "post_caesura_s2": -6.065,
+      "pre_context": "ening all day"
+    },
+    {
+      "title": "Mann und Frau gehn durch die Krebsbaracke (trans. Ward)",
+      "author": "Gottfried Benn",
+      "line": "Blood, pus, and fluid all entwine.",
+      "caesura_char": ",",
+      "post_caesura_token": " and",
+      "post_caesura_s2": -6.089,
+      "pre_context": "Blood, pus"
+    },
+    {
+      "title": "For a Venetian Pastoral by Giorgione",
+      "author": "Dante Gabriel Rossetti",
+      "line": "That sobs, and the brown faces cease to sing,",
+      "caesura_char": ",",
+      "post_caesura_token": " and",
+      "post_caesura_s2": -6.103,
+      "pre_context": "That sobs"
+    },
+    {
+      "title": "The Congo (opening, sanitized excerpt)",
+      "author": "Vachel Lindsay",
+      "line": "Boom, boom, BOOM,",
+      "caesura_char": ",",
+      "post_caesura_token": " boom",
+      "post_caesura_s2": -6.112,
+      "pre_context": "Boom"
+    },
+    {
+      "title": "Jabberwocky",
+      "author": "Lewis Carroll",
+      "line": "Twas brillig, and the slithy toves",
+      "caesura_char": ",",
+      "post_caesura_token": " and",
+      "post_caesura_s2": -6.164,
+      "pre_context": "as brillig"
+    },
+    {
+      "title": "The Death of the Hired Man (opening)",
+      "author": "Robert Frost",
+      "line": "\"Think of it, Warren,\" and she sighed. \"He came",
+      "caesura_char": ",",
+      "post_caesura_token": " Warren",
+      "post_caesura_s2": -6.186,
+      "pre_context": "Think of it"
+    },
+    {
+      "title": "The Eve of St. Agnes (stanzas 1-5)",
+      "author": "John Keats",
+      "line": "With hair blown back, and wings put cross-wise on their breasts.",
+      "caesura_char": ",",
+      "post_caesura_token": " and",
+      "post_caesura_s2": -6.237,
+      "pre_context": " hair blown back"
+    },
+    {
+      "title": "I heard a Fly buzz \u2014 when I died",
+      "author": "Emily Dickinson",
+      "line": "Between the light \u2014 and me \u2014",
+      "caesura_char": " \u2014",
+      "post_caesura_token": " and",
+      "post_caesura_s2": -6.251,
+      "pre_context": "Between the light"
+    },
+    {
+      "title": "Tears, Idle Tears",
+      "author": "Alfred, Lord Tennyson",
+      "line": "Rise in the heart, and gather to the eyes,",
+      "caesura_char": ",",
+      "post_caesura_token": " and",
+      "post_caesura_s2": -6.258,
+      "pre_context": " in the heart"
+    },
+    {
+      "title": "Epistle to Dr. Arbuthnot (opening)",
+      "author": "Alexander Pope",
+      "line": "Fire in each eye, and papers in each hand,",
+      "caesura_char": ",",
+      "post_caesura_token": " and",
+      "post_caesura_s2": -6.296,
+      "pre_context": " in each eye"
+    },
+    {
+      "title": "Ode to a Nightingale (stanza 1)",
+      "author": "John Keats",
+      "line": "Of beechen green, and shadows numberless,",
+      "caesura_char": ",",
+      "post_caesura_token": " and",
+      "post_caesura_s2": -6.415,
+      "pre_context": "echen green"
+    },
+    {
+      "title": "The Garden of Proserpine",
+      "author": "Algernon Charles Swinburne",
+      "line": "They drive adrift, and whither",
+      "caesura_char": ",",
+      "post_caesura_token": " and",
+      "post_caesura_s2": -6.444,
+      "pre_context": " drive adrift"
+    },
+    {
+      "title": "Soonest Mended",
+      "author": "John Ashbery",
+      "line": "survey, survey of the survey.",
+      "caesura_char": ",",
+      "post_caesura_token": " survey",
+      "post_caesura_s2": -6.479,
+      "pre_context": "survey"
+    },
+    {
+      "title": "The Tropics in New York",
+      "author": "Claude McKay",
+      "line": "And dewy dawns, and mystical blue skies",
+      "caesura_char": ",",
+      "post_caesura_token": " and",
+      "post_caesura_s2": -6.527,
+      "pre_context": "wy dawns"
+    },
+    {
+      "title": "A Noiseless Patient Spider",
+      "author": "Walt Whitman",
+      "line": "Ever unreeling them, ever tirelessly speeding them.",
+      "caesura_char": ",",
+      "post_caesura_token": " ever",
+      "post_caesura_s2": -6.623,
+      "pre_context": " unreeling them"
+    },
+    {
+      "title": "To Autumn",
+      "author": "John Keats",
+      "line": "Hedge-crickets sing; and now with treble soft",
+      "caesura_char": ";",
+      "post_caesura_token": " and",
+      "post_caesura_s2": -6.676,
+      "pre_context": "rickets sing"
+    },
+    {
+      "title": "Epistle to Dr. Arbuthnot (opening)",
+      "author": "Alexander Pope",
+      "line": "They rave, recite, and madden round the land.",
+      "caesura_char": ",",
+      "post_caesura_token": " and",
+      "post_caesura_s2": -6.727,
+      "pre_context": " rave, recite"
+    },
+    {
+      "title": "Grodek",
+      "author": "Georg Trakl",
+      "line": "Sterbende Krieger, die wilde Klage",
+      "caesura_char": ",",
+      "post_caesura_token": " die",
+      "post_caesura_s2": -6.732,
+      "pre_context": "bende Krieger"
+    },
+    {
+      "title": "Kubla Khan (opening stanzas)",
+      "author": "Samuel Taylor Coleridge",
+      "line": "Where Alph, the sacred river, ran",
+      "caesura_char": ",",
+      "post_caesura_token": " the",
+      "post_caesura_s2": -6.787,
+      "pre_context": "Where Alph"
+    }
+  ]
+}
