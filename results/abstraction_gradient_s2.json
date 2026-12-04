@@ -1,0 +1,1071 @@
+{
+  "summary_by_level": {
+    "1_super_abstract": {
+      "n": 196,
+      "mean_s2": 1.262392857142857,
+      "std_s2": 3.8514762062130985,
+      "pos_ratio": 0.5663265306122449,
+      "prose_n": 0,
+      "prose_mean_s2": NaN,
+      "sample_tokens": [
+        "everywhere",
+        "eternity",
+        "eternal",
+        "Eternal",
+        "never",
+        "Everything",
+        "particular",
+        "everything",
+        "truth",
+        "Truth",
+        "Infinite",
+        "nothing",
+        "being",
+        "reality",
+        "substance",
+        "absolute",
+        "void",
+        "Never",
+        "essence",
+        "infinite"
+      ],
+      "top_examples": [
+        [
+          "always",
+          14.3854,
+          "I Know a Man",
+          "\n"
+        ],
+        [
+          "Eternity",
+          13.5142,
+          "The World",
+          " a"
+        ],
+        [
+          "everything",
+          13.0129,
+          "Instagram Poem 1 (minimalist, contempora",
+          "\n"
+        ],
+        [
+          "everywhere",
+          11.468,
+          "Ghazal of the Better-Unbegun",
+          " I"
+        ],
+        [
+          "nothing",
+          10.2227,
+          "Nursery Rhymes (compilation)",
+          " is"
+        ],
+        [
+          "never",
+          9.184,
+          "The Raven (opening stanzas)",
+          "\u2014"
+        ],
+        [
+          "nothing",
+          8.8502,
+          "Field Notes for Living (Synthetic proced",
+          " down"
+        ],
+        [
+          "never",
+          8.663,
+          "Bluebird",
+          "and"
+        ],
+        [
+          "being",
+          8.4985,
+          "God's Grandeur",
+          " nor"
+        ],
+        [
+          "Eternal",
+          8.481,
+          "Caedmon's Hymn (modern prose translation",
+          ","
+        ]
+      ]
+    },
+    "2_abstract_emotional": {
+      "n": 305,
+      "mean_s2": 0.89284,
+      "std_s2": 4.218660626434215,
+      "pos_ratio": 0.49508196721311476,
+      "prose_n": 0,
+      "prose_mean_s2": NaN,
+      "sample_tokens": [
+        "pain",
+        "grief",
+        "anguish",
+        "Love",
+        "happiness",
+        "delight",
+        "wonder",
+        "passion",
+        "bitterness",
+        "death",
+        "envy",
+        "Hope",
+        "Happiness",
+        "loneliness",
+        "shame",
+        "pity",
+        "desire",
+        "longing",
+        "sadness",
+        "beauty"
+      ],
+      "top_examples": [
+        [
+          "Despair",
+          17.187,
+          "Inversnaid",
+          " and"
+        ],
+        [
+          "anguish",
+          15.6544,
+          "For a Venetian Pastoral by Giorgione",
+          " example"
+        ],
+        [
+          "loneliness",
+          15.1371,
+          "Paean to Place (excerpt)",
+          " her"
+        ],
+        [
+          "grief",
+          13.128,
+          "Synthetic Pantoum (\u03b1 inheritance test)",
+          " the"
+        ],
+        [
+          "Death",
+          12.8561,
+          "Because I could not stop for Death",
+          " a"
+        ],
+        [
+          "Death",
+          12.8561,
+          "Because I could not stop for Death",
+          " a"
+        ],
+        [
+          "grief",
+          11.5783,
+          "Even the Rain",
+          " a"
+        ],
+        [
+          "envy",
+          10.9425,
+          "On My First Son",
+          " have"
+        ],
+        [
+          "hope",
+          10.9171,
+          "On My First Son",
+          " for"
+        ],
+        [
+          "Pride",
+          10.5188,
+          "Proverbs of Hell (excerpt from Marriage ",
+          " the"
+        ]
+      ]
+    },
+    "3_abstract_conceptual": {
+      "n": 1125,
+      "mean_s2": -0.2936265777777778,
+      "std_s2": 3.718132327791862,
+      "pos_ratio": 0.3751111111111111,
+      "prose_n": 3,
+      "prose_mean_s2": -1.4376,
+      "sample_tokens": [
+        "heaven",
+        "air",
+        "sin",
+        "History",
+        "memory",
+        "Spirit",
+        "water",
+        "music",
+        "Summer",
+        "World",
+        "fire",
+        "world",
+        "soul",
+        "future",
+        "time",
+        "earth",
+        "winter",
+        "night",
+        "fate",
+        "Music"
+      ],
+      "top_examples": [
+        [
+          "Music",
+          17.2452,
+          "The Eve of St. Agnes (stanzas 1-5)",
+          " he"
+        ],
+        [
+          "light",
+          13.7517,
+          "Diamond Concrete Poem (shape poem)",
+          "\n"
+        ],
+        [
+          "Time",
+          12.2989,
+          "The Love Song of J. Alfred Prufrock (mid",
+          "\n"
+        ],
+        [
+          "air",
+          11.0148,
+          "Even the Rain",
+          "\n"
+        ],
+        [
+          "day",
+          10.6865,
+          "Constantly Risking Absurdity",
+          " the"
+        ],
+        [
+          "Day",
+          10.6401,
+          "S+7: Genesis (N+7 variant)",
+          " to"
+        ],
+        [
+          "water",
+          10.5837,
+          "S+7: Genesis (N+7 variant)",
+          " def"
+        ],
+        [
+          "history",
+          10.4991,
+          "At the Bomb Testing Site",
+          " the"
+        ],
+        [
+          "art",
+          10.2687,
+          "A Red, Red Rose",
+          " as"
+        ],
+        [
+          "spring",
+          10.0229,
+          "anyone lived in a pretty how town",
+          "("
+        ]
+      ]
+    },
+    "4_concrete_generic": {
+      "n": 1096,
+      "mean_s2": -0.849091697080292,
+      "std_s2": 3.5734845756969182,
+      "pos_ratio": 0.34306569343065696,
+      "prose_n": 2,
+      "prose_mean_s2": -5.291650000000001,
+      "sample_tokens": [
+        "River",
+        "wine",
+        "Head",
+        "Wine",
+        "seed",
+        "sun",
+        "plant",
+        "face",
+        "Sun",
+        "shore",
+        "branch",
+        "mountain",
+        "flame",
+        "Eye",
+        "book",
+        "peak",
+        "Cloud",
+        "bird",
+        "Rain",
+        "skin"
+      ],
+      "top_examples": [
+        [
+          "Cloud",
+          16.284,
+          "Crossing Brooklyn Ferry (opening)",
+          "\n"
+        ],
+        [
+          "moon",
+          14.9029,
+          "The Listeners",
+          " door"
+        ],
+        [
+          "flame",
+          13.3163,
+          "God's Grandeur",
+          " be"
+        ],
+        [
+          "word",
+          13.0508,
+          "Night Sky with Exit Wounds (excerpt)",
+          " begg"
+        ],
+        [
+          "door",
+          12.3256,
+          "One Art",
+          " things"
+        ],
+        [
+          "moon",
+          12.1966,
+          "Villanelle of the Unsaid",
+          "',"
+        ],
+        [
+          "road",
+          11.1208,
+          "Black Stone Lying on a White Stone",
+          " strength"
+        ],
+        [
+          "cloud",
+          10.9975,
+          "The Periodic Table (elegy)",
+          ","
+        ],
+        [
+          "sand",
+          9.9582,
+          "Calypso",
+          " "
+        ],
+        [
+          "wind",
+          9.874,
+          "Tonight I Can Write (excerpt)",
+          " is"
+        ]
+      ]
+    },
+    "5_concrete_specific": {
+      "n": 209,
+      "mean_s2": 1.8160732057416267,
+      "std_s2": 4.027842829336357,
+      "pos_ratio": 0.6555023923444976,
+      "prose_n": 0,
+      "prose_mean_s2": NaN,
+      "sample_tokens": [
+        "clay",
+        "whale",
+        "honey",
+        "moss",
+        "frost",
+        "Silver",
+        "apple",
+        "mole",
+        "deer",
+        "oak",
+        "creek",
+        "Iron",
+        "fog",
+        "Mist",
+        "Steel",
+        "mist",
+        "stream",
+        "Emerald",
+        "iron",
+        "amber"
+      ],
+      "top_examples": [
+        [
+          "raven",
+          15.8286,
+          "Edgar Allan Poe",
+          "le"
+        ],
+        [
+          "whale",
+          13.9973,
+          "Patterns",
+          " a"
+        ],
+        [
+          "frost",
+          13.2768,
+          "Quiet Night Thoughts (literal trans.)",
+          "'s"
+        ],
+        [
+          "ash",
+          11.2698,
+          "A Dialogue of Self and Soul (Part I)",
+          "aign"
+        ],
+        [
+          "Frost",
+          10.8201,
+          "The Darkling Thrush",
+          " I"
+        ],
+        [
+          "oak",
+          10.2739,
+          "Soliloquy of the Spanish Cloister",
+          " to"
+        ],
+        [
+          "ash",
+          10.1239,
+          "The Battle of Maldon (excerpt, trans. E.",
+          " sword"
+        ],
+        [
+          "worm",
+          9.9132,
+          "Proverbs of Hell (excerpt from Marriage ",
+          "thro"
+        ],
+        [
+          "fog",
+          9.6469,
+          "Paean to Place (excerpt)",
+          " and"
+        ],
+        [
+          "spider",
+          9.6016,
+          "A Noiseless Patient Spider",
+          ","
+        ]
+      ]
+    }
+  },
+  "era_abstraction_index": {
+    "romantic": {
+      "abstraction_score": 2.7237354085603114,
+      "total_classified": 257,
+      "counts": {
+        "1_super_abstract": 14,
+        "2_abstract_emotional": 36,
+        "3_abstract_conceptual": 89,
+        "4_concrete_generic": 101,
+        "5_concrete_specific": 17
+      }
+    },
+    "19th_century": {
+      "abstraction_score": 2.6099290780141846,
+      "total_classified": 141,
+      "counts": {
+        "1_super_abstract": 12,
+        "2_abstract_emotional": 9,
+        "3_abstract_conceptual": 41,
+        "4_concrete_generic": 70,
+        "5_concrete_specific": 9
+      }
+    },
+    "modernist": {
+      "abstraction_score": 2.44311377245509,
+      "total_classified": 167,
+      "counts": {
+        "1_super_abstract": 3,
+        "2_abstract_emotional": 12,
+        "3_abstract_conceptual": 64,
+        "4_concrete_generic": 65,
+        "5_concrete_specific": 23
+      }
+    },
+    "beat": {
+      "abstraction_score": 2.7857142857142856,
+      "total_classified": 28,
+      "counts": {
+        "1_super_abstract": 2,
+        "2_abstract_emotional": 4,
+        "3_abstract_conceptual": 9,
+        "4_concrete_generic": 12,
+        "5_concrete_specific": 1
+      }
+    },
+    "confessional": {
+      "abstraction_score": 2.607142857142857,
+      "total_classified": 28,
+      "counts": {
+        "1_super_abstract": 3,
+        "2_abstract_emotional": 1,
+        "3_abstract_conceptual": 6,
+        "4_concrete_generic": 18,
+        "5_concrete_specific": 0
+      }
+    },
+    "mid_century": {
+      "abstraction_score": 2.7,
+      "total_classified": 30,
+      "counts": {
+        "1_super_abstract": 3,
+        "2_abstract_emotional": 1,
+        "3_abstract_conceptual": 11,
+        "4_concrete_generic": 14,
+        "5_concrete_specific": 1
+      }
+    },
+    "new_york_school": {
+      "abstraction_score": 2.92,
+      "total_classified": 125,
+      "counts": {
+        "1_super_abstract": 13,
+        "2_abstract_emotional": 11,
+        "3_abstract_conceptual": 60,
+        "4_concrete_generic": 35,
+        "5_concrete_specific": 6
+      }
+    },
+    "language": {
+      "abstraction_score": 2.857142857142857,
+      "total_classified": 28,
+      "counts": {
+        "1_super_abstract": 3,
+        "2_abstract_emotional": 0,
+        "3_abstract_conceptual": 16,
+        "4_concrete_generic": 8,
+        "5_concrete_specific": 1
+      }
+    },
+    "contemporary": {
+      "abstraction_score": 2.723529411764706,
+      "total_classified": 170,
+      "counts": {
+        "1_super_abstract": 19,
+        "2_abstract_emotional": 10,
+        "3_abstract_conceptual": 58,
+        "4_concrete_generic": 71,
+        "5_concrete_specific": 12
+      }
+    },
+    "harlem_renaissance": {
+      "abstraction_score": 2.52,
+      "total_classified": 50,
+      "counts": {
+        "1_super_abstract": 2,
+        "2_abstract_emotional": 3,
+        "3_abstract_conceptual": 17,
+        "4_concrete_generic": 25,
+        "5_concrete_specific": 3
+      }
+    },
+    "oulipo": {
+      "abstraction_score": 2.760869565217391,
+      "total_classified": 46,
+      "counts": {
+        "1_super_abstract": 5,
+        "2_abstract_emotional": 2,
+        "3_abstract_conceptual": 20,
+        "4_concrete_generic": 15,
+        "5_concrete_specific": 4
+      }
+    },
+    "surrealist": {
+      "abstraction_score": 2.654320987654321,
+      "total_classified": 81,
+      "counts": {
+        "1_super_abstract": 8,
+        "2_abstract_emotional": 2,
+        "3_abstract_conceptual": 29,
+        "4_concrete_generic": 38,
+        "5_concrete_specific": 4
+      }
+    },
+    "german_expressionist": {
+      "abstraction_score": 2.260869565217391,
+      "total_classified": 23,
+      "counts": {
+        "1_super_abstract": 1,
+        "2_abstract_emotional": 0,
+        "3_abstract_conceptual": 8,
+        "4_concrete_generic": 9,
+        "5_concrete_specific": 5
+      }
+    },
+    "victorian": {
+      "abstraction_score": 2.7317880794701987,
+      "total_classified": 302,
+      "counts": {
+        "1_super_abstract": 11,
+        "2_abstract_emotional": 48,
+        "3_abstract_conceptual": 116,
+        "4_concrete_generic": 103,
+        "5_concrete_specific": 24
+      }
+    },
+    "haiku": {
+      "abstraction_score": 2.4444444444444446,
+      "total_classified": 27,
+      "counts": {
+        "1_super_abstract": 0,
+        "2_abstract_emotional": 1,
+        "3_abstract_conceptual": 15,
+        "4_concrete_generic": 6,
+        "5_concrete_specific": 5
+      }
+    },
+    "ancient": {
+      "abstraction_score": 2.7058823529411766,
+      "total_classified": 17,
+      "counts": {
+        "1_super_abstract": 2,
+        "2_abstract_emotional": 1,
+        "3_abstract_conceptual": 5,
+        "4_concrete_generic": 8,
+        "5_concrete_specific": 1
+      }
+    },
+    "prose_poetry": {
+      "abstraction_score": 2.8405797101449277,
+      "total_classified": 69,
+      "counts": {
+        "1_super_abstract": 7,
+        "2_abstract_emotional": 7,
+        "3_abstract_conceptual": 28,
+        "4_concrete_generic": 22,
+        "5_concrete_specific": 5
+      }
+    },
+    "ballad": {
+      "abstraction_score": 2.909090909090909,
+      "total_classified": 22,
+      "counts": {
+        "1_super_abstract": 4,
+        "2_abstract_emotional": 3,
+        "3_abstract_conceptual": 3,
+        "4_concrete_generic": 11,
+        "5_concrete_specific": 1
+      }
+    },
+    "song_lyrics": {
+      "abstraction_score": 2.625,
+      "total_classified": 24,
+      "counts": {
+        "1_super_abstract": 0,
+        "2_abstract_emotional": 3,
+        "3_abstract_conceptual": 11,
+        "4_concrete_generic": 8,
+        "5_concrete_specific": 2
+      }
+    },
+    "nursery_rhyme": {
+      "abstraction_score": 2.7333333333333334,
+      "total_classified": 15,
+      "counts": {
+        "1_super_abstract": 2,
+        "2_abstract_emotional": 1,
+        "3_abstract_conceptual": 5,
+        "4_concrete_generic": 5,
+        "5_concrete_specific": 2
+      }
+    },
+    "metaphysical": {
+      "abstraction_score": 3.0806451612903225,
+      "total_classified": 62,
+      "counts": {
+        "1_super_abstract": 4,
+        "2_abstract_emotional": 15,
+        "3_abstract_conceptual": 28,
+        "4_concrete_generic": 12,
+        "5_concrete_specific": 3
+      }
+    },
+    "early_modern": {
+      "abstraction_score": 3.0933333333333333,
+      "total_classified": 75,
+      "counts": {
+        "1_super_abstract": 4,
+        "2_abstract_emotional": 22,
+        "3_abstract_conceptual": 29,
+        "4_concrete_generic": 17,
+        "5_concrete_specific": 3
+      }
+    },
+    "spoken_word": {
+      "abstraction_score": 2.5833333333333335,
+      "total_classified": 12,
+      "counts": {
+        "1_super_abstract": 2,
+        "2_abstract_emotional": 0,
+        "3_abstract_conceptual": 2,
+        "4_concrete_generic": 7,
+        "5_concrete_specific": 1
+      }
+    },
+    "found_poetry": {
+      "abstraction_score": 2.8055555555555554,
+      "total_classified": 36,
+      "counts": {
+        "1_super_abstract": 2,
+        "2_abstract_emotional": 3,
+        "3_abstract_conceptual": 18,
+        "4_concrete_generic": 12,
+        "5_concrete_specific": 1
+      }
+    },
+    "fixed_form": {
+      "abstraction_score": 2.871794871794872,
+      "total_classified": 39,
+      "counts": {
+        "1_super_abstract": 3,
+        "2_abstract_emotional": 6,
+        "3_abstract_conceptual": 15,
+        "4_concrete_generic": 13,
+        "5_concrete_specific": 2
+      }
+    },
+    "cliche_control": {
+      "abstraction_score": 2.9423076923076925,
+      "total_classified": 52,
+      "counts": {
+        "1_super_abstract": 4,
+        "2_abstract_emotional": 8,
+        "3_abstract_conceptual": 25,
+        "4_concrete_generic": 11,
+        "5_concrete_specific": 4
+      }
+    },
+    "18th_century": {
+      "abstraction_score": 2.7804878048780486,
+      "total_classified": 41,
+      "counts": {
+        "1_super_abstract": 1,
+        "2_abstract_emotional": 5,
+        "3_abstract_conceptual": 20,
+        "4_concrete_generic": 14,
+        "5_concrete_specific": 1
+      }
+    },
+    "biblical": {
+      "abstraction_score": 2.7246376811594204,
+      "total_classified": 69,
+      "counts": {
+        "1_super_abstract": 1,
+        "2_abstract_emotional": 7,
+        "3_abstract_conceptual": 35,
+        "4_concrete_generic": 24,
+        "5_concrete_specific": 2
+      }
+    },
+    "latin_american": {
+      "abstraction_score": 2.4761904761904763,
+      "total_classified": 21,
+      "counts": {
+        "1_super_abstract": 2,
+        "2_abstract_emotional": 0,
+        "3_abstract_conceptual": 5,
+        "4_concrete_generic": 13,
+        "5_concrete_specific": 1
+      }
+    },
+    "black_arts": {
+      "abstraction_score": 2.727272727272727,
+      "total_classified": 11,
+      "counts": {
+        "1_super_abstract": 0,
+        "2_abstract_emotional": 1,
+        "3_abstract_conceptual": 6,
+        "4_concrete_generic": 4,
+        "5_concrete_specific": 0
+      }
+    },
+    "imagist": {
+      "abstraction_score": 1.9285714285714286,
+      "total_classified": 14,
+      "counts": {
+        "1_super_abstract": 0,
+        "2_abstract_emotional": 0,
+        "3_abstract_conceptual": 2,
+        "4_concrete_generic": 9,
+        "5_concrete_specific": 3
+      }
+    },
+    "parody_original": {
+      "abstraction_score": 2.888888888888889,
+      "total_classified": 18,
+      "counts": {
+        "1_super_abstract": 2,
+        "2_abstract_emotional": 2,
+        "3_abstract_conceptual": 8,
+        "4_concrete_generic": 4,
+        "5_concrete_specific": 2
+      }
+    },
+    "parody": {
+      "abstraction_score": 2.5,
+      "total_classified": 14,
+      "counts": {
+        "1_super_abstract": 0,
+        "2_abstract_emotional": 1,
+        "3_abstract_conceptual": 5,
+        "4_concrete_generic": 8,
+        "5_concrete_specific": 0
+      }
+    },
+    "classical_chinese": {
+      "abstraction_score": 1.84,
+      "total_classified": 25,
+      "counts": {
+        "1_super_abstract": 0,
+        "2_abstract_emotional": 0,
+        "3_abstract_conceptual": 3,
+        "4_concrete_generic": 15,
+        "5_concrete_specific": 7
+      }
+    },
+    "persian": {
+      "abstraction_score": 2.35,
+      "total_classified": 20,
+      "counts": {
+        "1_super_abstract": 0,
+        "2_abstract_emotional": 0,
+        "3_abstract_conceptual": 10,
+        "4_concrete_generic": 7,
+        "5_concrete_specific": 3
+      }
+    },
+    "japanese_classical": {
+      "abstraction_score": 2.5,
+      "total_classified": 6,
+      "counts": {
+        "1_super_abstract": 0,
+        "2_abstract_emotional": 0,
+        "3_abstract_conceptual": 4,
+        "4_concrete_generic": 1,
+        "5_concrete_specific": 1
+      }
+    },
+    "limerick": {
+      "abstraction_score": 3.5555555555555554,
+      "total_classified": 9,
+      "counts": {
+        "1_super_abstract": 3,
+        "2_abstract_emotional": 0,
+        "3_abstract_conceptual": 5,
+        "4_concrete_generic": 1,
+        "5_concrete_specific": 0
+      }
+    },
+    "old_english": {
+      "abstraction_score": 2.625,
+      "total_classified": 24,
+      "counts": {
+        "1_super_abstract": 1,
+        "2_abstract_emotional": 2,
+        "3_abstract_conceptual": 12,
+        "4_concrete_generic": 5,
+        "5_concrete_specific": 4
+      }
+    },
+    "protest_political": {
+      "abstraction_score": 2.3636363636363638,
+      "total_classified": 11,
+      "counts": {
+        "1_super_abstract": 0,
+        "2_abstract_emotional": 0,
+        "3_abstract_conceptual": 4,
+        "4_concrete_generic": 7,
+        "5_concrete_specific": 0
+      }
+    },
+    "ghazal": {
+      "abstraction_score": 3.076923076923077,
+      "total_classified": 26,
+      "counts": {
+        "1_super_abstract": 4,
+        "2_abstract_emotional": 0,
+        "3_abstract_conceptual": 17,
+        "4_concrete_generic": 4,
+        "5_concrete_specific": 1
+      }
+    },
+    "war_poetry": {
+      "abstraction_score": 2.7142857142857144,
+      "total_classified": 28,
+      "counts": {
+        "1_super_abstract": 1,
+        "2_abstract_emotional": 3,
+        "3_abstract_conceptual": 12,
+        "4_concrete_generic": 11,
+        "5_concrete_specific": 1
+      }
+    },
+    "postcolonial": {
+      "abstraction_score": 2.64,
+      "total_classified": 75,
+      "counts": {
+        "1_super_abstract": 4,
+        "2_abstract_emotional": 5,
+        "3_abstract_conceptual": 29,
+        "4_concrete_generic": 34,
+        "5_concrete_specific": 3
+      }
+    },
+    "dramatic_monologue": {
+      "abstraction_score": 2.7488372093023257,
+      "total_classified": 215,
+      "counts": {
+        "1_super_abstract": 10,
+        "2_abstract_emotional": 30,
+        "3_abstract_conceptual": 82,
+        "4_concrete_generic": 82,
+        "5_concrete_specific": 11
+      }
+    },
+    "elegy": {
+      "abstraction_score": 2.7971014492753623,
+      "total_classified": 69,
+      "counts": {
+        "1_super_abstract": 5,
+        "2_abstract_emotional": 9,
+        "3_abstract_conceptual": 27,
+        "4_concrete_generic": 23,
+        "5_concrete_specific": 5
+      }
+    },
+    "clerihew": {
+      "abstraction_score": 3.5,
+      "total_classified": 6,
+      "counts": {
+        "1_super_abstract": 3,
+        "2_abstract_emotional": 0,
+        "3_abstract_conceptual": 1,
+        "4_concrete_generic": 1,
+        "5_concrete_specific": 1
+      }
+    },
+    "double_dactyl": {
+      "abstraction_score": 3.2222222222222223,
+      "total_classified": 9,
+      "counts": {
+        "1_super_abstract": 1,
+        "2_abstract_emotional": 2,
+        "3_abstract_conceptual": 4,
+        "4_concrete_generic": 2,
+        "5_concrete_specific": 0
+      }
+    },
+    "ekphrastic": {
+      "abstraction_score": 2.742857142857143,
+      "total_classified": 105,
+      "counts": {
+        "1_super_abstract": 8,
+        "2_abstract_emotional": 16,
+        "3_abstract_conceptual": 32,
+        "4_concrete_generic": 39,
+        "5_concrete_specific": 10
+      }
+    },
+    "villanelle": {
+      "abstraction_score": 2.96,
+      "total_classified": 25,
+      "counts": {
+        "1_super_abstract": 5,
+        "2_abstract_emotional": 0,
+        "3_abstract_conceptual": 9,
+        "4_concrete_generic": 11,
+        "5_concrete_specific": 0
+      }
+    },
+    "pantoum": {
+      "abstraction_score": 2.9444444444444446,
+      "total_classified": 18,
+      "counts": {
+        "1_super_abstract": 2,
+        "2_abstract_emotional": 2,
+        "3_abstract_conceptual": 7,
+        "4_concrete_generic": 7,
+        "5_concrete_specific": 0
+      }
+    },
+    "triolet": {
+      "abstraction_score": 2.5714285714285716,
+      "total_classified": 7,
+      "counts": {
+        "1_super_abstract": 0,
+        "2_abstract_emotional": 1,
+        "3_abstract_conceptual": 4,
+        "4_concrete_generic": 0,
+        "5_concrete_specific": 2
+      }
+    },
+    "nonsense": {
+      "abstraction_score": 2.4285714285714284,
+      "total_classified": 14,
+      "counts": {
+        "1_super_abstract": 0,
+        "2_abstract_emotional": 1,
+        "3_abstract_conceptual": 4,
+        "4_concrete_generic": 9,
+        "5_concrete_specific": 0
+      }
+    },
+    "concrete": {
+      "abstraction_score": 2.1818181818181817,
+      "total_classified": 11,
+      "counts": {
+        "1_super_abstract": 0,
+        "2_abstract_emotional": 0,
+        "3_abstract_conceptual": 2,
+        "4_concrete_generic": 9,
+        "5_concrete_specific": 0
+      }
+    },
+    "procedural": {
+      "abstraction_score": 2.5714285714285716,
+      "total_classified": 28,
+      "counts": {
+        "1_super_abstract": 1,
+        "2_abstract_emotional": 1,
+        "3_abstract_conceptual": 14,
+        "4_concrete_generic": 9,
+        "5_concrete_specific": 3
+      }
+    },
+    "objectivist": {
+      "abstraction_score": 2.4444444444444446,
+      "total_classified": 36,
+      "counts": {
+        "1_super_abstract": 1,
+        "2_abstract_emotional": 2,
+        "3_abstract_conceptual": 14,
+        "4_concrete_generic": 14,
+        "5_concrete_specific": 5
+      }
+    },
+    "mystical": {
+      "abstraction_score": 3.393939393939394,
+      "total_classified": 33,
+      "counts": {
+        "1_super_abstract": 7,
+        "2_abstract_emotional": 6,
+        "3_abstract_conceptual": 14,
+        "4_concrete_generic": 5,
+        "5_concrete_specific": 1
+      }
+    }
+  }
+}
