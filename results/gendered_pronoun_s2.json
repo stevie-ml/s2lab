@@ -1,0 +1,1251 @@
+{
+  "overall_by_gender": {
+    "feminine": {
+      "n": 329,
+      "mean": -1.602,
+      "median": -2.287,
+      "std": 2.581,
+      "pos_pct": 20.1
+    },
+    "masculine": {
+      "n": 754,
+      "mean": -1.428,
+      "median": -1.893,
+      "std": 2.71,
+      "pos_pct": 20.0
+    },
+    "neutral_plural_or_nonbinary": {
+      "n": 363,
+      "mean": -1.137,
+      "median": -1.661,
+      "std": 3.134,
+      "pos_pct": 24.8
+    }
+  },
+  "by_token": {
+    "he": {
+      "n": 322,
+      "mean": -1.312,
+      "median": -1.751,
+      "std": 2.738,
+      "pos_pct": 21.7
+    },
+    "her": {
+      "n": 182,
+      "mean": -1.653,
+      "median": -2.349,
+      "std": 2.442,
+      "pos_pct": 18.1
+    },
+    "hers": {
+      "n": 2,
+      "mean": 4.533,
+      "median": 4.533,
+      "std": 4.996,
+      "pos_pct": 100.0
+    },
+    "him": {
+      "n": 105,
+      "mean": -1.149,
+      "median": -1.647,
+      "std": 2.624,
+      "pos_pct": 20.0
+    },
+    "his": {
+      "n": 327,
+      "mean": -1.633,
+      "median": -2.074,
+      "std": 2.704,
+      "pos_pct": 18.3
+    },
+    "she": {
+      "n": 145,
+      "mean": -1.622,
+      "median": -2.287,
+      "std": 2.642,
+      "pos_pct": 21.4
+    },
+    "their": {
+      "n": 123,
+      "mean": -1.365,
+      "median": -1.875,
+      "std": 3.145,
+      "pos_pct": 21.1
+    },
+    "theirs": {
+      "n": 1,
+      "mean": 3.56,
+      "median": 3.56,
+      "std": 0.0,
+      "pos_pct": 100.0
+    },
+    "them": {
+      "n": 92,
+      "mean": -0.945,
+      "median": -1.276,
+      "std": 2.338,
+      "pos_pct": 23.9
+    },
+    "they": {
+      "n": 147,
+      "mean": -1.099,
+      "median": -1.879,
+      "std": 3.529,
+      "pos_pct": 27.9
+    }
+  },
+  "top_predicted_instead": {
+    "masculine": [
+      [
+        "the",
+        414
+      ],
+      [
+        "his",
+        297
+      ],
+      [
+        "he",
+        237
+      ],
+      [
+        ",",
+        111
+      ],
+      [
+        "a",
+        110
+      ],
+      [
+        "him",
+        92
+      ],
+      [
+        "",
+        91
+      ],
+      [
+        "i",
+        85
+      ],
+      [
+        "and",
+        84
+      ],
+      [
+        "it",
+        45
+      ]
+    ],
+    "neutral_plural_or_nonbinary": [
+      [
+        "the",
+        229
+      ],
+      [
+        "their",
+        84
+      ],
+      [
+        "they",
+        83
+      ],
+      [
+        "",
+        66
+      ],
+      [
+        "and",
+        53
+      ],
+      [
+        "a",
+        51
+      ],
+      [
+        "them",
+        46
+      ],
+      [
+        ",",
+        40
+      ],
+      [
+        "i",
+        36
+      ],
+      [
+        "it",
+        20
+      ]
+    ],
+    "feminine": [
+      [
+        "the",
+        155
+      ],
+      [
+        "her",
+        133
+      ],
+      [
+        "she",
+        91
+      ],
+      [
+        "i",
+        54
+      ],
+      [
+        "a",
+        51
+      ],
+      [
+        "and",
+        49
+      ],
+      [
+        "",
+        43
+      ],
+      [
+        ",",
+        28
+      ],
+      [
+        "my",
+        25
+      ],
+      [
+        "to",
+        22
+      ]
+    ]
+  },
+  "by_era": {
+    "romantic": {
+      "masculine": {
+        "n": 54,
+        "mean": -1.746,
+        "median": -2.597,
+        "std": 2.571,
+        "pos_pct": 20.4
+      },
+      "neutral_plural_or_nonbinary": {
+        "n": 25,
+        "mean": -2.603,
+        "median": -3.588,
+        "std": 2.536,
+        "pos_pct": 12.0
+      },
+      "feminine": {
+        "n": 18,
+        "mean": -1.963,
+        "median": -2.625,
+        "std": 2.563,
+        "pos_pct": 16.7
+      }
+    },
+    "19th_century": {
+      "masculine": {
+        "n": 60,
+        "mean": -1.402,
+        "median": -1.807,
+        "std": 2.213,
+        "pos_pct": 23.3
+      },
+      "neutral_plural_or_nonbinary": {
+        "n": 20,
+        "mean": 0.442,
+        "median": -0.147,
+        "std": 3.936,
+        "pos_pct": 45.0
+      },
+      "feminine": {
+        "n": 4,
+        "mean": -1.647,
+        "median": -1.571,
+        "std": 1.658,
+        "pos_pct": 25.0
+      }
+    },
+    "modernist": {
+      "masculine": {
+        "n": 26,
+        "mean": -1.872,
+        "median": -2.451,
+        "std": 2.602,
+        "pos_pct": 11.5
+      },
+      "neutral_plural_or_nonbinary": {
+        "n": 17,
+        "mean": -2.205,
+        "median": -2.16,
+        "std": 1.928,
+        "pos_pct": 17.6
+      },
+      "feminine": {
+        "n": 4,
+        "mean": -0.472,
+        "median": -1.754,
+        "std": 6.614,
+        "pos_pct": 50.0
+      }
+    },
+    "new_york_school": {
+      "neutral_plural_or_nonbinary": {
+        "n": 11,
+        "mean": -2.495,
+        "median": -2.8,
+        "std": 1.412,
+        "pos_pct": 0.0
+      },
+      "masculine": {
+        "n": 16,
+        "mean": -1.419,
+        "median": -1.882,
+        "std": 2.282,
+        "pos_pct": 31.2
+      },
+      "feminine": {
+        "n": 4,
+        "mean": -0.563,
+        "median": -0.583,
+        "std": 1.505,
+        "pos_pct": 50.0
+      }
+    },
+    "contemporary": {
+      "neutral_plural_or_nonbinary": {
+        "n": 33,
+        "mean": -1.67,
+        "median": -1.544,
+        "std": 2.271,
+        "pos_pct": 24.2
+      },
+      "masculine": {
+        "n": 16,
+        "mean": -1.612,
+        "median": -2.368,
+        "std": 2.831,
+        "pos_pct": 12.5
+      },
+      "feminine": {
+        "n": 27,
+        "mean": -2.038,
+        "median": -2.161,
+        "std": 1.739,
+        "pos_pct": 14.8
+      }
+    },
+    "surrealist": {
+      "feminine": {
+        "n": 9,
+        "mean": -1.735,
+        "median": -1.691,
+        "std": 1.449,
+        "pos_pct": 11.1
+      },
+      "neutral_plural_or_nonbinary": {
+        "n": 5,
+        "mean": -0.68,
+        "median": -1.499,
+        "std": 2.244,
+        "pos_pct": 20.0
+      },
+      "masculine": {
+        "n": 15,
+        "mean": -2.324,
+        "median": -2.447,
+        "std": 1.56,
+        "pos_pct": 13.3
+      }
+    },
+    "victorian": {
+      "masculine": {
+        "n": 57,
+        "mean": -1.198,
+        "median": -2.896,
+        "std": 4.476,
+        "pos_pct": 21.1
+      },
+      "neutral_plural_or_nonbinary": {
+        "n": 36,
+        "mean": -0.117,
+        "median": -0.682,
+        "std": 4.072,
+        "pos_pct": 38.9
+      },
+      "feminine": {
+        "n": 24,
+        "mean": -1.73,
+        "median": -2.179,
+        "std": 2.076,
+        "pos_pct": 20.8
+      }
+    },
+    "prose_poetry": {
+      "feminine": {
+        "n": 10,
+        "mean": -0.795,
+        "median": -1.349,
+        "std": 2.403,
+        "pos_pct": 40.0
+      },
+      "masculine": {
+        "n": 45,
+        "mean": -1.521,
+        "median": -1.727,
+        "std": 1.649,
+        "pos_pct": 24.4
+      },
+      "neutral_plural_or_nonbinary": {
+        "n": 19,
+        "mean": -1.0,
+        "median": -1.352,
+        "std": 2.874,
+        "pos_pct": 26.3
+      }
+    },
+    "ballad": {
+      "feminine": {
+        "n": 15,
+        "mean": -1.273,
+        "median": -2.55,
+        "std": 4.148,
+        "pos_pct": 13.3
+      },
+      "neutral_plural_or_nonbinary": {
+        "n": 4,
+        "mean": -1.717,
+        "median": -2.737,
+        "std": 2.918,
+        "pos_pct": 25.0
+      },
+      "masculine": {
+        "n": 15,
+        "mean": -1.362,
+        "median": -2.153,
+        "std": 3.026,
+        "pos_pct": 26.7
+      }
+    },
+    "song_lyrics": {
+      "masculine": {
+        "n": 10,
+        "mean": -0.547,
+        "median": -0.825,
+        "std": 2.353,
+        "pos_pct": 20.0
+      },
+      "neutral_plural_or_nonbinary": {
+        "n": 1,
+        "mean": -0.356,
+        "median": -0.356,
+        "std": 0.0,
+        "pos_pct": 0.0
+      },
+      "feminine": {
+        "n": 16,
+        "mean": -1.684,
+        "median": -2.3,
+        "std": 2.341,
+        "pos_pct": 18.8
+      }
+    },
+    "metaphysical": {
+      "neutral_plural_or_nonbinary": {
+        "n": 6,
+        "mean": -0.318,
+        "median": -0.323,
+        "std": 2.872,
+        "pos_pct": 50.0
+      },
+      "masculine": {
+        "n": 19,
+        "mean": -1.59,
+        "median": -2.782,
+        "std": 2.7,
+        "pos_pct": 21.1
+      },
+      "feminine": {
+        "n": 2,
+        "mean": 7.172,
+        "median": 7.172,
+        "std": 6.259,
+        "pos_pct": 100.0
+      }
+    },
+    "early_modern": {
+      "neutral_plural_or_nonbinary": {
+        "n": 15,
+        "mean": -1.487,
+        "median": -1.292,
+        "std": 1.845,
+        "pos_pct": 20.0
+      },
+      "feminine": {
+        "n": 21,
+        "mean": -1.619,
+        "median": -2.695,
+        "std": 2.929,
+        "pos_pct": 28.6
+      },
+      "masculine": {
+        "n": 35,
+        "mean": -1.16,
+        "median": -1.631,
+        "std": 2.359,
+        "pos_pct": 28.6
+      }
+    },
+    "spoken_word": {
+      "neutral_plural_or_nonbinary": {
+        "n": 7,
+        "mean": -3.687,
+        "median": -4.097,
+        "std": 1.511,
+        "pos_pct": 0.0
+      },
+      "masculine": {
+        "n": 4,
+        "mean": -0.434,
+        "median": -1.643,
+        "std": 3.239,
+        "pos_pct": 25.0
+      }
+    },
+    "found_poetry": {
+      "masculine": {
+        "n": 7,
+        "mean": -3.272,
+        "median": -3.446,
+        "std": 1.361,
+        "pos_pct": 0.0
+      },
+      "neutral_plural_or_nonbinary": {
+        "n": 10,
+        "mean": -1.404,
+        "median": -2.098,
+        "std": 2.943,
+        "pos_pct": 10.0
+      }
+    },
+    "confessional": {
+      "feminine": {
+        "n": 8,
+        "mean": -2.383,
+        "median": -2.943,
+        "std": 1.969,
+        "pos_pct": 12.5
+      },
+      "neutral_plural_or_nonbinary": {
+        "n": 21,
+        "mean": -2.438,
+        "median": -3.139,
+        "std": 1.804,
+        "pos_pct": 4.8
+      },
+      "masculine": {
+        "n": 2,
+        "mean": -2.346,
+        "median": -2.346,
+        "std": 0.403,
+        "pos_pct": 0.0
+      }
+    },
+    "fixed_form": {
+      "masculine": {
+        "n": 3,
+        "mean": 2.968,
+        "median": 3.896,
+        "std": 4.458,
+        "pos_pct": 66.7
+      },
+      "neutral_plural_or_nonbinary": {
+        "n": 7,
+        "mean": -1.746,
+        "median": -2.116,
+        "std": 2.315,
+        "pos_pct": 14.3
+      },
+      "feminine": {
+        "n": 4,
+        "mean": -1.591,
+        "median": -1.667,
+        "std": 0.295,
+        "pos_pct": 0.0
+      }
+    },
+    "18th_century": {
+      "masculine": {
+        "n": 60,
+        "mean": -1.882,
+        "median": -1.557,
+        "std": 1.945,
+        "pos_pct": 8.3
+      },
+      "neutral_plural_or_nonbinary": {
+        "n": 11,
+        "mean": -1.419,
+        "median": -2.141,
+        "std": 2.83,
+        "pos_pct": 18.2
+      },
+      "feminine": {
+        "n": 1,
+        "mean": 2.572,
+        "median": 2.572,
+        "std": 0.0,
+        "pos_pct": 100.0
+      }
+    },
+    "biblical": {
+      "masculine": {
+        "n": 60,
+        "mean": -0.756,
+        "median": -0.547,
+        "std": 1.701,
+        "pos_pct": 13.3
+      },
+      "neutral_plural_or_nonbinary": {
+        "n": 16,
+        "mean": 0.636,
+        "median": 0.697,
+        "std": 2.577,
+        "pos_pct": 56.2
+      },
+      "feminine": {
+        "n": 5,
+        "mean": 0.452,
+        "median": 0.528,
+        "std": 3.174,
+        "pos_pct": 60.0
+      }
+    },
+    "latin_american": {
+      "feminine": {
+        "n": 15,
+        "mean": -1.361,
+        "median": -1.618,
+        "std": 2.554,
+        "pos_pct": 20.0
+      },
+      "neutral_plural_or_nonbinary": {
+        "n": 3,
+        "mean": -1.338,
+        "median": -1.433,
+        "std": 0.304,
+        "pos_pct": 0.0
+      },
+      "masculine": {
+        "n": 3,
+        "mean": -3.079,
+        "median": -2.978,
+        "std": 0.734,
+        "pos_pct": 0.0
+      }
+    },
+    "beat": {
+      "feminine": {
+        "n": 6,
+        "mean": -2.367,
+        "median": -2.648,
+        "std": 1.375,
+        "pos_pct": 0.0
+      },
+      "masculine": {
+        "n": 8,
+        "mean": -2.262,
+        "median": -2.336,
+        "std": 2.285,
+        "pos_pct": 12.5
+      },
+      "neutral_plural_or_nonbinary": {
+        "n": 2,
+        "mean": 9.93,
+        "median": 9.93,
+        "std": 8.678,
+        "pos_pct": 100.0
+      }
+    },
+    "german_expressionist": {
+      "feminine": {
+        "n": 2,
+        "mean": 3.301,
+        "median": 3.301,
+        "std": 5.65,
+        "pos_pct": 50.0
+      },
+      "masculine": {
+        "n": 9,
+        "mean": -2.01,
+        "median": -2.062,
+        "std": 1.856,
+        "pos_pct": 22.2
+      },
+      "neutral_plural_or_nonbinary": {
+        "n": 1,
+        "mean": 5.143,
+        "median": 5.143,
+        "std": 0.0,
+        "pos_pct": 100.0
+      }
+    },
+    "parody_original": {
+      "feminine": {
+        "n": 4,
+        "mean": -3.691,
+        "median": -3.622,
+        "std": 0.389,
+        "pos_pct": 0.0
+      },
+      "neutral_plural_or_nonbinary": {
+        "n": 1,
+        "mean": -0.99,
+        "median": -0.99,
+        "std": 0.0,
+        "pos_pct": 0.0
+      },
+      "masculine": {
+        "n": 14,
+        "mean": -2.3,
+        "median": -3.262,
+        "std": 3.23,
+        "pos_pct": 14.3
+      }
+    },
+    "parody": {
+      "masculine": {
+        "n": 16,
+        "mean": -1.685,
+        "median": -2.038,
+        "std": 3.085,
+        "pos_pct": 25.0
+      },
+      "feminine": {
+        "n": 1,
+        "mean": -3.914,
+        "median": -3.914,
+        "std": 0.0,
+        "pos_pct": 0.0
+      }
+    },
+    "oulipo": {
+      "masculine": {
+        "n": 18,
+        "mean": 0.9,
+        "median": -0.148,
+        "std": 3.584,
+        "pos_pct": 33.3
+      },
+      "neutral_plural_or_nonbinary": {
+        "n": 4,
+        "mean": -0.492,
+        "median": -0.013,
+        "std": 3.367,
+        "pos_pct": 50.0
+      }
+    },
+    "limerick": {
+      "neutral_plural_or_nonbinary": {
+        "n": 5,
+        "mean": -2.41,
+        "median": -3.103,
+        "std": 1.702,
+        "pos_pct": 0.0
+      },
+      "feminine": {
+        "n": 4,
+        "mean": -2.748,
+        "median": -2.868,
+        "std": 1.034,
+        "pos_pct": 0.0
+      },
+      "masculine": {
+        "n": 8,
+        "mean": -2.451,
+        "median": -2.72,
+        "std": 1.572,
+        "pos_pct": 12.5
+      }
+    },
+    "old_english": {
+      "masculine": {
+        "n": 26,
+        "mean": -2.297,
+        "median": -2.534,
+        "std": 1.995,
+        "pos_pct": 15.4
+      },
+      "neutral_plural_or_nonbinary": {
+        "n": 1,
+        "mean": -3.416,
+        "median": -3.416,
+        "std": 0.0,
+        "pos_pct": 0.0
+      }
+    },
+    "war_poetry": {
+      "neutral_plural_or_nonbinary": {
+        "n": 8,
+        "mean": -1.719,
+        "median": -1.96,
+        "std": 1.334,
+        "pos_pct": 12.5
+      },
+      "masculine": {
+        "n": 4,
+        "mean": -0.996,
+        "median": -1.509,
+        "std": 1.798,
+        "pos_pct": 25.0
+      },
+      "feminine": {
+        "n": 3,
+        "mean": -1.258,
+        "median": -1.571,
+        "std": 1.827,
+        "pos_pct": 33.3
+      }
+    },
+    "postcolonial": {
+      "feminine": {
+        "n": 5,
+        "mean": -1.515,
+        "median": -2.006,
+        "std": 1.539,
+        "pos_pct": 20.0
+      },
+      "masculine": {
+        "n": 4,
+        "mean": 1.11,
+        "median": -0.058,
+        "std": 4.619,
+        "pos_pct": 50.0
+      },
+      "neutral_plural_or_nonbinary": {
+        "n": 9,
+        "mean": -1.644,
+        "median": -1.627,
+        "std": 1.701,
+        "pos_pct": 11.1
+      }
+    },
+    "dramatic_monologue": {
+      "feminine": {
+        "n": 70,
+        "mean": -1.939,
+        "median": -2.395,
+        "std": 1.874,
+        "pos_pct": 14.3
+      },
+      "neutral_plural_or_nonbinary": {
+        "n": 19,
+        "mean": -1.291,
+        "median": -1.442,
+        "std": 2.19,
+        "pos_pct": 21.1
+      },
+      "masculine": {
+        "n": 31,
+        "mean": -0.75,
+        "median": -1.217,
+        "std": 3.576,
+        "pos_pct": 22.6
+      }
+    },
+    "elegy": {
+      "masculine": {
+        "n": 18,
+        "mean": -1.163,
+        "median": -1.268,
+        "std": 3.245,
+        "pos_pct": 27.8
+      },
+      "feminine": {
+        "n": 4,
+        "mean": -1.941,
+        "median": -2.916,
+        "std": 2.692,
+        "pos_pct": 25.0
+      },
+      "neutral_plural_or_nonbinary": {
+        "n": 3,
+        "mean": 0.751,
+        "median": 2.218,
+        "std": 3.176,
+        "pos_pct": 66.7
+      }
+    },
+    "ekphrastic": {
+      "masculine": {
+        "n": 15,
+        "mean": -1.103,
+        "median": -1.217,
+        "std": 2.494,
+        "pos_pct": 33.3
+      },
+      "feminine": {
+        "n": 13,
+        "mean": -2.316,
+        "median": -2.641,
+        "std": 1.855,
+        "pos_pct": 7.7
+      },
+      "neutral_plural_or_nonbinary": {
+        "n": 2,
+        "mean": -3.64,
+        "median": -3.64,
+        "std": 2.723,
+        "pos_pct": 0.0
+      }
+    },
+    "nonsense": {
+      "masculine": {
+        "n": 12,
+        "mean": -2.543,
+        "median": -2.517,
+        "std": 1.596,
+        "pos_pct": 8.3
+      },
+      "neutral_plural_or_nonbinary": {
+        "n": 4,
+        "mean": -1.397,
+        "median": -0.908,
+        "std": 1.413,
+        "pos_pct": 0.0
+      }
+    },
+    "objectivist": {
+      "neutral_plural_or_nonbinary": {
+        "n": 8,
+        "mean": 2.585,
+        "median": -0.204,
+        "std": 7.333,
+        "pos_pct": 37.5
+      },
+      "masculine": {
+        "n": 10,
+        "mean": -1.443,
+        "median": -1.926,
+        "std": 2.178,
+        "pos_pct": 30.0
+      },
+      "feminine": {
+        "n": 1,
+        "mean": 0.13,
+        "median": 0.13,
+        "std": 0.0,
+        "pos_pct": 100.0
+      }
+    },
+    "plague_poetry": {
+      "neutral_plural_or_nonbinary": {
+        "n": 4,
+        "mean": 0.746,
+        "median": 1.067,
+        "std": 2.01,
+        "pos_pct": 75.0
+      },
+      "masculine": {
+        "n": 8,
+        "mean": -2.341,
+        "median": -2.16,
+        "std": 2.642,
+        "pos_pct": 12.5
+      },
+      "feminine": {
+        "n": 1,
+        "mean": 7.931,
+        "median": 7.931,
+        "std": 0.0,
+        "pos_pct": 100.0
+      }
+    }
+  },
+  "top_she_surprises": [
+    {
+      "title": "The Wife of Usher's Well",
+      "author": "Traditional (Scottish ballad)",
+      "era": "ballad",
+      "token": "she",
+      "s2": 12.0694,
+      "context": "",
+      "top3_alts": [
+        "were",
+        "had",
+        "are"
+      ]
+    },
+    {
+      "title": "A Hymn of the Nativity (opening)",
+      "author": "Richard Crashaw",
+      "era": "metaphysical",
+      "token": "she",
+      "s2": 11.5981,
+      "context": ", we",
+      "top3_alts": [
+        "'re",
+        "'ll",
+        "have"
+      ]
+    },
+    {
+      "title": "Susie Asado",
+      "author": "Gertrude Stein",
+      "era": "modernist",
+      "token": "hers",
+      "s2": 8.0653,
+      "context": " means slips slips",
+      "top3_alts": [
+        ".",
+        "",
+        "slips"
+      ]
+    },
+    {
+      "title": "A Litany in Time of Plague",
+      "author": "Thomas Nashe",
+      "era": "plague_poetry",
+      "token": "her",
+      "s2": 7.9312,
+      "context": "",
+      "top3_alts": [
+        "rett",
+        "re",
+        "ren"
+      ]
+    },
+    {
+      "title": "Mann und Frau gehn durch die Krebsbaracke (trans. Ward)",
+      "author": "Gottfried Benn",
+      "era": "german_expressionist",
+      "token": "her",
+      "s2": 7.2962,
+      "context": "",
+      "top3_alts": [
+        "\"",
+        "'",
+        "i"
+      ]
+    },
+    {
+      "title": "Ode to My Socks",
+      "author": "Pablo Neruda",
+      "era": "latin_american",
+      "token": "her",
+      "s2": 6.2906,
+      "context": "with her sheep",
+      "top3_alts": [
+        "skin",
+        "'s",
+        ""
+      ]
+    },
+    {
+      "title": "Rubaiyat of Omar Khayyam (stanzas 11\u201314)",
+      "author": "Omar Khayyam (trans. FitzGerald, 1859)",
+      "era": "persian",
+      "token": "her",
+      "s2": 6.0901,
+      "context": "",
+      "top3_alts": [
+        "land",
+        "the",
+        "asphalt"
+      ]
+    },
+    {
+      "title": "From Ten Thousand Lives: Three Portraits",
+      "author": "Ko Un (trans. Brother Anthony of Taiz\u00e9)",
+      "era": "korean_modernist",
+      "token": "her",
+      "s2": 4.6275,
+      "context": "",
+      "top3_alts": [
+        "if",
+        "though",
+        "now"
+      ]
+    },
+    {
+      "title": "The Stranger (prose poem, translated)",
+      "author": "Charles Baudelaire",
+      "era": "prose_poetry",
+      "token": "her",
+      "s2": 4.591,
+      "context": "",
+      "top3_alts": [
+        "beaut",
+        "i",
+        "yes"
+      ]
+    },
+    {
+      "title": "Porphyria's Lover",
+      "author": "Robert Browning",
+      "era": "dramatic_monologue",
+      "token": "she",
+      "s2": 4.5883,
+      "context": "",
+      "top3_alts": [
+        "",
+        ",",
+        "so"
+      ]
+    }
+  ],
+  "top_he_surprises": [
+    {
+      "title": "God's Grandeur",
+      "author": "Gerard Manley Hopkins",
+      "era": "victorian",
+      "token": "his",
+      "s2": 18.2394,
+      "context": " now not reck",
+      "top3_alts": [
+        "lessly",
+        "on",
+        "lessness"
+      ]
+    },
+    {
+      "title": "Heritage (opening)",
+      "author": "Countee Cullen",
+      "era": "harlem_renaissance",
+      "token": "his",
+      "s2": 11.8119,
+      "context": "From the scenes",
+      "top3_alts": [
+        "of",
+        "in",
+        "where"
+      ]
+    },
+    {
+      "title": "Eunoia: Chapter E (excerpt)",
+      "author": "Christian B\u00f6k",
+      "era": "oulipo",
+      "token": "he",
+      "s2": 11.1243,
+      "context": ". Even ens",
+      "top3_alts": [
+        "n",
+        "con",
+        "ign"
+      ]
+    },
+    {
+      "title": "The Hound of Heaven (opening)",
+      "author": "Francis Thompson",
+      "era": "victorian",
+      "token": "him",
+      "s2": 9.6287,
+      "context": " fled",
+      "top3_alts": [
+        "to",
+        "the",
+        "from"
+      ]
+    },
+    {
+      "title": "Hound of Heaven (opening)",
+      "author": "Francis Thompson",
+      "era": "victorian",
+      "token": "him",
+      "s2": 9.6287,
+      "context": "",
+      "top3_alts": [
+        "to",
+        "the",
+        "from"
+      ]
+    },
+    {
+      "title": "The Hound of Heaven (opening)",
+      "author": "Francis Thompson",
+      "era": "victorian",
+      "token": "him",
+      "s2": 9.6287,
+      "context": "",
+      "top3_alts": [
+        "to",
+        "the",
+        "from"
+      ]
+    },
+    {
+      "title": "Gerontion",
+      "author": "T.S. Eliot",
+      "era": "dramatic_monologue",
+      "token": "he",
+      "s2": 9.4206,
+      "context": "",
+      "top3_alts": [
+        "",
+        "nor",
+        "but"
+      ]
+    },
+    {
+      "title": "An Essay on Criticism (opening)",
+      "author": "Alexander Pope",
+      "era": "18th_century",
+      "token": "he",
+      "s2": 8.268,
+      "context": " must alike from",
+      "top3_alts": [
+        "the",
+        "time",
+        "their"
+      ]
+    },
+    {
+      "title": "The Love Song of J. Alfred Prufrock (middle)",
+      "author": "T.S. Eliot",
+      "era": "dramatic_monologue",
+      "token": "his",
+      "s2": 8.0878,
+      "context": "",
+      "top3_alts": [
+        "dare",
+        "can",
+        "long"
+      ]
+    },
+    {
+      "title": "On His Blindness",
+      "author": "John Milton",
+      "era": "victorian",
+      "token": "his",
+      "s2": 7.6597,
+      "context": " him best.",
+      "top3_alts": [
+        "",
+        "",
+        "and"
+      ]
+    }
+  ],
+  "rank_distribution_by_gender": {
+    "masculine": {
+      "rank_21+": 98,
+      "rank_6_20": 129,
+      "rank_2_5": 255,
+      "rank_1": 272
+    },
+    "neutral_plural_or_nonbinary": {
+      "rank_2_5": 133,
+      "rank_21+": 59,
+      "rank_1": 87,
+      "rank_6_20": 84
+    },
+    "feminine": {
+      "rank_21+": 48,
+      "rank_1": 98,
+      "rank_2_5": 121,
+      "rank_6_20": 62
+    }
+  }
+}
