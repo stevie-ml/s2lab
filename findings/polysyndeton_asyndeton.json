@@ -1,0 +1,4229 @@
+{
+  "conjunction_token_mean_s2": -1.8486,
+  "baseline_mean_s2": -0.3801,
+  "lowest_density_quartile_avg_s2": -0.2925,
+  "highest_density_quartile_avg_s2": -0.4935,
+  "poems": [
+    {
+      "title": "In a Station of the Metro",
+      "author": "Ezra Pound",
+      "era": "modernist",
+      "conj_density": 0.0,
+      "avg_s2": -1.1739,
+      "n_tokens": 19,
+      "n_conj": 0
+    },
+    {
+      "title": "The Red Wheelbarrow",
+      "author": "William Carlos Williams",
+      "era": "modernist",
+      "conj_density": 0.0,
+      "avg_s2": -0.145,
+      "n_tokens": 24,
+      "n_conj": 0
+    },
+    {
+      "title": "Howl (opening)",
+      "author": "Allen Ginsberg",
+      "era": "beat",
+      "conj_density": 0.0,
+      "avg_s2": 0.9528,
+      "n_tokens": 53,
+      "n_conj": 0
+    },
+    {
+      "title": "Lady Lazarus (opening)",
+      "author": "Sylvia Plath",
+      "era": "confessional",
+      "conj_density": 0.0,
+      "avg_s2": -0.2135,
+      "n_tokens": 53,
+      "n_conj": 0
+    },
+    {
+      "title": "One Art",
+      "author": "Elizabeth Bishop",
+      "era": "mid_century",
+      "conj_density": 0.0,
+      "avg_s2": 0.1748,
+      "n_tokens": 60,
+      "n_conj": 0
+    },
+    {
+      "title": "Leaving the Atocha Station",
+      "author": "John Ashbery",
+      "era": "new_york_school",
+      "conj_density": 0.0,
+      "avg_s2": -0.6054,
+      "n_tokens": 53,
+      "n_conj": 0
+    },
+    {
+      "title": "My Life (excerpt)",
+      "author": "Lyn Hejinian",
+      "era": "language",
+      "conj_density": 0.0,
+      "avg_s2": -0.9011,
+      "n_tokens": 50,
+      "n_conj": 0
+    },
+    {
+      "title": "Ketjak (excerpt)",
+      "author": "Ron Silliman",
+      "era": "language",
+      "conj_density": 0.0,
+      "avg_s2": -0.4382,
+      "n_tokens": 50,
+      "n_conj": 0
+    },
+    {
+      "title": "Islets/Irritations (excerpt)",
+      "author": "Bruce Andrews",
+      "era": "language",
+      "conj_density": 0.0,
+      "avg_s2": 0.7354,
+      "n_tokens": 44,
+      "n_conj": 0
+    },
+    {
+      "title": "Night Sky with Exit Wounds (excerpt)",
+      "author": "Ocean Vuong",
+      "era": "contemporary",
+      "conj_density": 0.0,
+      "avg_s2": -0.7545,
+      "n_tokens": 40,
+      "n_conj": 0
+    },
+    {
+      "title": "We Real Cool",
+      "author": "Gwendolyn Brooks",
+      "era": "mid_century",
+      "conj_density": 0.0,
+      "avg_s2": -0.6578,
+      "n_tokens": 39,
+      "n_conj": 0
+    },
+    {
+      "title": "Departure",
+      "author": "Pierre Reverdy",
+      "era": "surrealist",
+      "conj_density": 0.0,
+      "avg_s2": -1.5813,
+      "n_tokens": 61,
+      "n_conj": 0
+    },
+    {
+      "title": "The Sleeper in the Valley",
+      "author": "Arthur Rimbaud",
+      "era": "surrealist",
+      "conj_density": 0.0,
+      "avg_s2": -0.8144,
+      "n_tokens": 170,
+      "n_conj": 0
+    },
+    {
+      "title": "Driving Toward the Lac Qui Parle River",
+      "author": "Robert Bly",
+      "era": "deep_image",
+      "conj_density": 0.0,
+      "avg_s2": 0.0658,
+      "n_tokens": 61,
+      "n_conj": 0
+    },
+    {
+      "title": "Academic prose",
+      "author": "Control",
+      "era": "control",
+      "conj_density": 0.0,
+      "avg_s2": -2.3643,
+      "n_tokens": 29,
+      "n_conj": 0
+    },
+    {
+      "title": "Komm in den totgesagten park und schau",
+      "author": "Stefan George",
+      "era": "german_symbolist",
+      "conj_density": 0.0,
+      "avg_s2": 0.5928,
+      "n_tokens": 136,
+      "n_conj": 0
+    },
+    {
+      "title": "Porta Nigra",
+      "author": "Stefan George",
+      "era": "german_symbolist",
+      "conj_density": 0.0,
+      "avg_s2": -0.0122,
+      "n_tokens": 85,
+      "n_conj": 0
+    },
+    {
+      "title": "German narrative prose",
+      "author": "Control",
+      "era": "control",
+      "conj_density": 0.0,
+      "avg_s2": -0.9753,
+      "n_tokens": 35,
+      "n_conj": 0
+    },
+    {
+      "title": "Oread",
+      "author": "H.D. (Hilda Doolittle)",
+      "era": "modernist",
+      "conj_density": 0.0,
+      "avg_s2": -0.1356,
+      "n_tokens": 40,
+      "n_conj": 0
+    },
+    {
+      "title": "Poetry (opening)",
+      "author": "Marianne Moore",
+      "era": "modernist",
+      "conj_density": 0.0,
+      "avg_s2": -0.6257,
+      "n_tokens": 44,
+      "n_conj": 0
+    },
+    {
+      "title": "Susie Asado",
+      "author": "Gertrude Stein",
+      "era": "modernist",
+      "conj_density": 0.0,
+      "avg_s2": -0.8935,
+      "n_tokens": 84,
+      "n_conj": 0
+    },
+    {
+      "title": "Three Haiku (Basho, translated)",
+      "author": "Matsuo Basho",
+      "era": "haiku",
+      "conj_density": 0.0,
+      "avg_s2": -0.3127,
+      "n_tokens": 50,
+      "n_conj": 0
+    },
+    {
+      "title": "London",
+      "author": "William Blake",
+      "era": "romantic",
+      "conj_density": 0.0,
+      "avg_s2": -0.3426,
+      "n_tokens": 98,
+      "n_conj": 0
+    },
+    {
+      "title": "The Jewel",
+      "author": "James Wright",
+      "era": "prose_poetry",
+      "conj_density": 0.0,
+      "avg_s2": -0.351,
+      "n_tokens": 53,
+      "n_conj": 0
+    },
+    {
+      "title": "Oh Shenandoah",
+      "author": "Traditional (American sea chanty)",
+      "era": "song_lyrics",
+      "conj_density": 0.0,
+      "avg_s2": -0.3381,
+      "n_tokens": 168,
+      "n_conj": 0
+    },
+    {
+      "title": "a list of the delusions of the insane (excerpt)",
+      "author": "David Antin",
+      "era": "prose_poetry",
+      "conj_density": 0.0,
+      "avg_s2": -1.2798,
+      "n_tokens": 113,
+      "n_conj": 0
+    },
+    {
+      "title": "Old Pond (Bash\u014d, translated)",
+      "author": "Matsuo Bash\u014d",
+      "era": "haiku",
+      "conj_density": 0.0,
+      "avg_s2": 1.1836,
+      "n_tokens": 18,
+      "n_conj": 0
+    },
+    {
+      "title": "Autumn Crow (Bash\u014d, translated)",
+      "author": "Matsuo Bash\u014d",
+      "era": "haiku",
+      "conj_density": 0.0,
+      "avg_s2": 0.1103,
+      "n_tokens": 17,
+      "n_conj": 0
+    },
+    {
+      "title": "Summer Grass (Bash\u014d, translated)",
+      "author": "Matsuo Bash\u014d",
+      "era": "haiku",
+      "conj_density": 0.0,
+      "avg_s2": -0.2133,
+      "n_tokens": 13,
+      "n_conj": 0
+    },
+    {
+      "title": "Winter Forest (Shiki, translated)",
+      "author": "Masaoka Shiki",
+      "era": "haiku",
+      "conj_density": 0.0,
+      "avg_s2": 0.5245,
+      "n_tokens": 18,
+      "n_conj": 0
+    },
+    {
+      "title": "Peony Falling (Buson, translated)",
+      "author": "Yosa Buson",
+      "era": "haiku",
+      "conj_density": 0.0,
+      "avg_s2": -0.1435,
+      "n_tokens": 20,
+      "n_conj": 0
+    },
+    {
+      "title": "Morning Glory (Chiyo-ni, translated)",
+      "author": "Chiyo-ni",
+      "era": "haiku",
+      "conj_density": 0.0,
+      "avg_s2": 2.0773,
+      "n_tokens": 14,
+      "n_conj": 0
+    },
+    {
+      "title": "Temple Bells (Buson, translated)",
+      "author": "Yosa Buson",
+      "era": "haiku",
+      "conj_density": 0.0,
+      "avg_s2": -0.4323,
+      "n_tokens": 17,
+      "n_conj": 0
+    },
+    {
+      "title": "On the Roof of Hell (Issa, translated)",
+      "author": "Kobayashi Issa",
+      "era": "haiku",
+      "conj_density": 0.0,
+      "avg_s2": 0.2764,
+      "n_tokens": 16,
+      "n_conj": 0
+    },
+    {
+      "title": "Cicadas (Bash\u014d, translated)",
+      "author": "Matsuo Bash\u014d",
+      "era": "haiku",
+      "conj_density": 0.0,
+      "avg_s2": -0.9478,
+      "n_tokens": 15,
+      "n_conj": 0
+    },
+    {
+      "title": "Nobody (Wright)",
+      "author": "Richard Wright",
+      "era": "haiku",
+      "conj_density": 0.0,
+      "avg_s2": 1.3273,
+      "n_tokens": 15,
+      "n_conj": 0
+    },
+    {
+      "title": "silencio",
+      "author": "Eugen Gomringer",
+      "era": "concrete",
+      "conj_density": 0.0,
+      "avg_s2": -0.7703,
+      "n_tokens": 47,
+      "n_conj": 0
+    },
+    {
+      "title": "l(a",
+      "author": "E.E. Cummings",
+      "era": "concrete",
+      "conj_density": 0.0,
+      "avg_s2": -1.507,
+      "n_tokens": 15,
+      "n_conj": 0
+    },
+    {
+      "title": "For Spacious Skies",
+      "author": "Emmett Williams",
+      "era": "concrete",
+      "conj_density": 0.0,
+      "avg_s2": 0.0101,
+      "n_tokens": 55,
+      "n_conj": 0
+    },
+    {
+      "title": "Cent Mille Milliards de Po\u00e8mes (Sonnet 1, excerpt)",
+      "author": "Raymond Queneau",
+      "era": "oulipo",
+      "conj_density": 0.0,
+      "avg_s2": -0.7494,
+      "n_tokens": 131,
+      "n_conj": 0
+    },
+    {
+      "title": "Dysraphism (excerpt)",
+      "author": "Charles Bernstein",
+      "era": "language",
+      "conj_density": 0.0,
+      "avg_s2": -0.7551,
+      "n_tokens": 122,
+      "n_conj": 0
+    },
+    {
+      "title": "Lorine's Work",
+      "author": "Lorine Niedecker",
+      "era": "imagist",
+      "conj_density": 0.0,
+      "avg_s2": 0.0852,
+      "n_tokens": 29,
+      "n_conj": 0
+    },
+    {
+      "title": "Tanka on cherry blossoms (Ariwara no Narihira, literal trans.)",
+      "author": "Ariwara no Narihira",
+      "era": "japanese_classical",
+      "conj_density": 0.0,
+      "avg_s2": -0.6953,
+      "n_tokens": 27,
+      "n_conj": 0
+    },
+    {
+      "title": "There Was an Old Person of Ware",
+      "author": "Edward Lear",
+      "era": "limerick",
+      "conj_density": 0.0,
+      "avg_s2": 0.1878,
+      "n_tokens": 48,
+      "n_conj": 0
+    },
+    {
+      "title": "Sir Humphrey Davy",
+      "author": "Edmund Clerihew Bentley",
+      "era": "clerihew",
+      "conj_density": 0.0,
+      "avg_s2": 1.1126,
+      "n_tokens": 21,
+      "n_conj": 0
+    },
+    {
+      "title": "Isaac Newton",
+      "author": "Synthetic (clerihew test case)",
+      "era": "clerihew",
+      "conj_density": 0.0,
+      "avg_s2": 1.1143,
+      "n_tokens": 18,
+      "n_conj": 0
+    },
+    {
+      "title": "Edgar Allan Poe",
+      "author": "Synthetic (clerihew test case)",
+      "era": "clerihew",
+      "conj_density": 0.0,
+      "avg_s2": -0.5889,
+      "n_tokens": 26,
+      "n_conj": 0
+    },
+    {
+      "title": "Nikola Tesla",
+      "author": "Synthetic (clerihew test case)",
+      "era": "clerihew",
+      "conj_density": 0.0,
+      "avg_s2": 1.8914,
+      "n_tokens": 22,
+      "n_conj": 0
+    },
+    {
+      "title": "James Joyce",
+      "author": "Synthetic (clerihew test case)",
+      "era": "clerihew",
+      "conj_density": 0.0,
+      "avg_s2": 0.1003,
+      "n_tokens": 23,
+      "n_conj": 0
+    },
+    {
+      "title": "Alfred Lord Tennyson (Double Dactyl)",
+      "author": "Synthetic (double dactyl test case)",
+      "era": "double_dactyl",
+      "conj_density": 0.0,
+      "avg_s2": -1.3814,
+      "n_tokens": 52,
+      "n_conj": 0
+    },
+    {
+      "title": "I'm Nobody! Who are you?",
+      "author": "Emily Dickinson",
+      "era": "19th_century",
+      "conj_density": 0.0,
+      "avg_s2": 0.6091,
+      "n_tokens": 69,
+      "n_conj": 0
+    },
+    {
+      "title": "Triad",
+      "author": "Adelaide Crapsey",
+      "era": "imagist",
+      "conj_density": 0.0,
+      "avg_s2": -0.969,
+      "n_tokens": 25,
+      "n_conj": 0
+    },
+    {
+      "title": "We Real Cool",
+      "author": "Gwendolyn Brooks",
+      "era": "mid_century",
+      "conj_density": 0.0,
+      "avg_s2": -0.6578,
+      "n_tokens": 39,
+      "n_conj": 0
+    },
+    {
+      "title": "The Red Wheelbarrow",
+      "author": "William Carlos Williams",
+      "era": "modernist",
+      "conj_density": 0.0,
+      "avg_s2": -0.145,
+      "n_tokens": 24,
+      "n_conj": 0
+    },
+    {
+      "title": "The Periodic Table (elegy)",
+      "author": "Synthetic (scientific register test case)",
+      "era": "elegy",
+      "conj_density": 0.0,
+      "avg_s2": -0.6282,
+      "n_tokens": 128,
+      "n_conj": 0
+    },
+    {
+      "title": "The Maximum Clich\u00e9 (control)",
+      "author": "Synthetic (cliche_control test case)",
+      "era": "cliche_control",
+      "conj_density": 0.0,
+      "avg_s2": -1.0693,
+      "n_tokens": 156,
+      "n_conj": 0
+    },
+    {
+      "title": "Decreasing Divergence: The Coined Word Ladder",
+      "author": "Synthetic (shadow-divergence test case)",
+      "era": "concrete",
+      "conj_density": 0.0,
+      "avg_s2": -0.6848,
+      "n_tokens": 169,
+      "n_conj": 0
+    },
+    {
+      "title": "Poems",
+      "author": "Barbara Guest",
+      "era": "new_york_school",
+      "conj_density": 0.0,
+      "avg_s2": -0.6498,
+      "n_tokens": 99,
+      "n_conj": 0
+    },
+    {
+      "title": "Makeup on Empty Space",
+      "author": "Anne Waldman",
+      "era": "new_york_school",
+      "conj_density": 0.0,
+      "avg_s2": -0.5943,
+      "n_tokens": 144,
+      "n_conj": 0
+    },
+    {
+      "title": "At the Bomb Testing Site",
+      "author": "William Stafford",
+      "era": "mid_century",
+      "conj_density": 0.0,
+      "avg_s2": 0.3714,
+      "n_tokens": 98,
+      "n_conj": 0
+    },
+    {
+      "title": "Recipe (Synthetic procedural test case I)",
+      "author": "Synthetic (procedural test case)",
+      "era": "procedural",
+      "conj_density": 0.0,
+      "avg_s2": -0.3483,
+      "n_tokens": 54,
+      "n_conj": 0
+    },
+    {
+      "title": "Protocol (Synthetic procedural test case III)",
+      "author": "Synthetic (procedural test case)",
+      "era": "procedural",
+      "conj_density": 0.0,
+      "avg_s2": -1.1432,
+      "n_tokens": 37,
+      "n_conj": 0
+    },
+    {
+      "title": "How to Disappear (Synthetic procedural test case IV)",
+      "author": "Synthetic (procedural test case)",
+      "era": "procedural",
+      "conj_density": 0.0,
+      "avg_s2": -1.0169,
+      "n_tokens": 62,
+      "n_conj": 0
+    },
+    {
+      "title": "Field Notes for Living (Synthetic procedural test case V)",
+      "author": "Synthetic (procedural test case)",
+      "era": "procedural",
+      "conj_density": 0.0,
+      "avg_s2": -0.4254,
+      "n_tokens": 63,
+      "n_conj": 0
+    },
+    {
+      "title": "Instagram Poem 1 (minimalist, contemporary)",
+      "author": "Synthetic (Instagram poetry style)",
+      "era": "social_media_poetry",
+      "conj_density": 0.0,
+      "avg_s2": -0.6544,
+      "n_tokens": 14,
+      "n_conj": 0
+    },
+    {
+      "title": "Instagram Poem 3 (love/loss)",
+      "author": "Synthetic (Instagram poetry style)",
+      "era": "social_media_poetry",
+      "conj_density": 0.0,
+      "avg_s2": -0.9738,
+      "n_tokens": 23,
+      "n_conj": 0
+    },
+    {
+      "title": "Diamond Concrete Poem (shape poem)",
+      "author": "Synthetic (concrete poetry test)",
+      "era": "concrete",
+      "conj_density": 0.0,
+      "avg_s2": -0.3073,
+      "n_tokens": 25,
+      "n_conj": 0
+    },
+    {
+      "title": "Line Palindrome (chiastic structure)",
+      "author": "Synthetic (palindromic constraint test)",
+      "era": "oulipo",
+      "conj_density": 0.0,
+      "avg_s2": -1.5155,
+      "n_tokens": 51,
+      "n_conj": 0
+    },
+    {
+      "title": "The Lamp Aflame (Songs of Kabir, II.56)",
+      "author": "Kabir",
+      "era": "mystical",
+      "conj_density": 0.0,
+      "avg_s2": -0.4098,
+      "n_tokens": 81,
+      "n_conj": 0
+    },
+    {
+      "title": "Soliloquy of the Spanish Cloister",
+      "author": "Robert Browning",
+      "era": "dramatic_monologue",
+      "conj_density": 0.004,
+      "avg_s2": -0.5432,
+      "n_tokens": 247,
+      "n_conj": 1
+    },
+    {
+      "title": "The Hunting of the Snark (Fit the First, opening)",
+      "author": "Lewis Carroll",
+      "era": "nonsense",
+      "conj_density": 0.0047,
+      "avg_s2": -0.6063,
+      "n_tokens": 212,
+      "n_conj": 1
+    },
+    {
+      "title": "Traveling Through the Dark",
+      "author": "William Stafford",
+      "era": "mid_century",
+      "conj_density": 0.005,
+      "avg_s2": -0.0498,
+      "n_tokens": 200,
+      "n_conj": 1
+    },
+    {
+      "title": "Grodek",
+      "author": "Georg Trakl",
+      "era": "german_expressionist",
+      "conj_density": 0.0054,
+      "avg_s2": 0.4174,
+      "n_tokens": 184,
+      "n_conj": 1
+    },
+    {
+      "title": "Sir Patrick Spens",
+      "author": "Traditional (Scottish ballad)",
+      "era": "ballad",
+      "conj_density": 0.0057,
+      "avg_s2": -0.2259,
+      "n_tokens": 175,
+      "n_conj": 1
+    },
+    {
+      "title": "Constantly Risking Absurdity",
+      "author": "Lawrence Ferlinghetti",
+      "era": "beat",
+      "conj_density": 0.0057,
+      "avg_s2": -0.1298,
+      "n_tokens": 352,
+      "n_conj": 2
+    },
+    {
+      "title": "In Goya's greatest scenes",
+      "author": "Lawrence Ferlinghetti",
+      "era": "beat",
+      "conj_density": 0.0063,
+      "avg_s2": -0.1407,
+      "n_tokens": 318,
+      "n_conj": 2
+    },
+    {
+      "title": "The New Colossus",
+      "author": "Emma Lazarus",
+      "era": "protest_political",
+      "conj_density": 0.0065,
+      "avg_s2": -0.8307,
+      "n_tokens": 155,
+      "n_conj": 1
+    },
+    {
+      "title": "A Red, Red Rose",
+      "author": "Robert Burns",
+      "era": "romantic",
+      "conj_density": 0.0068,
+      "avg_s2": -0.7768,
+      "n_tokens": 148,
+      "n_conj": 1
+    },
+    {
+      "title": "A Noiseless Patient Spider",
+      "author": "Walt Whitman",
+      "era": "19th_century",
+      "conj_density": 0.0075,
+      "avg_s2": 0.029,
+      "n_tokens": 134,
+      "n_conj": 1
+    },
+    {
+      "title": "Break, Break, Break",
+      "author": "Alfred, Lord Tennyson",
+      "era": "victorian",
+      "conj_density": 0.0075,
+      "avg_s2": -0.9275,
+      "n_tokens": 134,
+      "n_conj": 1
+    },
+    {
+      "title": "My Life by Water",
+      "author": "Lorine Niedecker",
+      "era": "objectivist",
+      "conj_density": 0.0076,
+      "avg_s2": -0.4155,
+      "n_tokens": 132,
+      "n_conj": 1
+    },
+    {
+      "title": "Weather Observations (Found Poem from meteorological prose)",
+      "author": "Anonymous (found text)",
+      "era": "found_poetry",
+      "conj_density": 0.0078,
+      "avg_s2": -0.7433,
+      "n_tokens": 128,
+      "n_conj": 1
+    },
+    {
+      "title": "Digging",
+      "author": "Seamus Heaney",
+      "era": "contemporary",
+      "conj_density": 0.0079,
+      "avg_s2": 0.1708,
+      "n_tokens": 127,
+      "n_conj": 1
+    },
+    {
+      "title": "Possibilities",
+      "author": "Wislawa Szymborska",
+      "era": "contemporary",
+      "conj_density": 0.0082,
+      "avg_s2": -0.3721,
+      "n_tokens": 122,
+      "n_conj": 1
+    },
+    {
+      "title": "The Hawk in the Rain",
+      "author": "Ted Hughes",
+      "era": "contemporary",
+      "conj_density": 0.0082,
+      "avg_s2": -0.2933,
+      "n_tokens": 244,
+      "n_conj": 2
+    },
+    {
+      "title": "Ghazal of the Better-Unbegun",
+      "author": "Heather McHugh",
+      "era": "ghazal",
+      "conj_density": 0.0083,
+      "avg_s2": -0.4135,
+      "n_tokens": 120,
+      "n_conj": 1
+    },
+    {
+      "title": "For I will consider my Cat Jeoffry (excerpt)",
+      "author": "Christopher Smart",
+      "era": "18th_century",
+      "conj_density": 0.0084,
+      "avg_s2": -0.3022,
+      "n_tokens": 239,
+      "n_conj": 2
+    },
+    {
+      "title": "To a Mouse (closing stanzas)",
+      "author": "Robert Burns",
+      "era": "romantic",
+      "conj_density": 0.0085,
+      "avg_s2": -0.269,
+      "n_tokens": 118,
+      "n_conj": 1
+    },
+    {
+      "title": "Bright Dead Things",
+      "author": "Ada Lim\u00f3n",
+      "era": "contemporary",
+      "conj_density": 0.0087,
+      "avg_s2": -0.9,
+      "n_tokens": 115,
+      "n_conj": 1
+    },
+    {
+      "title": "Legal Boilerplate (Found Poem)",
+      "author": "Found (legal boilerplate, public domain)",
+      "era": "found_poetry",
+      "conj_density": 0.009,
+      "avg_s2": -0.5653,
+      "n_tokens": 111,
+      "n_conj": 1
+    },
+    {
+      "title": "Bomb",
+      "author": "Gregory Corso",
+      "era": "beat",
+      "conj_density": 0.0091,
+      "avg_s2": -0.3133,
+      "n_tokens": 110,
+      "n_conj": 1
+    },
+    {
+      "title": "Ode to My Socks",
+      "author": "Pablo Neruda",
+      "era": "latin_american",
+      "conj_density": 0.0092,
+      "avg_s2": -0.3023,
+      "n_tokens": 109,
+      "n_conj": 1
+    },
+    {
+      "title": "Of Being Numerous (opening)",
+      "author": "George Oppen",
+      "era": "objectivist",
+      "conj_density": 0.0093,
+      "avg_s2": -0.735,
+      "n_tokens": 214,
+      "n_conj": 2
+    },
+    {
+      "title": "Even the Rain",
+      "author": "Agha Shahid Ali",
+      "era": "postcolonial",
+      "conj_density": 0.0096,
+      "avg_s2": -0.4436,
+      "n_tokens": 209,
+      "n_conj": 2
+    },
+    {
+      "title": "Homage to My Hips",
+      "author": "Lucille Clifton",
+      "era": "spoken_word",
+      "conj_density": 0.0097,
+      "avg_s2": -0.8142,
+      "n_tokens": 103,
+      "n_conj": 1
+    },
+    {
+      "title": "My Heart Burns for You (synthetic clich\u00e9)",
+      "author": "Synthetic (research test case)",
+      "era": "cliche_control",
+      "conj_density": 0.01,
+      "avg_s2": -1.1249,
+      "n_tokens": 100,
+      "n_conj": 1
+    },
+    {
+      "title": "On the Uncertainty Principle",
+      "author": "Synthetic (scientific register test case)",
+      "era": "contemporary",
+      "conj_density": 0.01,
+      "avg_s2": -0.0862,
+      "n_tokens": 100,
+      "n_conj": 1
+    },
+    {
+      "title": "Verkl\u00e4rter Herbst",
+      "author": "Georg Trakl",
+      "era": "german_expressionist",
+      "conj_density": 0.0101,
+      "avg_s2": 0.8301,
+      "n_tokens": 99,
+      "n_conj": 1
+    },
+    {
+      "title": "For I Will Consider My Cat Jeoffry (excerpt)",
+      "author": "Christopher Smart",
+      "era": "18th_century",
+      "conj_density": 0.0102,
+      "avg_s2": -0.3582,
+      "n_tokens": 293,
+      "n_conj": 3
+    },
+    {
+      "title": "Eunoia: Chapter E (excerpt)",
+      "author": "Christian B\u00f6k",
+      "era": "oulipo",
+      "conj_density": 0.0108,
+      "avg_s2": 1.7721,
+      "n_tokens": 93,
+      "n_conj": 1
+    },
+    {
+      "title": "Theocritus: A Villanelle (opening quatrains)",
+      "author": "Oscar Wilde",
+      "era": "fixed_form",
+      "conj_density": 0.0109,
+      "avg_s2": 0.0567,
+      "n_tokens": 92,
+      "n_conj": 1
+    },
+    {
+      "title": "Buffalo Bill 's",
+      "author": "E.E. Cummings",
+      "era": "modernist",
+      "conj_density": 0.011,
+      "avg_s2": -0.8704,
+      "n_tokens": 182,
+      "n_conj": 2
+    },
+    {
+      "title": "Skunk Hour (opening)",
+      "author": "Robert Lowell",
+      "era": "confessional",
+      "conj_density": 0.0112,
+      "avg_s2": -0.1334,
+      "n_tokens": 89,
+      "n_conj": 1
+    },
+    {
+      "title": "Psalm 137:1-4 (KJV)",
+      "author": "Anonymous (Hebrew Bible)",
+      "era": "biblical",
+      "conj_density": 0.0116,
+      "avg_s2": -0.2027,
+      "n_tokens": 86,
+      "n_conj": 1
+    },
+    {
+      "title": "On the Tower of Yellow Crane (literal trans.)",
+      "author": "Cui Hao",
+      "era": "classical_chinese",
+      "conj_density": 0.0116,
+      "avg_s2": -0.5121,
+      "n_tokens": 86,
+      "n_conj": 1
+    },
+    {
+      "title": "The Fish",
+      "author": "Marianne Moore",
+      "era": "modernist",
+      "conj_density": 0.0121,
+      "avg_s2": 0.0179,
+      "n_tokens": 331,
+      "n_conj": 4
+    },
+    {
+      "title": "Soonest Mended",
+      "author": "John Ashbery",
+      "era": "new_york_school",
+      "conj_density": 0.0123,
+      "avg_s2": -0.2889,
+      "n_tokens": 81,
+      "n_conj": 1
+    },
+    {
+      "title": "Die erste Elegie (Er\u00f6ffnung)",
+      "author": "Rainer Maria Rilke",
+      "era": "german_modernist",
+      "conj_density": 0.0123,
+      "avg_s2": 1.2527,
+      "n_tokens": 81,
+      "n_conj": 1
+    },
+    {
+      "title": "The Wanderer (excerpt, modern translation)",
+      "author": "Anonymous (Old English, trans. anon.)",
+      "era": "old_english",
+      "conj_density": 0.0127,
+      "avg_s2": -0.3563,
+      "n_tokens": 79,
+      "n_conj": 1
+    },
+    {
+      "title": "Psalm (Oppen)",
+      "author": "George Oppen",
+      "era": "objectivist",
+      "conj_density": 0.0128,
+      "avg_s2": -0.8652,
+      "n_tokens": 156,
+      "n_conj": 2
+    },
+    {
+      "title": "Archaischer Torso Apollos",
+      "author": "Rainer Maria Rilke",
+      "era": "german_modernist",
+      "conj_density": 0.0131,
+      "avg_s2": 0.294,
+      "n_tokens": 153,
+      "n_conj": 2
+    },
+    {
+      "title": "Wet Casements",
+      "author": "John Ashbery",
+      "era": "new_york_school",
+      "conj_density": 0.0132,
+      "avg_s2": 0.1727,
+      "n_tokens": 76,
+      "n_conj": 1
+    },
+    {
+      "title": "Caedmon's Hymn (modern prose translation)",
+      "author": "Caedmon (trans. anon.)",
+      "era": "old_english",
+      "conj_density": 0.0132,
+      "avg_s2": -0.0259,
+      "n_tokens": 76,
+      "n_conj": 1
+    },
+    {
+      "title": "Acrostic: SILENCE",
+      "author": "Synthetic (acrostic constraint test)",
+      "era": "oulipo",
+      "conj_density": 0.0132,
+      "avg_s2": -0.7712,
+      "n_tokens": 76,
+      "n_conj": 1
+    },
+    {
+      "title": "The Old Man's Comforts and How He Gained Them",
+      "author": "Robert Southey",
+      "era": "parody_original",
+      "conj_density": 0.0133,
+      "avg_s2": -0.2045,
+      "n_tokens": 226,
+      "n_conj": 3
+    },
+    {
+      "title": "Synthetic Pantoum (\u03b1 inheritance test)",
+      "author": "Synthetic (stanza-break \u03b1 inheritance test)",
+      "era": "pantoum",
+      "conj_density": 0.0134,
+      "avg_s2": -0.3695,
+      "n_tokens": 149,
+      "n_conj": 2
+    },
+    {
+      "title": "The Glass Essay (opening)",
+      "author": "Anne Carson",
+      "era": "contemporary",
+      "conj_density": 0.0135,
+      "avg_s2": -0.1613,
+      "n_tokens": 74,
+      "n_conj": 1
+    },
+    {
+      "title": "I Know a Man",
+      "author": "Robert Creeley",
+      "era": "beat",
+      "conj_density": 0.0135,
+      "avg_s2": 0.2145,
+      "n_tokens": 74,
+      "n_conj": 1
+    },
+    {
+      "title": "In Memoriam A.H.H. (sections I and VII)",
+      "author": "Alfred Lord Tennyson",
+      "era": "elegy",
+      "conj_density": 0.0137,
+      "avg_s2": -0.7631,
+      "n_tokens": 146,
+      "n_conj": 2
+    },
+    {
+      "title": "The Colonel",
+      "author": "Carolyn Forche",
+      "era": "prose_poetry",
+      "conj_density": 0.0138,
+      "avg_s2": -0.3012,
+      "n_tokens": 218,
+      "n_conj": 3
+    },
+    {
+      "title": "Self-Portrait in a Convex Mirror (opening)",
+      "author": "John Ashbery",
+      "era": "new_york_school",
+      "conj_density": 0.0139,
+      "avg_s2": -0.3235,
+      "n_tokens": 72,
+      "n_conj": 1
+    },
+    {
+      "title": "The Bells (stanza 1)",
+      "author": "Edgar Allan Poe",
+      "era": "19th_century",
+      "conj_density": 0.014,
+      "avg_s2": -1.0325,
+      "n_tokens": 143,
+      "n_conj": 2
+    },
+    {
+      "title": "The Fish",
+      "author": "Marianne Moore",
+      "era": "modernist",
+      "conj_density": 0.0141,
+      "avg_s2": -0.1963,
+      "n_tokens": 283,
+      "n_conj": 4
+    },
+    {
+      "title": "Barbara Allen",
+      "author": "Traditional (English/Scottish ballad)",
+      "era": "ballad",
+      "conj_density": 0.0143,
+      "avg_s2": -0.2181,
+      "n_tokens": 140,
+      "n_conj": 2
+    },
+    {
+      "title": "Beowulf (opening, trans. Gummere)",
+      "author": "Anonymous (trans. Francis B. Gummere)",
+      "era": "ancient",
+      "conj_density": 0.0145,
+      "avg_s2": -0.2886,
+      "n_tokens": 138,
+      "n_conj": 2
+    },
+    {
+      "title": "Beowulf: The Opening (Hall translation, 1892)",
+      "author": "Anonymous (trans. Hall)",
+      "era": "old_english",
+      "conj_density": 0.0145,
+      "avg_s2": -0.2806,
+      "n_tokens": 138,
+      "n_conj": 2
+    },
+    {
+      "title": "Instructions for Forgetting (Synthetic procedural test case II)",
+      "author": "Synthetic (procedural test case)",
+      "era": "procedural",
+      "conj_density": 0.0147,
+      "avg_s2": -0.5786,
+      "n_tokens": 68,
+      "n_conj": 1
+    },
+    {
+      "title": "Das Wort",
+      "author": "Stefan George",
+      "era": "german_symbolist",
+      "conj_density": 0.0148,
+      "avg_s2": 0.6026,
+      "n_tokens": 135,
+      "n_conj": 2
+    },
+    {
+      "title": "The Wild Iris (prose extract)",
+      "author": "Louise Gluck",
+      "era": "prose_poetry",
+      "conj_density": 0.0153,
+      "avg_s2": 0.397,
+      "n_tokens": 131,
+      "n_conj": 2
+    },
+    {
+      "title": "Pi (Szymborska)",
+      "author": "Wis\u0142awa Szymborska",
+      "era": "contemporary",
+      "conj_density": 0.0153,
+      "avg_s2": -0.7639,
+      "n_tokens": 326,
+      "n_conj": 5
+    },
+    {
+      "title": "I felt a Funeral, in my Brain",
+      "author": "Emily Dickinson",
+      "era": "19th_century",
+      "conj_density": 0.0154,
+      "avg_s2": -0.8858,
+      "n_tokens": 65,
+      "n_conj": 1
+    },
+    {
+      "title": "Dulce et Decorum Est",
+      "author": "Wilfred Owen",
+      "era": "war_poetry",
+      "conj_density": 0.0155,
+      "avg_s2": -0.4241,
+      "n_tokens": 322,
+      "n_conj": 5
+    },
+    {
+      "title": "The Colonel (excerpt)",
+      "author": "Carolyn Forch\u00e9",
+      "era": "prose_poetry",
+      "conj_density": 0.0156,
+      "avg_s2": -0.297,
+      "n_tokens": 64,
+      "n_conj": 1
+    },
+    {
+      "title": "Der Gott der Stadt (The God of the City, trans.)",
+      "author": "Georg Heym",
+      "era": "german_expressionist",
+      "conj_density": 0.0156,
+      "avg_s2": 0.0825,
+      "n_tokens": 128,
+      "n_conj": 2
+    },
+    {
+      "title": "Umbra Vitae (trans. Hamburger)",
+      "author": "Georg Heym",
+      "era": "german_expressionist",
+      "conj_density": 0.0156,
+      "avg_s2": -0.1518,
+      "n_tokens": 128,
+      "n_conj": 2
+    },
+    {
+      "title": "Gerontion",
+      "author": "T.S. Eliot",
+      "era": "dramatic_monologue",
+      "conj_density": 0.0156,
+      "avg_s2": -0.5017,
+      "n_tokens": 321,
+      "n_conj": 5
+    },
+    {
+      "title": "Mann und Frau gehn durch die Krebsbaracke (trans. Ward)",
+      "author": "Gottfried Benn",
+      "era": "german_expressionist",
+      "conj_density": 0.0157,
+      "avg_s2": -0.4646,
+      "n_tokens": 127,
+      "n_conj": 2
+    },
+    {
+      "title": "Laws of Motion",
+      "author": "Synthetic (scientific register test case)",
+      "era": "contemporary",
+      "conj_density": 0.0159,
+      "avg_s2": 0.1897,
+      "n_tokens": 126,
+      "n_conj": 2
+    },
+    {
+      "title": "Pillow",
+      "author": "Russell Edson",
+      "era": "prose_poetry",
+      "conj_density": 0.016,
+      "avg_s2": -0.8543,
+      "n_tokens": 125,
+      "n_conj": 2
+    },
+    {
+      "title": "What Is Poetry",
+      "author": "John Ashbery",
+      "era": "new_york_school",
+      "conj_density": 0.0161,
+      "avg_s2": -0.6259,
+      "n_tokens": 62,
+      "n_conj": 1
+    },
+    {
+      "title": "Works and Days (farming instructions, excerpt)",
+      "author": "Hesiod (trans. Mair, 1908)",
+      "era": "procedural",
+      "conj_density": 0.0161,
+      "avg_s2": -0.1867,
+      "n_tokens": 124,
+      "n_conj": 2
+    },
+    {
+      "title": "Lord Randal",
+      "author": "Traditional (Scottish ballad)",
+      "era": "ballad",
+      "conj_density": 0.0162,
+      "avg_s2": -0.7118,
+      "n_tokens": 185,
+      "n_conj": 3
+    },
+    {
+      "title": "Edward, Edward",
+      "author": "Traditional (Scottish ballad)",
+      "era": "ballad",
+      "conj_density": 0.0162,
+      "avg_s2": -0.7224,
+      "n_tokens": 185,
+      "n_conj": 3
+    },
+    {
+      "title": "A Kiss",
+      "author": "Austin Dobson",
+      "era": "triolet",
+      "conj_density": 0.0164,
+      "avg_s2": -0.6279,
+      "n_tokens": 61,
+      "n_conj": 1
+    },
+    {
+      "title": "Pike",
+      "author": "Ted Hughes",
+      "era": "contemporary",
+      "conj_density": 0.0165,
+      "avg_s2": -0.2713,
+      "n_tokens": 121,
+      "n_conj": 2
+    },
+    {
+      "title": "Yesterday (prose poem)",
+      "author": "W.S. Merwin",
+      "era": "prose_poetry",
+      "conj_density": 0.0167,
+      "avg_s2": -1.0256,
+      "n_tokens": 60,
+      "n_conj": 1
+    },
+    {
+      "title": "Fra Lippo Lippi (opening)",
+      "author": "Robert Browning",
+      "era": "ekphrastic",
+      "conj_density": 0.017,
+      "avg_s2": -0.267,
+      "n_tokens": 235,
+      "n_conj": 4
+    },
+    {
+      "title": "Farm Implements and Rutabagas in a Landscape",
+      "author": "John Ashbery",
+      "era": "new_york_school",
+      "conj_density": 0.017,
+      "avg_s2": -0.1014,
+      "n_tokens": 176,
+      "n_conj": 3
+    },
+    {
+      "title": "The Fall",
+      "author": "Russell Edson",
+      "era": "prose_poetry",
+      "conj_density": 0.0172,
+      "avg_s2": 0.0865,
+      "n_tokens": 116,
+      "n_conj": 2
+    },
+    {
+      "title": "Progress (excerpt)",
+      "author": "Barrett Watten",
+      "era": "language",
+      "conj_density": 0.0172,
+      "avg_s2": -0.9877,
+      "n_tokens": 116,
+      "n_conj": 2
+    },
+    {
+      "title": "Kleine Aster (Little Aster, trans. Ward)",
+      "author": "Gottfried Benn",
+      "era": "german_expressionist",
+      "conj_density": 0.0174,
+      "avg_s2": -0.1161,
+      "n_tokens": 115,
+      "n_conj": 2
+    },
+    {
+      "title": "She Had Some Horses",
+      "author": "Joy Harjo",
+      "era": "postcolonial",
+      "conj_density": 0.0174,
+      "avg_s2": -0.5787,
+      "n_tokens": 115,
+      "n_conj": 2
+    },
+    {
+      "title": "The Waste Land (opening)",
+      "author": "T.S. Eliot",
+      "era": "modernist",
+      "conj_density": 0.0175,
+      "avg_s2": -0.2623,
+      "n_tokens": 57,
+      "n_conj": 1
+    },
+    {
+      "title": "Whereas (excerpt)",
+      "author": "Layli Long Soldier",
+      "era": "contemporary",
+      "conj_density": 0.0175,
+      "avg_s2": 0.1588,
+      "n_tokens": 57,
+      "n_conj": 1
+    },
+    {
+      "title": "Free Union (excerpt)",
+      "author": "Andr\u00e9 Breton",
+      "era": "surrealist",
+      "conj_density": 0.0175,
+      "avg_s2": -0.6798,
+      "n_tokens": 57,
+      "n_conj": 1
+    },
+    {
+      "title": "The Sheds of Our Webs",
+      "author": "Charles Bernstein",
+      "era": "language",
+      "conj_density": 0.0175,
+      "avg_s2": -0.7624,
+      "n_tokens": 114,
+      "n_conj": 2
+    },
+    {
+      "title": "Sonnet 73 (That time of year)",
+      "author": "William Shakespeare",
+      "era": "victorian",
+      "conj_density": 0.0178,
+      "avg_s2": -0.8,
+      "n_tokens": 169,
+      "n_conj": 3
+    },
+    {
+      "title": "Incantation",
+      "author": "Lucille Clifton",
+      "era": "contemporary",
+      "conj_density": 0.0179,
+      "avg_s2": -0.4935,
+      "n_tokens": 56,
+      "n_conj": 1
+    },
+    {
+      "title": "A Route of Evanescence",
+      "author": "Emily Dickinson",
+      "era": "19th_century",
+      "conj_density": 0.0179,
+      "avg_s2": -0.0679,
+      "n_tokens": 56,
+      "n_conj": 1
+    },
+    {
+      "title": "Villanelle (A dainty thing's the Villanelle)",
+      "author": "William Ernest Henley",
+      "era": "fixed_form",
+      "conj_density": 0.018,
+      "avg_s2": -0.3264,
+      "n_tokens": 111,
+      "n_conj": 2
+    },
+    {
+      "title": "Lipogram Without A (original composition)",
+      "author": "Synthetic (OuLiPo lipogram test)",
+      "era": "oulipo",
+      "conj_density": 0.0182,
+      "avg_s2": -0.2309,
+      "n_tokens": 55,
+      "n_conj": 1
+    },
+    {
+      "title": "\"A\"-1 (opening)",
+      "author": "Louis Zukofsky",
+      "era": "objectivist",
+      "conj_density": 0.0184,
+      "avg_s2": -0.8281,
+      "n_tokens": 272,
+      "n_conj": 5
+    },
+    {
+      "title": "Tar",
+      "author": "C.K. Williams",
+      "era": "contemporary",
+      "conj_density": 0.0189,
+      "avg_s2": -0.888,
+      "n_tokens": 317,
+      "n_conj": 6
+    },
+    {
+      "title": "Wind in a Box (excerpt)",
+      "author": "Terrance Hayes",
+      "era": "contemporary",
+      "conj_density": 0.0189,
+      "avg_s2": -0.8767,
+      "n_tokens": 159,
+      "n_conj": 3
+    },
+    {
+      "title": "The Soldier",
+      "author": "Rupert Brooke",
+      "era": "war_poetry",
+      "conj_density": 0.0192,
+      "avg_s2": -0.0461,
+      "n_tokens": 156,
+      "n_conj": 3
+    },
+    {
+      "title": "Synthetic Ghazal of Night (\u03b1 inheritance test)",
+      "author": "Synthetic (stanza-break \u03b1 inheritance test)",
+      "era": "ghazal",
+      "conj_density": 0.0192,
+      "avg_s2": 0.0208,
+      "n_tokens": 104,
+      "n_conj": 2
+    },
+    {
+      "title": "Care-charmer Sleep (Delia, Sonnet 54)",
+      "author": "Samuel Daniel",
+      "era": "early_modern",
+      "conj_density": 0.0194,
+      "avg_s2": -0.753,
+      "n_tokens": 155,
+      "n_conj": 3
+    },
+    {
+      "title": "From Ten Thousand Lives: Three Portraits",
+      "author": "Ko Un (trans. Brother Anthony of Taiz\u00e9)",
+      "era": "korean_modernist",
+      "conj_density": 0.0196,
+      "avg_s2": -0.6922,
+      "n_tokens": 102,
+      "n_conj": 2
+    },
+    {
+      "title": "There Was a Young Man of Japan",
+      "author": "Anonymous",
+      "era": "limerick",
+      "conj_density": 0.0196,
+      "avg_s2": 0.1543,
+      "n_tokens": 51,
+      "n_conj": 1
+    },
+    {
+      "title": "To an Athlete Dying Young",
+      "author": "A.E. Housman",
+      "era": "elegy",
+      "conj_density": 0.0196,
+      "avg_s2": 0.0582,
+      "n_tokens": 102,
+      "n_conj": 2
+    },
+    {
+      "title": "Gifts",
+      "author": "Sonia Sanchez",
+      "era": "black_arts",
+      "conj_density": 0.0196,
+      "avg_s2": -0.2949,
+      "n_tokens": 102,
+      "n_conj": 2
+    },
+    {
+      "title": "Psalm 23 (KJV)",
+      "author": "Anonymous (Hebrew Bible)",
+      "era": "biblical",
+      "conj_density": 0.0197,
+      "avg_s2": -0.6234,
+      "n_tokens": 152,
+      "n_conj": 3
+    },
+    {
+      "title": "Lifting Belly (excerpt)",
+      "author": "Gertrude Stein",
+      "era": "modernist",
+      "conj_density": 0.0197,
+      "avg_s2": -0.9005,
+      "n_tokens": 152,
+      "n_conj": 3
+    },
+    {
+      "title": "How Doth the Little Crocodile",
+      "author": "Lewis Carroll",
+      "era": "parody",
+      "conj_density": 0.0204,
+      "avg_s2": -0.3508,
+      "n_tokens": 49,
+      "n_conj": 1
+    },
+    {
+      "title": "Lawrence Ferlinghetti (Double Dactyl)",
+      "author": "Synthetic (double dactyl test case)",
+      "era": "double_dactyl",
+      "conj_density": 0.0204,
+      "avg_s2": -1.1612,
+      "n_tokens": 49,
+      "n_conj": 1
+    },
+    {
+      "title": "Bonnie George Campbell",
+      "author": "Traditional (Scottish ballad)",
+      "era": "ballad",
+      "conj_density": 0.0206,
+      "avg_s2": -0.2706,
+      "n_tokens": 97,
+      "n_conj": 2
+    },
+    {
+      "title": "She Had Some Horses (opening)",
+      "author": "Joy Harjo",
+      "era": "contemporary",
+      "conj_density": 0.0207,
+      "avg_s2": -0.5793,
+      "n_tokens": 290,
+      "n_conj": 6
+    },
+    {
+      "title": "Yet Do I Marvel",
+      "author": "Countee Cullen",
+      "era": "harlem_renaissance",
+      "conj_density": 0.0208,
+      "avg_s2": -0.1887,
+      "n_tokens": 144,
+      "n_conj": 3
+    },
+    {
+      "title": "To Autumn",
+      "author": "John Keats",
+      "era": "romantic",
+      "conj_density": 0.021,
+      "avg_s2": -0.471,
+      "n_tokens": 381,
+      "n_conj": 8
+    },
+    {
+      "title": "The Reed's Lament (from Masnavi, Book I)",
+      "author": "Jal\u0101l ad-D\u012bn R\u016bm\u012b",
+      "era": "mystical",
+      "conj_density": 0.021,
+      "avg_s2": -0.4046,
+      "n_tokens": 143,
+      "n_conj": 3
+    },
+    {
+      "title": "A Supermarket in California",
+      "author": "Allen Ginsberg",
+      "era": "beat",
+      "conj_density": 0.0211,
+      "avg_s2": 0.5361,
+      "n_tokens": 95,
+      "n_conj": 2
+    },
+    {
+      "title": "Still I Rise",
+      "author": "Maya Angelou",
+      "era": "protest_political",
+      "conj_density": 0.0211,
+      "avg_s2": -0.6295,
+      "n_tokens": 95,
+      "n_conj": 2
+    },
+    {
+      "title": "The Emperor of Ice-Cream",
+      "author": "Wallace Stevens",
+      "era": "modernist",
+      "conj_density": 0.0213,
+      "avg_s2": -0.9151,
+      "n_tokens": 94,
+      "n_conj": 2
+    },
+    {
+      "title": "The Sick Rose",
+      "author": "William Blake",
+      "era": "romantic",
+      "conj_density": 0.0213,
+      "avg_s2": -1.2292,
+      "n_tokens": 47,
+      "n_conj": 1
+    },
+    {
+      "title": "The Double Helix (found poem from Watson)",
+      "author": "Anonymous (found text)",
+      "era": "found_poetry",
+      "conj_density": 0.0213,
+      "avg_s2": -0.6624,
+      "n_tokens": 141,
+      "n_conj": 3
+    },
+    {
+      "title": "A Tutor Who Tooted the Flute",
+      "author": "Carolyn Wells",
+      "era": "limerick",
+      "conj_density": 0.0217,
+      "avg_s2": -0.3659,
+      "n_tokens": 46,
+      "n_conj": 1
+    },
+    {
+      "title": "Psalm",
+      "author": "George Oppen",
+      "era": "modernist",
+      "conj_density": 0.0219,
+      "avg_s2": -1.2975,
+      "n_tokens": 137,
+      "n_conj": 3
+    },
+    {
+      "title": "On Being Brought from Africa to America",
+      "author": "Phillis Wheatley",
+      "era": "18th_century",
+      "conj_density": 0.022,
+      "avg_s2": 0.0191,
+      "n_tokens": 91,
+      "n_conj": 2
+    },
+    {
+      "title": "Fragment 31 (translated)",
+      "author": "Sappho",
+      "era": "ancient",
+      "conj_density": 0.0222,
+      "avg_s2": -0.1663,
+      "n_tokens": 90,
+      "n_conj": 2
+    },
+    {
+      "title": "A Hymn of the Nativity (opening)",
+      "author": "Richard Crashaw",
+      "era": "metaphysical",
+      "conj_density": 0.0222,
+      "avg_s2": -0.823,
+      "n_tokens": 135,
+      "n_conj": 3
+    },
+    {
+      "title": "The Tyger",
+      "author": "William Blake",
+      "era": "romantic",
+      "conj_density": 0.0223,
+      "avg_s2": -0.879,
+      "n_tokens": 179,
+      "n_conj": 4
+    },
+    {
+      "title": "The Tyger (complete)",
+      "author": "William Blake",
+      "era": "romantic",
+      "conj_density": 0.0223,
+      "avg_s2": -0.879,
+      "n_tokens": 179,
+      "n_conj": 4
+    },
+    {
+      "title": "Sailing to Byzantium (stanza 1)",
+      "author": "W.B. Yeats",
+      "era": "modernist",
+      "conj_density": 0.0225,
+      "avg_s2": -0.5203,
+      "n_tokens": 89,
+      "n_conj": 2
+    },
+    {
+      "title": "I heard a Fly buzz \u2014 when I died",
+      "author": "Emily Dickinson",
+      "era": "19th_century",
+      "conj_density": 0.0226,
+      "avg_s2": 0.1368,
+      "n_tokens": 133,
+      "n_conj": 3
+    },
+    {
+      "title": "The Truth the Dead Know (excerpt)",
+      "author": "Anne Sexton",
+      "era": "confessional",
+      "conj_density": 0.0227,
+      "avg_s2": -0.3719,
+      "n_tokens": 44,
+      "n_conj": 1
+    },
+    {
+      "title": "Elegy Written in a Country Churchyard (opening)",
+      "author": "Thomas Gray",
+      "era": "elegy",
+      "conj_density": 0.0227,
+      "avg_s2": -0.5167,
+      "n_tokens": 176,
+      "n_conj": 4
+    },
+    {
+      "title": "Crossing (excerpt)",
+      "author": "Rae Armantrout",
+      "era": "prose_poetry",
+      "conj_density": 0.0231,
+      "avg_s2": -0.6452,
+      "n_tokens": 130,
+      "n_conj": 3
+    },
+    {
+      "title": "In Flanders Fields",
+      "author": "John McCrae",
+      "era": "rondeau",
+      "conj_density": 0.0231,
+      "avg_s2": -0.3995,
+      "n_tokens": 130,
+      "n_conj": 3
+    },
+    {
+      "title": "Up-Hill",
+      "author": "Christina Rossetti",
+      "era": "victorian",
+      "conj_density": 0.0231,
+      "avg_s2": -0.4608,
+      "n_tokens": 173,
+      "n_conj": 4
+    },
+    {
+      "title": "Daddy (opening)",
+      "author": "Sylvia Plath",
+      "era": "confessional",
+      "conj_density": 0.0233,
+      "avg_s2": -0.5719,
+      "n_tokens": 86,
+      "n_conj": 2
+    },
+    {
+      "title": "Some Trees",
+      "author": "John Ashbery",
+      "era": "new_york_school",
+      "conj_density": 0.0233,
+      "avg_s2": -1.2119,
+      "n_tokens": 43,
+      "n_conj": 1
+    },
+    {
+      "title": "Somnambulistic Ballad (excerpt)",
+      "author": "Federico Garc\u00eda Lorca (trans. Stephen Spender & J.L. Gili)",
+      "era": "latin_american",
+      "conj_density": 0.0233,
+      "avg_s2": -0.8131,
+      "n_tokens": 86,
+      "n_conj": 2
+    },
+    {
+      "title": "From 'Who Whispered Near Me' (excerpt)",
+      "author": "Killarney Clary",
+      "era": "prose_poetry",
+      "conj_density": 0.0234,
+      "avg_s2": -0.9487,
+      "n_tokens": 171,
+      "n_conj": 4
+    },
+    {
+      "title": "Sestina of the Tramp-Royal (opening stanzas)",
+      "author": "Rudyard Kipling",
+      "era": "fixed_form",
+      "conj_density": 0.0234,
+      "avg_s2": -0.6341,
+      "n_tokens": 128,
+      "n_conj": 3
+    },
+    {
+      "title": "The Lamb",
+      "author": "William Blake",
+      "era": "romantic",
+      "conj_density": 0.0234,
+      "avg_s2": -0.8542,
+      "n_tokens": 171,
+      "n_conj": 4
+    },
+    {
+      "title": "Snake",
+      "author": "D.H. Lawrence",
+      "era": "modernist",
+      "conj_density": 0.0234,
+      "avg_s2": -0.4576,
+      "n_tokens": 171,
+      "n_conj": 4
+    },
+    {
+      "title": "You Are Old, Father William",
+      "author": "Lewis Carroll",
+      "era": "parody",
+      "conj_density": 0.0235,
+      "avg_s2": -0.2776,
+      "n_tokens": 340,
+      "n_conj": 8
+    },
+    {
+      "title": "The Harbor Dawn (from The Bridge)",
+      "author": "Hart Crane",
+      "era": "modernist",
+      "conj_density": 0.0237,
+      "avg_s2": 0.9682,
+      "n_tokens": 169,
+      "n_conj": 4
+    },
+    {
+      "title": "Remember",
+      "author": "Joy Harjo",
+      "era": "postcolonial",
+      "conj_density": 0.0237,
+      "avg_s2": -0.4521,
+      "n_tokens": 169,
+      "n_conj": 4
+    },
+    {
+      "title": "The Truth the Dead Know (opening)",
+      "author": "Anne Sexton",
+      "era": "confessional",
+      "conj_density": 0.0238,
+      "avg_s2": -0.9287,
+      "n_tokens": 42,
+      "n_conj": 1
+    },
+    {
+      "title": "Spring View (literal trans.)",
+      "author": "Du Fu",
+      "era": "classical_chinese",
+      "conj_density": 0.0238,
+      "avg_s2": -0.5344,
+      "n_tokens": 84,
+      "n_conj": 2
+    },
+    {
+      "title": "Stopping by Woods on a Snowy Evening",
+      "author": "Robert Frost",
+      "era": "modernist",
+      "conj_density": 0.024,
+      "avg_s2": -0.8722,
+      "n_tokens": 125,
+      "n_conj": 3
+    },
+    {
+      "title": "The Season of Phantasmal Peace",
+      "author": "Derek Walcott",
+      "era": "postcolonial",
+      "conj_density": 0.0241,
+      "avg_s2": -0.8024,
+      "n_tokens": 166,
+      "n_conj": 4
+    },
+    {
+      "title": "Psalm 136 (KJV)",
+      "author": "Anonymous (KJV translation)",
+      "era": "biblical",
+      "conj_density": 0.0246,
+      "avg_s2": -0.235,
+      "n_tokens": 448,
+      "n_conj": 11
+    },
+    {
+      "title": "The Death of the Hired Man (opening)",
+      "author": "Robert Frost",
+      "era": "early_modern",
+      "conj_density": 0.0247,
+      "avg_s2": -0.4,
+      "n_tokens": 324,
+      "n_conj": 8
+    },
+    {
+      "title": "The Hollow Men (opening)",
+      "author": "T.S. Eliot",
+      "era": "modernist",
+      "conj_density": 0.0256,
+      "avg_s2": -0.1141,
+      "n_tokens": 117,
+      "n_conj": 3
+    },
+    {
+      "title": "To a Skylark (opening stanzas)",
+      "author": "Percy Bysshe Shelley",
+      "era": "romantic",
+      "conj_density": 0.0259,
+      "avg_s2": -0.3392,
+      "n_tokens": 116,
+      "n_conj": 3
+    },
+    {
+      "title": "Black Stone Lying on a White Stone",
+      "author": "C\u00e9sar Vallejo",
+      "era": "surrealist",
+      "conj_density": 0.0261,
+      "avg_s2": 0.2338,
+      "n_tokens": 153,
+      "n_conj": 4
+    },
+    {
+      "title": "The Lipogram: A Sentence Without the Letter E",
+      "author": "Georges Perec",
+      "era": "oulipo",
+      "conj_density": 0.0263,
+      "avg_s2": -0.5975,
+      "n_tokens": 114,
+      "n_conj": 3
+    },
+    {
+      "title": "Parachutes, My Love, Could Carry Us Higher",
+      "author": "Barbara Guest",
+      "era": "new_york_school",
+      "conj_density": 0.0263,
+      "avg_s2": -0.4629,
+      "n_tokens": 152,
+      "n_conj": 4
+    },
+    {
+      "title": "The Second Coming",
+      "author": "W.B. Yeats",
+      "era": "modernist",
+      "conj_density": 0.0264,
+      "avg_s2": -0.5102,
+      "n_tokens": 227,
+      "n_conj": 6
+    },
+    {
+      "title": "Song of Myself (section 15, catalogue)",
+      "author": "Walt Whitman",
+      "era": "19th_century",
+      "conj_density": 0.0268,
+      "avg_s2": -0.6231,
+      "n_tokens": 634,
+      "n_conj": 17
+    },
+    {
+      "title": "The Windhover",
+      "author": "Gerard Manley Hopkins",
+      "era": "victorian",
+      "conj_density": 0.0269,
+      "avg_s2": -0.2078,
+      "n_tokens": 186,
+      "n_conj": 5
+    },
+    {
+      "title": "Epistle to Dr. Arbuthnot (opening)",
+      "author": "Alexander Pope",
+      "era": "18th_century",
+      "conj_density": 0.0269,
+      "avg_s2": -0.5098,
+      "n_tokens": 186,
+      "n_conj": 5
+    },
+    {
+      "title": "Self-Evident Truths (Found Poem from Declaration of Independence, 1776)",
+      "author": "Thomas Jefferson (found text)",
+      "era": "found_poetry",
+      "conj_density": 0.027,
+      "avg_s2": -0.2612,
+      "n_tokens": 148,
+      "n_conj": 4
+    },
+    {
+      "title": "In After Days (rondeau)",
+      "author": "Austin Dobson",
+      "era": "fixed_form",
+      "conj_density": 0.027,
+      "avg_s2": -0.7002,
+      "n_tokens": 74,
+      "n_conj": 2
+    },
+    {
+      "title": "A Limerick on Time",
+      "author": "Anonymous (limerick tradition)",
+      "era": "limerick",
+      "conj_density": 0.027,
+      "avg_s2": -0.9714,
+      "n_tokens": 37,
+      "n_conj": 1
+    },
+    {
+      "title": "There Once Was a Man from Peru",
+      "author": "Anonymous (limerick tradition)",
+      "era": "limerick",
+      "conj_density": 0.027,
+      "avg_s2": -1.1796,
+      "n_tokens": 37,
+      "n_conj": 1
+    },
+    {
+      "title": "There Was a Young Lady of Niger",
+      "author": "Anonymous",
+      "era": "limerick",
+      "conj_density": 0.027,
+      "avg_s2": -1.0393,
+      "n_tokens": 37,
+      "n_conj": 1
+    },
+    {
+      "title": "On Seeing the Elgin Marbles",
+      "author": "John Keats",
+      "era": "ekphrastic",
+      "conj_density": 0.0276,
+      "avg_s2": -0.423,
+      "n_tokens": 145,
+      "n_conj": 4
+    },
+    {
+      "title": "Somnambule Ballad",
+      "author": "Federico Garc\u00eda Lorca",
+      "era": "surrealist",
+      "conj_density": 0.0278,
+      "avg_s2": -0.6654,
+      "n_tokens": 180,
+      "n_conj": 5
+    },
+    {
+      "title": "Pied Beauty",
+      "author": "Gerard Manley Hopkins",
+      "era": "victorian",
+      "conj_density": 0.0278,
+      "avg_s2": -0.2032,
+      "n_tokens": 180,
+      "n_conj": 5
+    },
+    {
+      "title": "After a Journey",
+      "author": "Thomas Hardy",
+      "era": "victorian",
+      "conj_density": 0.0278,
+      "avg_s2": 0.2334,
+      "n_tokens": 180,
+      "n_conj": 5
+    },
+    {
+      "title": "Pied Beauty",
+      "author": "Gerard Manley Hopkins",
+      "era": "victorian",
+      "conj_density": 0.0279,
+      "avg_s2": -0.3805,
+      "n_tokens": 179,
+      "n_conj": 5
+    },
+    {
+      "title": "The Oxen",
+      "author": "Thomas Hardy",
+      "era": "victorian",
+      "conj_density": 0.0282,
+      "avg_s2": 0.1043,
+      "n_tokens": 142,
+      "n_conj": 4
+    },
+    {
+      "title": "Tears, Idle Tears",
+      "author": "Alfred, Lord Tennyson",
+      "era": "victorian",
+      "conj_density": 0.0282,
+      "avg_s2": -0.4785,
+      "n_tokens": 213,
+      "n_conj": 6
+    },
+    {
+      "title": "The Eve of St. Agnes (stanzas 1-5)",
+      "author": "John Keats",
+      "era": "romantic",
+      "conj_density": 0.0282,
+      "avg_s2": -0.1685,
+      "n_tokens": 531,
+      "n_conj": 15
+    },
+    {
+      "title": "The Battle of Maldon (excerpt, trans. E.V. Gordon)",
+      "author": "Anonymous (trans. E.V. Gordon)",
+      "era": "old_english",
+      "conj_density": 0.0284,
+      "avg_s2": -0.3326,
+      "n_tokens": 211,
+      "n_conj": 6
+    },
+    {
+      "title": "The Painter",
+      "author": "John Ashbery",
+      "era": "new_york_school",
+      "conj_density": 0.0286,
+      "avg_s2": -0.3803,
+      "n_tokens": 70,
+      "n_conj": 2
+    },
+    {
+      "title": "Heritage (opening)",
+      "author": "Countee Cullen",
+      "era": "harlem_renaissance",
+      "conj_density": 0.0286,
+      "avg_s2": -0.32,
+      "n_tokens": 140,
+      "n_conj": 4
+    },
+    {
+      "title": "Proverbs of Hell (excerpt from Marriage of Heaven and Hell)",
+      "author": "William Blake",
+      "era": "romantic",
+      "conj_density": 0.0288,
+      "avg_s2": -0.7694,
+      "n_tokens": 243,
+      "n_conj": 7
+    },
+    {
+      "title": "The Love Song of J. Alfred Prufrock (opening)",
+      "author": "T.S. Eliot",
+      "era": "modernist",
+      "conj_density": 0.029,
+      "avg_s2": -0.4788,
+      "n_tokens": 69,
+      "n_conj": 2
+    },
+    {
+      "title": "The Charge of the Light Brigade",
+      "author": "Alfred, Lord Tennyson",
+      "era": "victorian",
+      "conj_density": 0.029,
+      "avg_s2": -0.5112,
+      "n_tokens": 276,
+      "n_conj": 8
+    },
+    {
+      "title": "The World Is Too Much with Us",
+      "author": "William Wordsworth",
+      "era": "romantic",
+      "conj_density": 0.0291,
+      "avg_s2": -0.2996,
+      "n_tokens": 172,
+      "n_conj": 5
+    },
+    {
+      "title": "Natural Selection (Found Poem from Darwin, 1859)",
+      "author": "Charles Darwin (found text)",
+      "era": "found_poetry",
+      "conj_density": 0.0292,
+      "avg_s2": -0.9086,
+      "n_tokens": 137,
+      "n_conj": 4
+    },
+    {
+      "title": "The Bridge of Heraclitus",
+      "author": "Hart Crane",
+      "era": "modernist",
+      "conj_density": 0.0292,
+      "avg_s2": 0.3233,
+      "n_tokens": 171,
+      "n_conj": 5
+    },
+    {
+      "title": "Adonais (stanzas I and II)",
+      "author": "Percy Bysshe Shelley",
+      "era": "elegy",
+      "conj_density": 0.0293,
+      "avg_s2": -0.4933,
+      "n_tokens": 205,
+      "n_conj": 6
+    },
+    {
+      "title": "Dover Beach",
+      "author": "Matthew Arnold",
+      "era": "19th_century",
+      "conj_density": 0.0299,
+      "avg_s2": -0.2248,
+      "n_tokens": 67,
+      "n_conj": 2
+    },
+    {
+      "title": "Whoso List to Hunt",
+      "author": "Thomas Wyatt",
+      "era": "early_modern",
+      "conj_density": 0.0299,
+      "avg_s2": -0.1723,
+      "n_tokens": 167,
+      "n_conj": 5
+    },
+    {
+      "title": "Dim Lady",
+      "author": "Harryette Mullen",
+      "era": "contemporary",
+      "conj_density": 0.0299,
+      "avg_s2": -0.2454,
+      "n_tokens": 201,
+      "n_conj": 6
+    },
+    {
+      "title": "To My Dear and Loving Husband",
+      "author": "Anne Bradstreet",
+      "era": "early_modern",
+      "conj_density": 0.0299,
+      "avg_s2": -0.1813,
+      "n_tokens": 134,
+      "n_conj": 4
+    },
+    {
+      "title": "Harlem",
+      "author": "Langston Hughes",
+      "era": "harlem_renaissance",
+      "conj_density": 0.0303,
+      "avg_s2": -0.8823,
+      "n_tokens": 66,
+      "n_conj": 2
+    },
+    {
+      "title": "A Dream Deferred",
+      "author": "Langston Hughes",
+      "era": "harlem_renaissance",
+      "conj_density": 0.0303,
+      "avg_s2": -0.8823,
+      "n_tokens": 66,
+      "n_conj": 2
+    },
+    {
+      "title": "The Taxi",
+      "author": "Amy Lowell",
+      "era": "imagist",
+      "conj_density": 0.0303,
+      "avg_s2": -0.8919,
+      "n_tokens": 99,
+      "n_conj": 3
+    },
+    {
+      "title": "Western Wind (anonymous lyric)",
+      "author": "Anonymous (English, c. 1500)",
+      "era": "early_modern",
+      "conj_density": 0.0303,
+      "avg_s2": -0.5813,
+      "n_tokens": 33,
+      "n_conj": 1
+    },
+    {
+      "title": "The Creation (excerpt)",
+      "author": "James Weldon Johnson",
+      "era": "harlem_renaissance",
+      "conj_density": 0.0303,
+      "avg_s2": -0.7515,
+      "n_tokens": 132,
+      "n_conj": 4
+    },
+    {
+      "title": "The Lady of Shalott (Part I)",
+      "author": "Alfred, Lord Tennyson",
+      "era": "victorian",
+      "conj_density": 0.0305,
+      "avg_s2": -0.2847,
+      "n_tokens": 295,
+      "n_conj": 9
+    },
+    {
+      "title": "Villanelle of the Unsaid",
+      "author": "Synthetic (shadow-poem meta-poem)",
+      "era": "villanelle",
+      "conj_density": 0.0308,
+      "avg_s2": -0.1102,
+      "n_tokens": 195,
+      "n_conj": 6
+    },
+    {
+      "title": "The Ballad of Dead Ladies (after Villon)",
+      "author": "Dante Gabriel Rossetti",
+      "era": "fixed_form",
+      "conj_density": 0.0309,
+      "avg_s2": -0.3878,
+      "n_tokens": 162,
+      "n_conj": 5
+    },
+    {
+      "title": "Why I Am Not a Painter",
+      "author": "Frank O'Hara",
+      "era": "new_york_school",
+      "conj_density": 0.0312,
+      "avg_s2": -0.1688,
+      "n_tokens": 96,
+      "n_conj": 3
+    },
+    {
+      "title": "Technical prose",
+      "author": "Control",
+      "era": "control",
+      "conj_density": 0.0312,
+      "avg_s2": -1.7607,
+      "n_tokens": 32,
+      "n_conj": 1
+    },
+    {
+      "title": "Frankie and Johnny (opening stanzas)",
+      "author": "Traditional (American folk)",
+      "era": "song_lyrics",
+      "conj_density": 0.0312,
+      "avg_s2": -0.9662,
+      "n_tokens": 224,
+      "n_conj": 7
+    },
+    {
+      "title": "Deer Park (literal trans.)",
+      "author": "Wang Wei",
+      "era": "classical_chinese",
+      "conj_density": 0.0312,
+      "avg_s2": -0.9864,
+      "n_tokens": 32,
+      "n_conj": 1
+    },
+    {
+      "title": "Tanka on longing (Ki no Tsurayuki, literal trans.)",
+      "author": "Ki no Tsurayuki",
+      "era": "japanese_classical",
+      "conj_density": 0.0312,
+      "avg_s2": -0.7146,
+      "n_tokens": 32,
+      "n_conj": 1
+    },
+    {
+      "title": "The Vanity of Human Wishes (opening)",
+      "author": "Samuel Johnson",
+      "era": "18th_century",
+      "conj_density": 0.0312,
+      "avg_s2": -0.2593,
+      "n_tokens": 160,
+      "n_conj": 5
+    },
+    {
+      "title": "Fra Lippo Lippi (opening)",
+      "author": "Robert Browning",
+      "era": "dramatic_monologue",
+      "conj_density": 0.0312,
+      "avg_s2": -0.5279,
+      "n_tokens": 513,
+      "n_conj": 16
+    },
+    {
+      "title": "November Night",
+      "author": "Adelaide Crapsey",
+      "era": "imagist",
+      "conj_density": 0.0312,
+      "avg_s2": -0.0507,
+      "n_tokens": 32,
+      "n_conj": 1
+    },
+    {
+      "title": "Neutral Tones",
+      "author": "Thomas Hardy",
+      "era": "victorian",
+      "conj_density": 0.0316,
+      "avg_s2": 0.1692,
+      "n_tokens": 158,
+      "n_conj": 5
+    },
+    {
+      "title": "Anecdote of the Jar",
+      "author": "Wallace Stevens",
+      "era": "modernist",
+      "conj_density": 0.0317,
+      "avg_s2": 0.0977,
+      "n_tokens": 63,
+      "n_conj": 2
+    },
+    {
+      "title": "Rivers and Mountains",
+      "author": "John Ashbery",
+      "era": "new_york_school",
+      "conj_density": 0.0317,
+      "avg_s2": -0.944,
+      "n_tokens": 63,
+      "n_conj": 2
+    },
+    {
+      "title": "Rubaiyat of Omar Khayyam (stanzas 11\u201314)",
+      "author": "Omar Khayyam (trans. FitzGerald, 1859)",
+      "era": "persian",
+      "conj_density": 0.0317,
+      "avg_s2": -0.2853,
+      "n_tokens": 189,
+      "n_conj": 6
+    },
+    {
+      "title": "An Essay on Criticism (opening)",
+      "author": "Alexander Pope",
+      "era": "18th_century",
+      "conj_density": 0.0318,
+      "avg_s2": -0.2765,
+      "n_tokens": 157,
+      "n_conj": 5
+    },
+    {
+      "title": "O Captain! My Captain!",
+      "author": "Walt Whitman",
+      "era": "19th_century",
+      "conj_density": 0.0319,
+      "avg_s2": -0.813,
+      "n_tokens": 188,
+      "n_conj": 6
+    },
+    {
+      "title": "O Captain! My Captain!",
+      "author": "Walt Whitman",
+      "era": "elegy",
+      "conj_density": 0.0319,
+      "avg_s2": -0.7747,
+      "n_tokens": 188,
+      "n_conj": 6
+    },
+    {
+      "title": "Andrea del Sarto (opening)",
+      "author": "Robert Browning",
+      "era": "ekphrastic",
+      "conj_density": 0.032,
+      "avg_s2": -0.1164,
+      "n_tokens": 219,
+      "n_conj": 7
+    },
+    {
+      "title": "News article prose",
+      "author": "Control",
+      "era": "control",
+      "conj_density": 0.0323,
+      "avg_s2": -1.4921,
+      "n_tokens": 31,
+      "n_conj": 1
+    },
+    {
+      "title": "Bluebird",
+      "author": "Charles Bukowski",
+      "era": "spoken_word",
+      "conj_density": 0.0323,
+      "avg_s2": -0.403,
+      "n_tokens": 93,
+      "n_conj": 3
+    },
+    {
+      "title": "The Lady of Shalott (Part I and II)",
+      "author": "Alfred Lord Tennyson",
+      "era": "dramatic_monologue",
+      "conj_density": 0.0323,
+      "avg_s2": -0.3983,
+      "n_tokens": 496,
+      "n_conj": 16
+    },
+    {
+      "title": "A Dialogue of Self and Soul (Part I)",
+      "author": "W.B. Yeats",
+      "era": "modernist",
+      "conj_density": 0.0323,
+      "avg_s2": -0.2991,
+      "n_tokens": 341,
+      "n_conj": 11
+    },
+    {
+      "title": "Before the Mirror (stanzas 1-3)",
+      "author": "Algernon Charles Swinburne",
+      "era": "ekphrastic",
+      "conj_density": 0.0323,
+      "avg_s2": -0.2636,
+      "n_tokens": 155,
+      "n_conj": 5
+    },
+    {
+      "title": "If We Must Die",
+      "author": "Claude McKay",
+      "era": "harlem_renaissance",
+      "conj_density": 0.0325,
+      "avg_s2": -0.1994,
+      "n_tokens": 154,
+      "n_conj": 5
+    },
+    {
+      "title": "On First Looking into Chapman's Homer",
+      "author": "John Keats",
+      "era": "romantic",
+      "conj_density": 0.0325,
+      "avg_s2": -0.2507,
+      "n_tokens": 154,
+      "n_conj": 5
+    },
+    {
+      "title": "On First Looking into Chapman's Homer",
+      "author": "John Keats",
+      "era": "ekphrastic",
+      "conj_density": 0.0325,
+      "avg_s2": -0.2507,
+      "n_tokens": 154,
+      "n_conj": 5
+    },
+    {
+      "title": "Calypso",
+      "author": "Kamau Brathwaite",
+      "era": "postcolonial",
+      "conj_density": 0.0326,
+      "avg_s2": -0.307,
+      "n_tokens": 215,
+      "n_conj": 7
+    },
+    {
+      "title": "MacFlecknoe (opening)",
+      "author": "John Dryden",
+      "era": "18th_century",
+      "conj_density": 0.0327,
+      "avg_s2": -0.1658,
+      "n_tokens": 153,
+      "n_conj": 5
+    },
+    {
+      "title": "My Last Duchess (opening)",
+      "author": "Robert Browning",
+      "era": "victorian",
+      "conj_density": 0.033,
+      "avg_s2": 0.3203,
+      "n_tokens": 91,
+      "n_conj": 3
+    },
+    {
+      "title": "The Congo (opening, sanitized excerpt)",
+      "author": "Vachel Lindsay",
+      "era": "modernist",
+      "conj_density": 0.033,
+      "avg_s2": -1.3063,
+      "n_tokens": 91,
+      "n_conj": 3
+    },
+    {
+      "title": "Self-Portrait in a Convex Mirror (closing)",
+      "author": "John Ashbery",
+      "era": "new_york_school",
+      "conj_density": 0.0333,
+      "avg_s2": -0.2601,
+      "n_tokens": 90,
+      "n_conj": 3
+    },
+    {
+      "title": "Won't You Celebrate With Me",
+      "author": "Lucille Clifton",
+      "era": "spoken_word",
+      "conj_density": 0.0333,
+      "avg_s2": -0.5363,
+      "n_tokens": 90,
+      "n_conj": 3
+    },
+    {
+      "title": "O Captain! My Captain! (stanza 1)",
+      "author": "Walt Whitman",
+      "era": "19th_century",
+      "conj_density": 0.0333,
+      "avg_s2": -0.6857,
+      "n_tokens": 90,
+      "n_conj": 3
+    },
+    {
+      "title": "Iliad (opening, trans. Pope)",
+      "author": "Homer (trans. Alexander Pope)",
+      "era": "ancient",
+      "conj_density": 0.0333,
+      "avg_s2": -0.1072,
+      "n_tokens": 90,
+      "n_conj": 3
+    },
+    {
+      "title": "won't you celebrate with me",
+      "author": "Lucille Clifton",
+      "era": "contemporary",
+      "conj_density": 0.0333,
+      "avg_s2": -0.5363,
+      "n_tokens": 90,
+      "n_conj": 3
+    },
+    {
+      "title": "God's Grandeur",
+      "author": "Gerard Manley Hopkins",
+      "era": "victorian",
+      "conj_density": 0.0335,
+      "avg_s2": 0.4727,
+      "n_tokens": 179,
+      "n_conj": 6
+    },
+    {
+      "title": "The Negro Speaks of Rivers",
+      "author": "Langston Hughes",
+      "era": "harlem_renaissance",
+      "conj_density": 0.0336,
+      "avg_s2": -0.3474,
+      "n_tokens": 119,
+      "n_conj": 4
+    },
+    {
+      "title": "The Darkling Thrush",
+      "author": "Thomas Hardy",
+      "era": "victorian",
+      "conj_density": 0.0338,
+      "avg_s2": -0.2555,
+      "n_tokens": 237,
+      "n_conj": 8
+    },
+    {
+      "title": "The Stranger (prose poem, translated)",
+      "author": "Charles Baudelaire",
+      "era": "prose_poetry",
+      "conj_density": 0.0342,
+      "avg_s2": -0.4571,
+      "n_tokens": 146,
+      "n_conj": 5
+    },
+    {
+      "title": "Song of Myself (section 33, excerpt)",
+      "author": "Walt Whitman",
+      "era": "19th_century",
+      "conj_density": 0.0345,
+      "avg_s2": -0.2779,
+      "n_tokens": 203,
+      "n_conj": 7
+    },
+    {
+      "title": "Fragment 31 (Wharton translation, 1885)",
+      "author": "Sappho",
+      "era": "ancient",
+      "conj_density": 0.0345,
+      "avg_s2": -0.6809,
+      "n_tokens": 116,
+      "n_conj": 4
+    },
+    {
+      "title": "Dark Night of the Soul",
+      "author": "St. John of the Cross",
+      "era": "mystical",
+      "conj_density": 0.0345,
+      "avg_s2": -0.7305,
+      "n_tokens": 145,
+      "n_conj": 5
+    },
+    {
+      "title": "Wild Geese",
+      "author": "Mary Oliver",
+      "era": "contemporary",
+      "conj_density": 0.0347,
+      "avg_s2": -0.1323,
+      "n_tokens": 173,
+      "n_conj": 6
+    },
+    {
+      "title": "Postcard from Kashmir",
+      "author": "Agha Shahid Ali",
+      "era": "postcolonial",
+      "conj_density": 0.0348,
+      "avg_s2": -0.3836,
+      "n_tokens": 115,
+      "n_conj": 4
+    },
+    {
+      "title": "They Flee from Me",
+      "author": "Thomas Wyatt",
+      "era": "early_modern",
+      "conj_density": 0.035,
+      "avg_s2": 0.1778,
+      "n_tokens": 200,
+      "n_conj": 7
+    },
+    {
+      "title": "A Few Days",
+      "author": "James Schuyler",
+      "era": "new_york_school",
+      "conj_density": 0.035,
+      "avg_s2": -0.9285,
+      "n_tokens": 143,
+      "n_conj": 5
+    },
+    {
+      "title": "Psalm 46:1-5 (KJV)",
+      "author": "Anonymous (Hebrew Bible)",
+      "era": "biblical",
+      "conj_density": 0.0354,
+      "avg_s2": -0.6287,
+      "n_tokens": 113,
+      "n_conj": 4
+    },
+    {
+      "title": "Andrea del Sarto",
+      "author": "Robert Browning",
+      "era": "dramatic_monologue",
+      "conj_density": 0.0355,
+      "avg_s2": -0.4228,
+      "n_tokens": 451,
+      "n_conj": 16
+    },
+    {
+      "title": "Saint Francis and the Sow",
+      "author": "Galway Kinnell",
+      "era": "contemporary",
+      "conj_density": 0.0356,
+      "avg_s2": -0.1556,
+      "n_tokens": 225,
+      "n_conj": 8
+    },
+    {
+      "title": "I Wandered Lonely as a Cloud",
+      "author": "William Wordsworth",
+      "era": "romantic",
+      "conj_density": 0.0357,
+      "avg_s2": -0.6973,
+      "n_tokens": 56,
+      "n_conj": 2
+    },
+    {
+      "title": "William Topaz McGonagall",
+      "author": "Synthetic (clerihew test case)",
+      "era": "clerihew",
+      "conj_density": 0.0357,
+      "avg_s2": 1.1577,
+      "n_tokens": 28,
+      "n_conj": 1
+    },
+    {
+      "title": "Personal Poem",
+      "author": "Ted Berrigan",
+      "era": "new_york_school",
+      "conj_density": 0.0359,
+      "avg_s2": -0.9254,
+      "n_tokens": 251,
+      "n_conj": 9
+    },
+    {
+      "title": "Nursery Rhymes (compilation)",
+      "author": "Traditional (English)",
+      "era": "nursery_rhyme",
+      "conj_density": 0.036,
+      "avg_s2": -0.8185,
+      "n_tokens": 222,
+      "n_conj": 8
+    },
+    {
+      "title": "Psalm 121 (KJV)",
+      "author": "Anonymous (Hebrew Bible)",
+      "era": "biblical",
+      "conj_density": 0.036,
+      "avg_s2": -0.5355,
+      "n_tokens": 139,
+      "n_conj": 5
+    },
+    {
+      "title": "Dream Song 14 (opening)",
+      "author": "John Berryman",
+      "era": "confessional",
+      "conj_density": 0.0361,
+      "avg_s2": 0.4177,
+      "n_tokens": 83,
+      "n_conj": 3
+    },
+    {
+      "title": "How Doth the Little Busy Bee",
+      "author": "Isaac Watts",
+      "era": "parody_original",
+      "conj_density": 0.0364,
+      "avg_s2": -0.3484,
+      "n_tokens": 110,
+      "n_conj": 4
+    },
+    {
+      "title": "Ghazal of the Better-Unbegun",
+      "author": "Heather McHugh",
+      "era": "ghazal",
+      "conj_density": 0.0364,
+      "avg_s2": -0.5165,
+      "n_tokens": 110,
+      "n_conj": 4
+    },
+    {
+      "title": "The Convergence of the Twain (excerpt)",
+      "author": "Thomas Hardy",
+      "era": "victorian",
+      "conj_density": 0.0366,
+      "avg_s2": 0.4753,
+      "n_tokens": 82,
+      "n_conj": 3
+    },
+    {
+      "title": "Tonight I Can Write (excerpt)",
+      "author": "Pablo Neruda (trans. W.S. Merwin)",
+      "era": "latin_american",
+      "conj_density": 0.0367,
+      "avg_s2": -0.6222,
+      "n_tokens": 109,
+      "n_conj": 4
+    },
+    {
+      "title": "Patterns",
+      "author": "Amy Lowell",
+      "era": "imagist",
+      "conj_density": 0.0368,
+      "avg_s2": -0.4021,
+      "n_tokens": 136,
+      "n_conj": 5
+    },
+    {
+      "title": "Self-Portrait in a Convex Mirror (middle passage)",
+      "author": "John Ashbery",
+      "era": "new_york_school",
+      "conj_density": 0.037,
+      "avg_s2": -0.4577,
+      "n_tokens": 81,
+      "n_conj": 3
+    },
+    {
+      "title": "The One Thing That Can Save America",
+      "author": "John Ashbery",
+      "era": "new_york_school",
+      "conj_density": 0.037,
+      "avg_s2": -1.0546,
+      "n_tokens": 81,
+      "n_conj": 3
+    },
+    {
+      "title": "Kubla Khan (opening stanzas)",
+      "author": "Samuel Taylor Coleridge",
+      "era": "romantic",
+      "conj_density": 0.037,
+      "avg_s2": 0.0909,
+      "n_tokens": 243,
+      "n_conj": 9
+    },
+    {
+      "title": "The Garden of Love",
+      "author": "William Blake",
+      "era": "romantic",
+      "conj_density": 0.037,
+      "avg_s2": -0.7533,
+      "n_tokens": 108,
+      "n_conj": 4
+    },
+    {
+      "title": "The Raven (opening stanzas)",
+      "author": "Edgar Allan Poe",
+      "era": "19th_century",
+      "conj_density": 0.0371,
+      "avg_s2": -0.7402,
+      "n_tokens": 674,
+      "n_conj": 25
+    },
+    {
+      "title": "My Last Duchess (complete)",
+      "author": "Robert Browning",
+      "era": "dramatic_monologue",
+      "conj_density": 0.0372,
+      "avg_s2": -0.2983,
+      "n_tokens": 672,
+      "n_conj": 25
+    },
+    {
+      "title": "Stings (Bee Sequence, excerpt)",
+      "author": "Sylvia Plath",
+      "era": "confessional",
+      "conj_density": 0.0373,
+      "avg_s2": -0.5619,
+      "n_tokens": 134,
+      "n_conj": 5
+    },
+    {
+      "title": "The Wife of Usher's Well",
+      "author": "Traditional (Scottish ballad)",
+      "era": "ballad",
+      "conj_density": 0.0376,
+      "avg_s2": -0.1773,
+      "n_tokens": 133,
+      "n_conj": 5
+    },
+    {
+      "title": "The Love Song of J. Alfred Prufrock (middle)",
+      "author": "T.S. Eliot",
+      "era": "dramatic_monologue",
+      "conj_density": 0.0376,
+      "avg_s2": -0.1953,
+      "n_tokens": 266,
+      "n_conj": 10
+    },
+    {
+      "title": "La Belle Dame sans Merci",
+      "author": "John Keats",
+      "era": "romantic",
+      "conj_density": 0.0376,
+      "avg_s2": -0.4741,
+      "n_tokens": 399,
+      "n_conj": 15
+    },
+    {
+      "title": "Refusing Heaven",
+      "author": "Jack Gilbert",
+      "era": "contemporary",
+      "conj_density": 0.0376,
+      "avg_s2": -0.3563,
+      "n_tokens": 133,
+      "n_conj": 5
+    },
+    {
+      "title": "Tell all the truth but tell it slant",
+      "author": "Emily Dickinson",
+      "era": "19th_century",
+      "conj_density": 0.0377,
+      "avg_s2": 0.5243,
+      "n_tokens": 53,
+      "n_conj": 2
+    },
+    {
+      "title": "For a Venetian Pastoral by Giorgione",
+      "author": "Dante Gabriel Rossetti",
+      "era": "ekphrastic",
+      "conj_density": 0.0377,
+      "avg_s2": -0.1847,
+      "n_tokens": 159,
+      "n_conj": 6
+    },
+    {
+      "title": "Sonnet 130 (My mistress' eyes)",
+      "author": "William Shakespeare",
+      "era": "victorian",
+      "conj_density": 0.038,
+      "avg_s2": -0.8483,
+      "n_tokens": 158,
+      "n_conj": 6
+    },
+    {
+      "title": "To Autumn (stanza 1)",
+      "author": "John Keats",
+      "era": "romantic",
+      "conj_density": 0.0382,
+      "avg_s2": -0.4928,
+      "n_tokens": 131,
+      "n_conj": 5
+    },
+    {
+      "title": "Cooking Instructions (Found Poem from generic recipe prose)",
+      "author": "Anonymous (found text)",
+      "era": "found_poetry",
+      "conj_density": 0.0382,
+      "avg_s2": -0.7824,
+      "n_tokens": 131,
+      "n_conj": 5
+    },
+    {
+      "title": "The Art of Biography",
+      "author": "Edmund Clerihew Bentley",
+      "era": "clerihew",
+      "conj_density": 0.0385,
+      "avg_s2": -1.0347,
+      "n_tokens": 26,
+      "n_conj": 1
+    },
+    {
+      "title": "Since there's no help (Sonnet 61)",
+      "author": "Michael Drayton",
+      "era": "early_modern",
+      "conj_density": 0.0385,
+      "avg_s2": -0.4994,
+      "n_tokens": 156,
+      "n_conj": 6
+    },
+    {
+      "title": "Ode on a Grecian Urn",
+      "author": "John Keats",
+      "era": "ekphrastic",
+      "conj_density": 0.0386,
+      "avg_s2": -0.9252,
+      "n_tokens": 544,
+      "n_conj": 21
+    },
+    {
+      "title": "Crossing Brooklyn Ferry (opening)",
+      "author": "Walt Whitman",
+      "era": "romantic",
+      "conj_density": 0.0391,
+      "avg_s2": -0.451,
+      "n_tokens": 256,
+      "n_conj": 10
+    },
+    {
+      "title": "Emily Dickinson (Double Dactyl)",
+      "author": "Synthetic (double dactyl test case)",
+      "era": "double_dactyl",
+      "conj_density": 0.0392,
+      "avg_s2": -1.1743,
+      "n_tokens": 51,
+      "n_conj": 2
+    },
+    {
+      "title": "Gerard Manley Hopkins (Double Dactyl)",
+      "author": "Synthetic (double dactyl test case)",
+      "era": "double_dactyl",
+      "conj_density": 0.0392,
+      "avg_s2": -0.297,
+      "n_tokens": 51,
+      "n_conj": 2
+    },
+    {
+      "title": "A Blessing in Disguise",
+      "author": "John Ashbery",
+      "era": "new_york_school",
+      "conj_density": 0.04,
+      "avg_s2": -1.2631,
+      "n_tokens": 75,
+      "n_conj": 3
+    },
+    {
+      "title": "Variations on A (excerpt)",
+      "author": "Georges Perec",
+      "era": "oulipo",
+      "conj_density": 0.04,
+      "avg_s2": -0.4433,
+      "n_tokens": 50,
+      "n_conj": 2
+    },
+    {
+      "title": "Fog",
+      "author": "Carl Sandburg",
+      "era": "modernist",
+      "conj_density": 0.04,
+      "avg_s2": 0.9158,
+      "n_tokens": 25,
+      "n_conj": 1
+    },
+    {
+      "title": "The Rape of the Lock (Canto I, opening)",
+      "author": "Alexander Pope",
+      "era": "parody",
+      "conj_density": 0.04,
+      "avg_s2": 0.2742,
+      "n_tokens": 175,
+      "n_conj": 7
+    },
+    {
+      "title": "Goblin Market (opening stanzas)",
+      "author": "Christina Rossetti",
+      "era": "victorian",
+      "conj_density": 0.0401,
+      "avg_s2": -0.3675,
+      "n_tokens": 349,
+      "n_conj": 14
+    },
+    {
+      "title": "The Road Not Taken",
+      "author": "Robert Frost",
+      "era": "modernist",
+      "conj_density": 0.0405,
+      "avg_s2": -0.2102,
+      "n_tokens": 173,
+      "n_conj": 7
+    },
+    {
+      "title": "Hound of Heaven (opening)",
+      "author": "Francis Thompson",
+      "era": "victorian",
+      "conj_density": 0.0405,
+      "avg_s2": 0.3581,
+      "n_tokens": 173,
+      "n_conj": 7
+    },
+    {
+      "title": "Testimony: Railroad (Reznikoff)",
+      "author": "Charles Reznikoff",
+      "era": "objectivist",
+      "conj_density": 0.0408,
+      "avg_s2": -0.5639,
+      "n_tokens": 196,
+      "n_conj": 8
+    },
+    {
+      "title": "Carmel Point",
+      "author": "Robinson Jeffers",
+      "era": "contemporary",
+      "conj_density": 0.0412,
+      "avg_s2": -0.491,
+      "n_tokens": 170,
+      "n_conj": 7
+    },
+    {
+      "title": "The Summer Day",
+      "author": "Mary Oliver",
+      "era": "contemporary",
+      "conj_density": 0.0415,
+      "avg_s2": -0.7377,
+      "n_tokens": 193,
+      "n_conj": 8
+    },
+    {
+      "title": "anyone lived in a pretty how town",
+      "author": "E.E. Cummings",
+      "era": "modernist",
+      "conj_density": 0.0417,
+      "avg_s2": -0.0162,
+      "n_tokens": 96,
+      "n_conj": 4
+    },
+    {
+      "title": "Preface to a Twenty Volume Suicide Note",
+      "author": "Amiri Baraka (LeRoi Jones)",
+      "era": "black_arts",
+      "conj_density": 0.0417,
+      "avg_s2": -0.5016,
+      "n_tokens": 144,
+      "n_conj": 6
+    },
+    {
+      "title": "Charlotte Mew",
+      "author": "Synthetic (clerihew test case)",
+      "era": "clerihew",
+      "conj_density": 0.0417,
+      "avg_s2": 0.0736,
+      "n_tokens": 24,
+      "n_conj": 1
+    },
+    {
+      "title": "Marie Curie",
+      "author": "Synthetic (clerihew test case)",
+      "era": "clerihew",
+      "conj_density": 0.0417,
+      "avg_s2": 1.1263,
+      "n_tokens": 24,
+      "n_conj": 1
+    },
+    {
+      "title": "The World",
+      "author": "Henry Vaughan",
+      "era": "metaphysical",
+      "conj_density": 0.042,
+      "avg_s2": -0.3386,
+      "n_tokens": 143,
+      "n_conj": 6
+    },
+    {
+      "title": "Paean to Place (excerpt)",
+      "author": "Lorine Niedecker",
+      "era": "objectivist",
+      "conj_density": 0.042,
+      "avg_s2": -0.1117,
+      "n_tokens": 119,
+      "n_conj": 5
+    },
+    {
+      "title": "Casabianca",
+      "author": "Felicia Hemans",
+      "era": "victorian",
+      "conj_density": 0.0423,
+      "avg_s2": -0.3892,
+      "n_tokens": 189,
+      "n_conj": 8
+    },
+    {
+      "title": "Lycidas (opening and lament)",
+      "author": "John Milton",
+      "era": "elegy",
+      "conj_density": 0.0429,
+      "avg_s2": -0.1248,
+      "n_tokens": 163,
+      "n_conj": 7
+    },
+    {
+      "title": "Spring and Fall: To a Young Child",
+      "author": "Gerard Manley Hopkins",
+      "era": "victorian",
+      "conj_density": 0.0432,
+      "avg_s2": 0.011,
+      "n_tokens": 162,
+      "n_conj": 7
+    },
+    {
+      "title": "Anthem for Doomed Youth",
+      "author": "Wilfred Owen",
+      "era": "war_poetry",
+      "conj_density": 0.0435,
+      "avg_s2": -0.4573,
+      "n_tokens": 161,
+      "n_conj": 7
+    },
+    {
+      "title": "Ode to a Nightingale (stanza 1)",
+      "author": "John Keats",
+      "era": "romantic",
+      "conj_density": 0.0439,
+      "avg_s2": -0.5157,
+      "n_tokens": 114,
+      "n_conj": 5
+    },
+    {
+      "title": "And Ut Pictura Poesis Is Her Name",
+      "author": "John Ashbery",
+      "era": "new_york_school",
+      "conj_density": 0.044,
+      "avg_s2": -0.8104,
+      "n_tokens": 91,
+      "n_conj": 4
+    },
+    {
+      "title": "Because I could not stop for Death",
+      "author": "Emily Dickinson",
+      "era": "19th_century",
+      "conj_density": 0.044,
+      "avg_s2": -0.5526,
+      "n_tokens": 182,
+      "n_conj": 8
+    },
+    {
+      "title": "There Was an Old Man of Nantucket",
+      "author": "Anonymous (limerick tradition)",
+      "era": "limerick",
+      "conj_density": 0.0444,
+      "avg_s2": -1.2176,
+      "n_tokens": 45,
+      "n_conj": 2
+    },
+    {
+      "title": "William Carlos Williams (Double Dactyl)",
+      "author": "Synthetic (double dactyl test case)",
+      "era": "double_dactyl",
+      "conj_density": 0.0444,
+      "avg_s2": -0.7346,
+      "n_tokens": 45,
+      "n_conj": 2
+    },
+    {
+      "title": "Black Stone Lying on a White Stone",
+      "author": "C\u00e9sar Vallejo (trans. Thomas Merton)",
+      "era": "latin_american",
+      "conj_density": 0.0446,
+      "avg_s2": -0.3247,
+      "n_tokens": 157,
+      "n_conj": 7
+    },
+    {
+      "title": "Love (III)",
+      "author": "George Herbert",
+      "era": "metaphysical",
+      "conj_density": 0.0447,
+      "avg_s2": -0.86,
+      "n_tokens": 179,
+      "n_conj": 8
+    },
+    {
+      "title": "On the Departure Platform",
+      "author": "Thomas Hardy",
+      "era": "pantoum",
+      "conj_density": 0.0448,
+      "avg_s2": -0.5046,
+      "n_tokens": 134,
+      "n_conj": 6
+    },
+    {
+      "title": "An Essay on Man (Epistle I, opening)",
+      "author": "Alexander Pope",
+      "era": "18th_century",
+      "conj_density": 0.0449,
+      "avg_s2": -0.186,
+      "n_tokens": 156,
+      "n_conj": 7
+    },
+    {
+      "title": "N+7: Wandered Lonely (OuLiPo variant)",
+      "author": "Synthetic (OuLiPo N+7 test case)",
+      "era": "oulipo",
+      "conj_density": 0.0449,
+      "avg_s2": -0.2,
+      "n_tokens": 156,
+      "n_conj": 7
+    },
+    {
+      "title": "Jabberwocky",
+      "author": "Lewis Carroll",
+      "era": "nonsense",
+      "conj_density": 0.0451,
+      "avg_s2": -0.7574,
+      "n_tokens": 288,
+      "n_conj": 13
+    },
+    {
+      "title": "The Day Lady Died",
+      "author": "Frank O'Hara",
+      "era": "new_york_school",
+      "conj_density": 0.0455,
+      "avg_s2": 0.1764,
+      "n_tokens": 66,
+      "n_conj": 3
+    },
+    {
+      "title": "The Curve of Your Eyes",
+      "author": "Paul \u00c9luard",
+      "era": "surrealist",
+      "conj_density": 0.0455,
+      "avg_s2": -0.807,
+      "n_tokens": 132,
+      "n_conj": 6
+    },
+    {
+      "title": "Love Bade Me Welcome",
+      "author": "George Herbert",
+      "era": "metaphysical",
+      "conj_density": 0.0455,
+      "avg_s2": -0.7133,
+      "n_tokens": 176,
+      "n_conj": 8
+    },
+    {
+      "title": "When I Heard the Learn'd Astronomer",
+      "author": "Walt Whitman",
+      "era": "romantic",
+      "conj_density": 0.0459,
+      "avg_s2": 0.0387,
+      "n_tokens": 109,
+      "n_conj": 5
+    },
+    {
+      "title": "Walking Around",
+      "author": "Pablo Neruda",
+      "era": "surrealist",
+      "conj_density": 0.0462,
+      "avg_s2": -0.1321,
+      "n_tokens": 195,
+      "n_conj": 9
+    },
+    {
+      "title": "Invictus",
+      "author": "William Ernest Henley",
+      "era": "victorian",
+      "conj_density": 0.0465,
+      "avg_s2": -0.7884,
+      "n_tokens": 129,
+      "n_conj": 6
+    },
+    {
+      "title": "Tithonus",
+      "author": "Alfred Lord Tennyson",
+      "era": "dramatic_monologue",
+      "conj_density": 0.0468,
+      "avg_s2": -0.3576,
+      "n_tokens": 235,
+      "n_conj": 11
+    },
+    {
+      "title": "The Hound of Heaven (opening)",
+      "author": "Francis Thompson",
+      "era": "victorian",
+      "conj_density": 0.047,
+      "avg_s2": 0.6055,
+      "n_tokens": 149,
+      "n_conj": 7
+    },
+    {
+      "title": "The Instruction Manual",
+      "author": "John Ashbery",
+      "era": "new_york_school",
+      "conj_density": 0.0472,
+      "avg_s2": -1.0818,
+      "n_tokens": 106,
+      "n_conj": 5
+    },
+    {
+      "title": "Wonder",
+      "author": "Thomas Traherne",
+      "era": "metaphysical",
+      "conj_density": 0.0472,
+      "avg_s2": -0.4071,
+      "n_tokens": 127,
+      "n_conj": 6
+    },
+    {
+      "title": "Vanity of Vanities (Found Poem from Ecclesiastes 1:2-8, KJV)",
+      "author": "Anonymous (KJV, found text)",
+      "era": "found_poetry",
+      "conj_density": 0.0476,
+      "avg_s2": -0.8593,
+      "n_tokens": 147,
+      "n_conj": 7
+    },
+    {
+      "title": "'Tis the Voice of the Lobster",
+      "author": "Lewis Carroll",
+      "era": "parody",
+      "conj_density": 0.0476,
+      "avg_s2": -1.23,
+      "n_tokens": 105,
+      "n_conj": 5
+    },
+    {
+      "title": "On My First Son",
+      "author": "Ben Jonson",
+      "era": "elegy",
+      "conj_density": 0.0476,
+      "avg_s2": -0.1833,
+      "n_tokens": 147,
+      "n_conj": 7
+    },
+    {
+      "title": "Instagram Poem 2 (healing narrative)",
+      "author": "Synthetic (Instagram poetry style)",
+      "era": "social_media_poetry",
+      "conj_density": 0.0476,
+      "avg_s2": -1.1752,
+      "n_tokens": 21,
+      "n_conj": 1
+    },
+    {
+      "title": "Ode to the West Wind (stanza 1)",
+      "author": "Percy Bysshe Shelley",
+      "era": "romantic",
+      "conj_density": 0.0479,
+      "avg_s2": -0.3725,
+      "n_tokens": 167,
+      "n_conj": 8
+    },
+    {
+      "title": "Song of Solomon 2:1-7 (KJV)",
+      "author": "Anonymous (Hebrew Bible)",
+      "era": "biblical",
+      "conj_density": 0.048,
+      "avg_s2": -0.605,
+      "n_tokens": 125,
+      "n_conj": 6
+    },
+    {
+      "title": "Dover Beach",
+      "author": "Matthew Arnold",
+      "era": "dramatic_monologue",
+      "conj_density": 0.0481,
+      "avg_s2": -0.5012,
+      "n_tokens": 374,
+      "n_conj": 18
+    },
+    {
+      "title": "Having a Coke with You",
+      "author": "Frank O'Hara",
+      "era": "new_york_school",
+      "conj_density": 0.0481,
+      "avg_s2": -0.6509,
+      "n_tokens": 208,
+      "n_conj": 10
+    },
+    {
+      "title": "Goblin Market (excerpt)",
+      "author": "Christina Rossetti",
+      "era": "victorian",
+      "conj_density": 0.0481,
+      "avg_s2": -0.359,
+      "n_tokens": 291,
+      "n_conj": 14
+    },
+    {
+      "title": "The Lady of Shalott (opening)",
+      "author": "Alfred, Lord Tennyson",
+      "era": "ekphrastic",
+      "conj_density": 0.0483,
+      "avg_s2": -0.7064,
+      "n_tokens": 290,
+      "n_conj": 14
+    },
+    {
+      "title": "I Hear America Singing",
+      "author": "Walt Whitman",
+      "era": "19th_century",
+      "conj_density": 0.0483,
+      "avg_s2": -0.691,
+      "n_tokens": 207,
+      "n_conj": 10
+    },
+    {
+      "title": "Ulysses",
+      "author": "Alfred Lord Tennyson",
+      "era": "dramatic_monologue",
+      "conj_density": 0.0484,
+      "avg_s2": -0.8147,
+      "n_tokens": 785,
+      "n_conj": 38
+    },
+    {
+      "title": "Psalm 19:1-6 (KJV)",
+      "author": "Anonymous (Hebrew Bible)",
+      "era": "biblical",
+      "conj_density": 0.049,
+      "avg_s2": -0.579,
+      "n_tokens": 143,
+      "n_conj": 7
+    },
+    {
+      "title": "Citizen (excerpt, section I)",
+      "author": "Claudia Rankine",
+      "era": "prose_poetry",
+      "conj_density": 0.0494,
+      "avg_s2": 0.0408,
+      "n_tokens": 81,
+      "n_conj": 4
+    },
+    {
+      "title": "Inversnaid",
+      "author": "Gerard Manley Hopkins",
+      "era": "victorian",
+      "conj_density": 0.0495,
+      "avg_s2": -0.4988,
+      "n_tokens": 182,
+      "n_conj": 9
+    },
+    {
+      "title": "The Chimney Sweeper (Experience)",
+      "author": "William Blake",
+      "era": "romantic",
+      "conj_density": 0.0496,
+      "avg_s2": -0.6491,
+      "n_tokens": 121,
+      "n_conj": 6
+    },
+    {
+      "title": "On His Blindness",
+      "author": "John Milton",
+      "era": "victorian",
+      "conj_density": 0.0497,
+      "avg_s2": -0.0628,
+      "n_tokens": 161,
+      "n_conj": 8
+    },
+    {
+      "title": "The Listeners",
+      "author": "Walter de la Mare",
+      "era": "19th_century",
+      "conj_density": 0.05,
+      "avg_s2": -0.3204,
+      "n_tokens": 120,
+      "n_conj": 6
+    },
+    {
+      "title": "Oscar Wilde",
+      "author": "Edmund Clerihew Bentley",
+      "era": "clerihew",
+      "conj_density": 0.05,
+      "avg_s2": 0.57,
+      "n_tokens": 20,
+      "n_conj": 1
+    },
+    {
+      "title": "O Servant (Songs of Kabir, I.3)",
+      "author": "Kabir",
+      "era": "mystical",
+      "conj_density": 0.05,
+      "avg_s2": -1.1835,
+      "n_tokens": 100,
+      "n_conj": 5
+    },
+    {
+      "title": "Sunday Morning (stanza 1)",
+      "author": "Wallace Stevens",
+      "era": "modernist",
+      "conj_density": 0.0506,
+      "avg_s2": -0.7983,
+      "n_tokens": 79,
+      "n_conj": 4
+    },
+    {
+      "title": "Sympathy",
+      "author": "Paul Laurence Dunbar",
+      "era": "19th_century",
+      "conj_density": 0.0506,
+      "avg_s2": -0.5763,
+      "n_tokens": 237,
+      "n_conj": 12
+    },
+    {
+      "title": "Ulysses (opening)",
+      "author": "Alfred Lord Tennyson",
+      "era": "victorian",
+      "conj_density": 0.051,
+      "avg_s2": -0.5465,
+      "n_tokens": 98,
+      "n_conj": 5
+    },
+    {
+      "title": "To His Coy Mistress (opening)",
+      "author": "Andrew Marvell",
+      "era": "metaphysical",
+      "conj_density": 0.051,
+      "avg_s2": -0.7356,
+      "n_tokens": 98,
+      "n_conj": 5
+    },
+    {
+      "title": "Paradoxes and Oxymorons",
+      "author": "John Ashbery",
+      "era": "new_york_school",
+      "conj_density": 0.0516,
+      "avg_s2": -0.273,
+      "n_tokens": 155,
+      "n_conj": 8
+    },
+    {
+      "title": "N+7: Death Poem (N+7 variant of Dickinson)",
+      "author": "Synthetic (OuLiPo N+7 of Dickinson)",
+      "era": "oulipo",
+      "conj_density": 0.0517,
+      "avg_s2": 0.1589,
+      "n_tokens": 58,
+      "n_conj": 3
+    },
+    {
+      "title": "Rubaiyat of Omar Khayyam (stanzas 7\u201310)",
+      "author": "Omar Khayyam (trans. FitzGerald, 1859)",
+      "era": "persian",
+      "conj_density": 0.0518,
+      "avg_s2": -0.1855,
+      "n_tokens": 193,
+      "n_conj": 10
+    },
+    {
+      "title": "I Have Dreamed of You So Much",
+      "author": "Robert Desnos",
+      "era": "surrealist",
+      "conj_density": 0.0519,
+      "avg_s2": -0.4297,
+      "n_tokens": 154,
+      "n_conj": 8
+    },
+    {
+      "title": "Ars Poetica (opening, trans. Howes 1849)",
+      "author": "Horace (trans. Howes, 1849)",
+      "era": "procedural",
+      "conj_density": 0.053,
+      "avg_s2": -0.37,
+      "n_tokens": 151,
+      "n_conj": 8
+    },
+    {
+      "title": "Stags",
+      "author": "Sharon Olds",
+      "era": "confessional",
+      "conj_density": 0.0531,
+      "avg_s2": -0.9131,
+      "n_tokens": 207,
+      "n_conj": 11
+    },
+    {
+      "title": "The Bishop Orders His Tomb at Saint Praxed's Church",
+      "author": "Robert Browning",
+      "era": "dramatic_monologue",
+      "conj_density": 0.0532,
+      "avg_s2": -0.3036,
+      "n_tokens": 376,
+      "n_conj": 20
+    },
+    {
+      "title": "Annabel Lee (opening stanzas)",
+      "author": "Edgar Allan Poe",
+      "era": "fixed_form",
+      "conj_density": 0.0536,
+      "avg_s2": -1.2672,
+      "n_tokens": 112,
+      "n_conj": 6
+    },
+    {
+      "title": "There Was a Young Lady Whose Nose",
+      "author": "Edward Lear",
+      "era": "limerick",
+      "conj_density": 0.0541,
+      "avg_s2": -0.4009,
+      "n_tokens": 37,
+      "n_conj": 2
+    },
+    {
+      "title": "There Was an Old Man of the Coast",
+      "author": "Edward Lear",
+      "era": "limerick",
+      "conj_density": 0.0541,
+      "avg_s2": -0.9108,
+      "n_tokens": 37,
+      "n_conj": 2
+    },
+    {
+      "title": "Scientific Method (Found Poem from Newton's Opticks, 1704)",
+      "author": "Isaac Newton (found text)",
+      "era": "found_poetry",
+      "conj_density": 0.0543,
+      "avg_s2": -0.6321,
+      "n_tokens": 129,
+      "n_conj": 7
+    },
+    {
+      "title": "A Valediction: Forbidding Mourning",
+      "author": "John Donne",
+      "era": "early_modern",
+      "conj_density": 0.0543,
+      "avg_s2": -0.7215,
+      "n_tokens": 350,
+      "n_conj": 19
+    },
+    {
+      "title": "Catalog of Unabashed Gratitude (excerpt)",
+      "author": "Ross Gay",
+      "era": "contemporary",
+      "conj_density": 0.0545,
+      "avg_s2": -0.9604,
+      "n_tokens": 55,
+      "n_conj": 3
+    },
+    {
+      "title": "Recessional (stanzas 1-3)",
+      "author": "Rudyard Kipling",
+      "era": "victorian",
+      "conj_density": 0.0545,
+      "avg_s2": -0.5828,
+      "n_tokens": 165,
+      "n_conj": 9
+    },
+    {
+      "title": "Song: To Celia",
+      "author": "Ben Jonson",
+      "era": "early_modern",
+      "conj_density": 0.0548,
+      "avg_s2": -0.9198,
+      "n_tokens": 73,
+      "n_conj": 4
+    },
+    {
+      "title": "The Language",
+      "author": "Robert Creeley",
+      "era": "beat",
+      "conj_density": 0.0548,
+      "avg_s2": -0.355,
+      "n_tokens": 73,
+      "n_conj": 4
+    },
+    {
+      "title": "Quiet Night Thoughts (literal trans.)",
+      "author": "Li Bai",
+      "era": "classical_chinese",
+      "conj_density": 0.0556,
+      "avg_s2": -0.3421,
+      "n_tokens": 36,
+      "n_conj": 2
+    },
+    {
+      "title": "My Sweetest Lesbia",
+      "author": "Thomas Campion",
+      "era": "early_modern",
+      "conj_density": 0.0556,
+      "avg_s2": 0.2684,
+      "n_tokens": 126,
+      "n_conj": 7
+    },
+    {
+      "title": "Isaiah 40:28-31 (KJV)",
+      "author": "Anonymous (Hebrew Bible)",
+      "era": "biblical",
+      "conj_density": 0.056,
+      "avg_s2": -0.6555,
+      "n_tokens": 125,
+      "n_conj": 7
+    },
+    {
+      "title": "'Tis the Voice of the Sluggard",
+      "author": "Isaac Watts",
+      "era": "parody_original",
+      "conj_density": 0.0561,
+      "avg_s2": -1.0904,
+      "n_tokens": 107,
+      "n_conj": 6
+    },
+    {
+      "title": "Song of Myself (section 1)",
+      "author": "Walt Whitman",
+      "era": "19th_century",
+      "conj_density": 0.0566,
+      "avg_s2": 0.7745,
+      "n_tokens": 53,
+      "n_conj": 3
+    },
+    {
+      "title": "This Is Just to Say",
+      "author": "William Carlos Williams",
+      "era": "modernist",
+      "conj_density": 0.0571,
+      "avg_s2": -1.3697,
+      "n_tokens": 35,
+      "n_conj": 2
+    },
+    {
+      "title": "This Is Just to Say",
+      "author": "William Carlos Williams",
+      "era": "modernist",
+      "conj_density": 0.0571,
+      "avg_s2": -1.3697,
+      "n_tokens": 35,
+      "n_conj": 2
+    },
+    {
+      "title": "Eunoia: Chapter A (excerpt)",
+      "author": "Christian B\u00f6k",
+      "era": "oulipo",
+      "conj_density": 0.0574,
+      "avg_s2": 0.0633,
+      "n_tokens": 122,
+      "n_conj": 7
+    },
+    {
+      "title": "The House on the Hill",
+      "author": "Edwin Arlington Robinson",
+      "era": "villanelle",
+      "conj_density": 0.0579,
+      "avg_s2": -0.2722,
+      "n_tokens": 121,
+      "n_conj": 7
+    },
+    {
+      "title": "A Wave (opening)",
+      "author": "John Ashbery",
+      "era": "new_york_school",
+      "conj_density": 0.058,
+      "avg_s2": -1.388,
+      "n_tokens": 69,
+      "n_conj": 4
+    },
+    {
+      "title": "Remember",
+      "author": "Christina Rossetti",
+      "era": "victorian",
+      "conj_density": 0.058,
+      "avg_s2": -0.0436,
+      "n_tokens": 138,
+      "n_conj": 8
+    },
+    {
+      "title": "No Sky (Shiki, translated)",
+      "author": "Masaoka Shiki",
+      "era": "haiku",
+      "conj_density": 0.0588,
+      "avg_s2": 0.0095,
+      "n_tokens": 17,
+      "n_conj": 1
+    },
+    {
+      "title": "A Flea and a Fly in a Flue",
+      "author": "Anonymous",
+      "era": "limerick",
+      "conj_density": 0.0588,
+      "avg_s2": -1.1839,
+      "n_tokens": 51,
+      "n_conj": 3
+    },
+    {
+      "title": "You Were Wearing",
+      "author": "Kenneth Koch",
+      "era": "new_york_school",
+      "conj_density": 0.0588,
+      "avg_s2": -0.4079,
+      "n_tokens": 170,
+      "n_conj": 10
+    },
+    {
+      "title": "The Collar (opening)",
+      "author": "George Herbert",
+      "era": "metaphysical",
+      "conj_density": 0.0595,
+      "avg_s2": 0.1156,
+      "n_tokens": 84,
+      "n_conj": 5
+    },
+    {
+      "title": "Amoretti LXXV: One Day I Wrote Her Name",
+      "author": "Edmund Spenser",
+      "era": "early_modern",
+      "conj_density": 0.0602,
+      "avg_s2": -0.256,
+      "n_tokens": 83,
+      "n_conj": 5
+    },
+    {
+      "title": "Home on the Range",
+      "author": "Brewster Higley",
+      "era": "song_lyrics",
+      "conj_density": 0.0604,
+      "avg_s2": -0.6282,
+      "n_tokens": 149,
+      "n_conj": 9
+    },
+    {
+      "title": "Terms and Conditions (Found Poem from generic legal prose)",
+      "author": "Anonymous (found text)",
+      "era": "found_poetry",
+      "conj_density": 0.0606,
+      "avg_s2": -0.1192,
+      "n_tokens": 132,
+      "n_conj": 8
+    },
+    {
+      "title": "The House on the Hill",
+      "author": "Edwin Arlington Robinson",
+      "era": "fixed_form",
+      "conj_density": 0.0612,
+      "avg_s2": -0.1397,
+      "n_tokens": 98,
+      "n_conj": 6
+    },
+    {
+      "title": "Dover Beach (closing stanzas)",
+      "author": "Matthew Arnold",
+      "era": "victorian",
+      "conj_density": 0.0621,
+      "avg_s2": -0.6295,
+      "n_tokens": 145,
+      "n_conj": 9
+    },
+    {
+      "title": "We Wear the Mask",
+      "author": "Paul Laurence Dunbar",
+      "era": "victorian",
+      "conj_density": 0.0625,
+      "avg_s2": -0.4144,
+      "n_tokens": 80,
+      "n_conj": 5
+    },
+    {
+      "title": "Beowulf: The Fight with Grendel",
+      "author": "Anonymous (trans. Hall)",
+      "era": "old_english",
+      "conj_density": 0.064,
+      "avg_s2": -0.4446,
+      "n_tokens": 125,
+      "n_conj": 8
+    },
+    {
+      "title": "Grass",
+      "author": "Carl Sandburg",
+      "era": "modernist",
+      "conj_density": 0.0645,
+      "avg_s2": -0.6295,
+      "n_tokens": 93,
+      "n_conj": 6
+    },
+    {
+      "title": "Three Haiku (Issa, translated)",
+      "author": "Kobayashi Issa",
+      "era": "haiku",
+      "conj_density": 0.0652,
+      "avg_s2": -0.853,
+      "n_tokens": 46,
+      "n_conj": 3
+    },
+    {
+      "title": "Aubade (opening)",
+      "author": "Philip Larkin",
+      "era": "contemporary",
+      "conj_density": 0.0667,
+      "avg_s2": -0.2492,
+      "n_tokens": 105,
+      "n_conj": 7
+    },
+    {
+      "title": "Porphyria's Lover",
+      "author": "Robert Browning",
+      "era": "dramatic_monologue",
+      "conj_density": 0.0668,
+      "avg_s2": -0.4397,
+      "n_tokens": 569,
+      "n_conj": 38
+    },
+    {
+      "title": "What lips my lips have kissed",
+      "author": "Edna St. Vincent Millay",
+      "era": "mid_century",
+      "conj_density": 0.068,
+      "avg_s2": -0.8917,
+      "n_tokens": 147,
+      "n_conj": 10
+    },
+    {
+      "title": "Because I could not stop for Death",
+      "author": "Emily Dickinson",
+      "era": "19th_century",
+      "conj_density": 0.069,
+      "avg_s2": 0.2495,
+      "n_tokens": 58,
+      "n_conj": 4
+    },
+    {
+      "title": "Citizen (excerpt)",
+      "author": "Claudia Rankine",
+      "era": "contemporary",
+      "conj_density": 0.069,
+      "avg_s2": -0.0448,
+      "n_tokens": 58,
+      "n_conj": 4
+    },
+    {
+      "title": "Ozymandias",
+      "author": "Percy Bysshe Shelley",
+      "era": "romantic",
+      "conj_density": 0.0696,
+      "avg_s2": -0.2451,
+      "n_tokens": 158,
+      "n_conj": 11
+    },
+    {
+      "title": "Homophonic Translation of Catullus 85",
+      "author": "Synthetic (homophonic translation test)",
+      "era": "oulipo",
+      "conj_density": 0.0732,
+      "avg_s2": -0.549,
+      "n_tokens": 41,
+      "n_conj": 3
+    },
+    {
+      "title": "Objects (from Tender Buttons)",
+      "author": "Gertrude Stein",
+      "era": "modernist",
+      "conj_density": 0.0737,
+      "avg_s2": 0.1652,
+      "n_tokens": 95,
+      "n_conj": 7
+    },
+    {
+      "title": "The Way to Wealth (excerpt, Poor Richard's Almanac)",
+      "author": "Benjamin Franklin",
+      "era": "procedural",
+      "conj_density": 0.0741,
+      "avg_s2": -0.2713,
+      "n_tokens": 81,
+      "n_conj": 6
+    },
+    {
+      "title": "Marriage",
+      "author": "Gregory Corso",
+      "era": "beat",
+      "conj_density": 0.075,
+      "avg_s2": 0.7714,
+      "n_tokens": 120,
+      "n_conj": 9
+    },
+    {
+      "title": "Life Is a Journey (synthetic clich\u00e9)",
+      "author": "Synthetic (research test case)",
+      "era": "cliche_control",
+      "conj_density": 0.0762,
+      "avg_s2": -0.7749,
+      "n_tokens": 105,
+      "n_conj": 8
+    },
+    {
+      "title": "Sonnet 18 (Shall I compare thee)",
+      "author": "William Shakespeare",
+      "era": "victorian",
+      "conj_density": 0.0774,
+      "avg_s2": -0.5682,
+      "n_tokens": 155,
+      "n_conj": 12
+    },
+    {
+      "title": "The Tropics in New York",
+      "author": "Claude McKay",
+      "era": "harlem_renaissance",
+      "conj_density": 0.0787,
+      "avg_s2": -0.3897,
+      "n_tokens": 127,
+      "n_conj": 10
+    },
+    {
+      "title": "The Garden of Proserpine",
+      "author": "Algernon Charles Swinburne",
+      "era": "victorian",
+      "conj_density": 0.0816,
+      "avg_s2": -0.4857,
+      "n_tokens": 245,
+      "n_conj": 20
+    },
+    {
+      "title": "Simple narrative prose",
+      "author": "Control",
+      "era": "control",
+      "conj_density": 0.0833,
+      "avg_s2": -2.0885,
+      "n_tokens": 36,
+      "n_conj": 3
+    },
+    {
+      "title": "Death, Be Not Proud (Holy Sonnet X)",
+      "author": "John Donne",
+      "era": "metaphysical",
+      "conj_density": 0.0872,
+      "avg_s2": -0.7509,
+      "n_tokens": 172,
+      "n_conj": 15
+    },
+    {
+      "title": "The Garden of Proserpine (stanzas 1-5)",
+      "author": "Algernon Charles Swinburne",
+      "era": "victorian",
+      "conj_density": 0.0893,
+      "avg_s2": -0.4879,
+      "n_tokens": 336,
+      "n_conj": 30
+    },
+    {
+      "title": "S+7: Genesis (N+7 variant)",
+      "author": "Jean Lescure",
+      "era": "oulipo",
+      "conj_density": 0.0902,
+      "avg_s2": -0.2717,
+      "n_tokens": 133,
+      "n_conj": 12
+    },
+    {
+      "title": "The Infinite (L'Infinito)",
+      "author": "Giacomo Leopardi",
+      "era": "romantic",
+      "conj_density": 0.093,
+      "avg_s2": -0.783,
+      "n_tokens": 129,
+      "n_conj": 12
+    },
+    {
+      "title": "Villanelle of the Poet's Road",
+      "author": "Ernest Dowson",
+      "era": "villanelle",
+      "conj_density": 0.1,
+      "avg_s2": -1.3233,
+      "n_tokens": 120,
+      "n_conj": 12
+    },
+    {
+      "title": "The Wanderer's Litany",
+      "author": "Arthur Symons",
+      "era": "triolet",
+      "conj_density": 0.1014,
+      "avg_s2": -0.8528,
+      "n_tokens": 69,
+      "n_conj": 7
+    },
+    {
+      "title": "Autumn Comes (synthetic clich\u00e9)",
+      "author": "Synthetic (research test case)",
+      "era": "cliche_control",
+      "conj_density": 0.1016,
+      "avg_s2": -0.7525,
+      "n_tokens": 128,
+      "n_conj": 13
+    },
+    {
+      "title": "Villanelle of the Poet's Road",
+      "author": "Ernest Dowson",
+      "era": "fixed_form",
+      "conj_density": 0.1111,
+      "avg_s2": -1.2099,
+      "n_tokens": 81,
+      "n_conj": 9
+    },
+    {
+      "title": "If I Told Him: A Completed Portrait of Picasso (excerpt)",
+      "author": "Gertrude Stein",
+      "era": "oulipo",
+      "conj_density": 0.1535,
+      "avg_s2": 0.0563,
+      "n_tokens": 202,
+      "n_conj": 31
+    },
+    {
+      "title": "The World of Dew (Issa, translated)",
+      "author": "Kobayashi Issa",
+      "era": "haiku",
+      "conj_density": 0.1765,
+      "avg_s2": -2.1435,
+      "n_tokens": 17,
+      "n_conj": 3
+    }
+  ]
+}
