@@ -10723,6 +10723,220 @@ And all its sounds. So in this immensity
 My thought is drowned; and shipwreck in this sea
 Is sweet to me.""",
     },
+
+    # ─── PLAGUE / MORTALITY CRISIS POETRY ──────────────────────────────────────
+    # Added 2026-12-05: Testing whether crisis vocabulary (death, plague, sick,
+    # corpse) has lower S2 in crisis-domain poems (contextually expected) vs.
+    # higher S2 in non-crisis poems (unexpected). These poems are all public domain.
+    {
+        "title": "A Litany in Time of Plague",
+        "author": "Thomas Nashe",
+        "year": 1593,
+        "era": "plague_poetry",
+        "text": """Adieu, farewell, earth's bliss;
+This world uncertain is;
+Fond are life's lustful joys;
+Death proves them all but toys;
+None from his darts can fly;
+I am sick, I must die.
+Lord, have mercy on us!
+
+Rich men, trust not in wealth,
+Gold cannot buy you health;
+Physic himself must fade.
+All things to end are made,
+The plague full swift goes by;
+I am sick, I must die.
+Lord, have mercy on us!
+
+Beauty is but a flower
+Which wrinkles will devour;
+Brightness falls from the air;
+Queens have died young and fair;
+Dust hath closed Helen's eye.
+I am sick, I must die.
+Lord, have mercy on us!
+
+Strength stoops unto the grave,
+Worms feed on Hector brave;
+Swords may not fight with fate,
+Earth still holds ope her gate.
+Come, come! the bells do cry.
+I am sick, I must die.
+Lord, have mercy on us!
+
+Wit with his wantonness
+Tasteth death's bitterness;
+Hell's executioner
+Hath no ears for to hear
+What vain art can reply.
+I am sick, I must die.
+Lord, have mercy on us!
+
+Haste, therefore, each degree,
+To welcome destiny;
+Heaven is our heritage,
+Earth but a player's stage;
+Mount we unto the sky.
+I am sick, I must die.
+Lord, have mercy on us!""",
+    },
+    {
+        "title": "Lament for the Makaris",
+        "author": "William Dunbar",
+        "year": 1505,
+        "era": "plague_poetry",
+        "text": """I that in heill wes and gladness
+Am trublit now with great sickness
+And feblit with infirmitie:
+Timor mortis conturbat me.
+
+Our plesance heir is all vain glory,
+This fals warld is but transitory,
+The flesh is brukle, the Feynd is sle:
+Timor mortis conturbat me.
+
+The state of man does change and vary,
+Now sound, now sick, now blith, now sary,
+Now dansand mirry, now like to die:
+Timor mortis conturbat me.
+
+No state in Erd heir standis sicker;
+As with the wynd wavis the wicker
+So wannis this warldis vanitie:
+Timor mortis conturbat me.
+
+On to the ded goes all Estatis,
+Princis, Prelatis, and Potestatis,
+Baith rich and poor of all degree:
+Timor mortis conturbat me.
+
+He takis the campion in the stour,
+The captain closit in the tour,
+The lady in bour full of bewtie:
+Timor mortis conturbat me.
+
+He sparis no lord for his piscence,
+Na clerk for his intelligence;
+His awful straik may no man flee:
+Timor mortis conturbat me.""",
+    },
+    {
+        "title": "The Conqueror Worm",
+        "author": "Edgar Allan Poe",
+        "year": 1843,
+        "era": "plague_poetry",
+        "text": """Lo! 'tis a gala night
+Within the lonesome latter years!
+An angel throng, bewinged, bedight
+In veils, and drowned in tears,
+Sit in a theatre, to see
+A play of hopes and fears,
+While the orchestra breathes fitfully
+The music of the spheres.
+
+Mimes, in the form of God on high,
+Mutter and mumble low,
+And hither and thither fly—
+Mere puppets they, who come and go
+At bidding of vast formless things
+That shift the scenery to and fro,
+Flapping from out their Condor wings
+Invisible Wo!
+
+That motley drama—oh, be sure
+It shall not be forgot!
+With its Phantom chased for evermore
+By a crowd that seize it not,
+Through a circle that ever returneth in
+To the self-same spot,
+And much of Madness and more of Sin,
+And Horror the soul of the plot.
+
+But see, amid the mimic rout,
+A crawling shape intrude!
+A blood-red thing that writhes from out
+The scenic solitude!
+It writhes!—it writhes!—with mortal pangs
+The mimes become its food,
+And seraphs sob at vermin fangs
+In human gore imbued.
+
+Out—out are the lights—out all!
+And over each quivering form,
+The curtain, a funeral pall,
+Comes down with the rush of a storm,
+And the angels, all pallid and wan,
+Uprising, unveiling, affirm
+That the play is the tragedy "Man,"
+And its hero the Conqueror Worm.""",
+    },
+    {
+        "title": "What Is Our Life?",
+        "author": "Walter Raleigh",
+        "year": 1612,
+        "era": "plague_poetry",
+        "text": """What is our life? A play of passion,
+Our mirth the music of division,
+Our mother's wombs the tiring houses be,
+Where we are dressed for this short comedy.
+Heaven the judicious sharp spectator is,
+That sits and marks still who doth act amiss.
+Our graves that hide us from the searching sun
+Are like drawn curtains when the play is done.
+Thus march we, playing, to our latest rest,
+Only we die in earnest, that's no jest.""",
+    },
+    {
+        "title": "A Lyke-Wake Dirge",
+        "author": "Anonymous",
+        "year": 1686,
+        "era": "plague_poetry",
+        "text": """This ae nighte, this ae nighte,
+Every nighte and alle,
+Fire and fleet and candle-lighte,
+And Christe receive thy saule.
+
+When thou from hence away art past,
+Every nighte and alle,
+To Whinny-muir thou com'st at last;
+And Christe receive thy saule.
+
+If ever thou gavest hosen and shoon,
+Every nighte and alle,
+Sit thee down and put them on;
+And Christe receive thy saule.
+
+If hosen and shoon thou ne'er gav'st nane
+Every nighte and alle,
+The whinnes sall prick thee to the bare bane;
+And Christe receive thy saule.
+
+From Whinny-muir when thou may'st pass,
+Every nighte and alle,
+To Brig o' Dread thou com'st at last;
+And Christe receive thy saule.
+
+From Brig o' Dread when thou may'st pass,
+Every nighte and alle,
+To Purgatory fire thou com'st at last;
+And Christe receive thy saule.
+
+If ever thou gavest meat or drink,
+Every nighte and alle,
+The fire sall never make thee shrink;
+And Christe receive thy saule.
+
+If meat or drink thou ne'er gav'st nane,
+Every nighte and alle,
+The fire will burn thee to the bare bane;
+And Christe receive thy saule.
+
+This ae nighte, this ae nighte,
+Every nighte and alle,
+Fire and fleet and candle-lighte,
+And Christe receive thy saule.""",
+    },
 ]
 
 # Quick stats

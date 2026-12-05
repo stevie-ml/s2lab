@@ -1,0 +1,129 @@
+{
+  "crisis_in_crisis_mean_s2": -0.6755028571428572,
+  "crisis_in_noncris_mean_s2": 0.4585625,
+  "baseline_crisis_mean_s2": -0.4680460334888828,
+  "baseline_noncris_mean_s2": -0.45503148160380474,
+  "n_crisis_in_crisis": 35,
+  "n_crisis_in_noncris": 48,
+  "plague_poem_profiles": [
+    {
+      "title": "A Litany in Time of Plague",
+      "author": "Thomas Nashe",
+      "year": 1593,
+      "n_clean": 293,
+      "avg_s2": -0.3213542662116041,
+      "n_crisis_words": 17,
+      "avg_crisis_s2": -1.7046058823529413
+    },
+    {
+      "title": "Lament for the Makaris",
+      "author": "William Dunbar",
+      "year": 1505,
+      "n_clean": 266,
+      "avg_s2": -0.3990699248120301,
+      "n_crisis_words": 4,
+      "avg_crisis_s2": 0.11859999999999998
+    },
+    {
+      "title": "The Conqueror Worm",
+      "author": "Edgar Allan Poe",
+      "year": 1843,
+      "n_clean": 327,
+      "avg_s2": -0.5641119266055046,
+      "n_crisis_words": 2,
+      "avg_crisis_s2": 7.68755
+    },
+    {
+      "title": "What Is Our Life?",
+      "author": "Walter Raleigh",
+      "year": 1612,
+      "n_clean": 106,
+      "avg_s2": -0.6902849056603773,
+      "n_crisis_words": 2,
+      "avg_crisis_s2": 1.6447500000000002
+    },
+    {
+      "title": "A Lyke-Wake Dirge",
+      "author": "Anonymous",
+      "year": 1686,
+      "n_clean": 323,
+      "avg_s2": -0.5176523219814241,
+      "n_crisis_words": 0,
+      "avg_crisis_s2": null
+    }
+  ],
+  "word_stats": {
+    "dead": {
+      "n_cris": 5,
+      "s2_cris": -2.50378,
+      "n_other": 11,
+      "s2_other": -0.029209090909090893
+    },
+    "deadly": {
+      "n_cris": 0,
+      "s2_cris": NaN,
+      "n_other": 2,
+      "s2_other": -1.7269
+    },
+    "death": {
+      "n_cris": 3,
+      "s2_cris": -0.15066666666666667,
+      "n_other": 9,
+      "s2_other": 0.6272888888888889
+    },
+    "die": {
+      "n_cris": 10,
+      "s2_cris": -0.92512,
+      "n_other": 3,
+      "s2_other": -3.5781333333333336
+    },
+    "died": {
+      "n_cris": 2,
+      "s2_cris": -2.787,
+      "n_other": 0,
+      "s2_other": NaN
+    },
+    "dies": {
+      "n_cris": 0,
+      "s2_cris": NaN,
+      "n_other": 3,
+      "s2_other": -1.0700333333333332
+    },
+    "dying": {
+      "n_cris": 0,
+      "s2_cris": NaN,
+      "n_other": 2,
+      "s2_other": 0.18435
+    },
+    "grave": {
+      "n_cris": 1,
+      "s2_cris": -4.1953,
+      "n_other": 3,
+      "s2_other": 3.6991333333333336
+    },
+    "graves": {
+      "n_cris": 1,
+      "s2_cris": 2.1478,
+      "n_other": 1,
+      "s2_other": 4.7541
+    },
+    "physical": {
+      "n_cris": 0,
+      "s2_cris": NaN,
+      "n_other": 2,
+      "s2_other": 1.0868499999999999
+    },
+    "sick": {
+      "n_cris": 9,
+      "s2_cris": -1.3510777777777778,
+      "n_other": 3,
+      "s2_other": 0.7429666666666667
+    },
+    "worm": {
+      "n_cris": 1,
+      "s2_cris": 14.388,
+      "n_other": 2,
+      "s2_other": 5.6324
+    }
+  }
+}
