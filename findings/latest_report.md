@@ -1,5 +1,5 @@
 # S₂ Lab Research Report
-**Generated:** 2026-12-05 18:47:39
+**Generated:** 2026-12-06 12:52:44
 **Corpus:** 477 texts analyzed with GPT-2
 **Model:** gpt2 (117M parameters)
 

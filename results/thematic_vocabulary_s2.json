@@ -1,0 +1,199 @@
+{
+  "theme_stats": {
+    "nature": {
+      "n_poems": 65,
+      "n_tokens": 12453,
+      "avg_s2": -0.4758373163093231,
+      "std_s2": 3.6027638501455526,
+      "pos_ratio": 0.33060306753392754,
+      "max_s2": 25.796
+    },
+    "body": {
+      "n_poems": 50,
+      "n_tokens": 10669,
+      "avg_s2": -0.48141201612147344,
+      "std_s2": 3.497985287397479,
+      "pos_ratio": 0.3399568844315306,
+      "max_s2": 20.6428
+    },
+    "death": {
+      "n_poems": 10,
+      "n_tokens": 1981,
+      "avg_s2": -0.27395855628470467,
+      "std_s2": 3.632213485528944,
+      "pos_ratio": 0.37001514386673395,
+      "max_s2": 20.9771
+    },
+    "time": {
+      "n_poems": 26,
+      "n_tokens": 5786,
+      "avg_s2": -0.5130615796750778,
+      "std_s2": 3.561460786224994,
+      "pos_ratio": 0.33373660559972346,
+      "max_s2": 22.1255
+    },
+    "divine": {
+      "n_poems": 11,
+      "n_tokens": 2303,
+      "avg_s2": -0.4098528875379939,
+      "std_s2": 3.5153781686260697,
+      "pos_ratio": 0.35345201910551455,
+      "max_s2": 22.1297
+    },
+    "love": {
+      "n_poems": 3,
+      "n_tokens": 401,
+      "avg_s2": -0.15202817955112222,
+      "std_s2": 3.7717063987841004,
+      "pos_ratio": 0.3516209476309227,
+      "max_s2": 12.6551
+    }
+  },
+  "home_away": {
+    "death": {
+      "n_home": 59,
+      "avg_s2_home": 0.20720508474576274,
+      "n_away": 189,
+      "avg_s2_away": 0.3044624338624338,
+      "delta": -0.09725734911667108
+    },
+    "love": {
+      "n_home": 13,
+      "avg_s2_home": 0.8675307692307692,
+      "n_away": 248,
+      "avg_s2_away": -0.7463745967741935,
+      "delta": 1.6139053660049627
+    },
+    "nature": {
+      "n_home": 372,
+      "avg_s2_home": -0.610169623655914,
+      "n_away": 339,
+      "avg_s2_away": -0.1425693215339233,
+      "delta": -0.46760030212199066
+    },
+    "time": {
+      "n_home": 122,
+      "avg_s2_home": 0.47858688524590165,
+      "n_away": 409,
+      "avg_s2_away": 0.6724577017114914,
+      "delta": -0.1938708164655898
+    },
+    "body": {
+      "n_home": 259,
+      "avg_s2_home": -1.2939324324324324,
+      "n_away": 327,
+      "avg_s2_away": -1.283256880733945,
+      "delta": -0.010675551698487329
+    },
+    "divine": {
+      "n_home": 48,
+      "avg_s2_home": -1.1229666666666667,
+      "n_away": 192,
+      "avg_s2_away": 0.7813302083333333,
+      "delta": -1.904296875
+    }
+  },
+  "theme_era": {
+    "nature": {
+      "romantic": 8,
+      "19th_century": 3,
+      "modernist": 9,
+      "surrealist": 3,
+      "victorian": 6,
+      "mid_century": 2,
+      "nursery_rhyme": 1,
+      "prose_poetry": 1,
+      "found_poetry": 1,
+      "fixed_form": 1,
+      "cliche_control": 1,
+      "biblical": 2,
+      "latin_american": 2,
+      "classical_chinese": 3,
+      "persian": 1,
+      "postcolonial": 4,
+      "dramatic_monologue": 3,
+      "elegy": 1,
+      "harlem_renaissance": 1,
+      "ekphrastic": 3,
+      "contemporary": 4,
+      "black_arts": 1,
+      "new_york_school": 1,
+      "pantoum": 1,
+      "objectivist": 3
+    },
+    "body": {
+      "confessional": 1,
+      "new_york_school": 3,
+      "surrealist": 3,
+      "ancient": 2,
+      "romantic": 4,
+      "modernist": 2,
+      "contemporary": 2,
+      "victorian": 6,
+      "early_modern": 2,
+      "cliche_control": 1,
+      "biblical": 1,
+      "19th_century": 3,
+      "german_expressionist": 2,
+      "parody": 1,
+      "parody_original": 1,
+      "oulipo": 1,
+      "protest_political": 1,
+      "war_poetry": 1,
+      "old_english": 1,
+      "dramatic_monologue": 5,
+      "elegy": 2,
+      "ekphrastic": 2,
+      "nonsense": 1,
+      "harlem_renaissance": 1,
+      "procedural": 1,
+      "mystical": 1
+    },
+    "death": {
+      "surrealist": 1,
+      "harlem_renaissance": 1,
+      "contemporary": 1,
+      "metaphysical": 1,
+      "latin_american": 1,
+      "prose_poetry": 1,
+      "dramatic_monologue": 2,
+      "elegy": 1,
+      "plague_poetry": 1
+    },
+    "time": {
+      "19th_century": 1,
+      "confessional": 1,
+      "victorian": 2,
+      "korean_modernist": 1,
+      "parody_original": 2,
+      "war_poetry": 1,
+      "18th_century": 1,
+      "postcolonial": 1,
+      "dramatic_monologue": 1,
+      "elegy": 2,
+      "early_modern": 2,
+      "modernist": 1,
+      "contemporary": 1,
+      "ekphrastic": 1,
+      "new_york_school": 2,
+      "metaphysical": 1,
+      "procedural": 1,
+      "objectivist": 1,
+      "romantic": 1,
+      "mystical": 1
+    },
+    "divine": {
+      "metaphysical": 3,
+      "18th_century": 3,
+      "biblical": 1,
+      "old_english": 1,
+      "romantic": 2,
+      "plague_poetry": 1
+    },
+    "love": {
+      "biblical": 1,
+      "beat": 1,
+      "early_modern": 1
+    }
+  }
+}
