@@ -10927,7 +10927,7 @@ Every nighte and alle,
 The fire sall never make thee shrink;
 And Christe receive thy saule.
 
-If meat or drink thou ne'er gav'st nane,
+If meat or drink thou ne'er gav'st nane
 Every nighte and alle,
 The fire will burn thee to the bare bane;
 And Christe receive thy saule.
@@ -10936,6 +10936,159 @@ This ae nighte, this ae nighte,
 Every nighte and alle,
 Fire and fleet and candle-lighte,
 And Christe receive thy saule.""",
+    },
+
+    # ─── T.E. HULME (proto-imagist, public domain) ─────────────────────────
+    {
+        "title": "Autumn",
+        "author": "T.E. Hulme",
+        "year": 1909,
+        "era": "imagist",
+        "text": """A touch of cold in the Autumn night—
+I walked abroad,
+And saw the ruddy moon lean over a hedge
+Like a red-faced farmer.
+I did not stop to speak, but nodded,
+And round about were the wistful stars
+With white faces like town children.""",
+    },
+    {
+        "title": "The Embankment",
+        "author": "T.E. Hulme",
+        "year": 1912,
+        "era": "imagist",
+        "text": """Once, in finesse of fiddles found I ecstasy,
+In a flash of gold heels on the hard pavement.
+Now see I
+That warmth's the very stuff of poesy.
+Oh, God, make small
+The old star-eaten blanket of the sky,
+That I may fold it round me and in comfort lie.""",
+    },
+    {
+        "title": "Above the Dock",
+        "author": "T.E. Hulme",
+        "year": 1912,
+        "era": "imagist",
+        "text": """Above the quiet dock in midnight,
+Tangled in the tall mast's corded height,
+Hangs the moon. What seemed so far away
+Is but a child's balloon, forgotten after play.""",
+    },
+
+    # ─── TRUMBULL STICKNEY (1874–1904, public domain) ──────────────────────
+    {
+        "title": "Mnemosyne",
+        "author": "Trumbull Stickney",
+        "year": 1902,
+        "era": "early_modern",
+        "text": """It's autumn in the country I remember.
+
+How warm a wind blew here about the ways!
+And shadows on the hillside lay to slumber
+During the long sun-sweetened summer-days.
+
+It's cold abroad the country I remember.
+
+The swallows veering skimmed the golden grain
+At midday with a wing aslant and limber;
+And yellow cattle browsed upon the plain.
+
+It's empty down the country I remember.
+
+I had a sister lovely in my sight:
+Her hair was dark, her eyes were very sombre;
+We sang together in the woods at night.
+
+It's lonely in the country I remember.
+
+The babble of our children fills my ears,
+And on our hearth I stare the perished ember
+To flames that show all starry through my tears.
+
+It's dark about the country I remember.
+
+There are the mountains where I lived. The path
+Is slushed with cattle-tracks and fallen timber,
+The stumps are twisted by the tempests' wrath.
+
+But that I knew these places are my own,
+I'd ask how came such wretchedness to cumber
+The earth, and I to people it alone.
+
+It rains across the country I remember.""",
+    },
+    {
+        "title": "Live Blindly",
+        "author": "Trumbull Stickney",
+        "year": 1902,
+        "era": "early_modern",
+        "text": """Live blindly and upon the hour. The Lord,
+Who was the Future, died full long ago.
+Knowledge which is the Past is folly. Go,
+Poor child, and be not to thyself abhorred.
+Around thine earth sun-winged winds do blow
+And planets roll; a meteor draws his sword;
+The rainbow breaks his seven-coloured chord
+And the long strips of river-silver flow:
+
+Awake! Give thyself to the lovely hours.
+Slow and reluctant comes the backward minute;
+Too soon in beauty have I fallen and spilt
+The ripe, the long-awaited golden fruit.
+Reap thou beneath the sunlight ere it towers
+Westward, and dies in its own beauty's guilt.""",
+    },
+
+    # ─── STEPHEN CRANE (1871–1900, public domain) ──────────────────────────
+    {
+        "title": "In the Desert (from The Black Riders)",
+        "author": "Stephen Crane",
+        "year": 1895,
+        "era": "19th_century",
+        "text": """In the desert
+I saw a creature, naked, bestial,
+Who, squatting upon the ground,
+Held his heart in his hands,
+And ate of it.
+I said, "Is it good, friend?"
+"It is bitter—bitter," he answered;
+"But I like it
+Because it is bitter,
+And because it is my heart." """,
+    },
+    {
+        "title": "A Man Said to the Universe (from War is Kind)",
+        "author": "Stephen Crane",
+        "year": 1899,
+        "era": "19th_century",
+        "text": """A man said to the universe:
+"Sir, I exist!"
+"However," replied the universe,
+"The fact has not created in me
+A sense of obligation." """,
+    },
+
+    # ─── JOHN MASEFIELD (1878–1967, early poems public domain) ──────────────
+    {
+        "title": "Sea Fever",
+        "author": "John Masefield",
+        "year": 1902,
+        "era": "victorian",
+        "text": """I must go down to the seas again, to the lonely sea and the sky,
+And all I ask is a tall ship and a star to steer her by;
+And the wheel's kick and the wind's song and the white sail's shaking,
+And a gray mist on the sea's face, and a gray dawn breaking.
+
+I must go down to the seas again, for the call of the running tide
+Is a wild call and a clear call that may not be denied;
+And all I ask is a windy day with the white clouds flying,
+And the flung spray and the blown spume, and the sea-gulls crying.
+
+I must go down to the seas again, to the vagrant gypsy life,
+To the gull's way and the whale's way where the wind's like a whetted knife;
+And all I ask is a merry yarn from a laughing fellow-rover,
+And quiet sleep and a sweet dream when the long trick's over.""",
     },
 ]
 

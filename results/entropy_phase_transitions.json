@@ -1,0 +1,682 @@
+{
+  "threshold": 2.0,
+  "n_poems": 485,
+  "total_openings": 18082,
+  "total_channelings": 17929,
+  "avg_delta_h": -0.10630129404904058,
+  "avg_abs_delta_h": 4.129339354641638,
+  "transition_s2_mean": -0.38768086418038933,
+  "non_transition_s2_mean": -0.46752076147301336,
+  "opening_position_mean": 0.5095288785336305,
+  "channeling_position_mean": 0.5025053049445958,
+  "top_opening_tokens": [
+    [
+      "",
+      1038
+    ],
+    [
+      "the",
+      749
+    ],
+    [
+      ",",
+      447
+    ],
+    [
+      "and",
+      443
+    ],
+    [
+      "a",
+      245
+    ],
+    [
+      "i",
+      223
+    ],
+    [
+      ".",
+      207
+    ],
+    [
+      "in",
+      172
+    ],
+    [
+      "to",
+      145
+    ],
+    [
+      "of",
+      132
+    ],
+    [
+      "my",
+      103
+    ],
+    [
+      "that",
+      90
+    ],
+    [
+      "is",
+      90
+    ],
+    [
+      "he",
+      85
+    ],
+    [
+      "all",
+      82
+    ],
+    [
+      "with",
+      80
+    ],
+    [
+      "for",
+      79
+    ],
+    [
+      "as",
+      77
+    ],
+    [
+      "but",
+      76
+    ],
+    [
+      ";",
+      71
+    ]
+  ],
+  "top_channeling_tokens": [
+    [
+      ",",
+      2005
+    ],
+    [
+      "",
+      1791
+    ],
+    [
+      ".",
+      1085
+    ],
+    [
+      "of",
+      655
+    ],
+    [
+      "the",
+      552
+    ],
+    [
+      "and",
+      387
+    ],
+    [
+      ";",
+      299
+    ],
+    [
+      "to",
+      288
+    ],
+    [
+      "in",
+      223
+    ],
+    [
+      ":",
+      197
+    ],
+    [
+      "-",
+      193
+    ],
+    [
+      "'s",
+      180
+    ],
+    [
+      "is",
+      164
+    ],
+    [
+      "i",
+      156
+    ],
+    [
+      "?",
+      143
+    ],
+    [
+      "a",
+      137
+    ],
+    [
+      "that",
+      134
+    ],
+    [
+      "!",
+      132
+    ],
+    [
+      "\u2014",
+      121
+    ],
+    [
+      "for",
+      120
+    ]
+  ],
+  "era_summary": {
+    "romantic": {
+      "n_poems": 25,
+      "openings_per_100_tokens": 29.880742049469966,
+      "channelings_per_100_tokens": 29.085689045936395,
+      "total_per_100_tokens": 58.966431095406364,
+      "opening_ratio": 0.5067415730337078,
+      "avg_max_magnitude": 4.3593153558052435
+    },
+    "19th_century": {
+      "n_poems": 21,
+      "openings_per_100_tokens": 28.928468830795747,
+      "channelings_per_100_tokens": 29.445561620224073,
+      "total_per_100_tokens": 58.37403045101982,
+      "opening_ratio": 0.4955708661417323,
+      "avg_max_magnitude": 4.316385039370079
+    },
+    "modernist": {
+      "n_poems": 33,
+      "openings_per_100_tokens": 26.54320987654321,
+      "channelings_per_100_tokens": 26.98045267489712,
+      "total_per_100_tokens": 53.52366255144033,
+      "opening_ratio": 0.49591542527630944,
+      "avg_max_magnitude": 4.200441662662182
+    },
+    "beat": {
+      "n_poems": 8,
+      "openings_per_100_tokens": 15.648535564853557,
+      "channelings_per_100_tokens": 17.15481171548117,
+      "total_per_100_tokens": 32.80334728033473,
+      "opening_ratio": 0.4770408163265306,
+      "avg_max_magnitude": 4.413128316326531
+    },
+    "confessional": {
+      "n_poems": 8,
+      "openings_per_100_tokens": 25.880758807588077,
+      "channelings_per_100_tokens": 24.796747967479675,
+      "total_per_100_tokens": 50.67750677506775,
+      "opening_ratio": 0.5106951871657754,
+      "avg_max_magnitude": 4.074404010695187
+    },
+    "mid_century": {
+      "n_poems": 6,
+      "openings_per_100_tokens": 26.92967409948542,
+      "channelings_per_100_tokens": 27.272727272727273,
+      "total_per_100_tokens": 54.20240137221269,
+      "opening_ratio": 0.49683544303797467,
+      "avg_max_magnitude": 4.006445886075949
+    },
+    "new_york_school": {
+      "n_poems": 26,
+      "openings_per_100_tokens": 27.587450414713306,
+      "channelings_per_100_tokens": 27.26289217454021,
+      "total_per_100_tokens": 54.850342589253515,
+      "opening_ratio": 0.5029585798816568,
+      "avg_max_magnitude": 3.960731492439185
+    },
+    "language": {
+      "n_poems": 6,
+      "openings_per_100_tokens": 26.411290322580644,
+      "channelings_per_100_tokens": 27.620967741935484,
+      "total_per_100_tokens": 54.03225806451613,
+      "opening_ratio": 0.48880597014925375,
+      "avg_max_magnitude": 4.003349626865671
+    },
+    "contemporary": {
+      "n_poems": 25,
+      "openings_per_100_tokens": 27.65841718792494,
+      "channelings_per_100_tokens": 27.794397606744628,
+      "total_per_100_tokens": 55.45281479466957,
+      "opening_ratio": 0.49877390877881317,
+      "avg_max_magnitude": 4.120914075527219
+    },
+    "harlem_renaissance": {
+      "n_poems": 8,
+      "openings_per_100_tokens": 28.58649789029536,
+      "channelings_per_100_tokens": 28.79746835443038,
+      "total_per_100_tokens": 57.38396624472574,
+      "opening_ratio": 0.49816176470588236,
+      "avg_max_magnitude": 4.363485661764706
+    },
+    "oulipo": {
+      "n_poems": 13,
+      "openings_per_100_tokens": 26.67706708268331,
+      "channelings_per_100_tokens": 26.911076443057723,
+      "total_per_100_tokens": 53.58814352574103,
+      "opening_ratio": 0.4978165938864629,
+      "avg_max_magnitude": 4.110072925764192
+    },
+    "surrealist": {
+      "n_poems": 8,
+      "openings_per_100_tokens": 27.9491833030853,
+      "channelings_per_100_tokens": 27.586206896551722,
+      "total_per_100_tokens": 55.53539019963702,
+      "opening_ratio": 0.5032679738562091,
+      "avg_max_magnitude": 4.198410620915032
+    },
+    "deep_image": {
+      "n_poems": 1,
+      "openings_per_100_tokens": 26.229508196721312,
+      "channelings_per_100_tokens": 29.508196721311474,
+      "total_per_100_tokens": 55.73770491803279,
+      "opening_ratio": 0.47058823529411764,
+      "avg_max_magnitude": 3.745508823529412
+    },
+    "control": {
+      "n_poems": 5,
+      "openings_per_100_tokens": 28.834355828220858,
+      "channelings_per_100_tokens": 32.515337423312886,
+      "total_per_100_tokens": 61.34969325153374,
+      "opening_ratio": 0.47,
+      "avg_max_magnitude": 3.965735
+    },
+    "german_symbolist": {
+      "n_poems": 3,
+      "openings_per_100_tokens": 24.43820224719101,
+      "channelings_per_100_tokens": 24.719101123595507,
+      "total_per_100_tokens": 49.157303370786515,
+      "opening_ratio": 0.49714285714285716,
+      "avg_max_magnitude": 3.7830817142857143
+    },
+    "german_expressionist": {
+      "n_poems": 6,
+      "openings_per_100_tokens": 30.089628681177977,
+      "channelings_per_100_tokens": 29.833546734955185,
+      "total_per_100_tokens": 59.92317541613316,
+      "opening_ratio": 0.5021367521367521,
+      "avg_max_magnitude": 4.13373076923077
+    },
+    "german_modernist": {
+      "n_poems": 2,
+      "openings_per_100_tokens": 28.205128205128204,
+      "channelings_per_100_tokens": 25.641025641025642,
+      "total_per_100_tokens": 53.84615384615385,
+      "opening_ratio": 0.5238095238095238,
+      "avg_max_magnitude": 4.0510174603174605
+    },
+    "victorian": {
+      "n_poems": 37,
+      "openings_per_100_tokens": 28.674627745835178,
+      "channelings_per_100_tokens": 27.760577915376675,
+      "total_per_100_tokens": 56.43520566121185,
+      "opening_ratio": 0.508098223615465,
+      "avg_max_magnitude": 4.197709770114942
+    },
+    "haiku": {
+      "n_poems": 14,
+      "openings_per_100_tokens": 25.255972696245735,
+      "channelings_per_100_tokens": 29.351535836177476,
+      "total_per_100_tokens": 54.60750853242321,
+      "opening_ratio": 0.4625,
+      "avg_max_magnitude": 4.36458875
+    },
+    "ancient": {
+      "n_poems": 4,
+      "openings_per_100_tokens": 26.497695852534562,
+      "channelings_per_100_tokens": 26.497695852534562,
+      "total_per_100_tokens": 52.995391705069125,
+      "opening_ratio": 0.5,
+      "avg_max_magnitude": 3.961865652173913
+    },
+    "prose_poetry": {
+      "n_poems": 12,
+      "openings_per_100_tokens": 26.633522727272727,
+      "channelings_per_100_tokens": 26.420454545454547,
+      "total_per_100_tokens": 53.05397727272727,
+      "opening_ratio": 0.5020080321285141,
+      "avg_max_magnitude": 3.997507095046854
+    },
+    "ballad": {
+      "n_poems": 6,
+      "openings_per_100_tokens": 22.51366120218579,
+      "channelings_per_100_tokens": 23.169398907103826,
+      "total_per_100_tokens": 45.68306010928962,
+      "opening_ratio": 0.49282296650717705,
+      "avg_max_magnitude": 3.90799019138756
+    },
+    "song_lyrics": {
+      "n_poems": 3,
+      "openings_per_100_tokens": 23.10536044362292,
+      "channelings_per_100_tokens": 23.475046210720887,
+      "total_per_100_tokens": 46.58040665434381,
+      "opening_ratio": 0.49603174603174605,
+      "avg_max_magnitude": 3.978895634920635
+    },
+    "nursery_rhyme": {
+      "n_poems": 1,
+      "openings_per_100_tokens": 30.18018018018018,
+      "channelings_per_100_tokens": 27.92792792792793,
+      "total_per_100_tokens": 58.108108108108105,
+      "opening_ratio": 0.5193798449612403,
+      "avg_max_magnitude": 4.015619379844961
+    },
+    "metaphysical": {
+      "n_poems": 8,
+      "openings_per_100_tokens": 26.211849192100537,
+      "channelings_per_100_tokens": 26.211849192100537,
+      "total_per_100_tokens": 52.423698384201074,
+      "opening_ratio": 0.5,
+      "avg_max_magnitude": 3.923229794520548
+    },
+    "early_modern": {
+      "n_poems": 13,
+      "openings_per_100_tokens": 26.104783599088837,
+      "channelings_per_100_tokens": 25.284738041002278,
+      "total_per_100_tokens": 51.38952164009112,
+      "opening_ratio": 0.5079787234042553,
+      "avg_max_magnitude": 3.9370198581560283
+    },
+    "spoken_word": {
+      "n_poems": 3,
+      "openings_per_100_tokens": 22.377622377622377,
+      "channelings_per_100_tokens": 24.125874125874127,
+      "total_per_100_tokens": 46.50349650349651,
+      "opening_ratio": 0.48120300751879697,
+      "avg_max_magnitude": 3.6299759398496243
+    },
+    "found_poetry": {
+      "n_poems": 9,
+      "openings_per_100_tokens": 26.162790697674417,
+      "channelings_per_100_tokens": 23.837209302325583,
+      "total_per_100_tokens": 50.0,
+      "opening_ratio": 0.5232558139534884,
+      "avg_max_magnitude": 3.96092707641196
+    },
+    "fixed_form": {
+      "n_poems": 8,
+      "openings_per_100_tokens": 26.107226107226108,
+      "channelings_per_100_tokens": 26.573426573426573,
+      "total_per_100_tokens": 52.68065268065268,
+      "opening_ratio": 0.49557522123893805,
+      "avg_max_magnitude": 4.022274336283186
+    },
+    "cliche_control": {
+      "n_poems": 4,
+      "openings_per_100_tokens": 28.016359918200408,
+      "channelings_per_100_tokens": 27.811860940695297,
+      "total_per_100_tokens": 55.828220858895705,
+      "opening_ratio": 0.5018315018315018,
+      "avg_max_magnitude": 3.9532344322344324
+    },
+    "18th_century": {
+      "n_poems": 8,
+      "openings_per_100_tokens": 30.73170731707317,
+      "channelings_per_100_tokens": 29.477351916376307,
+      "total_per_100_tokens": 60.20905923344948,
+      "opening_ratio": 0.5104166666666666,
+      "avg_max_magnitude": 4.210952662037037
+    },
+    "biblical": {
+      "n_poems": 8,
+      "openings_per_100_tokens": 23.816679188580014,
+      "channelings_per_100_tokens": 23.140495867768596,
+      "total_per_100_tokens": 46.95717505634861,
+      "opening_ratio": 0.5072,
+      "avg_max_magnitude": 3.9194510399999998
+    },
+    "concrete": {
+      "n_poems": 5,
+      "openings_per_100_tokens": 27.65273311897106,
+      "channelings_per_100_tokens": 28.938906752411576,
+      "total_per_100_tokens": 56.59163987138264,
+      "opening_ratio": 0.48863636363636365,
+      "avg_max_magnitude": 4.364882954545455
+    },
+    "latin_american": {
+      "n_poems": 4,
+      "openings_per_100_tokens": 23.644251626898047,
+      "channelings_per_100_tokens": 24.295010845986983,
+      "total_per_100_tokens": 47.939262472885034,
+      "opening_ratio": 0.49321266968325794,
+      "avg_max_magnitude": 4.032854298642534
+    },
+    "black_arts": {
+      "n_poems": 2,
+      "openings_per_100_tokens": 28.048780487804876,
+      "channelings_per_100_tokens": 26.829268292682926,
+      "total_per_100_tokens": 54.8780487804878,
+      "opening_ratio": 0.5111111111111111,
+      "avg_max_magnitude": 3.7671696296296298
+    },
+    "korean_modernist": {
+      "n_poems": 1,
+      "openings_per_100_tokens": 27.45098039215686,
+      "channelings_per_100_tokens": 23.529411764705884,
+      "total_per_100_tokens": 50.98039215686274,
+      "opening_ratio": 0.5384615384615384,
+      "avg_max_magnitude": 3.819326923076923
+    },
+    "imagist": {
+      "n_poems": 8,
+      "openings_per_100_tokens": 27.607361963190183,
+      "channelings_per_100_tokens": 29.243353783231083,
+      "total_per_100_tokens": 56.850715746421265,
+      "opening_ratio": 0.4856115107913669,
+      "avg_max_magnitude": 4.024743165467626
+    },
+    "parody_original": {
+      "n_poems": 3,
+      "openings_per_100_tokens": 26.18510158013544,
+      "channelings_per_100_tokens": 26.636568848758465,
+      "total_per_100_tokens": 52.8216704288939,
+      "opening_ratio": 0.49572649572649574,
+      "avg_max_magnitude": 3.889124358974359
+    },
+    "parody": {
+      "n_poems": 4,
+      "openings_per_100_tokens": 29.74588938714499,
+      "channelings_per_100_tokens": 27.65321375186846,
+      "total_per_100_tokens": 57.399103139013455,
+      "opening_ratio": 0.5182291666666666,
+      "avg_max_magnitude": 4.052162239583334
+    },
+    "classical_chinese": {
+      "n_poems": 4,
+      "openings_per_100_tokens": 23.10924369747899,
+      "channelings_per_100_tokens": 23.949579831932773,
+      "total_per_100_tokens": 47.05882352941177,
+      "opening_ratio": 0.49107142857142855,
+      "avg_max_magnitude": 3.838589285714286
+    },
+    "persian": {
+      "n_poems": 2,
+      "openings_per_100_tokens": 30.6282722513089,
+      "channelings_per_100_tokens": 27.74869109947644,
+      "total_per_100_tokens": 58.37696335078534,
+      "opening_ratio": 0.5246636771300448,
+      "avg_max_magnitude": 4.276464573991031
+    },
+    "japanese_classical": {
+      "n_poems": 2,
+      "openings_per_100_tokens": 27.11864406779661,
+      "channelings_per_100_tokens": 23.728813559322035,
+      "total_per_100_tokens": 50.847457627118644,
+      "opening_ratio": 0.5333333333333333,
+      "avg_max_magnitude": 4.188673333333333
+    },
+    "limerick": {
+      "n_poems": 10,
+      "openings_per_100_tokens": 25.586854460093896,
+      "channelings_per_100_tokens": 28.4037558685446,
+      "total_per_100_tokens": 53.990610328638496,
+      "opening_ratio": 0.47391304347826085,
+      "avg_max_magnitude": 4.041448260869565
+    },
+    "old_english": {
+      "n_poems": 5,
+      "openings_per_100_tokens": 29.57074721780604,
+      "channelings_per_100_tokens": 27.186009538950714,
+      "total_per_100_tokens": 56.75675675675676,
+      "opening_ratio": 0.5210084033613446,
+      "avg_max_magnitude": 3.931725770308123
+    },
+    "protest_political": {
+      "n_poems": 2,
+      "openings_per_100_tokens": 27.2,
+      "channelings_per_100_tokens": 26.0,
+      "total_per_100_tokens": 53.2,
+      "opening_ratio": 0.5112781954887218,
+      "avg_max_magnitude": 4.145848120300752
+    },
+    "ghazal": {
+      "n_poems": 3,
+      "openings_per_100_tokens": 28.74251497005988,
+      "channelings_per_100_tokens": 26.646706586826348,
+      "total_per_100_tokens": 55.38922155688623,
+      "opening_ratio": 0.518918918918919,
+      "avg_max_magnitude": 3.9280578378378377
+    },
+    "war_poetry": {
+      "n_poems": 3,
+      "openings_per_100_tokens": 30.046948356807512,
+      "channelings_per_100_tokens": 28.794992175273865,
+      "total_per_100_tokens": 58.841940532081374,
+      "opening_ratio": 0.5106382978723404,
+      "avg_max_magnitude": 4.292191489361702
+    },
+    "postcolonial": {
+      "n_poems": 6,
+      "openings_per_100_tokens": 24.064711830131447,
+      "channelings_per_100_tokens": 25.37917087967644,
+      "total_per_100_tokens": 49.44388270980789,
+      "opening_ratio": 0.4867075664621677,
+      "avg_max_magnitude": 4.169023312883436
+    },
+    "dramatic_monologue": {
+      "n_poems": 12,
+      "openings_per_100_tokens": 28.557964184731386,
+      "channelings_per_100_tokens": 27.483506126295946,
+      "total_per_100_tokens": 56.04147031102733,
+      "opening_ratio": 0.5095862764883956,
+      "avg_max_magnitude": 3.969189875546586
+    },
+    "elegy": {
+      "n_poems": 8,
+      "openings_per_100_tokens": 27.09163346613546,
+      "channelings_per_100_tokens": 27.96812749003984,
+      "total_per_100_tokens": 55.059760956175296,
+      "opening_ratio": 0.492040520984081,
+      "avg_max_magnitude": 4.291173371924747
+    },
+    "clerihew": {
+      "n_poems": 10,
+      "openings_per_100_tokens": 21.982758620689655,
+      "channelings_per_100_tokens": 27.586206896551722,
+      "total_per_100_tokens": 49.56896551724138,
+      "opening_ratio": 0.4434782608695652,
+      "avg_max_magnitude": 4.023845217391305
+    },
+    "double_dactyl": {
+      "n_poems": 5,
+      "openings_per_100_tokens": 27.822580645161292,
+      "channelings_per_100_tokens": 28.225806451612904,
+      "total_per_100_tokens": 56.04838709677419,
+      "opening_ratio": 0.49640287769784175,
+      "avg_max_magnitude": 4.376374100719424
+    },
+    "ekphrastic": {
+      "n_poems": 8,
+      "openings_per_100_tokens": 27.354024197790636,
+      "channelings_per_100_tokens": 27.091004734350342,
+      "total_per_100_tokens": 54.44502893214098,
+      "opening_ratio": 0.5024154589371981,
+      "avg_max_magnitude": 4.091015169082126
+    },
+    "villanelle": {
+      "n_poems": 3,
+      "openings_per_100_tokens": 23.394495412844037,
+      "channelings_per_100_tokens": 22.477064220183486,
+      "total_per_100_tokens": 45.87155963302752,
+      "opening_ratio": 0.51,
+      "avg_max_magnitude": 4.1021205
+    },
+    "pantoum": {
+      "n_poems": 2,
+      "openings_per_100_tokens": 22.968197879858657,
+      "channelings_per_100_tokens": 24.73498233215548,
+      "total_per_100_tokens": 47.70318021201413,
+      "opening_ratio": 0.48148148148148145,
+      "avg_max_magnitude": 3.754985185185185
+    },
+    "triolet": {
+      "n_poems": 2,
+      "openings_per_100_tokens": 20.76923076923077,
+      "channelings_per_100_tokens": 27.692307692307693,
+      "total_per_100_tokens": 48.46153846153846,
+      "opening_ratio": 0.42857142857142855,
+      "avg_max_magnitude": 4.399460317460317
+    },
+    "rondeau": {
+      "n_poems": 1,
+      "openings_per_100_tokens": 27.692307692307693,
+      "channelings_per_100_tokens": 26.153846153846153,
+      "total_per_100_tokens": 53.84615384615385,
+      "opening_ratio": 0.5142857142857142,
+      "avg_max_magnitude": 4.3928585714285715
+    },
+    "nonsense": {
+      "n_poems": 2,
+      "openings_per_100_tokens": 27.2,
+      "channelings_per_100_tokens": 28.2,
+      "total_per_100_tokens": 55.4,
+      "opening_ratio": 0.49097472924187724,
+      "avg_max_magnitude": 4.24062238267148
+    },
+    "procedural": {
+      "n_poems": 8,
+      "openings_per_100_tokens": 29.375,
+      "channelings_per_100_tokens": 28.28125,
+      "total_per_100_tokens": 57.65625,
+      "opening_ratio": 0.5094850948509485,
+      "avg_max_magnitude": 4.470157452574526
+    },
+    "social_media_poetry": {
+      "n_poems": 3,
+      "openings_per_100_tokens": 20.689655172413794,
+      "channelings_per_100_tokens": 27.586206896551722,
+      "total_per_100_tokens": 48.275862068965516,
+      "opening_ratio": 0.42857142857142855,
+      "avg_max_magnitude": 4.400592857142858
+    },
+    "objectivist": {
+      "n_poems": 6,
+      "openings_per_100_tokens": 22.31404958677686,
+      "channelings_per_100_tokens": 22.22222222222222,
+      "total_per_100_tokens": 44.53627180899908,
+      "opening_ratio": 0.5010309278350515,
+      "avg_max_magnitude": 4.0683107216494845
+    },
+    "mystical": {
+      "n_poems": 4,
+      "openings_per_100_tokens": 27.931769722814497,
+      "channelings_per_100_tokens": 28.14498933901919,
+      "total_per_100_tokens": 56.07675906183369,
+      "opening_ratio": 0.49809885931558934,
+      "avg_max_magnitude": 4.028711406844106
+    },
+    "plague_poetry": {
+      "n_poems": 5,
+      "openings_per_100_tokens": 26.311787072243344,
+      "channelings_per_100_tokens": 26.083650190114067,
+      "total_per_100_tokens": 52.39543726235741,
+      "opening_ratio": 0.502177068214804,
+      "avg_max_magnitude": 4.4151847605224965
+    }
+  }
+}
