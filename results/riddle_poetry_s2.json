@@ -1,0 +1,559 @@
+{
+  "era_comparison": [
+    {
+      "era": "romantic",
+      "n_poems": 8,
+      "n_tokens": 980,
+      "mean_s2": -0.4796,
+      "median_s2": -1.259,
+      "std_s2": 3.7743,
+      "mean_surprisal": 6.24,
+      "mean_entropy": 6.7196,
+      "pos_s2_ratio": 0.3444,
+      "mean_rank": 434.51,
+      "max_s2": 15.8
+    },
+    {
+      "era": "victorian",
+      "n_poems": 8,
+      "n_tokens": 975,
+      "mean_s2": -0.0223,
+      "median_s2": -0.8607,
+      "std_s2": 3.7875,
+      "mean_surprisal": 6.7653,
+      "mean_entropy": 6.7876,
+      "pos_s2_ratio": 0.4079,
+      "mean_rank": 450.76,
+      "max_s2": 14.51
+    },
+    {
+      "era": "19th_century",
+      "n_poems": 8,
+      "n_tokens": 1240,
+      "mean_s2": -0.4014,
+      "median_s2": -1.2039,
+      "std_s2": 3.787,
+      "mean_surprisal": 6.0118,
+      "mean_entropy": 6.4131,
+      "pos_s2_ratio": 0.3904,
+      "mean_rank": 318.79,
+      "max_s2": 20.4
+    },
+    {
+      "era": "imagist",
+      "n_poems": 8,
+      "n_tokens": 489,
+      "mean_s2": -0.5068,
+      "median_s2": -1.1856,
+      "std_s2": 3.7681,
+      "mean_surprisal": 6.2451,
+      "mean_entropy": 6.7519,
+      "pos_s2_ratio": 0.3704,
+      "mean_rank": 366.69,
+      "max_s2": 16.65
+    },
+    {
+      "era": "riddle_poetry",
+      "n_poems": 8,
+      "n_tokens": 583,
+      "mean_s2": -0.4901,
+      "median_s2": -1.4558,
+      "std_s2": 3.5786,
+      "mean_surprisal": 6.0435,
+      "mean_entropy": 6.5336,
+      "pos_s2_ratio": 0.3592,
+      "mean_rank": 298.8,
+      "max_s2": 15.27
+    }
+  ],
+  "riddle_details": [
+    {
+      "title": "Exeter Book Riddle 7 (The Swan)",
+      "mean_s2": -0.0475,
+      "top_surprise_tokens": [
+        {
+          "token": "Sometimes",
+          "s2": 11.34,
+          "entropy": 1.81,
+          "rank": 144,
+          "top3_predicted": [
+            "",
+            "I",
+            "And"
+          ]
+        },
+        {
+          "token": "feathers",
+          "s2": 10.91,
+          "entropy": 6.35,
+          "rank": 3457,
+          "top3_predicted": [
+            "I",
+            ",",
+            "the"
+          ]
+        },
+        {
+          "token": "folk",
+          "s2": 9.6,
+          "entropy": 4.47,
+          "rank": 440,
+          "top3_predicted": [
+            "the",
+            "my",
+            "them"
+          ]
+        },
+        {
+          "token": "seas",
+          "s2": 8.87,
+          "entropy": 7.86,
+          "rank": 3670,
+          "top3_predicted": [
+            "needle",
+            "thread",
+            "threads"
+          ]
+        },
+        {
+          "token": "clear",
+          "s2": 7.6,
+          "entropy": 8.15,
+          "rank": 2276,
+          "top3_predicted": [
+            "-",
+            "boots",
+            "hat"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Exeter Book Riddle 47 (The Bookworm)",
+      "mean_s2": -0.6205,
+      "top_surprise_tokens": [
+        {
+          "token": "words",
+          "s2": 12.39,
+          "entropy": 5.77,
+          "rank": 4445,
+          "top3_predicted": [
+            "a",
+            "the",
+            "up"
+          ]
+        },
+        {
+          "token": "wonder",
+          "s2": 8.24,
+          "entropy": 7.7,
+          "rank": 3368,
+          "top3_predicted": [
+            ",",
+            "the",
+            "it"
+          ]
+        },
+        {
+          "token": "curious",
+          "s2": 7.15,
+          "entropy": 4.46,
+          "rank": 120,
+          "top3_predicted": [
+            "was",
+            "would",
+            "might"
+          ]
+        },
+        {
+          "token": "moth",
+          "s2": 6.56,
+          "entropy": 11.73,
+          "rank": 29223,
+          "top3_predicted": [
+            ".",
+            ",",
+            ""
+          ]
+        },
+        {
+          "token": "",
+          "s2": 5.9,
+          "entropy": 5.64,
+          "rank": 94,
+          "top3_predicted": [
+            "the",
+            "that",
+            "it"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Exeter Book Riddle 29 (The Moon and Sun)",
+      "mean_s2": -0.4038,
+      "top_surprise_tokens": [
+        {
+          "token": "boldly",
+          "s2": 11.98,
+          "entropy": 4.0,
+          "rank": 738,
+          "top3_predicted": [
+            ",",
+            ".",
+            ""
+          ]
+        },
+        {
+          "token": "Its",
+          "s2": 9.03,
+          "entropy": 3.05,
+          "rank": 131,
+          "top3_predicted": [
+            "",
+            "And",
+            "'"
+          ]
+        },
+        {
+          "token": "silence",
+          "s2": 7.55,
+          "entropy": 3.47,
+          "rank": 75,
+          "top3_predicted": [
+            "its",
+            "the",
+            "her"
+          ]
+        },
+        {
+          "token": "wonder",
+          "s2": 7.21,
+          "entropy": 9.13,
+          "rank": 4853,
+          "top3_predicted": [
+            "lot",
+            "guy",
+            "man"
+          ]
+        },
+        {
+          "token": "I",
+          "s2": 5.02,
+          "entropy": 2.46,
+          "rank": 10,
+          "top3_predicted": [
+            "",
+            "One",
+            "It"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Exeter Book Riddle 33 (Iceberg)",
+      "mean_s2": -0.7103,
+      "top_surprise_tokens": [
+        {
+          "token": "break",
+          "s2": 12.7,
+          "entropy": 5.91,
+          "rank": 5517,
+          "top3_predicted": [
+            ",",
+            "and",
+            "the"
+          ]
+        },
+        {
+          "token": "beauty",
+          "s2": 5.96,
+          "entropy": 5.84,
+          "rank": 167,
+          "top3_predicted": [
+            "her",
+            "me",
+            "him"
+          ]
+        },
+        {
+          "token": ":",
+          "s2": 4.52,
+          "entropy": 5.38,
+          "rank": 68,
+          "top3_predicted": [
+            ",",
+            ".",
+            "and"
+          ]
+        },
+        {
+          "token": "over",
+          "s2": 3.76,
+          "entropy": 7.33,
+          "rank": 158,
+          "top3_predicted": [
+            "she",
+            "the",
+            "her"
+          ]
+        },
+        {
+          "token": "bore",
+          "s2": 3.33,
+          "entropy": 8.08,
+          "rank": 313,
+          "top3_predicted": [
+            "was",
+            "had",
+            "looked"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Exeter Book Riddle 60 (Reed/Pen)",
+      "mean_s2": 0.2202,
+      "top_surprise_tokens": [
+        {
+          "token": "Few",
+          "s2": 7.96,
+          "entropy": 5.96,
+          "rank": 522,
+          "top3_predicted": [
+            "",
+            "I",
+            "The"
+          ]
+        },
+        {
+          "token": "across",
+          "s2": 7.93,
+          "entropy": 4.77,
+          "rank": 177,
+          "top3_predicted": [
+            "of",
+            "to",
+            "."
+          ]
+        },
+        {
+          "token": "mouth",
+          "s2": 7.85,
+          "entropy": 8.37,
+          "rank": 2671,
+          "top3_predicted": [
+            "until",
+            "but",
+            "and"
+          ]
+        },
+        {
+          "token": "'s",
+          "s2": 6.61,
+          "entropy": 3.82,
+          "rank": 58,
+          "top3_predicted": [
+            ",",
+            ".",
+            "and"
+          ]
+        },
+        {
+          "token": "fast",
+          "s2": 6.4,
+          "entropy": 5.46,
+          "rank": 137,
+          "top3_predicted": [
+            "my",
+            "to",
+            "on"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "A Riddle (The Shadow)",
+      "mean_s2": -0.2017,
+      "top_surprise_tokens": [
+        {
+          "token": "ill",
+          "s2": 15.27,
+          "entropy": 0.1,
+          "rank": 28,
+          "top3_predicted": [
+            "as",
+            "a",
+            "is"
+          ]
+        },
+        {
+          "token": "whispered",
+          "s2": 12.08,
+          "entropy": 7.71,
+          "rank": 15215,
+          "top3_predicted": [
+            "the",
+            "-",
+            "a"
+          ]
+        },
+        {
+          "token": "faintly",
+          "s2": 8.19,
+          "entropy": 6.58,
+          "rank": 897,
+          "top3_predicted": [
+            "the",
+            "in",
+            "his"
+          ]
+        },
+        {
+          "token": "as",
+          "s2": 7.86,
+          "entropy": 1.93,
+          "rank": 20,
+          "top3_predicted": [
+            "of",
+            ",",
+            ""
+          ]
+        },
+        {
+          "token": "when",
+          "s2": 7.83,
+          "entropy": 3.29,
+          "rank": 74,
+          "top3_predicted": [
+            "of",
+            ",",
+            "where"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The Riddler (What am I?)",
+      "mean_s2": -0.9421,
+      "top_surprise_tokens": [
+        {
+          "token": "hangs",
+          "s2": 6.0,
+          "entropy": 4.15,
+          "rank": 67,
+          "top3_predicted": [
+            "is",
+            "will",
+            "shall"
+          ]
+        },
+        {
+          "token": "Half",
+          "s2": 5.45,
+          "entropy": 6.7,
+          "rank": 262,
+          "top3_predicted": [
+            "And",
+            "You",
+            "The"
+          ]
+        },
+        {
+          "token": "",
+          "s2": 3.77,
+          "entropy": 5.8,
+          "rank": 56,
+          "top3_predicted": [
+            "and",
+            "but",
+            "a"
+          ]
+        },
+        {
+          "token": "without",
+          "s2": 3.76,
+          "entropy": 7.59,
+          "rank": 224,
+          "top3_predicted": [
+            "of",
+            "on",
+            "start"
+          ]
+        },
+        {
+          "token": ":",
+          "s2": 3.6,
+          "entropy": 3.27,
+          "rank": 7,
+          "top3_predicted": [
+            ",",
+            ".",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Riddle: The Wind",
+      "mean_s2": -1.073,
+      "top_surprise_tokens": [
+        {
+          "token": "pav",
+          "s2": 6.9,
+          "entropy": 10.28,
+          "rank": 7534,
+          "top3_predicted": [
+            "sun",
+            "water",
+            "sky"
+          ]
+        },
+        {
+          "token": "Build",
+          "s2": 6.85,
+          "entropy": 6.76,
+          "rank": 576,
+          "top3_predicted": [
+            "And",
+            "I",
+            "The"
+          ]
+        },
+        {
+          "token": "with",
+          "s2": 6.68,
+          "entropy": 5.16,
+          "rank": 147,
+          "top3_predicted": [
+            "the",
+            "I",
+            "it"
+          ]
+        },
+        {
+          "token": "nurs",
+          "s2": 6.15,
+          "entropy": 9.87,
+          "rank": 4515,
+          "top3_predicted": [
+            "daughter",
+            "mother",
+            "Lord"
+          ]
+        },
+        {
+          "token": "never",
+          "s2": 6.11,
+          "entropy": 7.95,
+          "rank": 1178,
+          "top3_predicted": [
+            "the",
+            "my",
+            "me"
+          ]
+        }
+      ]
+    }
+  ]
+}

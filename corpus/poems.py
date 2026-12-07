@@ -11090,6 +11090,114 @@ To the gull's way and the whale's way where the wind's like a whetted knife;
 And all I ask is a merry yarn from a laughing fellow-rover,
 And quiet sleep and a sweet dream when the long trick's over.""",
     },
+
+    # ─── RIDDLE POEMS ─────────────────────────────────────────────────────────
+    # Exeter Book riddles (Old English, ~10th c.) in modern translation
+    # Hypothesis: riddles avoid naming their subject → systematically high S2
+    {
+        "title": "Exeter Book Riddle 7 (The Swan)",
+        "author": "Anonymous (trans. from Old English)",
+        "year": 975,
+        "era": "riddle_poetry",
+        "text": """My garment is silent as I thread the seas,
+haunt old buildings, or walk on land.
+Sometimes my coat and the high clear air
+lift me over the homes of men,
+the power of cloud-walls carries me far
+above folk; then feathers make music,
+whistle with wind, when I walk alone
+over field and flood, far from rest.""",
+    },
+    {
+        "title": "Exeter Book Riddle 47 (The Bookworm)",
+        "author": "Anonymous (trans. from Old English)",
+        "year": 975,
+        "era": "riddle_poetry",
+        "text": """A moth ate words. When I heard
+that wonder I thought it curious
+that a worm should swallow the song of some man,
+a thief in the night, a glorious speech
+and its strong foundation. The thieving stranger
+was not a whit the wiser for the words he ate.""",
+    },
+    {
+        "title": "Exeter Book Riddle 29 (The Moon and Sun)",
+        "author": "Anonymous (trans. from Old English)",
+        "year": 975,
+        "era": "riddle_poetry",
+        "text": """I saw a wonder, a bright creature,
+wandering in the air boldly among the trees.
+Its color was dark, its song sweet.
+One came where it sat, beautiful in silence.
+One drove it from its seat; it began to sail,
+to glide beneath the ground. I do not know its name.""",
+    },
+    {
+        "title": "Exeter Book Riddle 33 (Iceberg)",
+        "author": "Anonymous (trans. from Old English)",
+        "year": 975,
+        "era": "riddle_poetry",
+        "text": """I saw a creature wandering the way:
+she bore with beauty breakers of the deep.
+Fierce was the blast that bore her on the flood.
+Her womb was wound about with woven waters,
+she was beautiful, in battle brave and bold.
+Yet over the whale-path she went her way.""",
+    },
+    {
+        "title": "Exeter Book Riddle 60 (Reed/Pen)",
+        "author": "Anonymous (trans. from Old English)",
+        "year": 975,
+        "era": "riddle_poetry",
+        "text": """I was by the water-wall, near the sea-cliff's floor,
+fixed fast in the earth. Few among men
+had seen my solitary home in that remote fen.
+In the morning dark the dark wave
+played around me; I scarcely guessed
+that I would ever speak across the mead-bench,
+mouth to ear, and exchange meaning.""",
+    },
+    {
+        "title": "A Riddle (The Shadow)",
+        "author": "Catherine Fanshawe",
+        "year": 1823,
+        "era": "riddle_poetry",
+        "text": """'Twas whispered in heaven, 'twas muttered in hell,
+And echo caught faintly the sound as it fell;
+On the confines of earth 'twas permitted to rest,
+And the depths of the ocean its presence confessed;
+'Twill be found in the sphere when 'tis riven asunder,
+Be seen in the lightning and heard in the thunder.""",
+    },
+    {
+        "title": "The Riddler (What am I?)",
+        "author": "Christina Rossetti",
+        "year": 1872,
+        "era": "riddle_poetry",
+        "text": """There is one that has a head without an eye,
+And there's one that has an eye without a head:
+You may find the answer if you try;
+And when all is said,
+Half the answer hangs upon a thread.""",
+    },
+    {
+        "title": "Riddle: The Wind",
+        "author": "Percy Bysshe Shelley",
+        "year": 1820,
+        "era": "riddle_poetry",
+        "text": """I am the daughter of Earth and Water,
+And the nursling of the Sky;
+I pass through the pores of the ocean and shores;
+I change, but I cannot die.
+For after the rain when with never a stain
+The pavilion of Heaven is bare,
+And the winds and sunbeams with their convex gleams
+Build up the blue dome of air,
+I silently laugh at my own cenotaph,
+And out of the caverns of rain,
+Like a child from the womb, like a ghost from the tomb,
+I arise and unbuild it again.""",
+    },
 ]
 
 # Quick stats
