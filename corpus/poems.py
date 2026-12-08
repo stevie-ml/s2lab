@@ -11198,6 +11198,144 @@ And out of the caverns of rain,
 Like a child from the womb, like a ghost from the tomb,
 I arise and unbuild it again.""",
     },
+
+    # ─── GHAZAL RADIF ACCUMULATION STUDY ──────────────────────────────────────
+    # Five original research ghazals, each with a single-word radif repeated at
+    # the end of the second line of every couplet (and both lines of the first).
+    # Written to test the hypothesis that GPT-2 entropy at the radif token
+    # decreases monotonically across couplets as the model contextually learns
+    # the refrain, while S2 at the token immediately preceding the radif remains
+    # high (the semantic ambush before the expected landing).
+    {
+        "title": "Ghazal of Return",
+        "author": "Research Composition (S2 Lab)",
+        "year": 2026,
+        "era": "ghazal",
+        "text": """Every road I have taken has led me back to home.
+The exile carries in his chest the need for home.
+
+My mother's hands remember how to fold the dough.
+The bread's warm smell means more to me than home.
+
+I pressed a flower once inside my dictionary.
+The book has since grown heavier than home.
+
+The language that I write in is a country.
+The language that I think in is my home.
+
+What does the river know of its own ending?
+Only the sea has learned to call itself home.
+
+The map they drew of me had different borders.
+I live inside the boundary, not the home.
+
+Call me by the name my grandmother gave me once:
+that syllable is older than the word for home.""",
+    },
+    {
+        "title": "Ghazal of the Dark",
+        "author": "Research Composition (S2 Lab)",
+        "year": 2026,
+        "era": "ghazal",
+        "text": """The match I strike knows only how to make the dark.
+Every eye that closes enters into the dark.
+
+The stars are not consoling—they are evidence
+of how much of the universe belongs to the dark.
+
+Before the word was written there was sound.
+Before the sound was sound there was the dark.
+
+My father checked the doors and windows every night.
+His love for us was watchfulness against the dark.
+
+What do we learn from what we cannot see?
+The whole curriculum is written in the dark.
+
+I write this down because I cannot hold it.
+My pen is making marks inside the dark.
+
+What the physicist calls vacuum, I call longing.
+What the physicist calls matter, I call: the dark.""",
+    },
+    {
+        "title": "Ghazal of Enough",
+        "author": "Research Composition (S2 Lab)",
+        "year": 2026,
+        "era": "ghazal",
+        "text": """You ask if I have slept and I say: enough.
+You ask if I have eaten: I have had enough.
+
+The diplomat convened forty years of talks.
+The orphan asked: was my suffering enough?
+
+The ocean fills the ocean fills the ocean.
+The desert says it never gets enough.
+
+My father worked three jobs and bought a house.
+The house said: welcome here, you've done enough.
+
+The saint was asked how much one must endure.
+He said: the question is itself enough.
+
+I've written thirty poems about my grief.
+My grief has read them all and said: not enough.
+
+If I spend all my life at this one table
+writing, will I finally say: enough?""",
+    },
+    {
+        "title": "Ghazal of the Name",
+        "author": "Research Composition (S2 Lab)",
+        "year": 2026,
+        "era": "ghazal",
+        "text": """Before I spoke, the world was learning my name.
+The echo in the canyon already knew my name.
+
+My mother said it into darkness before I was.
+The word she chose became my name.
+
+Each document I've signed has asked to see it.
+Bureaucracy does not love—it wants my name.
+
+The dead don't answer, but sometimes in a dream
+I think I hear them calling out my name.
+
+The poem is not me. The poem is whatever
+disappears the moment I write my name.
+
+They asked for my identification at the border.
+I offered them my face. They wanted my name.
+
+What is the word the river makes for water?
+The river makes no sound. It has no name.""",
+    },
+    {
+        "title": "Ghazal of the Rain",
+        "author": "Research Composition (S2 Lab)",
+        "year": 2026,
+        "era": "ghazal",
+        "text": """The city's upturned faces drink the rain.
+The stone absorbs without complaint the rain.
+
+What the cloud releases, it had gathered once.
+The mountain taught it how to hold the rain.
+
+She stood outside the door and would not come in.
+I think she needed to be found by the rain.
+
+The farmers walk the field and read the sky.
+Their whole theology is built on rain.
+
+I wrote your name in the dust outside the barn.
+Before I finished, there was already rain.
+
+We say the weather breaks. I think it heals.
+What opens up the sky is only rain.
+
+The drought was over. Where was I? Drinks were on the house.
+My father raised his glass and toasted: rain.""",
+    },
 ]
 
 # Quick stats
