@@ -1,0 +1,5809 @@
+{
+  "metadata": {
+    "corpus_poems": 490,
+    "skipped_non_english": 8,
+    "s2_threshold": 3.0,
+    "ca_entropy_max": 3.0,
+    "fl_entropy_min": 6.0
+  },
+  "type_summary": {
+    "CA": {
+      "count": 983,
+      "avg_s2": 8.298,
+      "avg_surprisal": 10.125,
+      "avg_entropy": 1.827,
+      "avg_rank": 426.8,
+      "avg_top1_concentration": 0.842,
+      "content_pct": 51.0,
+      "function_pct": 30.7,
+      "examples": [
+        {
+          "poem": "Ode to a Nightingale (stanza 1)",
+          "author": "John Keats",
+          "token": ",",
+          "s2": 7.15,
+          "surprisal": 8.87,
+          "entropy": 1.72,
+          "rank": 8,
+          "top1_alt": " of",
+          "top1_prob": 0.8586
+        },
+        {
+          "poem": "Because I could not stop for Death",
+          "author": "Emily Dickinson",
+          "token": "My",
+          "s2": 7.04,
+          "surprisal": 8.29,
+          "entropy": 1.24,
+          "rank": 6,
+          "top1_alt": "\n",
+          "top1_prob": 0.8825
+        },
+        {
+          "poem": "Song of Myself (section 1)",
+          "author": "Walt Whitman",
+          "token": "afe",
+          "s2": 12.87,
+          "surprisal": 13.55,
+          "entropy": 0.69,
+          "rank": 41,
+          "top1_alt": "athe",
+          "top1_prob": 0.9291
+        },
+        {
+          "poem": "Song of Myself (section 1)",
+          "author": "Walt Whitman",
+          "token": " observing",
+          "s2": 20.4,
+          "surprisal": 22.78,
+          "entropy": 2.39,
+          "rank": 5618,
+          "top1_alt": ",",
+          "top1_prob": 0.5499
+        },
+        {
+          "poem": "Dover Beach",
+          "author": "Matthew Arnold",
+          "token": " lies",
+          "s2": 7.99,
+          "surprisal": 10.81,
+          "entropy": 2.82,
+          "rank": 55,
+          "top1_alt": " is",
+          "top1_prob": 0.7123
+        },
+        {
+          "poem": "Ozymandias",
+          "author": "Percy Bysshe Shelley",
+          "token": "Half",
+          "s2": 8.91,
+          "surprisal": 11.77,
+          "entropy": 2.86,
+          "rank": 122,
+          "top1_alt": "\n",
+          "top1_prob": 0.7239
+        },
+        {
+          "poem": "Ozymandias",
+          "author": "Percy Bysshe Shelley",
+          "token": ";",
+          "s2": 3.13,
+          "surprisal": 6.04,
+          "entropy": 2.9,
+          "rank": 9,
+          "top1_alt": " them",
+          "top1_prob": 0.6155
+        },
+        {
+          "poem": "The Red Wheelbarrow",
+          "author": "William Carlos Williams",
+          "token": "\n",
+          "s2": 12.22,
+          "surprisal": 12.97,
+          "entropy": 0.75,
+          "rank": 52,
+          "top1_alt": " on",
+          "top1_prob": 0.9253
+        },
+        {
+          "poem": "Sunday Morning (stanza 1)",
+          "author": "Wallace Stevens",
+          "token": "oir",
+          "s2": 6.09,
+          "surprisal": 8.98,
+          "entropy": 2.89,
+          "rank": 24,
+          "top1_alt": "ancy",
+          "top1_prob": 0.6619
+        },
+        {
+          "poem": "Daddy (opening)",
+          "author": "Sylvia Plath",
+          "token": "\u2014\u2014",
+          "s2": 16.1,
+          "surprisal": 18.64,
+          "entropy": 2.54,
+          "rank": 968,
+          "top1_alt": " to",
+          "top1_prob": 0.5401
+        }
+      ]
+    },
+    "MS": {
+      "count": 2983,
+      "avg_s2": 6.573,
+      "avg_surprisal": 11.317,
+      "avg_entropy": 4.744,
+      "avg_rank": 619.6,
+      "avg_top1_concentration": 0.52,
+      "content_pct": 65.8,
+      "function_pct": 21.5,
+      "examples": [
+        {
+          "poem": "I Wandered Lonely as a Cloud",
+          "author": "William Wordsworth",
+          "token": " lonely",
+          "s2": 11.37,
+          "surprisal": 16.46,
+          "entropy": 5.09,
+          "rank": 619,
+          "top1_alt": " into",
+          "top1_prob": 0.1609
+        },
+        {
+          "poem": "I Wandered Lonely as a Cloud",
+          "author": "William Wordsworth",
+          "token": " cloud",
+          "s2": 8.1,
+          "surprisal": 13.84,
+          "entropy": 5.73,
+          "rank": 796,
+          "top1_alt": " child",
+          "top1_prob": 0.3907
+        },
+        {
+          "poem": "Ode to a Nightingale (stanza 1)",
+          "author": "John Keats",
+          "token": "\n",
+          "s2": 3.29,
+          "surprisal": 8.86,
+          "entropy": 5.57,
+          "rank": 43,
+          "top1_alt": " my",
+          "top1_prob": 0.1935
+        },
+        {
+          "poem": "Ode to a Nightingale (stanza 1)",
+          "author": "John Keats",
+          "token": ",\u2014",
+          "s2": 5.32,
+          "surprisal": 9.88,
+          "entropy": 4.56,
+          "rank": 49,
+          "top1_alt": ",",
+          "top1_prob": 0.3695
+        },
+        {
+          "poem": "Because I could not stop for Death",
+          "author": "Emily Dickinson",
+          "token": " Death",
+          "s2": 12.86,
+          "surprisal": 18.04,
+          "entropy": 5.19,
+          "rank": 2758,
+          "top1_alt": " a",
+          "top1_prob": 0.3814
+        },
+        {
+          "poem": "Because I could not stop for Death",
+          "author": "Emily Dickinson",
+          "token": " He",
+          "s2": 4.67,
+          "surprisal": 9.07,
+          "entropy": 4.4,
+          "rank": 28,
+          "top1_alt": "\n",
+          "top1_prob": 0.6231
+        },
+        {
+          "poem": "Because I could not stop for Death",
+          "author": "Emily Dickinson",
+          "token": " too",
+          "s2": 5.67,
+          "surprisal": 9.86,
+          "entropy": 4.19,
+          "rank": 39,
+          "top1_alt": " \u2013",
+          "top1_prob": 0.2541
+        },
+        {
+          "poem": "Song of Myself (section 1)",
+          "author": "Walt Whitman",
+          "token": " belonging",
+          "s2": 5.3,
+          "surprisal": 11.27,
+          "entropy": 5.96,
+          "rank": 122,
+          "top1_alt": " of",
+          "top1_prob": 0.23
+        },
+        {
+          "poem": "Song of Myself (section 1)",
+          "author": "Walt Whitman",
+          "token": " belongs",
+          "s2": 5.21,
+          "surprisal": 9.11,
+          "entropy": 3.89,
+          "rank": 23,
+          "top1_alt": " as",
+          "top1_prob": 0.459
+        },
+        {
+          "poem": "Dover Beach",
+          "author": "Matthew Arnold",
+          "token": " tonight",
+          "s2": 6.49,
+          "surprisal": 10.56,
+          "entropy": 4.06,
+          "rank": 70,
+          "top1_alt": ",",
+          "top1_prob": 0.2519
+        }
+      ]
+    },
+    "FL": {
+      "count": 6499,
+      "avg_s2": 5.607,
+      "avg_surprisal": 13.791,
+      "avg_entropy": 8.184,
+      "avg_rank": 2297.1,
+      "avg_top1_concentration": 0.342,
+      "content_pct": 90.8,
+      "function_pct": 5.4,
+      "examples": [
+        {
+          "poem": "I Wandered Lonely as a Cloud",
+          "author": "William Wordsworth",
+          "token": " wandered",
+          "s2": 6.11,
+          "surprisal": 17.22,
+          "entropy": 11.12,
+          "rank": 12386,
+          "top1_alt": ".",
+          "top1_prob": 0.0416
+        },
+        {
+          "poem": "I Wandered Lonely as a Cloud",
+          "author": "William Wordsworth",
+          "token": " high",
+          "s2": 3.37,
+          "surprisal": 9.45,
+          "entropy": 6.08,
+          "rank": 49,
+          "top1_alt": " the",
+          "top1_prob": 0.3725
+        },
+        {
+          "poem": "I Wandered Lonely as a Cloud",
+          "author": "William Wordsworth",
+          "token": " o",
+          "s2": 4.98,
+          "surprisal": 11.15,
+          "entropy": 6.17,
+          "rank": 126,
+          "top1_alt": ",",
+          "top1_prob": 0.1531
+        },
+        {
+          "poem": "I Wandered Lonely as a Cloud",
+          "author": "William Wordsworth",
+          "token": " val",
+          "s2": 10.7,
+          "surprisal": 16.89,
+          "entropy": 6.19,
+          "rank": 3845,
+          "top1_alt": " the",
+          "top1_prob": 0.4004
+        },
+        {
+          "poem": "Ode to a Nightingale (stanza 1)",
+          "author": "John Keats",
+          "token": " numb",
+          "s2": 3.06,
+          "surprisal": 12.57,
+          "entropy": 9.51,
+          "rank": 721,
+          "top1_alt": " smile",
+          "top1_prob": 0.0358
+        },
+        {
+          "poem": "Ode to a Nightingale (stanza 1)",
+          "author": "John Keats",
+          "token": " pains",
+          "s2": 5.02,
+          "surprisal": 13.2,
+          "entropy": 8.18,
+          "rank": 702,
+          "top1_alt": " creeps",
+          "top1_prob": 0.0666
+        },
+        {
+          "poem": "Ode to a Nightingale (stanza 1)",
+          "author": "John Keats",
+          "token": " he",
+          "s2": 4.98,
+          "surprisal": 13.88,
+          "entropy": 8.9,
+          "rank": 1483,
+          "top1_alt": " a",
+          "top1_prob": 0.1579
+        },
+        {
+          "poem": "Ode to a Nightingale (stanza 1)",
+          "author": "John Keats",
+          "token": " drains",
+          "s2": 3.94,
+          "surprisal": 14.78,
+          "entropy": 10.84,
+          "rank": 3159,
+          "top1_alt": " head",
+          "top1_prob": 0.0159
+        },
+        {
+          "poem": "Ode to a Nightingale (stanza 1)",
+          "author": "John Keats",
+          "token": " Let",
+          "s2": 11.43,
+          "surprisal": 18.13,
+          "entropy": 6.71,
+          "rank": 5005,
+          "top1_alt": " the",
+          "top1_prob": 0.1713
+        },
+        {
+          "poem": "Ode to a Nightingale (stanza 1)",
+          "author": "John Keats",
+          "token": "wards",
+          "s2": 3.7,
+          "surprisal": 14.27,
+          "entropy": 10.57,
+          "rank": 2254,
+          "top1_alt": "d",
+          "top1_prob": 0.0183
+        }
+      ]
+    }
+  },
+  "era_breakdown": {
+    "victorian": {
+      "total_events": 1193,
+      "CA_pct": 9.2,
+      "MS_pct": 25.6,
+      "FL_pct": 65.2,
+      "CA_FL_ratio": 0.14
+    },
+    "dramatic_monologue": {
+      "total_events": 800,
+      "CA_pct": 5.8,
+      "MS_pct": 24.5,
+      "FL_pct": 69.8,
+      "CA_FL_ratio": 0.08
+    },
+    "romantic": {
+      "total_events": 700,
+      "CA_pct": 10.4,
+      "MS_pct": 24.3,
+      "FL_pct": 65.3,
+      "CA_FL_ratio": 0.16
+    },
+    "modernist": {
+      "total_events": 670,
+      "CA_pct": 10.3,
+      "MS_pct": 26.9,
+      "FL_pct": 62.8,
+      "CA_FL_ratio": 0.16
+    },
+    "contemporary": {
+      "total_events": 582,
+      "CA_pct": 9.5,
+      "MS_pct": 34.5,
+      "FL_pct": 56.0,
+      "CA_FL_ratio": 0.17
+    },
+    "19th_century": {
+      "total_events": 568,
+      "CA_pct": 7.7,
+      "MS_pct": 32.6,
+      "FL_pct": 59.7,
+      "CA_FL_ratio": 0.13
+    },
+    "new_york_school": {
+      "total_events": 406,
+      "CA_pct": 9.1,
+      "MS_pct": 30.5,
+      "FL_pct": 60.3,
+      "CA_FL_ratio": 0.15
+    },
+    "early_modern": {
+      "total_events": 367,
+      "CA_pct": 7.1,
+      "MS_pct": 26.7,
+      "FL_pct": 66.2,
+      "CA_FL_ratio": 0.11
+    },
+    "ekphrastic": {
+      "total_events": 301,
+      "CA_pct": 6.6,
+      "MS_pct": 25.9,
+      "FL_pct": 67.4,
+      "CA_FL_ratio": 0.1
+    },
+    "oulipo": {
+      "total_events": 240,
+      "CA_pct": 15.0,
+      "MS_pct": 27.1,
+      "FL_pct": 57.9,
+      "CA_FL_ratio": 0.26
+    },
+    "18th_century": {
+      "total_events": 238,
+      "CA_pct": 6.3,
+      "MS_pct": 21.8,
+      "FL_pct": 71.8,
+      "CA_FL_ratio": 0.09
+    },
+    "elegy": {
+      "total_events": 200,
+      "CA_pct": 7.0,
+      "MS_pct": 24.0,
+      "FL_pct": 69.0,
+      "CA_FL_ratio": 0.1
+    },
+    "prose_poetry": {
+      "total_events": 199,
+      "CA_pct": 10.6,
+      "MS_pct": 41.7,
+      "FL_pct": 47.7,
+      "CA_FL_ratio": 0.22
+    },
+    "plague_poetry": {
+      "total_events": 186,
+      "CA_pct": 7.5,
+      "MS_pct": 21.5,
+      "FL_pct": 71.0,
+      "CA_FL_ratio": 0.11
+    },
+    "ghazal": {
+      "total_events": 174,
+      "CA_pct": 10.9,
+      "MS_pct": 35.6,
+      "FL_pct": 53.4,
+      "CA_FL_ratio": 0.2
+    },
+    "biblical": {
+      "total_events": 170,
+      "CA_pct": 12.4,
+      "MS_pct": 47.1,
+      "FL_pct": 40.6,
+      "CA_FL_ratio": 0.3
+    },
+    "metaphysical": {
+      "total_events": 163,
+      "CA_pct": 3.7,
+      "MS_pct": 23.3,
+      "FL_pct": 73.0,
+      "CA_FL_ratio": 0.05
+    },
+    "beat": {
+      "total_events": 162,
+      "CA_pct": 16.7,
+      "MS_pct": 27.2,
+      "FL_pct": 56.2,
+      "CA_FL_ratio": 0.3
+    },
+    "surrealist": {
+      "total_events": 161,
+      "CA_pct": 11.8,
+      "MS_pct": 29.2,
+      "FL_pct": 59.0,
+      "CA_FL_ratio": 0.2
+    },
+    "postcolonial": {
+      "total_events": 156,
+      "CA_pct": 14.1,
+      "MS_pct": 31.4,
+      "FL_pct": 54.5,
+      "CA_FL_ratio": 0.26
+    },
+    "fixed_form": {
+      "total_events": 142,
+      "CA_pct": 12.7,
+      "MS_pct": 23.9,
+      "FL_pct": 63.4,
+      "CA_FL_ratio": 0.2
+    },
+    "ballad": {
+      "total_events": 140,
+      "CA_pct": 12.1,
+      "MS_pct": 32.1,
+      "FL_pct": 55.7,
+      "CA_FL_ratio": 0.22
+    },
+    "objectivist": {
+      "total_events": 139,
+      "CA_pct": 18.0,
+      "MS_pct": 33.8,
+      "FL_pct": 48.2,
+      "CA_FL_ratio": 0.37
+    },
+    "harlem_renaissance": {
+      "total_events": 136,
+      "CA_pct": 9.6,
+      "MS_pct": 29.4,
+      "FL_pct": 61.0,
+      "CA_FL_ratio": 0.16
+    },
+    "found_poetry": {
+      "total_events": 129,
+      "CA_pct": 20.2,
+      "MS_pct": 41.9,
+      "FL_pct": 38.0,
+      "CA_FL_ratio": 0.53
+    },
+    "confessional": {
+      "total_events": 125,
+      "CA_pct": 6.4,
+      "MS_pct": 24.0,
+      "FL_pct": 69.6,
+      "CA_FL_ratio": 0.09
+    },
+    "procedural": {
+      "total_events": 110,
+      "CA_pct": 7.3,
+      "MS_pct": 28.2,
+      "FL_pct": 64.5,
+      "CA_FL_ratio": 0.11
+    },
+    "old_english": {
+      "total_events": 106,
+      "CA_pct": 4.7,
+      "MS_pct": 27.4,
+      "FL_pct": 67.9,
+      "CA_FL_ratio": 0.07
+    },
+    "parody": {
+      "total_events": 104,
+      "CA_pct": 9.6,
+      "MS_pct": 26.0,
+      "FL_pct": 64.4,
+      "CA_FL_ratio": 0.15
+    },
+    "war_poetry": {
+      "total_events": 101,
+      "CA_pct": 5.9,
+      "MS_pct": 26.7,
+      "FL_pct": 67.3,
+      "CA_FL_ratio": 0.09
+    },
+    "german_expressionist": {
+      "total_events": 99,
+      "CA_pct": 6.1,
+      "MS_pct": 36.4,
+      "FL_pct": 57.6,
+      "CA_FL_ratio": 0.11
+    },
+    "riddle_poetry": {
+      "total_events": 97,
+      "CA_pct": 7.2,
+      "MS_pct": 35.1,
+      "FL_pct": 57.7,
+      "CA_FL_ratio": 0.12
+    },
+    "mid_century": {
+      "total_events": 94,
+      "CA_pct": 6.4,
+      "MS_pct": 35.1,
+      "FL_pct": 58.5,
+      "CA_FL_ratio": 0.11
+    },
+    "imagist": {
+      "total_events": 81,
+      "CA_pct": 7.4,
+      "MS_pct": 30.9,
+      "FL_pct": 61.7,
+      "CA_FL_ratio": 0.12
+    },
+    "language": {
+      "total_events": 75,
+      "CA_pct": 10.7,
+      "MS_pct": 30.7,
+      "FL_pct": 58.7,
+      "CA_FL_ratio": 0.18
+    },
+    "latin_american": {
+      "total_events": 72,
+      "CA_pct": 8.3,
+      "MS_pct": 26.4,
+      "FL_pct": 65.3,
+      "CA_FL_ratio": 0.13
+    },
+    "persian": {
+      "total_events": 72,
+      "CA_pct": 5.6,
+      "MS_pct": 22.2,
+      "FL_pct": 72.2,
+      "CA_FL_ratio": 0.08
+    },
+    "mystical": {
+      "total_events": 70,
+      "CA_pct": 5.7,
+      "MS_pct": 18.6,
+      "FL_pct": 75.7,
+      "CA_FL_ratio": 0.08
+    },
+    "ancient": {
+      "total_events": 69,
+      "CA_pct": 5.8,
+      "MS_pct": 29.0,
+      "FL_pct": 65.2,
+      "CA_FL_ratio": 0.09
+    },
+    "song_lyrics": {
+      "total_events": 67,
+      "CA_pct": 22.4,
+      "MS_pct": 34.3,
+      "FL_pct": 43.3,
+      "CA_FL_ratio": 0.52
+    },
+    "parody_original": {
+      "total_events": 66,
+      "CA_pct": 16.7,
+      "MS_pct": 24.2,
+      "FL_pct": 59.1,
+      "CA_FL_ratio": 0.28
+    },
+    "villanelle": {
+      "total_events": 66,
+      "CA_pct": 12.1,
+      "MS_pct": 18.2,
+      "FL_pct": 69.7,
+      "CA_FL_ratio": 0.17
+    },
+    "nonsense": {
+      "total_events": 65,
+      "CA_pct": 9.2,
+      "MS_pct": 15.4,
+      "FL_pct": 75.4,
+      "CA_FL_ratio": 0.12
+    },
+    "haiku": {
+      "total_events": 61,
+      "CA_pct": 13.1,
+      "MS_pct": 23.0,
+      "FL_pct": 63.9,
+      "CA_FL_ratio": 0.21
+    },
+    "clerihew": {
+      "total_events": 59,
+      "CA_pct": 1.7,
+      "MS_pct": 23.7,
+      "FL_pct": 74.6,
+      "CA_FL_ratio": 0.02
+    },
+    "limerick": {
+      "total_events": 58,
+      "CA_pct": 3.4,
+      "MS_pct": 31.0,
+      "FL_pct": 65.5,
+      "CA_FL_ratio": 0.05
+    },
+    "cliche_control": {
+      "total_events": 53,
+      "CA_pct": 9.4,
+      "MS_pct": 30.2,
+      "FL_pct": 60.4,
+      "CA_FL_ratio": 0.16
+    },
+    "spoken_word": {
+      "total_events": 45,
+      "CA_pct": 6.7,
+      "MS_pct": 42.2,
+      "FL_pct": 51.1,
+      "CA_FL_ratio": 0.13
+    },
+    "concrete": {
+      "total_events": 41,
+      "CA_pct": 36.6,
+      "MS_pct": 31.7,
+      "FL_pct": 31.7,
+      "CA_FL_ratio": 1.15
+    },
+    "protest_political": {
+      "total_events": 40,
+      "CA_pct": 2.5,
+      "MS_pct": 30.0,
+      "FL_pct": 67.5,
+      "CA_FL_ratio": 0.04
+    },
+    "pantoum": {
+      "total_events": 40,
+      "CA_pct": 7.5,
+      "MS_pct": 42.5,
+      "FL_pct": 50.0,
+      "CA_FL_ratio": 0.15
+    },
+    "black_arts": {
+      "total_events": 34,
+      "CA_pct": 11.8,
+      "MS_pct": 52.9,
+      "FL_pct": 35.3,
+      "CA_FL_ratio": 0.33
+    },
+    "classical_chinese": {
+      "total_events": 34,
+      "CA_pct": 5.9,
+      "MS_pct": 32.4,
+      "FL_pct": 61.8,
+      "CA_FL_ratio": 0.1
+    },
+    "nursery_rhyme": {
+      "total_events": 31,
+      "CA_pct": 12.9,
+      "MS_pct": 48.4,
+      "FL_pct": 38.7,
+      "CA_FL_ratio": 0.33
+    },
+    "double_dactyl": {
+      "total_events": 30,
+      "CA_pct": 23.3,
+      "MS_pct": 20.0,
+      "FL_pct": 56.7,
+      "CA_FL_ratio": 0.41
+    },
+    "rondeau": {
+      "total_events": 17,
+      "CA_pct": 11.8,
+      "MS_pct": 35.3,
+      "FL_pct": 52.9,
+      "CA_FL_ratio": 0.22
+    },
+    "korean_modernist": {
+      "total_events": 16,
+      "CA_pct": 6.2,
+      "MS_pct": 18.8,
+      "FL_pct": 75.0,
+      "CA_FL_ratio": 0.08
+    },
+    "deep_image": {
+      "total_events": 15,
+      "CA_pct": 0.0,
+      "MS_pct": 26.7,
+      "FL_pct": 73.3,
+      "CA_FL_ratio": 0.0
+    },
+    "japanese_classical": {
+      "total_events": 10,
+      "CA_pct": 0.0,
+      "MS_pct": 30.0,
+      "FL_pct": 70.0,
+      "CA_FL_ratio": 0.0
+    },
+    "triolet": {
+      "total_events": 10,
+      "CA_pct": 20.0,
+      "MS_pct": 10.0,
+      "FL_pct": 70.0,
+      "CA_FL_ratio": 0.29
+    }
+  },
+  "poet_breakdown": {
+    "Robert Browning": {
+      "total_events": 530,
+      "poems": 9,
+      "CA_pct": 4.9,
+      "MS_pct": 31.7,
+      "FL_pct": 63.4,
+      "CA_FL_ratio": 0.08
+    },
+    "John Keats": {
+      "total_events": 403,
+      "poems": 9,
+      "CA_pct": 8.4,
+      "MS_pct": 20.8,
+      "FL_pct": 70.7,
+      "CA_FL_ratio": 0.12
+    },
+    "Walt Whitman": {
+      "total_events": 329,
+      "poems": 10,
+      "CA_pct": 9.4,
+      "MS_pct": 30.1,
+      "FL_pct": 60.5,
+      "CA_FL_ratio": 0.16
+    },
+    "Gerard Manley Hopkins": {
+      "total_events": 273,
+      "poems": 7,
+      "CA_pct": 5.9,
+      "MS_pct": 22.7,
+      "FL_pct": 71.4,
+      "CA_FL_ratio": 0.08
+    },
+    "Alfred Lord Tennyson": {
+      "total_events": 252,
+      "poems": 5,
+      "CA_pct": 5.2,
+      "MS_pct": 15.5,
+      "FL_pct": 79.4,
+      "CA_FL_ratio": 0.07
+    },
+    "John Ashbery": {
+      "total_events": 217,
+      "poems": 17,
+      "CA_pct": 6.5,
+      "MS_pct": 28.1,
+      "FL_pct": 65.4,
+      "CA_FL_ratio": 0.1
+    },
+    "Thomas Hardy": {
+      "total_events": 195,
+      "poems": 6,
+      "CA_pct": 9.2,
+      "MS_pct": 27.7,
+      "FL_pct": 63.1,
+      "CA_FL_ratio": 0.15
+    },
+    "Edgar Allan Poe": {
+      "total_events": 185,
+      "poems": 4,
+      "CA_pct": 5.4,
+      "MS_pct": 31.4,
+      "FL_pct": 63.2,
+      "CA_FL_ratio": 0.09
+    },
+    "Alfred, Lord Tennyson": {
+      "total_events": 173,
+      "poems": 5,
+      "CA_pct": 12.7,
+      "MS_pct": 26.6,
+      "FL_pct": 60.7,
+      "CA_FL_ratio": 0.21
+    },
+    "Marianne Moore": {
+      "total_events": 154,
+      "poems": 4,
+      "CA_pct": 20.1,
+      "MS_pct": 35.1,
+      "FL_pct": 44.8,
+      "CA_FL_ratio": 0.45
+    },
+    "Christina Rossetti": {
+      "total_events": 148,
+      "poems": 5,
+      "CA_pct": 10.8,
+      "MS_pct": 33.8,
+      "FL_pct": 55.4,
+      "CA_FL_ratio": 0.2
+    },
+    "William Blake": {
+      "total_events": 146,
+      "poems": 8,
+      "CA_pct": 13.7,
+      "MS_pct": 26.7,
+      "FL_pct": 59.6,
+      "CA_FL_ratio": 0.23
+    },
+    "T.S. Eliot": {
+      "total_events": 145,
+      "poems": 5,
+      "CA_pct": 6.9,
+      "MS_pct": 26.2,
+      "FL_pct": 66.9,
+      "CA_FL_ratio": 0.1
+    },
+    "Lewis Carroll": {
+      "total_events": 131,
+      "poems": 5,
+      "CA_pct": 9.9,
+      "MS_pct": 26.7,
+      "FL_pct": 63.4,
+      "CA_FL_ratio": 0.16
+    },
+    "Emily Dickinson": {
+      "total_events": 130,
+      "poems": 7,
+      "CA_pct": 6.9,
+      "MS_pct": 27.7,
+      "FL_pct": 65.4,
+      "CA_FL_ratio": 0.11
+    },
+    "Anonymous (Hebrew Bible)": {
+      "total_events": 128,
+      "poems": 7,
+      "CA_pct": 8.6,
+      "MS_pct": 46.1,
+      "FL_pct": 45.3,
+      "CA_FL_ratio": 0.19
+    },
+    "Alexander Pope": {
+      "total_events": 128,
+      "poems": 4,
+      "CA_pct": 2.3,
+      "MS_pct": 12.5,
+      "FL_pct": 85.2,
+      "CA_FL_ratio": 0.03
+    },
+    "Francis Thompson": {
+      "total_events": 125,
+      "poems": 3,
+      "CA_pct": 20.0,
+      "MS_pct": 21.6,
+      "FL_pct": 58.4,
+      "CA_FL_ratio": 0.34
+    },
+    "Percy Bysshe Shelley": {
+      "total_events": 122,
+      "poems": 5,
+      "CA_pct": 6.6,
+      "MS_pct": 26.2,
+      "FL_pct": 67.2,
+      "CA_FL_ratio": 0.1
+    },
+    "Traditional (Scottish ballad)": {
+      "total_events": 117,
+      "poems": 5,
+      "CA_pct": 12.8,
+      "MS_pct": 30.8,
+      "FL_pct": 56.4,
+      "CA_FL_ratio": 0.23
+    },
+    "Research Composition (S2 Lab)": {
+      "total_events": 114,
+      "poems": 5,
+      "CA_pct": 10.5,
+      "MS_pct": 39.5,
+      "FL_pct": 50.0,
+      "CA_FL_ratio": 0.21
+    },
+    "W.B. Yeats": {
+      "total_events": 111,
+      "poems": 3,
+      "CA_pct": 8.1,
+      "MS_pct": 21.6,
+      "FL_pct": 70.3,
+      "CA_FL_ratio": 0.12
+    },
+    "Algernon Charles Swinburne": {
+      "total_events": 108,
+      "poems": 3,
+      "CA_pct": 6.5,
+      "MS_pct": 22.2,
+      "FL_pct": 71.3,
+      "CA_FL_ratio": 0.09
+    },
+    "Gertrude Stein": {
+      "total_events": 96,
+      "poems": 4,
+      "CA_pct": 18.8,
+      "MS_pct": 31.2,
+      "FL_pct": 50.0,
+      "CA_FL_ratio": 0.38
+    },
+    "Robert Frost": {
+      "total_events": 95,
+      "poems": 3,
+      "CA_pct": 7.4,
+      "MS_pct": 34.7,
+      "FL_pct": 57.9,
+      "CA_FL_ratio": 0.13
+    },
+    "Matthew Arnold": {
+      "total_events": 93,
+      "poems": 3,
+      "CA_pct": 9.7,
+      "MS_pct": 23.7,
+      "FL_pct": 66.7,
+      "CA_FL_ratio": 0.15
+    },
+    "Hart Crane": {
+      "total_events": 85,
+      "poems": 2,
+      "CA_pct": 9.4,
+      "MS_pct": 21.2,
+      "FL_pct": 69.4,
+      "CA_FL_ratio": 0.14
+    },
+    "Trumbull Stickney": {
+      "total_events": 79,
+      "poems": 2,
+      "CA_pct": 6.3,
+      "MS_pct": 26.6,
+      "FL_pct": 67.1,
+      "CA_FL_ratio": 0.09
+    },
+    "Joy Harjo": {
+      "total_events": 76,
+      "poems": 3,
+      "CA_pct": 21.1,
+      "MS_pct": 36.8,
+      "FL_pct": 42.1,
+      "CA_FL_ratio": 0.5
+    },
+    "Wilfred Owen": {
+      "total_events": 75,
+      "poems": 2,
+      "CA_pct": 5.3,
+      "MS_pct": 21.3,
+      "FL_pct": 73.3,
+      "CA_FL_ratio": 0.07
+    },
+    "John Milton": {
+      "total_events": 73,
+      "poems": 2,
+      "CA_pct": 4.1,
+      "MS_pct": 26.0,
+      "FL_pct": 69.9,
+      "CA_FL_ratio": 0.06
+    },
+    "Omar Khayyam (trans. FitzGerald, 1859)": {
+      "total_events": 72,
+      "poems": 2,
+      "CA_pct": 5.6,
+      "MS_pct": 22.2,
+      "FL_pct": 72.2,
+      "CA_FL_ratio": 0.08
+    },
+    "John Donne": {
+      "total_events": 71,
+      "poems": 2,
+      "CA_pct": 7.0,
+      "MS_pct": 12.7,
+      "FL_pct": 80.3,
+      "CA_FL_ratio": 0.09
+    },
+    "Synthetic (scientific register test case)": {
+      "total_events": 70,
+      "poems": 3,
+      "CA_pct": 10.0,
+      "MS_pct": 35.7,
+      "FL_pct": 54.3,
+      "CA_FL_ratio": 0.18
+    },
+    "Christopher Smart": {
+      "total_events": 69,
+      "poems": 2,
+      "CA_pct": 14.5,
+      "MS_pct": 34.8,
+      "FL_pct": 50.7,
+      "CA_FL_ratio": 0.29
+    },
+    "Ted Hughes": {
+      "total_events": 69,
+      "poems": 2,
+      "CA_pct": 7.2,
+      "MS_pct": 17.4,
+      "FL_pct": 75.4,
+      "CA_FL_ratio": 0.1
+    },
+    "Thomas Wyatt": {
+      "total_events": 68,
+      "poems": 2,
+      "CA_pct": 5.9,
+      "MS_pct": 26.5,
+      "FL_pct": 67.6,
+      "CA_FL_ratio": 0.09
+    },
+    "George Herbert": {
+      "total_events": 65,
+      "poems": 3,
+      "CA_pct": 1.5,
+      "MS_pct": 15.4,
+      "FL_pct": 83.1,
+      "CA_FL_ratio": 0.02
+    },
+    "Frank O'Hara": {
+      "total_events": 62,
+      "poems": 3,
+      "CA_pct": 16.1,
+      "MS_pct": 32.3,
+      "FL_pct": 51.6,
+      "CA_FL_ratio": 0.31
+    },
+    "William Stafford": {
+      "total_events": 62,
+      "poems": 2,
+      "CA_pct": 4.8,
+      "MS_pct": 37.1,
+      "FL_pct": 58.1,
+      "CA_FL_ratio": 0.08
+    },
+    "Christian B\u00f6k": {
+      "total_events": 61,
+      "poems": 2,
+      "CA_pct": 14.8,
+      "MS_pct": 19.7,
+      "FL_pct": 65.6,
+      "CA_FL_ratio": 0.23
+    },
+    "Pablo Neruda": {
+      "total_events": 60,
+      "poems": 2,
+      "CA_pct": 6.7,
+      "MS_pct": 36.7,
+      "FL_pct": 56.7,
+      "CA_FL_ratio": 0.12
+    },
+    "Dante Gabriel Rossetti": {
+      "total_events": 60,
+      "poems": 2,
+      "CA_pct": 5.0,
+      "MS_pct": 21.7,
+      "FL_pct": 73.3,
+      "CA_FL_ratio": 0.07
+    },
+    "William Shakespeare": {
+      "total_events": 59,
+      "poems": 3,
+      "CA_pct": 3.4,
+      "MS_pct": 28.8,
+      "FL_pct": 67.8,
+      "CA_FL_ratio": 0.05
+    },
+    "Anonymous (trans. from Old English)": {
+      "total_events": 59,
+      "poems": 5,
+      "CA_pct": 6.8,
+      "MS_pct": 37.3,
+      "FL_pct": 55.9,
+      "CA_FL_ratio": 0.12
+    },
+    "Mary Oliver": {
+      "total_events": 58,
+      "poems": 2,
+      "CA_pct": 13.8,
+      "MS_pct": 44.8,
+      "FL_pct": 41.4,
+      "CA_FL_ratio": 0.33
+    },
+    "George Oppen": {
+      "total_events": 58,
+      "poems": 3,
+      "CA_pct": 19.0,
+      "MS_pct": 24.1,
+      "FL_pct": 56.9,
+      "CA_FL_ratio": 0.33
+    },
+    "Anonymous (found text)": {
+      "total_events": 57,
+      "poems": 4,
+      "CA_pct": 17.5,
+      "MS_pct": 47.4,
+      "FL_pct": 35.1,
+      "CA_FL_ratio": 0.5
+    },
+    "Georg Heym": {
+      "total_events": 56,
+      "poems": 2,
+      "CA_pct": 3.6,
+      "MS_pct": 42.9,
+      "FL_pct": 53.6,
+      "CA_FL_ratio": 0.07
+    },
+    "Agha Shahid Ali": {
+      "total_events": 55,
+      "poems": 2,
+      "CA_pct": 1.8,
+      "MS_pct": 27.3,
+      "FL_pct": 70.9,
+      "CA_FL_ratio": 0.03
+    },
+    "Lucille Clifton": {
+      "total_events": 52,
+      "poems": 4,
+      "CA_pct": 5.8,
+      "MS_pct": 36.5,
+      "FL_pct": 57.7,
+      "CA_FL_ratio": 0.1
+    },
+    "Lorine Niedecker": {
+      "total_events": 52,
+      "poems": 3,
+      "CA_pct": 11.5,
+      "MS_pct": 30.8,
+      "FL_pct": 57.7,
+      "CA_FL_ratio": 0.2
+    },
+    "Anonymous": {
+      "total_events": 51,
+      "poems": 4,
+      "CA_pct": 15.7,
+      "MS_pct": 33.3,
+      "FL_pct": 51.0,
+      "CA_FL_ratio": 0.31
+    },
+    "Sylvia Plath": {
+      "total_events": 50,
+      "poems": 3,
+      "CA_pct": 12.0,
+      "MS_pct": 16.0,
+      "FL_pct": 72.0,
+      "CA_FL_ratio": 0.17
+    },
+    "Anonymous (trans. Hall)": {
+      "total_events": 49,
+      "poems": 2,
+      "CA_pct": 4.1,
+      "MS_pct": 18.4,
+      "FL_pct": 77.6,
+      "CA_FL_ratio": 0.05
+    },
+    "Robert Burns": {
+      "total_events": 48,
+      "poems": 2,
+      "CA_pct": 8.3,
+      "MS_pct": 20.8,
+      "FL_pct": 70.8,
+      "CA_FL_ratio": 0.12
+    },
+    "Samuel Taylor Coleridge": {
+      "total_events": 48,
+      "poems": 1,
+      "CA_pct": 8.3,
+      "MS_pct": 20.8,
+      "FL_pct": 70.8,
+      "CA_FL_ratio": 0.12
+    },
+    "Gregory Corso": {
+      "total_events": 48,
+      "poems": 2,
+      "CA_pct": 14.6,
+      "MS_pct": 20.8,
+      "FL_pct": 64.6,
+      "CA_FL_ratio": 0.23
+    },
+    "Countee Cullen": {
+      "total_events": 47,
+      "poems": 2,
+      "CA_pct": 8.5,
+      "MS_pct": 12.8,
+      "FL_pct": 78.7,
+      "CA_FL_ratio": 0.11
+    },
+    "Rudyard Kipling": {
+      "total_events": 47,
+      "poems": 2,
+      "CA_pct": 8.5,
+      "MS_pct": 29.8,
+      "FL_pct": 61.7,
+      "CA_FL_ratio": 0.14
+    },
+    "Synthetic (clerihew test case)": {
+      "total_events": 46,
+      "poems": 7,
+      "CA_pct": 2.2,
+      "MS_pct": 30.4,
+      "FL_pct": 67.4,
+      "CA_FL_ratio": 0.03
+    },
+    "Wis\u0142awa Szymborska": {
+      "total_events": 46,
+      "poems": 1,
+      "CA_pct": 6.5,
+      "MS_pct": 34.8,
+      "FL_pct": 58.7,
+      "CA_FL_ratio": 0.11
+    },
+    "Synthetic (procedural test case)": {
+      "total_events": 46,
+      "poems": 5,
+      "CA_pct": 13.0,
+      "MS_pct": 37.0,
+      "FL_pct": 50.0,
+      "CA_FL_ratio": 0.26
+    },
+    "E.E. Cummings": {
+      "total_events": 45,
+      "poems": 3,
+      "CA_pct": 6.7,
+      "MS_pct": 28.9,
+      "FL_pct": 64.4,
+      "CA_FL_ratio": 0.1
+    },
+    "Lawrence Ferlinghetti": {
+      "total_events": 44,
+      "poems": 2,
+      "CA_pct": 36.4,
+      "MS_pct": 18.2,
+      "FL_pct": 45.5,
+      "CA_FL_ratio": 0.8
+    },
+    "Paul Laurence Dunbar": {
+      "total_events": 43,
+      "poems": 2,
+      "CA_pct": 14.0,
+      "MS_pct": 32.6,
+      "FL_pct": 53.5,
+      "CA_FL_ratio": 0.26
+    },
+    "Claude McKay": {
+      "total_events": 43,
+      "poems": 2,
+      "CA_pct": 9.3,
+      "MS_pct": 30.2,
+      "FL_pct": 60.5,
+      "CA_FL_ratio": 0.15
+    },
+    "Gottfried Benn": {
+      "total_events": 43,
+      "poems": 2,
+      "CA_pct": 9.3,
+      "MS_pct": 27.9,
+      "FL_pct": 62.8,
+      "CA_FL_ratio": 0.15
+    },
+    "William Dunbar": {
+      "total_events": 43,
+      "poems": 1,
+      "CA_pct": 2.3,
+      "MS_pct": 7.0,
+      "FL_pct": 90.7,
+      "CA_FL_ratio": 0.03
+    },
+    "William Ernest Henley": {
+      "total_events": 42,
+      "poems": 2,
+      "CA_pct": 14.3,
+      "MS_pct": 26.2,
+      "FL_pct": 59.5,
+      "CA_FL_ratio": 0.24
+    },
+    "Anonymous (KJV translation)": {
+      "total_events": 42,
+      "poems": 1,
+      "CA_pct": 23.8,
+      "MS_pct": 50.0,
+      "FL_pct": 26.2,
+      "CA_FL_ratio": 0.91
+    },
+    "Harryette Mullen": {
+      "total_events": 42,
+      "poems": 1,
+      "CA_pct": 2.4,
+      "MS_pct": 31.0,
+      "FL_pct": 66.7,
+      "CA_FL_ratio": 0.04
+    },
+    "Thomas Nashe": {
+      "total_events": 42,
+      "poems": 1,
+      "CA_pct": 9.5,
+      "MS_pct": 21.4,
+      "FL_pct": 69.0,
+      "CA_FL_ratio": 0.14
+    },
+    "Amy Lowell": {
+      "total_events": 40,
+      "poems": 2,
+      "CA_pct": 10.0,
+      "MS_pct": 37.5,
+      "FL_pct": 52.5,
+      "CA_FL_ratio": 0.19
+    },
+    "Barbara Guest": {
+      "total_events": 40,
+      "poems": 2,
+      "CA_pct": 5.0,
+      "MS_pct": 25.0,
+      "FL_pct": 70.0,
+      "CA_FL_ratio": 0.07
+    },
+    "Allen Ginsberg": {
+      "total_events": 39,
+      "poems": 2,
+      "CA_pct": 7.7,
+      "MS_pct": 28.2,
+      "FL_pct": 64.1,
+      "CA_FL_ratio": 0.12
+    },
+    "Heather McHugh": {
+      "total_events": 39,
+      "poems": 2,
+      "CA_pct": 15.4,
+      "MS_pct": 25.6,
+      "FL_pct": 59.0,
+      "CA_FL_ratio": 0.26
+    },
+    "Edwin Arlington Robinson": {
+      "total_events": 38,
+      "poems": 2,
+      "CA_pct": 13.2,
+      "MS_pct": 28.9,
+      "FL_pct": 57.9,
+      "CA_FL_ratio": 0.23
+    },
+    "Galway Kinnell": {
+      "total_events": 38,
+      "poems": 1,
+      "CA_pct": 7.9,
+      "MS_pct": 50.0,
+      "FL_pct": 42.1,
+      "CA_FL_ratio": 0.19
+    },
+    "Synthetic (research test case)": {
+      "total_events": 37,
+      "poems": 3,
+      "CA_pct": 10.8,
+      "MS_pct": 35.1,
+      "FL_pct": 54.1,
+      "CA_FL_ratio": 0.2
+    },
+    "Robert Southey": {
+      "total_events": 37,
+      "poems": 1,
+      "CA_pct": 16.2,
+      "MS_pct": 21.6,
+      "FL_pct": 62.2,
+      "CA_FL_ratio": 0.26
+    },
+    "Synthetic (stanza-break \u03b1 inheritance test)": {
+      "total_events": 37,
+      "poems": 2,
+      "CA_pct": 5.4,
+      "MS_pct": 48.6,
+      "FL_pct": 45.9,
+      "CA_FL_ratio": 0.12
+    },
+    "Wallace Stevens": {
+      "total_events": 36,
+      "poems": 3,
+      "CA_pct": 2.8,
+      "MS_pct": 25.0,
+      "FL_pct": 72.2,
+      "CA_FL_ratio": 0.04
+    },
+    "C.K. Williams": {
+      "total_events": 36,
+      "poems": 1,
+      "CA_pct": 11.1,
+      "MS_pct": 27.8,
+      "FL_pct": 61.1,
+      "CA_FL_ratio": 0.18
+    },
+    "Ben Jonson": {
+      "total_events": 35,
+      "poems": 2,
+      "CA_pct": 2.9,
+      "MS_pct": 22.9,
+      "FL_pct": 74.3,
+      "CA_FL_ratio": 0.04
+    },
+    "Carolyn Forche": {
+      "total_events": 35,
+      "poems": 1,
+      "CA_pct": 8.6,
+      "MS_pct": 28.6,
+      "FL_pct": 62.9,
+      "CA_FL_ratio": 0.14
+    },
+    "Samuel Johnson": {
+      "total_events": 34,
+      "poems": 1,
+      "CA_pct": 5.9,
+      "MS_pct": 23.5,
+      "FL_pct": 70.6,
+      "CA_FL_ratio": 0.08
+    },
+    "Synthetic (shadow-poem meta-poem)": {
+      "total_events": 34,
+      "poems": 1,
+      "CA_pct": 11.8,
+      "MS_pct": 17.6,
+      "FL_pct": 70.6,
+      "CA_FL_ratio": 0.17
+    },
+    "Langston Hughes": {
+      "total_events": 33,
+      "poems": 3,
+      "CA_pct": 9.1,
+      "MS_pct": 42.4,
+      "FL_pct": 48.5,
+      "CA_FL_ratio": 0.19
+    },
+    "Charles Bernstein": {
+      "total_events": 33,
+      "poems": 2,
+      "CA_pct": 18.2,
+      "MS_pct": 39.4,
+      "FL_pct": 42.4,
+      "CA_FL_ratio": 0.43
+    },
+    "Kamau Brathwaite": {
+      "total_events": 33,
+      "poems": 1,
+      "CA_pct": 24.2,
+      "MS_pct": 27.3,
+      "FL_pct": 48.5,
+      "CA_FL_ratio": 0.5
+    },
+    "Louis Zukofsky": {
+      "total_events": 33,
+      "poems": 1,
+      "CA_pct": 24.2,
+      "MS_pct": 36.4,
+      "FL_pct": 39.4,
+      "CA_FL_ratio": 0.62
+    },
+    "Louise Gluck": {
+      "total_events": 32,
+      "poems": 1,
+      "CA_pct": 9.4,
+      "MS_pct": 34.4,
+      "FL_pct": 56.2,
+      "CA_FL_ratio": 0.17
+    },
+    "William Wordsworth": {
+      "total_events": 31,
+      "poems": 2,
+      "CA_pct": 12.9,
+      "MS_pct": 29.0,
+      "FL_pct": 58.1,
+      "CA_FL_ratio": 0.22
+    },
+    "C\u00e9sar Vallejo": {
+      "total_events": 31,
+      "poems": 1,
+      "CA_pct": 12.9,
+      "MS_pct": 22.6,
+      "FL_pct": 64.5,
+      "CA_FL_ratio": 0.2
+    },
+    "Russell Edson": {
+      "total_events": 31,
+      "poems": 2,
+      "CA_pct": 12.9,
+      "MS_pct": 48.4,
+      "FL_pct": 38.7,
+      "CA_FL_ratio": 0.33
+    },
+    "Traditional (English)": {
+      "total_events": 31,
+      "poems": 1,
+      "CA_pct": 12.9,
+      "MS_pct": 48.4,
+      "FL_pct": 38.7,
+      "CA_FL_ratio": 0.33
+    },
+    "Anonymous (trans. Francis B. Gummere)": {
+      "total_events": 31,
+      "poems": 1,
+      "CA_pct": 3.2,
+      "MS_pct": 9.7,
+      "FL_pct": 87.1,
+      "CA_FL_ratio": 0.04
+    },
+    "Robert Creeley": {
+      "total_events": 31,
+      "poems": 2,
+      "CA_pct": 3.2,
+      "MS_pct": 48.4,
+      "FL_pct": 48.4,
+      "CA_FL_ratio": 0.07
+    },
+    "Synthetic (double dactyl test case)": {
+      "total_events": 30,
+      "poems": 5,
+      "CA_pct": 23.3,
+      "MS_pct": 20.0,
+      "FL_pct": 56.7,
+      "CA_FL_ratio": 0.41
+    },
+    "Synthetic (OuLiPo N+7 test case)": {
+      "total_events": 30,
+      "poems": 1,
+      "CA_pct": 6.7,
+      "MS_pct": 26.7,
+      "FL_pct": 66.7,
+      "CA_FL_ratio": 0.1
+    },
+    "Isaac Watts": {
+      "total_events": 29,
+      "poems": 2,
+      "CA_pct": 17.2,
+      "MS_pct": 27.6,
+      "FL_pct": 55.2,
+      "CA_FL_ratio": 0.31
+    },
+    "Anonymous (trans. E.V. Gordon)": {
+      "total_events": 29,
+      "poems": 1,
+      "CA_pct": 3.4,
+      "MS_pct": 41.4,
+      "FL_pct": 55.2,
+      "CA_FL_ratio": 0.06
+    },
+    "Michael Drayton": {
+      "total_events": 29,
+      "poems": 1,
+      "CA_pct": 10.3,
+      "MS_pct": 13.8,
+      "FL_pct": 75.9,
+      "CA_FL_ratio": 0.14
+    },
+    "Horace (trans. Howes, 1849)": {
+      "total_events": 29,
+      "poems": 1,
+      "CA_pct": 3.4,
+      "MS_pct": 27.6,
+      "FL_pct": 69.0,
+      "CA_FL_ratio": 0.05
+    },
+    "Felicia Hemans": {
+      "total_events": 28,
+      "poems": 1,
+      "CA_pct": 10.7,
+      "MS_pct": 39.3,
+      "FL_pct": 50.0,
+      "CA_FL_ratio": 0.21
+    },
+    "John Dryden": {
+      "total_events": 28,
+      "poems": 1,
+      "CA_pct": 7.1,
+      "MS_pct": 14.3,
+      "FL_pct": 78.6,
+      "CA_FL_ratio": 0.09
+    },
+    "Claudia Rankine": {
+      "total_events": 27,
+      "poems": 2,
+      "CA_pct": 7.4,
+      "MS_pct": 44.4,
+      "FL_pct": 48.1,
+      "CA_FL_ratio": 0.15
+    },
+    "Ted Berrigan": {
+      "total_events": 27,
+      "poems": 1,
+      "CA_pct": 0.0,
+      "MS_pct": 55.6,
+      "FL_pct": 44.4,
+      "CA_FL_ratio": 0.0
+    },
+    "Jal\u0101l ad-D\u012bn R\u016bm\u012b": {
+      "total_events": 27,
+      "poems": 1,
+      "CA_pct": 0.0,
+      "MS_pct": 18.5,
+      "FL_pct": 81.5,
+      "CA_FL_ratio": 0.0
+    },
+    "Rupert Brooke": {
+      "total_events": 26,
+      "poems": 1,
+      "CA_pct": 7.7,
+      "MS_pct": 42.3,
+      "FL_pct": 50.0,
+      "CA_FL_ratio": 0.15
+    },
+    "Thomas Campion": {
+      "total_events": 26,
+      "poems": 1,
+      "CA_pct": 0.0,
+      "MS_pct": 26.9,
+      "FL_pct": 73.1,
+      "CA_FL_ratio": 0.0
+    },
+    "Georges Perec": {
+      "total_events": 25,
+      "poems": 2,
+      "CA_pct": 16.0,
+      "MS_pct": 36.0,
+      "FL_pct": 48.0,
+      "CA_FL_ratio": 0.33
+    },
+    "Seamus Heaney": {
+      "total_events": 25,
+      "poems": 1,
+      "CA_pct": 0.0,
+      "MS_pct": 40.0,
+      "FL_pct": 60.0,
+      "CA_FL_ratio": 0.0
+    },
+    "Traditional (American folk)": {
+      "total_events": 25,
+      "poems": 1,
+      "CA_pct": 20.0,
+      "MS_pct": 28.0,
+      "FL_pct": 52.0,
+      "CA_FL_ratio": 0.38
+    },
+    "Sappho": {
+      "total_events": 24,
+      "poems": 2,
+      "CA_pct": 12.5,
+      "MS_pct": 58.3,
+      "FL_pct": 29.2,
+      "CA_FL_ratio": 0.43
+    },
+    "Ernest Dowson": {
+      "total_events": 24,
+      "poems": 2,
+      "CA_pct": 8.3,
+      "MS_pct": 0.0,
+      "FL_pct": 91.7,
+      "CA_FL_ratio": 0.09
+    },
+    "Derek Walcott": {
+      "total_events": 24,
+      "poems": 1,
+      "CA_pct": 12.5,
+      "MS_pct": 29.2,
+      "FL_pct": 58.3,
+      "CA_FL_ratio": 0.21
+    },
+    "Jack Gilbert": {
+      "total_events": 24,
+      "poems": 1,
+      "CA_pct": 8.3,
+      "MS_pct": 29.2,
+      "FL_pct": 62.5,
+      "CA_FL_ratio": 0.13
+    },
+    "Henry Vaughan": {
+      "total_events": 24,
+      "poems": 1,
+      "CA_pct": 0.0,
+      "MS_pct": 25.0,
+      "FL_pct": 75.0,
+      "CA_FL_ratio": 0.0
+    },
+    "Thomas Traherne": {
+      "total_events": 24,
+      "poems": 1,
+      "CA_pct": 8.3,
+      "MS_pct": 45.8,
+      "FL_pct": 45.8,
+      "CA_FL_ratio": 0.18
+    },
+    "Sharon Olds": {
+      "total_events": 24,
+      "poems": 1,
+      "CA_pct": 0.0,
+      "MS_pct": 33.3,
+      "FL_pct": 66.7,
+      "CA_FL_ratio": 0.0
+    },
+    "Kabir": {
+      "total_events": 24,
+      "poems": 2,
+      "CA_pct": 4.2,
+      "MS_pct": 16.7,
+      "FL_pct": 79.2,
+      "CA_FL_ratio": 0.05
+    },
+    "T.E. Hulme": {
+      "total_events": 24,
+      "poems": 3,
+      "CA_pct": 4.2,
+      "MS_pct": 16.7,
+      "FL_pct": 79.2,
+      "CA_FL_ratio": 0.05
+    },
+    "Federico Garc\u00eda Lorca": {
+      "total_events": 23,
+      "poems": 1,
+      "CA_pct": 17.4,
+      "MS_pct": 4.3,
+      "FL_pct": 78.3,
+      "CA_FL_ratio": 0.22
+    },
+    "Charles Baudelaire": {
+      "total_events": 23,
+      "poems": 1,
+      "CA_pct": 8.7,
+      "MS_pct": 52.2,
+      "FL_pct": 39.1,
+      "CA_FL_ratio": 0.22
+    },
+    "Traditional (English/Scottish ballad)": {
+      "total_events": 23,
+      "poems": 1,
+      "CA_pct": 8.7,
+      "MS_pct": 39.1,
+      "FL_pct": 52.2,
+      "CA_FL_ratio": 0.17
+    },
+    "C\u00e9sar Vallejo (trans. Thomas Merton)": {
+      "total_events": 23,
+      "poems": 1,
+      "CA_pct": 4.3,
+      "MS_pct": 30.4,
+      "FL_pct": 65.2,
+      "CA_FL_ratio": 0.07
+    },
+    "Jean Lescure": {
+      "total_events": 23,
+      "poems": 1,
+      "CA_pct": 8.7,
+      "MS_pct": 39.1,
+      "FL_pct": 52.2,
+      "CA_FL_ratio": 0.17
+    },
+    "Emma Lazarus": {
+      "total_events": 23,
+      "poems": 1,
+      "CA_pct": 4.3,
+      "MS_pct": 26.1,
+      "FL_pct": 69.6,
+      "CA_FL_ratio": 0.06
+    },
+    "James Schuyler": {
+      "total_events": 23,
+      "poems": 1,
+      "CA_pct": 21.7,
+      "MS_pct": 21.7,
+      "FL_pct": 56.5,
+      "CA_FL_ratio": 0.38
+    },
+    "Anne Bradstreet": {
+      "total_events": 23,
+      "poems": 1,
+      "CA_pct": 21.7,
+      "MS_pct": 43.5,
+      "FL_pct": 34.8,
+      "CA_FL_ratio": 0.62
+    },
+    "D.H. Lawrence": {
+      "total_events": 23,
+      "poems": 1,
+      "CA_pct": 0.0,
+      "MS_pct": 34.8,
+      "FL_pct": 65.2,
+      "CA_FL_ratio": 0.0
+    },
+    "Thomas Gray": {
+      "total_events": 22,
+      "poems": 1,
+      "CA_pct": 9.1,
+      "MS_pct": 18.2,
+      "FL_pct": 72.7,
+      "CA_FL_ratio": 0.12
+    },
+    "Philip Larkin": {
+      "total_events": 21,
+      "poems": 1,
+      "CA_pct": 4.8,
+      "MS_pct": 28.6,
+      "FL_pct": 66.7,
+      "CA_FL_ratio": 0.07
+    },
+    "Traditional (American sea chanty)": {
+      "total_events": 21,
+      "poems": 1,
+      "CA_pct": 38.1,
+      "MS_pct": 33.3,
+      "FL_pct": 28.6,
+      "CA_FL_ratio": 1.33
+    },
+    "Brewster Higley": {
+      "total_events": 21,
+      "poems": 1,
+      "CA_pct": 9.5,
+      "MS_pct": 42.9,
+      "FL_pct": 47.6,
+      "CA_FL_ratio": 0.2
+    },
+    "Amiri Baraka (LeRoi Jones)": {
+      "total_events": 21,
+      "poems": 1,
+      "CA_pct": 9.5,
+      "MS_pct": 33.3,
+      "FL_pct": 57.1,
+      "CA_FL_ratio": 0.17
+    },
+    "Synthetic (shadow-divergence test case)": {
+      "total_events": 21,
+      "poems": 1,
+      "CA_pct": 38.1,
+      "MS_pct": 38.1,
+      "FL_pct": 23.8,
+      "CA_FL_ratio": 1.6
+    },
+    "John Masefield": {
+      "total_events": 21,
+      "poems": 1,
+      "CA_pct": 9.5,
+      "MS_pct": 23.8,
+      "FL_pct": 66.7,
+      "CA_FL_ratio": 0.14
+    },
+    "Walter de la Mare": {
+      "total_events": 20,
+      "poems": 1,
+      "CA_pct": 10.0,
+      "MS_pct": 65.0,
+      "FL_pct": 25.0,
+      "CA_FL_ratio": 0.4
+    },
+    "Wislawa Szymborska": {
+      "total_events": 20,
+      "poems": 1,
+      "CA_pct": 10.0,
+      "MS_pct": 20.0,
+      "FL_pct": 70.0,
+      "CA_FL_ratio": 0.14
+    },
+    "Edward Lear": {
+      "total_events": 20,
+      "poems": 3,
+      "CA_pct": 0.0,
+      "MS_pct": 25.0,
+      "FL_pct": 75.0,
+      "CA_FL_ratio": 0.0
+    },
+    "Robinson Jeffers": {
+      "total_events": 20,
+      "poems": 1,
+      "CA_pct": 0.0,
+      "MS_pct": 35.0,
+      "FL_pct": 65.0,
+      "CA_FL_ratio": 0.0
+    },
+    "Kenneth Koch": {
+      "total_events": 20,
+      "poems": 1,
+      "CA_pct": 15.0,
+      "MS_pct": 40.0,
+      "FL_pct": 45.0,
+      "CA_FL_ratio": 0.33
+    },
+    "Samuel Daniel": {
+      "total_events": 20,
+      "poems": 1,
+      "CA_pct": 5.0,
+      "MS_pct": 15.0,
+      "FL_pct": 80.0,
+      "CA_FL_ratio": 0.06
+    },
+    "Charles Reznikoff": {
+      "total_events": 20,
+      "poems": 1,
+      "CA_pct": 10.0,
+      "MS_pct": 60.0,
+      "FL_pct": 30.0,
+      "CA_FL_ratio": 0.33
+    }
+  },
+  "poems_most_ca": [
+    {
+      "title": "Cicadas (Bash\u014d, translated)",
+      "author": "Matsuo Bash\u014d",
+      "era": "haiku",
+      "ca": 1,
+      "ms": 0,
+      "fl": 0,
+      "total_events": 1,
+      "ca_ratio": 1.0,
+      "fl_ratio": 0.0
+    },
+    {
+      "title": "Night Sky with Exit Wounds (excerpt)",
+      "author": "Ocean Vuong",
+      "era": "contemporary",
+      "ca": 2,
+      "ms": 0,
+      "fl": 1,
+      "total_events": 3,
+      "ca_ratio": 0.667,
+      "fl_ratio": 0.333
+    },
+    {
+      "title": "Alfred Lord Tennyson (Double Dactyl)",
+      "author": "Synthetic (double dactyl test case)",
+      "era": "double_dactyl",
+      "ca": 2,
+      "ms": 0,
+      "fl": 1,
+      "total_events": 3,
+      "ca_ratio": 0.667,
+      "fl_ratio": 0.333
+    },
+    {
+      "title": "Self-Evident Truths (Found Poem from Declaration of Independence, 1776)",
+      "author": "Thomas Jefferson (found text)",
+      "era": "found_poetry",
+      "ca": 8,
+      "ms": 4,
+      "fl": 2,
+      "total_events": 14,
+      "ca_ratio": 0.571,
+      "fl_ratio": 0.143
+    },
+    {
+      "title": "For Spacious Skies",
+      "author": "Emmett Williams",
+      "era": "concrete",
+      "ca": 6,
+      "ms": 1,
+      "fl": 4,
+      "total_events": 11,
+      "ca_ratio": 0.545,
+      "fl_ratio": 0.364
+    },
+    {
+      "title": "Instagram Poem 1 (minimalist, contemporary)",
+      "author": "Synthetic (Instagram poetry style)",
+      "era": "social_media_poetry",
+      "ca": 1,
+      "ms": 1,
+      "fl": 0,
+      "total_events": 2,
+      "ca_ratio": 0.5,
+      "fl_ratio": 0.0
+    },
+    {
+      "title": "Constantly Risking Absurdity",
+      "author": "Lawrence Ferlinghetti",
+      "era": "beat",
+      "ca": 9,
+      "ms": 4,
+      "fl": 6,
+      "total_events": 19,
+      "ca_ratio": 0.474,
+      "fl_ratio": 0.316
+    },
+    {
+      "title": "Legal Boilerplate (Found Poem)",
+      "author": "Found (legal boilerplate, public domain)",
+      "era": "found_poetry",
+      "ca": 4,
+      "ms": 5,
+      "fl": 1,
+      "total_events": 10,
+      "ca_ratio": 0.4,
+      "fl_ratio": 0.1
+    },
+    {
+      "title": "Oh Shenandoah",
+      "author": "Traditional (American sea chanty)",
+      "era": "song_lyrics",
+      "ca": 8,
+      "ms": 7,
+      "fl": 6,
+      "total_events": 21,
+      "ca_ratio": 0.381,
+      "fl_ratio": 0.286
+    },
+    {
+      "title": "Decreasing Divergence: The Coined Word Ladder",
+      "author": "Synthetic (shadow-divergence test case)",
+      "era": "concrete",
+      "ca": 8,
+      "ms": 8,
+      "fl": 5,
+      "total_events": 21,
+      "ca_ratio": 0.381,
+      "fl_ratio": 0.238
+    }
+  ],
+  "poems_most_fl": [
+    {
+      "title": "I felt a Funeral, in my Brain",
+      "author": "Emily Dickinson",
+      "era": "19th_century",
+      "ca": 0,
+      "ms": 0,
+      "fl": 6,
+      "total_events": 6,
+      "ca_ratio": 0.0,
+      "fl_ratio": 1.0
+    },
+    {
+      "title": "In a Station of the Metro",
+      "author": "Ezra Pound",
+      "era": "modernist",
+      "ca": 0,
+      "ms": 0,
+      "fl": 1,
+      "total_events": 1,
+      "ca_ratio": 0.0,
+      "fl_ratio": 1.0
+    },
+    {
+      "title": "Some Trees",
+      "author": "John Ashbery",
+      "era": "new_york_school",
+      "ca": 0,
+      "ms": 0,
+      "fl": 4,
+      "total_events": 4,
+      "ca_ratio": 0.0,
+      "fl_ratio": 1.0
+    },
+    {
+      "title": "Ulysses (opening)",
+      "author": "Alfred Lord Tennyson",
+      "era": "victorian",
+      "ca": 0,
+      "ms": 0,
+      "fl": 14,
+      "total_events": 14,
+      "ca_ratio": 0.0,
+      "fl_ratio": 1.0
+    },
+    {
+      "title": "This Is Just to Say",
+      "author": "William Carlos Williams",
+      "era": "modernist",
+      "ca": 0,
+      "ms": 0,
+      "fl": 3,
+      "total_events": 3,
+      "ca_ratio": 0.0,
+      "fl_ratio": 1.0
+    },
+    {
+      "title": "Summer Grass (Bash\u014d, translated)",
+      "author": "Matsuo Bash\u014d",
+      "era": "haiku",
+      "ca": 0,
+      "ms": 0,
+      "fl": 3,
+      "total_events": 3,
+      "ca_ratio": 0.0,
+      "fl_ratio": 1.0
+    },
+    {
+      "title": "Temple Bells (Buson, translated)",
+      "author": "Yosa Buson",
+      "era": "haiku",
+      "ca": 0,
+      "ms": 0,
+      "fl": 4,
+      "total_events": 4,
+      "ca_ratio": 0.0,
+      "fl_ratio": 1.0
+    },
+    {
+      "title": "The Sick Rose",
+      "author": "William Blake",
+      "era": "romantic",
+      "ca": 0,
+      "ms": 0,
+      "fl": 3,
+      "total_events": 3,
+      "ca_ratio": 0.0,
+      "fl_ratio": 1.0
+    },
+    {
+      "title": "silencio",
+      "author": "Eugen Gomringer",
+      "era": "concrete",
+      "ca": 0,
+      "ms": 0,
+      "fl": 1,
+      "total_events": 1,
+      "ca_ratio": 0.0,
+      "fl_ratio": 1.0
+    },
+    {
+      "title": "'Tis the Voice of the Lobster",
+      "author": "Lewis Carroll",
+      "era": "parody",
+      "ca": 0,
+      "ms": 0,
+      "fl": 10,
+      "total_events": 10,
+      "ca_ratio": 0.0,
+      "fl_ratio": 1.0
+    }
+  ],
+  "scatter_sample": {
+    "CA": [
+      {
+        "entropy": 0.6,
+        "surprisal": 6.804,
+        "s2": 6.203,
+        "rank": 4
+      },
+      {
+        "entropy": 1.077,
+        "surprisal": 5.425,
+        "s2": 4.347,
+        "rank": 3
+      },
+      {
+        "entropy": 2.499,
+        "surprisal": 7.422,
+        "s2": 4.923,
+        "rank": 7
+      },
+      {
+        "entropy": 2.68,
+        "surprisal": 7.818,
+        "s2": 5.138,
+        "rank": 9
+      },
+      {
+        "entropy": 0.475,
+        "surprisal": 9.941,
+        "s2": 9.466,
+        "rank": 4
+      },
+      {
+        "entropy": 1.671,
+        "surprisal": 8.524,
+        "s2": 6.853,
+        "rank": 7
+      },
+      {
+        "entropy": 0.082,
+        "surprisal": 12.044,
+        "s2": 11.962,
+        "rank": 5
+      },
+      {
+        "entropy": 2.562,
+        "surprisal": 5.723,
+        "s2": 3.161,
+        "rank": 5
+      },
+      {
+        "entropy": 0.875,
+        "surprisal": 10.309,
+        "s2": 9.433,
+        "rank": 17
+      },
+      {
+        "entropy": 0.735,
+        "surprisal": 4.267,
+        "s2": 3.532,
+        "rank": 2
+      },
+      {
+        "entropy": 1.739,
+        "surprisal": 10.264,
+        "s2": 8.526,
+        "rank": 33
+      },
+      {
+        "entropy": 2.42,
+        "surprisal": 10.98,
+        "s2": 8.56,
+        "rank": 45
+      },
+      {
+        "entropy": 2.99,
+        "surprisal": 7.135,
+        "s2": 4.145,
+        "rank": 6
+      },
+      {
+        "entropy": 2.842,
+        "surprisal": 12.143,
+        "s2": 9.301,
+        "rank": 86
+      },
+      {
+        "entropy": 0.758,
+        "surprisal": 16.491,
+        "s2": 15.733,
+        "rank": 473
+      },
+      {
+        "entropy": 2.137,
+        "surprisal": 7.502,
+        "s2": 5.365,
+        "rank": 9
+      },
+      {
+        "entropy": 2.647,
+        "surprisal": 5.953,
+        "s2": 3.307,
+        "rank": 5
+      },
+      {
+        "entropy": 2.3,
+        "surprisal": 7.256,
+        "s2": 4.956,
+        "rank": 6
+      },
+      {
+        "entropy": 1.925,
+        "surprisal": 9.305,
+        "s2": 7.38,
+        "rank": 8
+      },
+      {
+        "entropy": 1.408,
+        "surprisal": 16.48,
+        "s2": 15.072,
+        "rank": 883
+      },
+      {
+        "entropy": 2.591,
+        "surprisal": 6.53,
+        "s2": 3.94,
+        "rank": 4
+      },
+      {
+        "entropy": 1.113,
+        "surprisal": 7.098,
+        "s2": 5.985,
+        "rank": 6
+      },
+      {
+        "entropy": 1.322,
+        "surprisal": 9.405,
+        "s2": 8.083,
+        "rank": 17
+      },
+      {
+        "entropy": 1.543,
+        "surprisal": 8.555,
+        "s2": 7.012,
+        "rank": 6
+      },
+      {
+        "entropy": 1.83,
+        "surprisal": 9.853,
+        "s2": 8.023,
+        "rank": 21
+      },
+      {
+        "entropy": 2.772,
+        "surprisal": 9.368,
+        "s2": 6.597,
+        "rank": 21
+      },
+      {
+        "entropy": 2.227,
+        "surprisal": 5.962,
+        "s2": 3.735,
+        "rank": 2
+      },
+      {
+        "entropy": 2.429,
+        "surprisal": 8.475,
+        "s2": 6.046,
+        "rank": 17
+      },
+      {
+        "entropy": 1.244,
+        "surprisal": 8.288,
+        "s2": 7.044,
+        "rank": 6
+      },
+      {
+        "entropy": 0.546,
+        "surprisal": 5.754,
+        "s2": 5.208,
+        "rank": 3
+      },
+      {
+        "entropy": 0.102,
+        "surprisal": 15.37,
+        "s2": 15.267,
+        "rank": 28
+      },
+      {
+        "entropy": 2.148,
+        "surprisal": 5.68,
+        "s2": 3.531,
+        "rank": 4
+      },
+      {
+        "entropy": 2.477,
+        "surprisal": 6.296,
+        "s2": 3.819,
+        "rank": 5
+      },
+      {
+        "entropy": 0.528,
+        "surprisal": 9.725,
+        "s2": 9.197,
+        "rank": 4
+      },
+      {
+        "entropy": 1.333,
+        "surprisal": 10.893,
+        "s2": 9.561,
+        "rank": 15
+      },
+      {
+        "entropy": 2.978,
+        "surprisal": 13.322,
+        "s2": 10.344,
+        "rank": 248
+      },
+      {
+        "entropy": 1.596,
+        "surprisal": 7.799,
+        "s2": 6.203,
+        "rank": 5
+      },
+      {
+        "entropy": 2.619,
+        "surprisal": 6.008,
+        "s2": 3.389,
+        "rank": 8
+      },
+      {
+        "entropy": 2.903,
+        "surprisal": 6.038,
+        "s2": 3.135,
+        "rank": 9
+      },
+      {
+        "entropy": 1.183,
+        "surprisal": 7.907,
+        "s2": 6.724,
+        "rank": 5
+      },
+      {
+        "entropy": 2.188,
+        "surprisal": 16.485,
+        "s2": 14.297,
+        "rank": 1659
+      },
+      {
+        "entropy": 2.288,
+        "surprisal": 12.963,
+        "s2": 10.675,
+        "rank": 173
+      },
+      {
+        "entropy": 2.688,
+        "surprisal": 24.817,
+        "s2": 22.13,
+        "rank": 18988
+      },
+      {
+        "entropy": 2.86,
+        "surprisal": 7.001,
+        "s2": 4.141,
+        "rank": 8
+      },
+      {
+        "entropy": 1.015,
+        "surprisal": 13.948,
+        "s2": 12.934,
+        "rank": 111
+      },
+      {
+        "entropy": 1.424,
+        "surprisal": 11.462,
+        "s2": 10.038,
+        "rank": 46
+      },
+      {
+        "entropy": 1.207,
+        "surprisal": 8.457,
+        "s2": 7.25,
+        "rank": 8
+      },
+      {
+        "entropy": 1.816,
+        "surprisal": 10.909,
+        "s2": 9.093,
+        "rank": 31
+      },
+      {
+        "entropy": 0.356,
+        "surprisal": 7.949,
+        "s2": 7.593,
+        "rank": 4
+      },
+      {
+        "entropy": 2.44,
+        "surprisal": 12.371,
+        "s2": 9.931,
+        "rank": 117
+      },
+      {
+        "entropy": 0.318,
+        "surprisal": 8.176,
+        "s2": 7.858,
+        "rank": 5
+      },
+      {
+        "entropy": 2.327,
+        "surprisal": 6.882,
+        "s2": 4.555,
+        "rank": 6
+      },
+      {
+        "entropy": 1.908,
+        "surprisal": 5.789,
+        "s2": 3.881,
+        "rank": 3
+      },
+      {
+        "entropy": 2.305,
+        "surprisal": 6.36,
+        "s2": 4.055,
+        "rank": 6
+      },
+      {
+        "entropy": 1.825,
+        "surprisal": 11.98,
+        "s2": 10.155,
+        "rank": 57
+      },
+      {
+        "entropy": 2.66,
+        "surprisal": 8.222,
+        "s2": 5.561,
+        "rank": 11
+      },
+      {
+        "entropy": 0.027,
+        "surprisal": 22.325,
+        "s2": 22.298,
+        "rank": 166
+      },
+      {
+        "entropy": 1.851,
+        "surprisal": 21.224,
+        "s2": 19.373,
+        "rank": 2536
+      },
+      {
+        "entropy": 2.517,
+        "surprisal": 6.784,
+        "s2": 4.268,
+        "rank": 8
+      },
+      {
+        "entropy": 1.355,
+        "surprisal": 10.561,
+        "s2": 9.206,
+        "rank": 9
+      },
+      {
+        "entropy": 2.612,
+        "surprisal": 10.382,
+        "s2": 7.77,
+        "rank": 41
+      },
+      {
+        "entropy": 1.373,
+        "surprisal": 10.287,
+        "s2": 8.914,
+        "rank": 11
+      },
+      {
+        "entropy": 1.307,
+        "surprisal": 13.282,
+        "s2": 11.975,
+        "rank": 90
+      },
+      {
+        "entropy": 2.653,
+        "surprisal": 7.708,
+        "s2": 5.055,
+        "rank": 7
+      },
+      {
+        "entropy": 2.947,
+        "surprisal": 6.391,
+        "s2": 3.443,
+        "rank": 8
+      },
+      {
+        "entropy": 2.735,
+        "surprisal": 8.666,
+        "s2": 5.93,
+        "rank": 19
+      },
+      {
+        "entropy": 2.357,
+        "surprisal": 7.008,
+        "s2": 4.652,
+        "rank": 7
+      },
+      {
+        "entropy": 2.271,
+        "surprisal": 20.314,
+        "s2": 18.043,
+        "rank": 5768
+      },
+      {
+        "entropy": 2.298,
+        "surprisal": 9.582,
+        "s2": 7.284,
+        "rank": 18
+      },
+      {
+        "entropy": 2.635,
+        "surprisal": 7.711,
+        "s2": 5.076,
+        "rank": 20
+      },
+      {
+        "entropy": 0.435,
+        "surprisal": 8.947,
+        "s2": 8.512,
+        "rank": 6
+      },
+      {
+        "entropy": 2.379,
+        "surprisal": 10.703,
+        "s2": 8.324,
+        "rank": 37
+      },
+      {
+        "entropy": 0.27,
+        "surprisal": 14.977,
+        "s2": 14.707,
+        "rank": 38
+      },
+      {
+        "entropy": 1.437,
+        "surprisal": 6.889,
+        "s2": 5.452,
+        "rank": 7
+      },
+      {
+        "entropy": 1.291,
+        "surprisal": 6.416,
+        "s2": 5.125,
+        "rank": 2
+      },
+      {
+        "entropy": 2.746,
+        "surprisal": 12.87,
+        "s2": 10.124,
+        "rank": 163
+      },
+      {
+        "entropy": 2.94,
+        "surprisal": 6.846,
+        "s2": 3.907,
+        "rank": 12
+      },
+      {
+        "entropy": 1.181,
+        "surprisal": 7.894,
+        "s2": 6.713,
+        "rank": 7
+      },
+      {
+        "entropy": 2.262,
+        "surprisal": 6.0,
+        "s2": 3.738,
+        "rank": 7
+      },
+      {
+        "entropy": 2.292,
+        "surprisal": 8.435,
+        "s2": 6.143,
+        "rank": 11
+      },
+      {
+        "entropy": 2.039,
+        "surprisal": 9.116,
+        "s2": 7.077,
+        "rank": 10
+      },
+      {
+        "entropy": 2.827,
+        "surprisal": 6.732,
+        "s2": 3.905,
+        "rank": 8
+      },
+      {
+        "entropy": 2.503,
+        "surprisal": 11.994,
+        "s2": 9.491,
+        "rank": 72
+      },
+      {
+        "entropy": 1.935,
+        "surprisal": 13.916,
+        "s2": 11.981,
+        "rank": 167
+      },
+      {
+        "entropy": 0.093,
+        "surprisal": 25.727,
+        "s2": 25.634,
+        "rank": 2667
+      },
+      {
+        "entropy": 0.163,
+        "surprisal": 6.853,
+        "s2": 6.689,
+        "rank": 2
+      },
+      {
+        "entropy": 2.379,
+        "surprisal": 9.143,
+        "s2": 6.764,
+        "rank": 10
+      },
+      {
+        "entropy": 1.115,
+        "surprisal": 6.728,
+        "s2": 5.613,
+        "rank": 4
+      },
+      {
+        "entropy": 1.587,
+        "surprisal": 10.998,
+        "s2": 9.411,
+        "rank": 49
+      },
+      {
+        "entropy": 1.016,
+        "surprisal": 7.466,
+        "s2": 6.451,
+        "rank": 3
+      },
+      {
+        "entropy": 1.656,
+        "surprisal": 19.038,
+        "s2": 17.382,
+        "rank": 3151
+      },
+      {
+        "entropy": 1.959,
+        "surprisal": 4.979,
+        "s2": 3.02,
+        "rank": 3
+      },
+      {
+        "entropy": 2.808,
+        "surprisal": 6.097,
+        "s2": 3.289,
+        "rank": 4
+      },
+      {
+        "entropy": 0.767,
+        "surprisal": 12.908,
+        "s2": 12.141,
+        "rank": 43
+      },
+      {
+        "entropy": 2.996,
+        "surprisal": 6.993,
+        "s2": 3.997,
+        "rank": 7
+      },
+      {
+        "entropy": 0.504,
+        "surprisal": 12.573,
+        "s2": 12.069,
+        "rank": 28
+      },
+      {
+        "entropy": 2.758,
+        "surprisal": 7.594,
+        "s2": 4.836,
+        "rank": 7
+      },
+      {
+        "entropy": 0.746,
+        "surprisal": 6.151,
+        "s2": 5.405,
+        "rank": 2
+      },
+      {
+        "entropy": 2.893,
+        "surprisal": 13.239,
+        "s2": 10.346,
+        "rank": 238
+      },
+      {
+        "entropy": 0.891,
+        "surprisal": 12.234,
+        "s2": 11.343,
+        "rank": 23
+      },
+      {
+        "entropy": 2.137,
+        "surprisal": 7.502,
+        "s2": 5.365,
+        "rank": 9
+      },
+      {
+        "entropy": 2.886,
+        "surprisal": 6.335,
+        "s2": 3.449,
+        "rank": 6
+      },
+      {
+        "entropy": 1.844,
+        "surprisal": 9.233,
+        "s2": 7.389,
+        "rank": 20
+      },
+      {
+        "entropy": 2.258,
+        "surprisal": 13.139,
+        "s2": 10.881,
+        "rank": 89
+      },
+      {
+        "entropy": 1.474,
+        "surprisal": 7.545,
+        "s2": 6.071,
+        "rank": 3
+      },
+      {
+        "entropy": 1.167,
+        "surprisal": 5.428,
+        "s2": 4.261,
+        "rank": 2
+      },
+      {
+        "entropy": 2.376,
+        "surprisal": 6.173,
+        "s2": 3.797,
+        "rank": 5
+      },
+      {
+        "entropy": 2.254,
+        "surprisal": 11.616,
+        "s2": 9.362,
+        "rank": 69
+      },
+      {
+        "entropy": 2.774,
+        "surprisal": 5.976,
+        "s2": 3.202,
+        "rank": 7
+      },
+      {
+        "entropy": 0.592,
+        "surprisal": 14.014,
+        "s2": 13.423,
+        "rank": 65
+      },
+      {
+        "entropy": 2.514,
+        "surprisal": 6.153,
+        "s2": 3.638,
+        "rank": 7
+      },
+      {
+        "entropy": 2.103,
+        "surprisal": 20.616,
+        "s2": 18.512,
+        "rank": 2717
+      },
+      {
+        "entropy": 0.506,
+        "surprisal": 4.477,
+        "s2": 3.971,
+        "rank": 2
+      },
+      {
+        "entropy": 2.362,
+        "surprisal": 5.533,
+        "s2": 3.171,
+        "rank": 5
+      },
+      {
+        "entropy": 1.378,
+        "surprisal": 8.461,
+        "s2": 7.083,
+        "rank": 7
+      },
+      {
+        "entropy": 2.204,
+        "surprisal": 10.561,
+        "s2": 8.357,
+        "rank": 33
+      },
+      {
+        "entropy": 1.343,
+        "surprisal": 5.74,
+        "s2": 4.397,
+        "rank": 4
+      },
+      {
+        "entropy": 2.017,
+        "surprisal": 16.102,
+        "s2": 14.086,
+        "rank": 1226
+      },
+      {
+        "entropy": 2.921,
+        "surprisal": 14.005,
+        "s2": 11.083,
+        "rank": 131
+      },
+      {
+        "entropy": 2.002,
+        "surprisal": 5.29,
+        "s2": 3.288,
+        "rank": 2
+      },
+      {
+        "entropy": 2.875,
+        "surprisal": 8.449,
+        "s2": 5.574,
+        "rank": 14
+      },
+      {
+        "entropy": 1.562,
+        "surprisal": 5.394,
+        "s2": 3.832,
+        "rank": 3
+      },
+      {
+        "entropy": 2.578,
+        "surprisal": 9.872,
+        "s2": 7.294,
+        "rank": 32
+      },
+      {
+        "entropy": 1.89,
+        "surprisal": 9.26,
+        "s2": 7.37,
+        "rank": 16
+      },
+      {
+        "entropy": 1.443,
+        "surprisal": 8.093,
+        "s2": 6.65,
+        "rank": 5
+      },
+      {
+        "entropy": 0.231,
+        "surprisal": 15.323,
+        "s2": 15.092,
+        "rank": 51
+      },
+      {
+        "entropy": 2.462,
+        "surprisal": 7.482,
+        "s2": 5.02,
+        "rank": 10
+      },
+      {
+        "entropy": 2.634,
+        "surprisal": 9.096,
+        "s2": 6.462,
+        "rank": 10
+      },
+      {
+        "entropy": 2.946,
+        "surprisal": 11.029,
+        "s2": 8.083,
+        "rank": 46
+      },
+      {
+        "entropy": 1.528,
+        "surprisal": 9.313,
+        "s2": 7.785,
+        "rank": 11
+      },
+      {
+        "entropy": 1.278,
+        "surprisal": 14.907,
+        "s2": 13.629,
+        "rank": 225
+      },
+      {
+        "entropy": 0.469,
+        "surprisal": 10.231,
+        "s2": 9.761,
+        "rank": 8
+      },
+      {
+        "entropy": 2.496,
+        "surprisal": 11.312,
+        "s2": 8.816,
+        "rank": 61
+      },
+      {
+        "entropy": 1.319,
+        "surprisal": 4.423,
+        "s2": 3.104,
+        "rank": 2
+      },
+      {
+        "entropy": 1.088,
+        "surprisal": 7.651,
+        "s2": 6.562,
+        "rank": 5
+      },
+      {
+        "entropy": 0.833,
+        "surprisal": 4.142,
+        "s2": 3.309,
+        "rank": 2
+      },
+      {
+        "entropy": 1.176,
+        "surprisal": 20.653,
+        "s2": 19.477,
+        "rank": 6869
+      },
+      {
+        "entropy": 2.058,
+        "surprisal": 9.355,
+        "s2": 7.298,
+        "rank": 22
+      },
+      {
+        "entropy": 2.882,
+        "surprisal": 7.436,
+        "s2": 4.553,
+        "rank": 7
+      },
+      {
+        "entropy": 0.608,
+        "surprisal": 5.793,
+        "s2": 5.185,
+        "rank": 3
+      },
+      {
+        "entropy": 2.115,
+        "surprisal": 8.075,
+        "s2": 5.959,
+        "rank": 11
+      },
+      {
+        "entropy": 1.379,
+        "surprisal": 9.115,
+        "s2": 7.736,
+        "rank": 11
+      },
+      {
+        "entropy": 1.069,
+        "surprisal": 6.205,
+        "s2": 5.136,
+        "rank": 2
+      },
+      {
+        "entropy": 2.661,
+        "surprisal": 9.353,
+        "s2": 6.692,
+        "rank": 4
+      },
+      {
+        "entropy": 1.836,
+        "surprisal": 7.726,
+        "s2": 5.89,
+        "rank": 7
+      },
+      {
+        "entropy": 0.641,
+        "surprisal": 6.937,
+        "s2": 6.296,
+        "rank": 3
+      },
+      {
+        "entropy": 2.829,
+        "surprisal": 12.381,
+        "s2": 9.553,
+        "rank": 122
+      },
+      {
+        "entropy": 2.457,
+        "surprisal": 10.292,
+        "s2": 7.835,
+        "rank": 37
+      },
+      {
+        "entropy": 1.288,
+        "surprisal": 4.896,
+        "s2": 3.608,
+        "rank": 3
+      },
+      {
+        "entropy": 2.07,
+        "surprisal": 12.679,
+        "s2": 10.609,
+        "rank": 130
+      },
+      {
+        "entropy": 1.123,
+        "surprisal": 4.807,
+        "s2": 3.684,
+        "rank": 2
+      },
+      {
+        "entropy": 2.218,
+        "surprisal": 9.088,
+        "s2": 6.87,
+        "rank": 18
+      },
+      {
+        "entropy": 1.155,
+        "surprisal": 10.228,
+        "s2": 9.073,
+        "rank": 26
+      },
+      {
+        "entropy": 0.887,
+        "surprisal": 4.763,
+        "s2": 3.876,
+        "rank": 2
+      },
+      {
+        "entropy": 1.622,
+        "surprisal": 12.492,
+        "s2": 10.87,
+        "rank": 65
+      },
+      {
+        "entropy": 1.269,
+        "surprisal": 11.505,
+        "s2": 10.236,
+        "rank": 35
+      },
+      {
+        "entropy": 2.049,
+        "surprisal": 6.509,
+        "s2": 4.46,
+        "rank": 5
+      },
+      {
+        "entropy": 1.118,
+        "surprisal": 4.861,
+        "s2": 3.744,
+        "rank": 2
+      },
+      {
+        "entropy": 2.82,
+        "surprisal": 10.814,
+        "s2": 7.994,
+        "rank": 55
+      },
+      {
+        "entropy": 2.793,
+        "surprisal": 15.572,
+        "s2": 12.779,
+        "rank": 626
+      },
+      {
+        "entropy": 1.717,
+        "surprisal": 6.38,
+        "s2": 4.663,
+        "rank": 5
+      },
+      {
+        "entropy": 2.505,
+        "surprisal": 9.721,
+        "s2": 7.215,
+        "rank": 23
+      },
+      {
+        "entropy": 2.958,
+        "surprisal": 13.306,
+        "s2": 10.348,
+        "rank": 187
+      },
+      {
+        "entropy": 1.948,
+        "surprisal": 12.095,
+        "s2": 10.148,
+        "rank": 63
+      },
+      {
+        "entropy": 2.454,
+        "surprisal": 12.859,
+        "s2": 10.406,
+        "rank": 169
+      },
+      {
+        "entropy": 2.477,
+        "surprisal": 7.817,
+        "s2": 5.34,
+        "rank": 10
+      },
+      {
+        "entropy": 2.046,
+        "surprisal": 15.515,
+        "s2": 13.469,
+        "rank": 431
+      },
+      {
+        "entropy": 2.807,
+        "surprisal": 10.456,
+        "s2": 7.648,
+        "rank": 30
+      },
+      {
+        "entropy": 2.491,
+        "surprisal": 9.273,
+        "s2": 6.781,
+        "rank": 15
+      },
+      {
+        "entropy": 1.035,
+        "surprisal": 6.416,
+        "s2": 5.381,
+        "rank": 2
+      },
+      {
+        "entropy": 0.409,
+        "surprisal": 4.764,
+        "s2": 4.355,
+        "rank": 2
+      },
+      {
+        "entropy": 2.305,
+        "surprisal": 6.189,
+        "s2": 3.884,
+        "rank": 4
+      },
+      {
+        "entropy": 1.413,
+        "surprisal": 11.589,
+        "s2": 10.176,
+        "rank": 60
+      },
+      {
+        "entropy": 2.205,
+        "surprisal": 11.107,
+        "s2": 8.902,
+        "rank": 81
+      },
+      {
+        "entropy": 2.072,
+        "surprisal": 15.085,
+        "s2": 13.013,
+        "rank": 675
+      },
+      {
+        "entropy": 1.399,
+        "surprisal": 11.648,
+        "s2": 10.249,
+        "rank": 59
+      },
+      {
+        "entropy": 2.461,
+        "surprisal": 16.607,
+        "s2": 14.146,
+        "rank": 490
+      },
+      {
+        "entropy": 0.894,
+        "surprisal": 6.252,
+        "s2": 5.358,
+        "rank": 4
+      },
+      {
+        "entropy": 2.777,
+        "surprisal": 9.55,
+        "s2": 6.772,
+        "rank": 22
+      },
+      {
+        "entropy": 2.841,
+        "surprisal": 7.867,
+        "s2": 5.027,
+        "rank": 14
+      },
+      {
+        "entropy": 1.973,
+        "surprisal": 15.725,
+        "s2": 13.752,
+        "rank": 932
+      },
+      {
+        "entropy": 2.582,
+        "surprisal": 14.188,
+        "s2": 11.605,
+        "rank": 119
+      },
+      {
+        "entropy": 2.305,
+        "surprisal": 19.967,
+        "s2": 17.661,
+        "rank": 2814
+      },
+      {
+        "entropy": 0.345,
+        "surprisal": 16.721,
+        "s2": 16.375,
+        "rank": 67
+      },
+      {
+        "entropy": 0.194,
+        "surprisal": 17.887,
+        "s2": 17.693,
+        "rank": 69
+      },
+      {
+        "entropy": 1.473,
+        "surprisal": 15.858,
+        "s2": 14.385,
+        "rank": 836
+      },
+      {
+        "entropy": 1.075,
+        "surprisal": 12.848,
+        "s2": 11.773,
+        "rank": 79
+      },
+      {
+        "entropy": 2.64,
+        "surprisal": 7.558,
+        "s2": 4.918,
+        "rank": 8
+      },
+      {
+        "entropy": 1.311,
+        "surprisal": 15.474,
+        "s2": 14.164,
+        "rank": 308
+      },
+      {
+        "entropy": 1.877,
+        "surprisal": 8.194,
+        "s2": 6.317,
+        "rank": 8
+      },
+      {
+        "entropy": 1.62,
+        "surprisal": 6.661,
+        "s2": 5.041,
+        "rank": 6
+      },
+      {
+        "entropy": 1.422,
+        "surprisal": 13.477,
+        "s2": 12.055,
+        "rank": 150
+      },
+      {
+        "entropy": 1.497,
+        "surprisal": 21.276,
+        "s2": 19.779,
+        "rank": 3213
+      },
+      {
+        "entropy": 2.924,
+        "surprisal": 14.178,
+        "s2": 11.254,
+        "rank": 379
+      },
+      {
+        "entropy": 2.344,
+        "surprisal": 11.828,
+        "s2": 9.485,
+        "rank": 92
+      },
+      {
+        "entropy": 2.385,
+        "surprisal": 22.782,
+        "s2": 20.397,
+        "rank": 5618
+      },
+      {
+        "entropy": 1.774,
+        "surprisal": 10.706,
+        "s2": 8.932,
+        "rank": 55
+      },
+      {
+        "entropy": 0.573,
+        "surprisal": 3.806,
+        "s2": 3.233,
+        "rank": 2
+      },
+      {
+        "entropy": 1.995,
+        "surprisal": 11.104,
+        "s2": 9.108,
+        "rank": 70
+      },
+      {
+        "entropy": 0.44,
+        "surprisal": 20.132,
+        "s2": 19.692,
+        "rank": 946
+      }
+    ],
+    "MS": [
+      {
+        "entropy": 4.929,
+        "surprisal": 9.453,
+        "s2": 4.524,
+        "rank": 58
+      },
+      {
+        "entropy": 4.355,
+        "surprisal": 9.986,
+        "s2": 5.631,
+        "rank": 51
+      },
+      {
+        "entropy": 5.21,
+        "surprisal": 20.119,
+        "s2": 14.908,
+        "rank": 8653
+      },
+      {
+        "entropy": 4.907,
+        "surprisal": 14.183,
+        "s2": 9.276,
+        "rank": 753
+      },
+      {
+        "entropy": 3.719,
+        "surprisal": 10.839,
+        "s2": 7.12,
+        "rank": 86
+      },
+      {
+        "entropy": 4.926,
+        "surprisal": 7.99,
+        "s2": 3.064,
+        "rank": 13
+      },
+      {
+        "entropy": 4.099,
+        "surprisal": 7.111,
+        "s2": 3.011,
+        "rank": 9
+      },
+      {
+        "entropy": 5.666,
+        "surprisal": 13.019,
+        "s2": 7.354,
+        "rank": 284
+      },
+      {
+        "entropy": 3.677,
+        "surprisal": 11.859,
+        "s2": 8.182,
+        "rank": 141
+      },
+      {
+        "entropy": 3.763,
+        "surprisal": 15.776,
+        "s2": 12.013,
+        "rank": 1195
+      },
+      {
+        "entropy": 3.924,
+        "surprisal": 8.334,
+        "s2": 4.41,
+        "rank": 18
+      },
+      {
+        "entropy": 4.11,
+        "surprisal": 19.486,
+        "s2": 15.376,
+        "rank": 5054
+      },
+      {
+        "entropy": 4.613,
+        "surprisal": 8.684,
+        "s2": 4.071,
+        "rank": 30
+      },
+      {
+        "entropy": 4.2,
+        "surprisal": 12.217,
+        "s2": 8.018,
+        "rank": 209
+      },
+      {
+        "entropy": 4.229,
+        "surprisal": 12.651,
+        "s2": 8.421,
+        "rank": 183
+      },
+      {
+        "entropy": 4.913,
+        "surprisal": 12.312,
+        "s2": 7.399,
+        "rank": 134
+      },
+      {
+        "entropy": 5.387,
+        "surprisal": 15.301,
+        "s2": 9.913,
+        "rank": 800
+      },
+      {
+        "entropy": 5.765,
+        "surprisal": 10.816,
+        "s2": 5.051,
+        "rank": 129
+      },
+      {
+        "entropy": 5.199,
+        "surprisal": 8.677,
+        "s2": 3.478,
+        "rank": 32
+      },
+      {
+        "entropy": 5.226,
+        "surprisal": 19.265,
+        "s2": 14.039,
+        "rank": 8176
+      },
+      {
+        "entropy": 5.505,
+        "surprisal": 11.695,
+        "s2": 6.189,
+        "rank": 171
+      },
+      {
+        "entropy": 4.054,
+        "surprisal": 12.597,
+        "s2": 8.543,
+        "rank": 212
+      },
+      {
+        "entropy": 3.261,
+        "surprisal": 7.587,
+        "s2": 4.326,
+        "rank": 11
+      },
+      {
+        "entropy": 4.012,
+        "surprisal": 9.549,
+        "s2": 5.537,
+        "rank": 40
+      },
+      {
+        "entropy": 5.37,
+        "surprisal": 10.8,
+        "s2": 5.43,
+        "rank": 82
+      },
+      {
+        "entropy": 5.001,
+        "surprisal": 17.837,
+        "s2": 12.836,
+        "rank": 2983
+      },
+      {
+        "entropy": 5.087,
+        "surprisal": 8.331,
+        "s2": 3.244,
+        "rank": 20
+      },
+      {
+        "entropy": 3.047,
+        "surprisal": 10.005,
+        "s2": 6.958,
+        "rank": 29
+      },
+      {
+        "entropy": 4.206,
+        "surprisal": 10.297,
+        "s2": 6.091,
+        "rank": 56
+      },
+      {
+        "entropy": 3.406,
+        "surprisal": 12.786,
+        "s2": 9.38,
+        "rank": 201
+      },
+      {
+        "entropy": 5.153,
+        "surprisal": 13.354,
+        "s2": 8.202,
+        "rank": 556
+      },
+      {
+        "entropy": 4.073,
+        "surprisal": 12.044,
+        "s2": 7.971,
+        "rank": 176
+      },
+      {
+        "entropy": 3.319,
+        "surprisal": 12.534,
+        "s2": 9.216,
+        "rank": 214
+      },
+      {
+        "entropy": 4.969,
+        "surprisal": 10.304,
+        "s2": 5.335,
+        "rank": 66
+      },
+      {
+        "entropy": 3.639,
+        "surprisal": 11.086,
+        "s2": 7.447,
+        "rank": 112
+      },
+      {
+        "entropy": 4.044,
+        "surprisal": 9.041,
+        "s2": 4.997,
+        "rank": 38
+      },
+      {
+        "entropy": 4.038,
+        "surprisal": 8.467,
+        "s2": 4.429,
+        "rank": 26
+      },
+      {
+        "entropy": 3.421,
+        "surprisal": 10.51,
+        "s2": 7.09,
+        "rank": 44
+      },
+      {
+        "entropy": 5.276,
+        "surprisal": 12.1,
+        "s2": 6.824,
+        "rank": 190
+      },
+      {
+        "entropy": 5.188,
+        "surprisal": 11.843,
+        "s2": 6.655,
+        "rank": 193
+      },
+      {
+        "entropy": 3.361,
+        "surprisal": 16.606,
+        "s2": 13.245,
+        "rank": 1217
+      },
+      {
+        "entropy": 5.512,
+        "surprisal": 13.505,
+        "s2": 7.994,
+        "rank": 410
+      },
+      {
+        "entropy": 3.874,
+        "surprisal": 10.868,
+        "s2": 6.994,
+        "rank": 47
+      },
+      {
+        "entropy": 5.715,
+        "surprisal": 8.816,
+        "s2": 3.101,
+        "rank": 25
+      },
+      {
+        "entropy": 5.014,
+        "surprisal": 14.84,
+        "s2": 9.826,
+        "rank": 963
+      },
+      {
+        "entropy": 3.54,
+        "surprisal": 14.796,
+        "s2": 11.256,
+        "rank": 291
+      },
+      {
+        "entropy": 5.925,
+        "surprisal": 11.632,
+        "s2": 5.707,
+        "rank": 206
+      },
+      {
+        "entropy": 5.165,
+        "surprisal": 12.129,
+        "s2": 6.964,
+        "rank": 188
+      },
+      {
+        "entropy": 3.695,
+        "surprisal": 8.196,
+        "s2": 4.502,
+        "rank": 21
+      },
+      {
+        "entropy": 3.565,
+        "surprisal": 7.088,
+        "s2": 3.523,
+        "rank": 8
+      },
+      {
+        "entropy": 5.369,
+        "surprisal": 8.652,
+        "s2": 3.283,
+        "rank": 43
+      },
+      {
+        "entropy": 5.512,
+        "surprisal": 10.108,
+        "s2": 4.596,
+        "rank": 80
+      },
+      {
+        "entropy": 5.629,
+        "surprisal": 11.17,
+        "s2": 5.541,
+        "rank": 155
+      },
+      {
+        "entropy": 3.967,
+        "surprisal": 9.71,
+        "s2": 5.744,
+        "rank": 50
+      },
+      {
+        "entropy": 4.856,
+        "surprisal": 8.3,
+        "s2": 3.445,
+        "rank": 31
+      },
+      {
+        "entropy": 5.421,
+        "surprisal": 8.623,
+        "s2": 3.202,
+        "rank": 32
+      },
+      {
+        "entropy": 4.627,
+        "surprisal": 9.108,
+        "s2": 4.481,
+        "rank": 36
+      },
+      {
+        "entropy": 4.835,
+        "surprisal": 12.313,
+        "s2": 7.479,
+        "rank": 239
+      },
+      {
+        "entropy": 5.852,
+        "surprisal": 11.7,
+        "s2": 5.848,
+        "rank": 271
+      },
+      {
+        "entropy": 4.3,
+        "surprisal": 9.932,
+        "s2": 5.632,
+        "rank": 61
+      },
+      {
+        "entropy": 3.645,
+        "surprisal": 9.551,
+        "s2": 5.906,
+        "rank": 35
+      },
+      {
+        "entropy": 5.45,
+        "surprisal": 8.858,
+        "s2": 3.407,
+        "rank": 33
+      },
+      {
+        "entropy": 4.018,
+        "surprisal": 12.018,
+        "s2": 7.999,
+        "rank": 173
+      },
+      {
+        "entropy": 4.548,
+        "surprisal": 10.636,
+        "s2": 6.088,
+        "rank": 80
+      },
+      {
+        "entropy": 3.034,
+        "surprisal": 12.157,
+        "s2": 9.123,
+        "rank": 124
+      },
+      {
+        "entropy": 4.753,
+        "surprisal": 9.098,
+        "s2": 4.345,
+        "rank": 36
+      },
+      {
+        "entropy": 4.246,
+        "surprisal": 19.564,
+        "s2": 15.318,
+        "rank": 3926
+      },
+      {
+        "entropy": 3.88,
+        "surprisal": 6.956,
+        "s2": 3.076,
+        "rank": 11
+      },
+      {
+        "entropy": 3.303,
+        "surprisal": 7.15,
+        "s2": 3.847,
+        "rank": 11
+      },
+      {
+        "entropy": 4.601,
+        "surprisal": 15.089,
+        "s2": 10.488,
+        "rank": 530
+      },
+      {
+        "entropy": 5.66,
+        "surprisal": 12.444,
+        "s2": 6.784,
+        "rank": 273
+      },
+      {
+        "entropy": 5.037,
+        "surprisal": 8.058,
+        "s2": 3.021,
+        "rank": 20
+      },
+      {
+        "entropy": 3.368,
+        "surprisal": 13.207,
+        "s2": 9.839,
+        "rank": 308
+      },
+      {
+        "entropy": 5.599,
+        "surprisal": 10.726,
+        "s2": 5.127,
+        "rank": 93
+      },
+      {
+        "entropy": 3.695,
+        "surprisal": 9.697,
+        "s2": 6.002,
+        "rank": 42
+      },
+      {
+        "entropy": 5.28,
+        "surprisal": 8.452,
+        "s2": 3.172,
+        "rank": 41
+      },
+      {
+        "entropy": 5.257,
+        "surprisal": 17.672,
+        "s2": 12.415,
+        "rank": 2198
+      },
+      {
+        "entropy": 5.129,
+        "surprisal": 10.585,
+        "s2": 5.455,
+        "rank": 89
+      },
+      {
+        "entropy": 5.818,
+        "surprisal": 13.256,
+        "s2": 7.439,
+        "rank": 534
+      },
+      {
+        "entropy": 5.57,
+        "surprisal": 17.966,
+        "s2": 12.397,
+        "rank": 6394
+      },
+      {
+        "entropy": 5.152,
+        "surprisal": 13.48,
+        "s2": 8.328,
+        "rank": 281
+      },
+      {
+        "entropy": 5.071,
+        "surprisal": 9.351,
+        "s2": 4.28,
+        "rank": 29
+      },
+      {
+        "entropy": 5.994,
+        "surprisal": 19.028,
+        "s2": 13.034,
+        "rank": 9196
+      },
+      {
+        "entropy": 4.416,
+        "surprisal": 12.331,
+        "s2": 7.915,
+        "rank": 243
+      },
+      {
+        "entropy": 4.54,
+        "surprisal": 13.94,
+        "s2": 9.4,
+        "rank": 504
+      },
+      {
+        "entropy": 3.149,
+        "surprisal": 17.901,
+        "s2": 14.752,
+        "rank": 3721
+      },
+      {
+        "entropy": 4.878,
+        "surprisal": 8.337,
+        "s2": 3.459,
+        "rank": 25
+      },
+      {
+        "entropy": 4.888,
+        "surprisal": 12.089,
+        "s2": 7.201,
+        "rank": 173
+      },
+      {
+        "entropy": 5.74,
+        "surprisal": 10.909,
+        "s2": 5.168,
+        "rank": 93
+      },
+      {
+        "entropy": 5.144,
+        "surprisal": 14.08,
+        "s2": 8.936,
+        "rank": 697
+      },
+      {
+        "entropy": 4.841,
+        "surprisal": 8.219,
+        "s2": 3.377,
+        "rank": 33
+      },
+      {
+        "entropy": 5.477,
+        "surprisal": 9.056,
+        "s2": 3.579,
+        "rank": 63
+      },
+      {
+        "entropy": 4.792,
+        "surprisal": 10.224,
+        "s2": 5.433,
+        "rank": 57
+      },
+      {
+        "entropy": 5.78,
+        "surprisal": 10.682,
+        "s2": 4.902,
+        "rank": 90
+      },
+      {
+        "entropy": 4.981,
+        "surprisal": 10.419,
+        "s2": 5.438,
+        "rank": 83
+      },
+      {
+        "entropy": 4.807,
+        "surprisal": 16.956,
+        "s2": 12.149,
+        "rank": 1744
+      },
+      {
+        "entropy": 3.233,
+        "surprisal": 6.371,
+        "s2": 3.138,
+        "rank": 7
+      },
+      {
+        "entropy": 5.541,
+        "surprisal": 12.114,
+        "s2": 6.573,
+        "rank": 212
+      },
+      {
+        "entropy": 3.59,
+        "surprisal": 10.788,
+        "s2": 7.198,
+        "rank": 51
+      },
+      {
+        "entropy": 5.652,
+        "surprisal": 20.758,
+        "s2": 15.106,
+        "rank": 25626
+      },
+      {
+        "entropy": 5.323,
+        "surprisal": 8.9,
+        "s2": 3.578,
+        "rank": 26
+      },
+      {
+        "entropy": 3.193,
+        "surprisal": 6.684,
+        "s2": 3.491,
+        "rank": 4
+      },
+      {
+        "entropy": 5.461,
+        "surprisal": 15.202,
+        "s2": 9.741,
+        "rank": 1171
+      },
+      {
+        "entropy": 5.987,
+        "surprisal": 9.436,
+        "s2": 3.449,
+        "rank": 85
+      },
+      {
+        "entropy": 5.719,
+        "surprisal": 13.339,
+        "s2": 7.62,
+        "rank": 424
+      },
+      {
+        "entropy": 4.101,
+        "surprisal": 7.752,
+        "s2": 3.651,
+        "rank": 10
+      },
+      {
+        "entropy": 4.056,
+        "surprisal": 7.075,
+        "s2": 3.019,
+        "rank": 13
+      },
+      {
+        "entropy": 4.694,
+        "surprisal": 10.333,
+        "s2": 5.64,
+        "rank": 57
+      },
+      {
+        "entropy": 5.262,
+        "surprisal": 8.287,
+        "s2": 3.025,
+        "rank": 31
+      },
+      {
+        "entropy": 5.907,
+        "surprisal": 9.283,
+        "s2": 3.376,
+        "rank": 51
+      },
+      {
+        "entropy": 5.553,
+        "surprisal": 12.541,
+        "s2": 6.988,
+        "rank": 286
+      },
+      {
+        "entropy": 5.703,
+        "surprisal": 13.691,
+        "s2": 7.988,
+        "rank": 528
+      },
+      {
+        "entropy": 5.997,
+        "surprisal": 11.216,
+        "s2": 5.219,
+        "rank": 147
+      },
+      {
+        "entropy": 4.878,
+        "surprisal": 10.421,
+        "s2": 5.544,
+        "rank": 55
+      },
+      {
+        "entropy": 5.705,
+        "surprisal": 9.468,
+        "s2": 3.764,
+        "rank": 49
+      },
+      {
+        "entropy": 4.48,
+        "surprisal": 12.636,
+        "s2": 8.156,
+        "rank": 203
+      },
+      {
+        "entropy": 5.136,
+        "surprisal": 15.157,
+        "s2": 10.021,
+        "rank": 902
+      },
+      {
+        "entropy": 5.338,
+        "surprisal": 9.784,
+        "s2": 4.446,
+        "rank": 55
+      },
+      {
+        "entropy": 5.509,
+        "surprisal": 9.815,
+        "s2": 4.306,
+        "rank": 66
+      },
+      {
+        "entropy": 4.602,
+        "surprisal": 14.636,
+        "s2": 10.034,
+        "rank": 719
+      },
+      {
+        "entropy": 4.649,
+        "surprisal": 10.331,
+        "s2": 5.682,
+        "rank": 63
+      },
+      {
+        "entropy": 5.225,
+        "surprisal": 14.828,
+        "s2": 9.603,
+        "rank": 821
+      },
+      {
+        "entropy": 4.508,
+        "surprisal": 7.804,
+        "s2": 3.296,
+        "rank": 24
+      },
+      {
+        "entropy": 4.907,
+        "surprisal": 9.069,
+        "s2": 4.163,
+        "rank": 40
+      },
+      {
+        "entropy": 4.402,
+        "surprisal": 9.381,
+        "s2": 4.979,
+        "rank": 35
+      },
+      {
+        "entropy": 3.121,
+        "surprisal": 7.441,
+        "s2": 4.32,
+        "rank": 13
+      },
+      {
+        "entropy": 3.419,
+        "surprisal": 7.244,
+        "s2": 3.825,
+        "rank": 11
+      },
+      {
+        "entropy": 5.041,
+        "surprisal": 9.361,
+        "s2": 4.321,
+        "rank": 51
+      },
+      {
+        "entropy": 4.244,
+        "surprisal": 9.403,
+        "s2": 5.159,
+        "rank": 38
+      },
+      {
+        "entropy": 5.247,
+        "surprisal": 12.96,
+        "s2": 7.713,
+        "rank": 285
+      },
+      {
+        "entropy": 4.335,
+        "surprisal": 11.941,
+        "s2": 7.606,
+        "rank": 129
+      },
+      {
+        "entropy": 3.917,
+        "surprisal": 12.168,
+        "s2": 8.251,
+        "rank": 130
+      },
+      {
+        "entropy": 5.065,
+        "surprisal": 9.453,
+        "s2": 4.387,
+        "rank": 44
+      },
+      {
+        "entropy": 5.792,
+        "surprisal": 12.167,
+        "s2": 6.375,
+        "rank": 185
+      },
+      {
+        "entropy": 5.125,
+        "surprisal": 10.401,
+        "s2": 5.276,
+        "rank": 76
+      },
+      {
+        "entropy": 5.14,
+        "surprisal": 8.256,
+        "s2": 3.116,
+        "rank": 23
+      },
+      {
+        "entropy": 5.605,
+        "surprisal": 8.826,
+        "s2": 3.22,
+        "rank": 47
+      },
+      {
+        "entropy": 4.444,
+        "surprisal": 17.136,
+        "s2": 12.692,
+        "rank": 2015
+      },
+      {
+        "entropy": 4.065,
+        "surprisal": 7.099,
+        "s2": 3.034,
+        "rank": 11
+      },
+      {
+        "entropy": 5.29,
+        "surprisal": 17.566,
+        "s2": 12.276,
+        "rank": 3178
+      },
+      {
+        "entropy": 5.788,
+        "surprisal": 10.275,
+        "s2": 4.487,
+        "rank": 80
+      },
+      {
+        "entropy": 5.66,
+        "surprisal": 11.352,
+        "s2": 5.692,
+        "rank": 116
+      },
+      {
+        "entropy": 5.265,
+        "surprisal": 12.303,
+        "s2": 7.038,
+        "rank": 215
+      },
+      {
+        "entropy": 5.839,
+        "surprisal": 11.293,
+        "s2": 5.454,
+        "rank": 112
+      },
+      {
+        "entropy": 4.352,
+        "surprisal": 13.647,
+        "s2": 9.295,
+        "rank": 261
+      },
+      {
+        "entropy": 5.085,
+        "surprisal": 12.936,
+        "s2": 7.851,
+        "rank": 295
+      },
+      {
+        "entropy": 3.791,
+        "surprisal": 11.362,
+        "s2": 7.571,
+        "rank": 99
+      },
+      {
+        "entropy": 3.263,
+        "surprisal": 8.114,
+        "s2": 4.851,
+        "rank": 17
+      },
+      {
+        "entropy": 4.833,
+        "surprisal": 14.42,
+        "s2": 9.587,
+        "rank": 637
+      },
+      {
+        "entropy": 4.0,
+        "surprisal": 8.855,
+        "s2": 4.855,
+        "rank": 34
+      },
+      {
+        "entropy": 5.596,
+        "surprisal": 15.214,
+        "s2": 9.617,
+        "rank": 1448
+      },
+      {
+        "entropy": 4.657,
+        "surprisal": 16.204,
+        "s2": 11.547,
+        "rank": 648
+      },
+      {
+        "entropy": 5.764,
+        "surprisal": 10.665,
+        "s2": 4.901,
+        "rank": 112
+      },
+      {
+        "entropy": 5.922,
+        "surprisal": 10.428,
+        "s2": 4.505,
+        "rank": 87
+      },
+      {
+        "entropy": 5.443,
+        "surprisal": 12.306,
+        "s2": 6.864,
+        "rank": 171
+      },
+      {
+        "entropy": 5.353,
+        "surprisal": 20.49,
+        "s2": 15.137,
+        "rank": 8334
+      },
+      {
+        "entropy": 3.126,
+        "surprisal": 8.143,
+        "s2": 5.017,
+        "rank": 7
+      },
+      {
+        "entropy": 5.358,
+        "surprisal": 10.63,
+        "s2": 5.272,
+        "rank": 72
+      },
+      {
+        "entropy": 5.822,
+        "surprisal": 16.543,
+        "s2": 10.72,
+        "rank": 2393
+      },
+      {
+        "entropy": 5.223,
+        "surprisal": 18.926,
+        "s2": 13.703,
+        "rank": 6158
+      },
+      {
+        "entropy": 5.494,
+        "surprisal": 9.333,
+        "s2": 3.84,
+        "rank": 48
+      },
+      {
+        "entropy": 5.897,
+        "surprisal": 11.332,
+        "s2": 5.435,
+        "rank": 131
+      },
+      {
+        "entropy": 5.758,
+        "surprisal": 12.533,
+        "s2": 6.775,
+        "rank": 270
+      },
+      {
+        "entropy": 5.718,
+        "surprisal": 13.869,
+        "s2": 8.151,
+        "rank": 572
+      },
+      {
+        "entropy": 3.916,
+        "surprisal": 10.623,
+        "s2": 6.708,
+        "rank": 75
+      },
+      {
+        "entropy": 5.04,
+        "surprisal": 9.569,
+        "s2": 4.529,
+        "rank": 55
+      },
+      {
+        "entropy": 5.274,
+        "surprisal": 9.041,
+        "s2": 3.767,
+        "rank": 50
+      },
+      {
+        "entropy": 5.976,
+        "surprisal": 9.037,
+        "s2": 3.061,
+        "rank": 38
+      },
+      {
+        "entropy": 3.839,
+        "surprisal": 12.505,
+        "s2": 8.666,
+        "rank": 125
+      },
+      {
+        "entropy": 5.551,
+        "surprisal": 15.015,
+        "s2": 9.463,
+        "rank": 1207
+      },
+      {
+        "entropy": 4.343,
+        "surprisal": 7.654,
+        "s2": 3.31,
+        "rank": 21
+      },
+      {
+        "entropy": 4.069,
+        "surprisal": 7.335,
+        "s2": 3.266,
+        "rank": 13
+      },
+      {
+        "entropy": 5.325,
+        "surprisal": 10.697,
+        "s2": 5.372,
+        "rank": 101
+      },
+      {
+        "entropy": 3.601,
+        "surprisal": 25.645,
+        "s2": 22.044,
+        "rank": 26974
+      },
+      {
+        "entropy": 4.971,
+        "surprisal": 9.676,
+        "s2": 4.706,
+        "rank": 41
+      },
+      {
+        "entropy": 3.673,
+        "surprisal": 6.757,
+        "s2": 3.084,
+        "rank": 7
+      },
+      {
+        "entropy": 5.574,
+        "surprisal": 8.864,
+        "s2": 3.29,
+        "rank": 43
+      },
+      {
+        "entropy": 5.923,
+        "surprisal": 9.753,
+        "s2": 3.83,
+        "rank": 64
+      },
+      {
+        "entropy": 3.635,
+        "surprisal": 9.478,
+        "s2": 5.843,
+        "rank": 35
+      },
+      {
+        "entropy": 5.53,
+        "surprisal": 12.381,
+        "s2": 6.851,
+        "rank": 255
+      },
+      {
+        "entropy": 4.789,
+        "surprisal": 9.646,
+        "s2": 4.857,
+        "rank": 41
+      },
+      {
+        "entropy": 5.541,
+        "surprisal": 10.558,
+        "s2": 5.017,
+        "rank": 98
+      },
+      {
+        "entropy": 4.169,
+        "surprisal": 12.351,
+        "s2": 8.182,
+        "rank": 118
+      },
+      {
+        "entropy": 5.249,
+        "surprisal": 14.176,
+        "s2": 8.927,
+        "rank": 684
+      },
+      {
+        "entropy": 4.824,
+        "surprisal": 8.416,
+        "s2": 3.593,
+        "rank": 23
+      },
+      {
+        "entropy": 3.636,
+        "surprisal": 12.494,
+        "s2": 8.858,
+        "rank": 119
+      },
+      {
+        "entropy": 3.07,
+        "surprisal": 6.428,
+        "s2": 3.358,
+        "rank": 11
+      },
+      {
+        "entropy": 4.042,
+        "surprisal": 13.741,
+        "s2": 9.698,
+        "rank": 409
+      },
+      {
+        "entropy": 5.095,
+        "surprisal": 12.541,
+        "s2": 7.446,
+        "rank": 227
+      },
+      {
+        "entropy": 4.719,
+        "surprisal": 8.577,
+        "s2": 3.857,
+        "rank": 32
+      },
+      {
+        "entropy": 5.517,
+        "surprisal": 8.977,
+        "s2": 3.46,
+        "rank": 42
+      },
+      {
+        "entropy": 5.782,
+        "surprisal": 11.894,
+        "s2": 6.112,
+        "rank": 210
+      },
+      {
+        "entropy": 3.88,
+        "surprisal": 6.956,
+        "s2": 3.076,
+        "rank": 11
+      },
+      {
+        "entropy": 5.088,
+        "surprisal": 14.865,
+        "s2": 9.777,
+        "rank": 526
+      },
+      {
+        "entropy": 3.49,
+        "surprisal": 9.331,
+        "s2": 5.841,
+        "rank": 20
+      },
+      {
+        "entropy": 3.265,
+        "surprisal": 8.473,
+        "s2": 5.207,
+        "rank": 22
+      },
+      {
+        "entropy": 5.448,
+        "surprisal": 10.818,
+        "s2": 5.37,
+        "rank": 97
+      },
+      {
+        "entropy": 5.852,
+        "surprisal": 9.086,
+        "s2": 3.234,
+        "rank": 52
+      },
+      {
+        "entropy": 4.769,
+        "surprisal": 15.769,
+        "s2": 11.0,
+        "rank": 1335
+      },
+      {
+        "entropy": 5.952,
+        "surprisal": 14.961,
+        "s2": 9.01,
+        "rank": 1058
+      }
+    ],
+    "FL": [
+      {
+        "entropy": 7.138,
+        "surprisal": 11.396,
+        "s2": 4.259,
+        "rank": 232
+      },
+      {
+        "entropy": 6.082,
+        "surprisal": 11.714,
+        "s2": 5.632,
+        "rank": 233
+      },
+      {
+        "entropy": 6.801,
+        "surprisal": 11.268,
+        "s2": 4.466,
+        "rank": 194
+      },
+      {
+        "entropy": 7.633,
+        "surprisal": 12.072,
+        "s2": 4.439,
+        "rank": 420
+      },
+      {
+        "entropy": 11.786,
+        "surprisal": 15.081,
+        "s2": 3.296,
+        "rank": 4919
+      },
+      {
+        "entropy": 9.715,
+        "surprisal": 12.979,
+        "s2": 3.264,
+        "rank": 1053
+      },
+      {
+        "entropy": 6.718,
+        "surprisal": 10.141,
+        "s2": 3.423,
+        "rank": 113
+      },
+      {
+        "entropy": 7.319,
+        "surprisal": 19.344,
+        "s2": 12.025,
+        "rank": 10394
+      },
+      {
+        "entropy": 8.885,
+        "surprisal": 12.824,
+        "s2": 3.938,
+        "rank": 660
+      },
+      {
+        "entropy": 6.787,
+        "surprisal": 12.414,
+        "s2": 5.627,
+        "rank": 263
+      },
+      {
+        "entropy": 8.608,
+        "surprisal": 13.058,
+        "s2": 4.45,
+        "rank": 710
+      },
+      {
+        "entropy": 9.886,
+        "surprisal": 16.09,
+        "s2": 6.204,
+        "rank": 4293
+      },
+      {
+        "entropy": 6.56,
+        "surprisal": 15.991,
+        "s2": 9.431,
+        "rank": 1970
+      },
+      {
+        "entropy": 8.335,
+        "surprisal": 12.006,
+        "s2": 3.671,
+        "rank": 459
+      },
+      {
+        "entropy": 10.856,
+        "surprisal": 16.801,
+        "s2": 5.944,
+        "rank": 7344
+      },
+      {
+        "entropy": 9.397,
+        "surprisal": 13.137,
+        "s2": 3.74,
+        "rank": 1032
+      },
+      {
+        "entropy": 11.02,
+        "surprisal": 16.666,
+        "s2": 5.645,
+        "rank": 7469
+      },
+      {
+        "entropy": 10.044,
+        "surprisal": 16.86,
+        "s2": 6.817,
+        "rank": 6657
+      },
+      {
+        "entropy": 11.234,
+        "surprisal": 14.899,
+        "s2": 3.666,
+        "rank": 3813
+      },
+      {
+        "entropy": 7.397,
+        "surprisal": 13.273,
+        "s2": 5.876,
+        "rank": 547
+      },
+      {
+        "entropy": 7.873,
+        "surprisal": 15.569,
+        "s2": 7.695,
+        "rank": 2138
+      },
+      {
+        "entropy": 9.215,
+        "surprisal": 13.854,
+        "s2": 4.639,
+        "rank": 1544
+      },
+      {
+        "entropy": 8.351,
+        "surprisal": 14.366,
+        "s2": 6.015,
+        "rank": 1489
+      },
+      {
+        "entropy": 8.54,
+        "surprisal": 11.888,
+        "s2": 3.348,
+        "rank": 406
+      },
+      {
+        "entropy": 10.967,
+        "surprisal": 17.967,
+        "s2": 7.0,
+        "rank": 9237
+      },
+      {
+        "entropy": 8.783,
+        "surprisal": 12.657,
+        "s2": 3.874,
+        "rank": 685
+      },
+      {
+        "entropy": 7.653,
+        "surprisal": 11.794,
+        "s2": 4.141,
+        "rank": 226
+      },
+      {
+        "entropy": 10.19,
+        "surprisal": 15.152,
+        "s2": 4.962,
+        "rank": 3426
+      },
+      {
+        "entropy": 10.554,
+        "surprisal": 13.73,
+        "s2": 3.176,
+        "rank": 1842
+      },
+      {
+        "entropy": 9.09,
+        "surprisal": 13.571,
+        "s2": 4.481,
+        "rank": 1172
+      },
+      {
+        "entropy": 8.437,
+        "surprisal": 16.193,
+        "s2": 7.756,
+        "rank": 3154
+      },
+      {
+        "entropy": 6.016,
+        "surprisal": 13.661,
+        "s2": 7.645,
+        "rank": 503
+      },
+      {
+        "entropy": 9.618,
+        "surprisal": 21.761,
+        "s2": 12.143,
+        "rank": 27993
+      },
+      {
+        "entropy": 6.392,
+        "surprisal": 17.027,
+        "s2": 10.635,
+        "rank": 4813
+      },
+      {
+        "entropy": 8.441,
+        "surprisal": 11.601,
+        "s2": 3.16,
+        "rank": 325
+      },
+      {
+        "entropy": 7.459,
+        "surprisal": 15.383,
+        "s2": 7.923,
+        "rank": 1904
+      },
+      {
+        "entropy": 9.498,
+        "surprisal": 16.235,
+        "s2": 6.737,
+        "rank": 4326
+      },
+      {
+        "entropy": 6.217,
+        "surprisal": 11.306,
+        "s2": 5.089,
+        "rank": 154
+      },
+      {
+        "entropy": 8.947,
+        "surprisal": 16.459,
+        "s2": 7.512,
+        "rank": 3996
+      },
+      {
+        "entropy": 7.085,
+        "surprisal": 12.959,
+        "s2": 5.874,
+        "rank": 436
+      },
+      {
+        "entropy": 10.588,
+        "surprisal": 16.754,
+        "s2": 6.166,
+        "rank": 6202
+      },
+      {
+        "entropy": 8.144,
+        "surprisal": 14.406,
+        "s2": 6.262,
+        "rank": 1420
+      },
+      {
+        "entropy": 9.558,
+        "surprisal": 13.252,
+        "s2": 3.694,
+        "rank": 1064
+      },
+      {
+        "entropy": 10.313,
+        "surprisal": 17.893,
+        "s2": 7.58,
+        "rank": 10330
+      },
+      {
+        "entropy": 11.366,
+        "surprisal": 15.504,
+        "s2": 4.138,
+        "rank": 5014
+      },
+      {
+        "entropy": 7.175,
+        "surprisal": 12.137,
+        "s2": 4.962,
+        "rank": 274
+      },
+      {
+        "entropy": 8.244,
+        "surprisal": 11.969,
+        "s2": 3.725,
+        "rank": 270
+      },
+      {
+        "entropy": 8.197,
+        "surprisal": 11.337,
+        "s2": 3.14,
+        "rank": 309
+      },
+      {
+        "entropy": 6.377,
+        "surprisal": 14.062,
+        "s2": 7.684,
+        "rank": 630
+      },
+      {
+        "entropy": 7.695,
+        "surprisal": 13.137,
+        "s2": 5.442,
+        "rank": 680
+      },
+      {
+        "entropy": 7.324,
+        "surprisal": 14.038,
+        "s2": 6.714,
+        "rank": 848
+      },
+      {
+        "entropy": 7.093,
+        "surprisal": 12.465,
+        "s2": 5.372,
+        "rank": 437
+      },
+      {
+        "entropy": 9.563,
+        "surprisal": 17.322,
+        "s2": 7.76,
+        "rank": 4299
+      },
+      {
+        "entropy": 8.256,
+        "surprisal": 16.86,
+        "s2": 8.604,
+        "rank": 6410
+      },
+      {
+        "entropy": 7.546,
+        "surprisal": 15.091,
+        "s2": 7.544,
+        "rank": 1416
+      },
+      {
+        "entropy": 8.624,
+        "surprisal": 16.053,
+        "s2": 7.429,
+        "rank": 2216
+      },
+      {
+        "entropy": 8.428,
+        "surprisal": 12.515,
+        "s2": 4.088,
+        "rank": 573
+      },
+      {
+        "entropy": 10.021,
+        "surprisal": 17.097,
+        "s2": 7.076,
+        "rank": 7137
+      },
+      {
+        "entropy": 7.608,
+        "surprisal": 13.768,
+        "s2": 6.16,
+        "rank": 691
+      },
+      {
+        "entropy": 6.943,
+        "surprisal": 11.071,
+        "s2": 4.128,
+        "rank": 158
+      },
+      {
+        "entropy": 9.825,
+        "surprisal": 15.01,
+        "s2": 5.185,
+        "rank": 3048
+      },
+      {
+        "entropy": 6.191,
+        "surprisal": 13.931,
+        "s2": 7.74,
+        "rank": 764
+      },
+      {
+        "entropy": 6.703,
+        "surprisal": 12.453,
+        "s2": 5.75,
+        "rank": 411
+      },
+      {
+        "entropy": 7.921,
+        "surprisal": 14.383,
+        "s2": 6.462,
+        "rank": 1329
+      },
+      {
+        "entropy": 8.296,
+        "surprisal": 14.914,
+        "s2": 6.618,
+        "rank": 1368
+      },
+      {
+        "entropy": 7.565,
+        "surprisal": 13.761,
+        "s2": 6.197,
+        "rank": 697
+      },
+      {
+        "entropy": 11.281,
+        "surprisal": 14.391,
+        "s2": 3.11,
+        "rank": 3047
+      },
+      {
+        "entropy": 6.284,
+        "surprisal": 11.515,
+        "s2": 5.232,
+        "rank": 184
+      },
+      {
+        "entropy": 8.526,
+        "surprisal": 16.973,
+        "s2": 8.447,
+        "rank": 5178
+      },
+      {
+        "entropy": 9.728,
+        "surprisal": 15.414,
+        "s2": 5.686,
+        "rank": 3216
+      },
+      {
+        "entropy": 6.355,
+        "surprisal": 12.147,
+        "s2": 5.792,
+        "rank": 330
+      },
+      {
+        "entropy": 7.558,
+        "surprisal": 10.616,
+        "s2": 3.058,
+        "rank": 161
+      },
+      {
+        "entropy": 7.417,
+        "surprisal": 10.533,
+        "s2": 3.116,
+        "rank": 161
+      },
+      {
+        "entropy": 6.911,
+        "surprisal": 12.142,
+        "s2": 5.231,
+        "rank": 351
+      },
+      {
+        "entropy": 8.502,
+        "surprisal": 14.174,
+        "s2": 5.671,
+        "rank": 1526
+      },
+      {
+        "entropy": 7.288,
+        "surprisal": 11.128,
+        "s2": 3.84,
+        "rank": 138
+      },
+      {
+        "entropy": 7.383,
+        "surprisal": 11.496,
+        "s2": 4.113,
+        "rank": 183
+      },
+      {
+        "entropy": 8.831,
+        "surprisal": 13.475,
+        "s2": 4.644,
+        "rank": 912
+      },
+      {
+        "entropy": 6.392,
+        "surprisal": 11.781,
+        "s2": 5.389,
+        "rank": 201
+      },
+      {
+        "entropy": 6.236,
+        "surprisal": 10.854,
+        "s2": 4.617,
+        "rank": 127
+      },
+      {
+        "entropy": 7.492,
+        "surprisal": 10.887,
+        "s2": 3.395,
+        "rank": 146
+      },
+      {
+        "entropy": 7.518,
+        "surprisal": 12.769,
+        "s2": 5.251,
+        "rank": 532
+      },
+      {
+        "entropy": 8.821,
+        "surprisal": 16.855,
+        "s2": 8.034,
+        "rank": 5973
+      },
+      {
+        "entropy": 6.898,
+        "surprisal": 11.014,
+        "s2": 4.116,
+        "rank": 144
+      },
+      {
+        "entropy": 8.073,
+        "surprisal": 14.194,
+        "s2": 6.121,
+        "rank": 1068
+      },
+      {
+        "entropy": 8.8,
+        "surprisal": 13.791,
+        "s2": 4.991,
+        "rank": 1191
+      },
+      {
+        "entropy": 6.112,
+        "surprisal": 14.424,
+        "s2": 8.312,
+        "rank": 910
+      },
+      {
+        "entropy": 9.06,
+        "surprisal": 15.587,
+        "s2": 6.527,
+        "rank": 3301
+      },
+      {
+        "entropy": 8.888,
+        "surprisal": 13.994,
+        "s2": 5.106,
+        "rank": 1396
+      },
+      {
+        "entropy": 6.724,
+        "surprisal": 10.812,
+        "s2": 4.088,
+        "rank": 142
+      },
+      {
+        "entropy": 7.435,
+        "surprisal": 14.286,
+        "s2": 6.85,
+        "rank": 1378
+      },
+      {
+        "entropy": 6.588,
+        "surprisal": 10.668,
+        "s2": 4.08,
+        "rank": 112
+      },
+      {
+        "entropy": 10.482,
+        "surprisal": 15.059,
+        "s2": 4.578,
+        "rank": 3210
+      },
+      {
+        "entropy": 9.012,
+        "surprisal": 13.643,
+        "s2": 4.631,
+        "rank": 1140
+      },
+      {
+        "entropy": 8.988,
+        "surprisal": 12.209,
+        "s2": 3.221,
+        "rank": 591
+      },
+      {
+        "entropy": 9.472,
+        "surprisal": 13.999,
+        "s2": 4.527,
+        "rank": 1574
+      },
+      {
+        "entropy": 6.949,
+        "surprisal": 15.642,
+        "s2": 8.693,
+        "rank": 1874
+      },
+      {
+        "entropy": 7.324,
+        "surprisal": 12.061,
+        "s2": 4.737,
+        "rank": 351
+      },
+      {
+        "entropy": 8.369,
+        "surprisal": 18.835,
+        "s2": 10.466,
+        "rank": 10500
+      },
+      {
+        "entropy": 9.734,
+        "surprisal": 17.089,
+        "s2": 7.355,
+        "rank": 5892
+      },
+      {
+        "entropy": 8.377,
+        "surprisal": 21.256,
+        "s2": 12.88,
+        "rank": 12643
+      },
+      {
+        "entropy": 7.05,
+        "surprisal": 11.164,
+        "s2": 4.114,
+        "rank": 158
+      },
+      {
+        "entropy": 10.947,
+        "surprisal": 14.583,
+        "s2": 3.636,
+        "rank": 3083
+      },
+      {
+        "entropy": 9.081,
+        "surprisal": 15.285,
+        "s2": 6.204,
+        "rank": 2392
+      },
+      {
+        "entropy": 9.686,
+        "surprisal": 17.762,
+        "s2": 8.076,
+        "rank": 13354
+      },
+      {
+        "entropy": 8.444,
+        "surprisal": 13.238,
+        "s2": 4.793,
+        "rank": 716
+      },
+      {
+        "entropy": 6.545,
+        "surprisal": 13.509,
+        "s2": 6.964,
+        "rank": 409
+      },
+      {
+        "entropy": 6.701,
+        "surprisal": 9.813,
+        "s2": 3.111,
+        "rank": 74
+      },
+      {
+        "entropy": 7.325,
+        "surprisal": 11.652,
+        "s2": 4.327,
+        "rank": 239
+      },
+      {
+        "entropy": 7.646,
+        "surprisal": 10.91,
+        "s2": 3.264,
+        "rank": 223
+      },
+      {
+        "entropy": 7.599,
+        "surprisal": 11.665,
+        "s2": 4.066,
+        "rank": 307
+      },
+      {
+        "entropy": 9.302,
+        "surprisal": 16.851,
+        "s2": 7.549,
+        "rank": 8277
+      },
+      {
+        "entropy": 6.152,
+        "surprisal": 13.68,
+        "s2": 7.528,
+        "rank": 529
+      },
+      {
+        "entropy": 8.586,
+        "surprisal": 12.206,
+        "s2": 3.62,
+        "rank": 499
+      },
+      {
+        "entropy": 8.492,
+        "surprisal": 17.335,
+        "s2": 8.842,
+        "rank": 4639
+      },
+      {
+        "entropy": 6.583,
+        "surprisal": 10.63,
+        "s2": 4.048,
+        "rank": 128
+      },
+      {
+        "entropy": 10.398,
+        "surprisal": 14.549,
+        "s2": 4.152,
+        "rank": 2620
+      },
+      {
+        "entropy": 8.366,
+        "surprisal": 12.27,
+        "s2": 3.904,
+        "rank": 457
+      },
+      {
+        "entropy": 8.908,
+        "surprisal": 13.939,
+        "s2": 5.031,
+        "rank": 1247
+      },
+      {
+        "entropy": 11.185,
+        "surprisal": 16.342,
+        "s2": 5.158,
+        "rank": 5696
+      },
+      {
+        "entropy": 6.315,
+        "surprisal": 10.906,
+        "s2": 4.591,
+        "rank": 152
+      },
+      {
+        "entropy": 7.828,
+        "surprisal": 11.79,
+        "s2": 3.961,
+        "rank": 284
+      },
+      {
+        "entropy": 11.023,
+        "surprisal": 18.806,
+        "s2": 7.783,
+        "rank": 20767
+      },
+      {
+        "entropy": 11.117,
+        "surprisal": 15.954,
+        "s2": 4.836,
+        "rank": 5816
+      },
+      {
+        "entropy": 6.819,
+        "surprisal": 21.472,
+        "s2": 14.652,
+        "rank": 16215
+      },
+      {
+        "entropy": 7.961,
+        "surprisal": 13.194,
+        "s2": 5.233,
+        "rank": 749
+      },
+      {
+        "entropy": 7.657,
+        "surprisal": 13.286,
+        "s2": 5.629,
+        "rank": 643
+      },
+      {
+        "entropy": 6.339,
+        "surprisal": 15.167,
+        "s2": 8.828,
+        "rank": 936
+      },
+      {
+        "entropy": 7.984,
+        "surprisal": 12.711,
+        "s2": 4.727,
+        "rank": 565
+      },
+      {
+        "entropy": 7.571,
+        "surprisal": 13.526,
+        "s2": 5.955,
+        "rank": 837
+      },
+      {
+        "entropy": 6.123,
+        "surprisal": 16.738,
+        "s2": 10.615,
+        "rank": 2262
+      },
+      {
+        "entropy": 7.181,
+        "surprisal": 10.723,
+        "s2": 3.542,
+        "rank": 118
+      },
+      {
+        "entropy": 9.528,
+        "surprisal": 17.574,
+        "s2": 8.046,
+        "rank": 5356
+      },
+      {
+        "entropy": 11.245,
+        "surprisal": 15.732,
+        "s2": 4.488,
+        "rank": 5162
+      },
+      {
+        "entropy": 9.014,
+        "surprisal": 14.912,
+        "s2": 5.898,
+        "rank": 2122
+      },
+      {
+        "entropy": 8.263,
+        "surprisal": 14.853,
+        "s2": 6.59,
+        "rank": 1968
+      },
+      {
+        "entropy": 6.207,
+        "surprisal": 10.439,
+        "s2": 4.232,
+        "rank": 88
+      },
+      {
+        "entropy": 7.625,
+        "surprisal": 13.898,
+        "s2": 6.273,
+        "rank": 1031
+      },
+      {
+        "entropy": 8.834,
+        "surprisal": 12.367,
+        "s2": 3.533,
+        "rank": 626
+      },
+      {
+        "entropy": 7.431,
+        "surprisal": 18.381,
+        "s2": 10.95,
+        "rank": 5383
+      },
+      {
+        "entropy": 6.483,
+        "surprisal": 11.228,
+        "s2": 4.745,
+        "rank": 122
+      },
+      {
+        "entropy": 8.434,
+        "surprisal": 13.647,
+        "s2": 5.213,
+        "rank": 1045
+      },
+      {
+        "entropy": 10.125,
+        "surprisal": 13.152,
+        "s2": 3.026,
+        "rank": 944
+      },
+      {
+        "entropy": 9.893,
+        "surprisal": 20.056,
+        "s2": 10.162,
+        "rank": 12310
+      },
+      {
+        "entropy": 10.394,
+        "surprisal": 14.334,
+        "s2": 3.94,
+        "rank": 2637
+      },
+      {
+        "entropy": 6.185,
+        "surprisal": 10.364,
+        "s2": 4.179,
+        "rank": 118
+      },
+      {
+        "entropy": 8.071,
+        "surprisal": 11.419,
+        "s2": 3.349,
+        "rank": 221
+      },
+      {
+        "entropy": 7.299,
+        "surprisal": 10.988,
+        "s2": 3.689,
+        "rank": 181
+      },
+      {
+        "entropy": 8.21,
+        "surprisal": 18.233,
+        "s2": 10.023,
+        "rank": 6179
+      },
+      {
+        "entropy": 6.512,
+        "surprisal": 17.767,
+        "s2": 11.255,
+        "rank": 5100
+      },
+      {
+        "entropy": 9.027,
+        "surprisal": 15.712,
+        "s2": 6.685,
+        "rank": 2629
+      },
+      {
+        "entropy": 9.028,
+        "surprisal": 13.986,
+        "s2": 4.959,
+        "rank": 1413
+      },
+      {
+        "entropy": 6.996,
+        "surprisal": 16.25,
+        "s2": 9.254,
+        "rank": 2546
+      },
+      {
+        "entropy": 8.507,
+        "surprisal": 16.716,
+        "s2": 8.21,
+        "rank": 2764
+      },
+      {
+        "entropy": 7.382,
+        "surprisal": 10.758,
+        "s2": 3.376,
+        "rank": 156
+      },
+      {
+        "entropy": 7.159,
+        "surprisal": 10.514,
+        "s2": 3.356,
+        "rank": 143
+      },
+      {
+        "entropy": 10.667,
+        "surprisal": 14.108,
+        "s2": 3.441,
+        "rank": 2196
+      },
+      {
+        "entropy": 7.199,
+        "surprisal": 14.066,
+        "s2": 6.867,
+        "rank": 843
+      },
+      {
+        "entropy": 9.877,
+        "surprisal": 14.957,
+        "s2": 5.08,
+        "rank": 2513
+      },
+      {
+        "entropy": 6.296,
+        "surprisal": 12.32,
+        "s2": 6.024,
+        "rank": 217
+      },
+      {
+        "entropy": 8.139,
+        "surprisal": 13.775,
+        "s2": 5.636,
+        "rank": 988
+      },
+      {
+        "entropy": 7.111,
+        "surprisal": 10.522,
+        "s2": 3.411,
+        "rank": 118
+      },
+      {
+        "entropy": 7.1,
+        "surprisal": 15.696,
+        "s2": 8.596,
+        "rank": 3092
+      },
+      {
+        "entropy": 8.751,
+        "surprisal": 13.294,
+        "s2": 4.543,
+        "rank": 794
+      },
+      {
+        "entropy": 7.881,
+        "surprisal": 17.743,
+        "s2": 9.863,
+        "rank": 4968
+      },
+      {
+        "entropy": 8.476,
+        "surprisal": 12.254,
+        "s2": 3.778,
+        "rank": 472
+      },
+      {
+        "entropy": 8.14,
+        "surprisal": 11.182,
+        "s2": 3.042,
+        "rank": 267
+      },
+      {
+        "entropy": 9.99,
+        "surprisal": 13.008,
+        "s2": 3.018,
+        "rank": 1057
+      },
+      {
+        "entropy": 10.158,
+        "surprisal": 13.678,
+        "s2": 3.52,
+        "rank": 1531
+      },
+      {
+        "entropy": 9.554,
+        "surprisal": 12.823,
+        "s2": 3.269,
+        "rank": 875
+      },
+      {
+        "entropy": 7.509,
+        "surprisal": 12.877,
+        "s2": 5.367,
+        "rank": 595
+      },
+      {
+        "entropy": 7.357,
+        "surprisal": 14.313,
+        "s2": 6.956,
+        "rank": 1402
+      },
+      {
+        "entropy": 6.177,
+        "surprisal": 14.296,
+        "s2": 8.119,
+        "rank": 437
+      },
+      {
+        "entropy": 9.587,
+        "surprisal": 14.243,
+        "s2": 4.656,
+        "rank": 1865
+      },
+      {
+        "entropy": 10.495,
+        "surprisal": 15.703,
+        "s2": 5.208,
+        "rank": 4121
+      },
+      {
+        "entropy": 7.055,
+        "surprisal": 13.481,
+        "s2": 6.426,
+        "rank": 625
+      },
+      {
+        "entropy": 8.924,
+        "surprisal": 12.157,
+        "s2": 3.233,
+        "rank": 541
+      },
+      {
+        "entropy": 9.681,
+        "surprisal": 15.403,
+        "s2": 5.723,
+        "rank": 3257
+      },
+      {
+        "entropy": 7.31,
+        "surprisal": 10.81,
+        "s2": 3.5,
+        "rank": 175
+      },
+      {
+        "entropy": 8.153,
+        "surprisal": 13.732,
+        "s2": 5.58,
+        "rank": 1040
+      },
+      {
+        "entropy": 10.488,
+        "surprisal": 19.158,
+        "s2": 8.67,
+        "rank": 15258
+      },
+      {
+        "entropy": 11.102,
+        "surprisal": 15.917,
+        "s2": 4.815,
+        "rank": 5960
+      },
+      {
+        "entropy": 9.069,
+        "surprisal": 13.05,
+        "s2": 3.981,
+        "rank": 684
+      },
+      {
+        "entropy": 7.717,
+        "surprisal": 14.024,
+        "s2": 6.307,
+        "rank": 1245
+      },
+      {
+        "entropy": 8.657,
+        "surprisal": 13.256,
+        "s2": 4.599,
+        "rank": 826
+      },
+      {
+        "entropy": 7.062,
+        "surprisal": 12.515,
+        "s2": 5.453,
+        "rank": 446
+      },
+      {
+        "entropy": 7.493,
+        "surprisal": 15.273,
+        "s2": 7.78,
+        "rank": 1869
+      },
+      {
+        "entropy": 8.659,
+        "surprisal": 18.06,
+        "s2": 9.4,
+        "rank": 7690
+      },
+      {
+        "entropy": 9.104,
+        "surprisal": 15.651,
+        "s2": 6.548,
+        "rank": 2739
+      },
+      {
+        "entropy": 7.735,
+        "surprisal": 10.865,
+        "s2": 3.13,
+        "rank": 130
+      },
+      {
+        "entropy": 8.073,
+        "surprisal": 16.749,
+        "s2": 8.675,
+        "rank": 4261
+      },
+      {
+        "entropy": 7.288,
+        "surprisal": 10.64,
+        "s2": 3.352,
+        "rank": 158
+      },
+      {
+        "entropy": 7.398,
+        "surprisal": 11.377,
+        "s2": 3.979,
+        "rank": 231
+      },
+      {
+        "entropy": 8.281,
+        "surprisal": 12.913,
+        "s2": 4.631,
+        "rank": 729
+      },
+      {
+        "entropy": 8.023,
+        "surprisal": 11.88,
+        "s2": 3.857,
+        "rank": 350
+      },
+      {
+        "entropy": 9.567,
+        "surprisal": 13.103,
+        "s2": 3.536,
+        "rank": 1040
+      },
+      {
+        "entropy": 10.989,
+        "surprisal": 18.386,
+        "s2": 7.397,
+        "rank": 15429
+      },
+      {
+        "entropy": 6.57,
+        "surprisal": 13.0,
+        "s2": 6.43,
+        "rank": 413
+      },
+      {
+        "entropy": 9.241,
+        "surprisal": 17.74,
+        "s2": 8.499,
+        "rank": 6446
+      },
+      {
+        "entropy": 6.851,
+        "surprisal": 13.827,
+        "s2": 6.976,
+        "rank": 825
+      }
+    ]
+  }
+}
