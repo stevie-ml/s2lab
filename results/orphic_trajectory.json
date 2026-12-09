@@ -1,0 +1,389 @@
+{
+  "meta": {
+    "corpus_size": 498,
+    "total_events": 12778,
+    "s2_threshold": 2.0,
+    "window": 5
+  },
+  "lag_summary": {
+    "1": {
+      "n": 12778,
+      "mean_delta": -0.06158,
+      "median_delta": -0.02344,
+      "pct_orphic": 40.7,
+      "pct_echo": 58.5
+    },
+    "2": {
+      "n": 12680,
+      "mean_delta": -0.04944,
+      "median_delta": -0.01827,
+      "pct_orphic": 42.7,
+      "pct_echo": 56.4
+    },
+    "3": {
+      "n": 12568,
+      "mean_delta": -0.04453,
+      "median_delta": -0.01568,
+      "pct_orphic": 43.5,
+      "pct_echo": 55.7
+    },
+    "4": {
+      "n": 12457,
+      "mean_delta": -0.0444,
+      "median_delta": -0.01627,
+      "pct_orphic": 42.7,
+      "pct_echo": 56.4
+    },
+    "5": {
+      "n": 12366,
+      "mean_delta": -0.04497,
+      "median_delta": -0.01632,
+      "pct_orphic": 43.3,
+      "pct_echo": 55.8
+    }
+  },
+  "era_summary": {
+    "romantic": {
+      "n": 4199,
+      "mean_delta": -0.04576,
+      "pct_orphic": 44.6
+    },
+    "19th_century": {
+      "n": 3368,
+      "mean_delta": -0.04574,
+      "pct_orphic": 43.0
+    },
+    "modernist": {
+      "n": 3869,
+      "mean_delta": -0.04713,
+      "pct_orphic": 45.3
+    },
+    "beat": {
+      "n": 879,
+      "mean_delta": -0.03072,
+      "pct_orphic": 47.1
+    },
+    "confessional": {
+      "n": 751,
+      "mean_delta": -0.04718,
+      "pct_orphic": 41.4
+    },
+    "mid_century": {
+      "n": 579,
+      "mean_delta": -0.06559,
+      "pct_orphic": 39.9
+    },
+    "new_york_school": {
+      "n": 2349,
+      "mean_delta": -0.06188,
+      "pct_orphic": 40.3
+    },
+    "language": {
+      "n": 397,
+      "mean_delta": -0.06092,
+      "pct_orphic": 42.6
+    },
+    "contemporary": {
+      "n": 3463,
+      "mean_delta": -0.06041,
+      "pct_orphic": 41.3
+    },
+    "harlem_renaissance": {
+      "n": 839,
+      "mean_delta": -0.04797,
+      "pct_orphic": 41.4
+    },
+    "oulipo": {
+      "n": 1348,
+      "mean_delta": -0.04736,
+      "pct_orphic": 42.9
+    },
+    "surrealist": {
+      "n": 1001,
+      "mean_delta": -0.0555,
+      "pct_orphic": 40.3
+    },
+    "deep_image": {
+      "n": 75,
+      "mean_delta": -0.08483,
+      "pct_orphic": 45.3
+    },
+    "control": {
+      "n": 54,
+      "mean_delta": -0.09073,
+      "pct_orphic": 44.4
+    },
+    "german_symbolist": {
+      "n": 407,
+      "mean_delta": 0.00621,
+      "pct_orphic": 53.6
+    },
+    "german_expressionist": {
+      "n": 866,
+      "mean_delta": -0.03686,
+      "pct_orphic": 46.3
+    },
+    "german_modernist": {
+      "n": 302,
+      "mean_delta": -0.00112,
+      "pct_orphic": 56.0
+    },
+    "victorian": {
+      "n": 6982,
+      "mean_delta": -0.04281,
+      "pct_orphic": 43.9
+    },
+    "haiku": {
+      "n": 245,
+      "mean_delta": -0.02162,
+      "pct_orphic": 46.1
+    },
+    "ancient": {
+      "n": 448,
+      "mean_delta": -0.04205,
+      "pct_orphic": 43.1
+    },
+    "prose_poetry": {
+      "n": 1244,
+      "mean_delta": -0.05458,
+      "pct_orphic": 40.5
+    },
+    "ballad": {
+      "n": 814,
+      "mean_delta": -0.03507,
+      "pct_orphic": 45.8
+    },
+    "song_lyrics": {
+      "n": 355,
+      "mean_delta": -0.03454,
+      "pct_orphic": 43.1
+    },
+    "nursery_rhyme": {
+      "n": 175,
+      "mean_delta": -0.04421,
+      "pct_orphic": 39.4
+    },
+    "metaphysical": {
+      "n": 959,
+      "mean_delta": -0.05656,
+      "pct_orphic": 39.4
+    },
+    "early_modern": {
+      "n": 2219,
+      "mean_delta": -0.05663,
+      "pct_orphic": 39.5
+    },
+    "spoken_word": {
+      "n": 222,
+      "mean_delta": -0.05294,
+      "pct_orphic": 33.8
+    },
+    "found_poetry": {
+      "n": 750,
+      "mean_delta": -0.0633,
+      "pct_orphic": 38.0
+    },
+    "fixed_form": {
+      "n": 714,
+      "mean_delta": -0.04916,
+      "pct_orphic": 43.1
+    },
+    "cliche_control": {
+      "n": 297,
+      "mean_delta": -0.05088,
+      "pct_orphic": 39.7
+    },
+    "18th_century": {
+      "n": 1491,
+      "mean_delta": -0.0558,
+      "pct_orphic": 41.2
+    },
+    "biblical": {
+      "n": 1019,
+      "mean_delta": -0.05761,
+      "pct_orphic": 40.0
+    },
+    "concrete": {
+      "n": 224,
+      "mean_delta": 0.02202,
+      "pct_orphic": 52.7
+    },
+    "latin_american": {
+      "n": 478,
+      "mean_delta": -0.04107,
+      "pct_orphic": 42.1
+    },
+    "black_arts": {
+      "n": 207,
+      "mean_delta": -0.05226,
+      "pct_orphic": 37.2
+    },
+    "korean_modernist": {
+      "n": 95,
+      "mean_delta": -0.04125,
+      "pct_orphic": 37.9
+    },
+    "imagist": {
+      "n": 446,
+      "mean_delta": -0.05285,
+      "pct_orphic": 43.9
+    },
+    "parody_original": {
+      "n": 369,
+      "mean_delta": -0.06309,
+      "pct_orphic": 39.8
+    },
+    "parody": {
+      "n": 603,
+      "mean_delta": -0.04684,
+      "pct_orphic": 42.0
+    },
+    "classical_chinese": {
+      "n": 202,
+      "mean_delta": -0.04924,
+      "pct_orphic": 43.1
+    },
+    "persian": {
+      "n": 391,
+      "mean_delta": -0.05219,
+      "pct_orphic": 45.8
+    },
+    "japanese_classical": {
+      "n": 48,
+      "mean_delta": -0.01363,
+      "pct_orphic": 41.7
+    },
+    "limerick": {
+      "n": 288,
+      "mean_delta": -0.05651,
+      "pct_orphic": 36.8
+    },
+    "old_english": {
+      "n": 667,
+      "mean_delta": -0.04976,
+      "pct_orphic": 39.7
+    },
+    "protest_political": {
+      "n": 228,
+      "mean_delta": -0.04922,
+      "pct_orphic": 44.3
+    },
+    "ghazal": {
+      "n": 1031,
+      "mean_delta": -0.05719,
+      "pct_orphic": 36.5
+    },
+    "war_poetry": {
+      "n": 663,
+      "mean_delta": -0.0619,
+      "pct_orphic": 41.0
+    },
+    "postcolonial": {
+      "n": 846,
+      "mean_delta": -0.05956,
+      "pct_orphic": 39.7
+    },
+    "dramatic_monologue": {
+      "n": 5073,
+      "mean_delta": -0.05221,
+      "pct_orphic": 41.5
+    },
+    "elegy": {
+      "n": 1278,
+      "mean_delta": -0.04487,
+      "pct_orphic": 41.2
+    },
+    "clerihew": {
+      "n": 245,
+      "mean_delta": -0.02083,
+      "pct_orphic": 51.0
+    },
+    "double_dactyl": {
+      "n": 193,
+      "mean_delta": -0.0232,
+      "pct_orphic": 43.5
+    },
+    "ekphrastic": {
+      "n": 1854,
+      "mean_delta": -0.04493,
+      "pct_orphic": 42.3
+    },
+    "villanelle": {
+      "n": 355,
+      "mean_delta": -0.05829,
+      "pct_orphic": 41.7
+    },
+    "pantoum": {
+      "n": 225,
+      "mean_delta": -0.04674,
+      "pct_orphic": 41.8
+    },
+    "triolet": {
+      "n": 65,
+      "mean_delta": -0.01593,
+      "pct_orphic": 52.3
+    },
+    "rondeau": {
+      "n": 115,
+      "mean_delta": -0.03157,
+      "pct_orphic": 51.3
+    },
+    "nonsense": {
+      "n": 395,
+      "mean_delta": -0.07505,
+      "pct_orphic": 38.0
+    },
+    "procedural": {
+      "n": 615,
+      "mean_delta": -0.04977,
+      "pct_orphic": 42.0
+    },
+    "social_media_poetry": {
+      "n": 24,
+      "mean_delta": -0.04527,
+      "pct_orphic": 29.2
+    },
+    "objectivist": {
+      "n": 731,
+      "mean_delta": -0.04319,
+      "pct_orphic": 45.8
+    },
+    "mystical": {
+      "n": 433,
+      "mean_delta": -0.06702,
+      "pct_orphic": 39.7
+    },
+    "plague_poetry": {
+      "n": 1234,
+      "mean_delta": -0.04425,
+      "pct_orphic": 47.5
+    },
+    "riddle_poetry": {
+      "n": 548,
+      "mean_delta": -0.05394,
+      "pct_orphic": 44.3
+    }
+  },
+  "s2_bucket_summary": {
+    "5\u201310": {
+      "n": 22197,
+      "mean_delta": -0.05791,
+      "pct_orphic": 41.3
+    },
+    "10\u201320": {
+      "n": 4720,
+      "mean_delta": -0.05682,
+      "pct_orphic": 43.6
+    },
+    "2\u20135": {
+      "n": 35808,
+      "mean_delta": -0.0425,
+      "pct_orphic": 43.2
+    },
+    "20+": {
+      "n": 124,
+      "mean_delta": -0.05781,
+      "pct_orphic": 49.2
+    }
+  }
+}
