@@ -1,0 +1,671 @@
+{
+  "meta": {
+    "corpus_size": 498,
+    "total_events": 12555,
+    "poems_with_chains": 484,
+    "total_transitions": 12065,
+    "s2_threshold": 2.0,
+    "window": 5,
+    "overall_pct_orphic": 28.7
+  },
+  "transition_matrix": {
+    "observed_counts": {
+      "oo": 1056,
+      "oe": 2384,
+      "eo": 2413,
+      "ee": 6212
+    },
+    "observed_proportions": {
+      "oo": 0.0875,
+      "oe": 0.1976,
+      "eo": 0.2,
+      "ee": 0.5149
+    },
+    "expected_proportions": {
+      "oo": 0.0821,
+      "oe": 0.2045,
+      "eo": 0.2045,
+      "ee": 0.509
+    },
+    "lifts": {
+      "oo": 1.0657,
+      "oe": 0.9665,
+      "eo": 0.9782,
+      "ee": 1.0116
+    },
+    "chi2": 9.051,
+    "note": "chi2 df=1 (2x2 table); p<0.05 at chi2>3.84"
+  },
+  "distance_analysis": {
+    "oo": {
+      "mean_dist": 4.66,
+      "median_dist": 3.0,
+      "n": 1056
+    },
+    "oe": {
+      "mean_dist": 5.18,
+      "median_dist": 4.0,
+      "n": 2384
+    },
+    "eo": {
+      "mean_dist": 5.69,
+      "median_dist": 4,
+      "n": 2413
+    },
+    "ee": {
+      "mean_dist": 5.48,
+      "median_dist": 4.0,
+      "n": 6212
+    }
+  },
+  "run_lengths_orphic": {
+    "mean": 1.416,
+    "median": 1.0,
+    "max": 9,
+    "pct_len1": 72.0,
+    "pct_len2plus": 28.0,
+    "n_runs": 2540,
+    "expected_mean": 1.402
+  },
+  "run_lengths_echo": {
+    "mean": 3.266,
+    "median": 2,
+    "max": 25,
+    "pct_len1": 29.5,
+    "pct_len2plus": 70.5,
+    "n_runs": 2741,
+    "expected_mean": 3.489
+  },
+  "era_transition_summary": [
+    {
+      "era": "triolet",
+      "n_trans": 11,
+      "orphic_persist_pct": 60.0,
+      "echo_persist_pct": 83.3,
+      "pct_oo": 27.3,
+      "pct_oe": 18.2,
+      "pct_eo": 9.1,
+      "pct_ee": 45.5
+    },
+    {
+      "era": "concrete",
+      "n_trans": 41,
+      "orphic_persist_pct": 53.3,
+      "echo_persist_pct": 76.9,
+      "pct_oo": 19.5,
+      "pct_oe": 17.1,
+      "pct_eo": 14.6,
+      "pct_ee": 48.8
+    },
+    {
+      "era": "black_arts",
+      "n_trans": 40,
+      "orphic_persist_pct": 50.0,
+      "echo_persist_pct": 69.2,
+      "pct_oo": 17.5,
+      "pct_oe": 17.5,
+      "pct_eo": 20.0,
+      "pct_ee": 45.0
+    },
+    {
+      "era": "objectivist",
+      "n_trans": 142,
+      "orphic_persist_pct": 45.1,
+      "echo_persist_pct": 68.1,
+      "pct_oo": 16.2,
+      "pct_oe": 19.7,
+      "pct_eo": 20.4,
+      "pct_ee": 43.7
+    },
+    {
+      "era": "beat",
+      "n_trans": 171,
+      "orphic_persist_pct": 44.4,
+      "echo_persist_pct": 67.6,
+      "pct_oo": 16.4,
+      "pct_oe": 20.5,
+      "pct_eo": 20.5,
+      "pct_ee": 42.7
+    },
+    {
+      "era": "parody",
+      "n_trans": 118,
+      "orphic_persist_pct": 43.2,
+      "echo_persist_pct": 71.6,
+      "pct_oo": 13.6,
+      "pct_oe": 17.8,
+      "pct_eo": 19.5,
+      "pct_ee": 49.2
+    },
+    {
+      "era": "postcolonial",
+      "n_trans": 165,
+      "orphic_persist_pct": 41.7,
+      "echo_persist_pct": 83.7,
+      "pct_oo": 9.1,
+      "pct_oe": 12.7,
+      "pct_eo": 12.7,
+      "pct_ee": 65.5
+    },
+    {
+      "era": "haiku",
+      "n_trans": 45,
+      "orphic_persist_pct": 40.0,
+      "echo_persist_pct": 66.7,
+      "pct_oo": 13.3,
+      "pct_oe": 20.0,
+      "pct_eo": 22.2,
+      "pct_ee": 44.4
+    },
+    {
+      "era": "song_lyrics",
+      "n_trans": 69,
+      "orphic_persist_pct": 37.5,
+      "echo_persist_pct": 66.7,
+      "pct_oo": 13.0,
+      "pct_oe": 21.7,
+      "pct_eo": 21.7,
+      "pct_ee": 43.5
+    },
+    {
+      "era": "protest_political",
+      "n_trans": 44,
+      "orphic_persist_pct": 37.5,
+      "echo_persist_pct": 67.9,
+      "pct_oo": 13.6,
+      "pct_oe": 22.7,
+      "pct_eo": 20.5,
+      "pct_ee": 43.2
+    },
+    {
+      "era": "clerihew",
+      "n_trans": 46,
+      "orphic_persist_pct": 37.5,
+      "echo_persist_pct": 66.7,
+      "pct_oo": 13.0,
+      "pct_oe": 21.7,
+      "pct_eo": 21.7,
+      "pct_ee": 43.5
+    },
+    {
+      "era": "ballad",
+      "n_trans": 158,
+      "orphic_persist_pct": 36.4,
+      "echo_persist_pct": 65.0,
+      "pct_oo": 12.7,
+      "pct_oe": 22.2,
+      "pct_eo": 22.8,
+      "pct_ee": 42.4
+    },
+    {
+      "era": "limerick",
+      "n_trans": 50,
+      "orphic_persist_pct": 35.7,
+      "echo_persist_pct": 69.4,
+      "pct_oo": 10.0,
+      "pct_oe": 18.0,
+      "pct_eo": 22.0,
+      "pct_ee": 50.0
+    },
+    {
+      "era": "old_english",
+      "n_trans": 130,
+      "orphic_persist_pct": 35.5,
+      "echo_persist_pct": 78.8,
+      "pct_oo": 8.5,
+      "pct_oe": 15.4,
+      "pct_eo": 16.2,
+      "pct_ee": 60.0
+    },
+    {
+      "era": "procedural",
+      "n_trans": 119,
+      "orphic_persist_pct": 35.3,
+      "echo_persist_pct": 71.8,
+      "pct_oo": 10.1,
+      "pct_oe": 18.5,
+      "pct_eo": 20.2,
+      "pct_ee": 51.3
+    },
+    {
+      "era": "fixed_form",
+      "n_trans": 136,
+      "orphic_persist_pct": 35.0,
+      "echo_persist_pct": 74.0,
+      "pct_oo": 10.3,
+      "pct_oe": 19.1,
+      "pct_eo": 18.4,
+      "pct_ee": 52.2
+    },
+    {
+      "era": "victorian",
+      "n_trans": 1376,
+      "orphic_persist_pct": 34.4,
+      "echo_persist_pct": 71.0,
+      "pct_oo": 10.4,
+      "pct_oe": 19.8,
+      "pct_eo": 20.2,
+      "pct_ee": 49.6
+    },
+    {
+      "era": "19th_century",
+      "n_trans": 662,
+      "orphic_persist_pct": 34.1,
+      "echo_persist_pct": 74.6,
+      "pct_oo": 9.4,
+      "pct_oe": 18.1,
+      "pct_eo": 18.4,
+      "pct_ee": 54.1
+    },
+    {
+      "era": "plague_poetry",
+      "n_trans": 243,
+      "orphic_persist_pct": 33.8,
+      "echo_persist_pct": 68.1,
+      "pct_oo": 11.1,
+      "pct_oe": 21.8,
+      "pct_eo": 21.4,
+      "pct_ee": 45.7
+    },
+    {
+      "era": "imagist",
+      "n_trans": 85,
+      "orphic_persist_pct": 33.3,
+      "echo_persist_pct": 73.4,
+      "pct_oo": 8.2,
+      "pct_oe": 16.5,
+      "pct_eo": 20.0,
+      "pct_ee": 55.3
+    },
+    {
+      "era": "war_poetry",
+      "n_trans": 131,
+      "orphic_persist_pct": 33.3,
+      "echo_persist_pct": 81.2,
+      "pct_oo": 7.6,
+      "pct_oe": 15.3,
+      "pct_eo": 14.5,
+      "pct_ee": 62.6
+    },
+    {
+      "era": "metaphysical",
+      "n_trans": 189,
+      "orphic_persist_pct": 32.7,
+      "echo_persist_pct": 71.6,
+      "pct_oo": 9.5,
+      "pct_oe": 19.6,
+      "pct_eo": 20.1,
+      "pct_ee": 50.8
+    },
+    {
+      "era": "elegy",
+      "n_trans": 254,
+      "orphic_persist_pct": 32.4,
+      "echo_persist_pct": 73.2,
+      "pct_oo": 9.1,
+      "pct_oe": 18.9,
+      "pct_eo": 19.3,
+      "pct_ee": 52.8
+    },
+    {
+      "era": "ancient",
+      "n_trans": 87,
+      "orphic_persist_pct": 32.0,
+      "echo_persist_pct": 71.0,
+      "pct_oo": 9.2,
+      "pct_oe": 19.5,
+      "pct_eo": 20.7,
+      "pct_ee": 50.6
+    },
+    {
+      "era": "modernist",
+      "n_trans": 752,
+      "orphic_persist_pct": 31.6,
+      "echo_persist_pct": 67.8,
+      "pct_oo": 10.0,
+      "pct_oe": 21.5,
+      "pct_eo": 22.1,
+      "pct_ee": 46.4
+    },
+    {
+      "era": "language",
+      "n_trans": 76,
+      "orphic_persist_pct": 31.6,
+      "echo_persist_pct": 77.2,
+      "pct_oo": 7.9,
+      "pct_oe": 17.1,
+      "pct_eo": 17.1,
+      "pct_ee": 57.9
+    },
+    {
+      "era": "nonsense",
+      "n_trans": 77,
+      "orphic_persist_pct": 31.2,
+      "echo_persist_pct": 82.0,
+      "pct_oo": 6.5,
+      "pct_oe": 14.3,
+      "pct_eo": 14.3,
+      "pct_ee": 64.9
+    },
+    {
+      "era": "romantic",
+      "n_trans": 827,
+      "orphic_persist_pct": 30.4,
+      "echo_persist_pct": 69.3,
+      "pct_oo": 9.2,
+      "pct_oe": 21.0,
+      "pct_eo": 21.4,
+      "pct_ee": 48.4
+    },
+    {
+      "era": "contemporary",
+      "n_trans": 678,
+      "orphic_persist_pct": 30.4,
+      "echo_persist_pct": 74.2,
+      "pct_oo": 8.1,
+      "pct_oe": 18.6,
+      "pct_eo": 18.9,
+      "pct_ee": 54.4
+    },
+    {
+      "era": "oulipo",
+      "n_trans": 266,
+      "orphic_persist_pct": 30.4,
+      "echo_persist_pct": 71.1,
+      "pct_oo": 9.0,
+      "pct_oe": 20.7,
+      "pct_eo": 20.3,
+      "pct_ee": 50.0
+    },
+    {
+      "era": "found_poetry",
+      "n_trans": 142,
+      "orphic_persist_pct": 29.7,
+      "echo_persist_pct": 76.2,
+      "pct_oo": 7.7,
+      "pct_oe": 18.3,
+      "pct_eo": 17.6,
+      "pct_ee": 56.3
+    },
+    {
+      "era": "prose_poetry",
+      "n_trans": 242,
+      "orphic_persist_pct": 29.6,
+      "echo_persist_pct": 71.3,
+      "pct_oo": 8.7,
+      "pct_oe": 20.7,
+      "pct_eo": 20.2,
+      "pct_ee": 50.4
+    },
+    {
+      "era": "new_york_school",
+      "n_trans": 454,
+      "orphic_persist_pct": 29.0,
+      "echo_persist_pct": 73.6,
+      "pct_oo": 7.9,
+      "pct_oe": 19.4,
+      "pct_eo": 19.2,
+      "pct_ee": 53.5
+    },
+    {
+      "era": "ekphrastic",
+      "n_trans": 367,
+      "orphic_persist_pct": 28.6,
+      "echo_persist_pct": 72.9,
+      "pct_oo": 7.6,
+      "pct_oe": 19.1,
+      "pct_eo": 19.9,
+      "pct_ee": 53.4
+    },
+    {
+      "era": "pantoum",
+      "n_trans": 43,
+      "orphic_persist_pct": 28.6,
+      "echo_persist_pct": 65.5,
+      "pct_oo": 9.3,
+      "pct_oe": 23.3,
+      "pct_eo": 23.3,
+      "pct_ee": 44.2
+    },
+    {
+      "era": "mystical",
+      "n_trans": 84,
+      "orphic_persist_pct": 28.6,
+      "echo_persist_pct": 74.6,
+      "pct_oo": 7.1,
+      "pct_oe": 17.9,
+      "pct_eo": 19.0,
+      "pct_ee": 56.0
+    },
+    {
+      "era": "surrealist",
+      "n_trans": 196,
+      "orphic_persist_pct": 28.1,
+      "echo_persist_pct": 70.5,
+      "pct_oo": 8.2,
+      "pct_oe": 20.9,
+      "pct_eo": 20.9,
+      "pct_ee": 50.0
+    },
+    {
+      "era": "riddle_poetry",
+      "n_trans": 105,
+      "orphic_persist_pct": 28.1,
+      "echo_persist_pct": 67.1,
+      "pct_oo": 8.6,
+      "pct_oe": 21.9,
+      "pct_eo": 22.9,
+      "pct_ee": 46.7
+    },
+    {
+      "era": "german_expressionist",
+      "n_trans": 100,
+      "orphic_persist_pct": 28.0,
+      "echo_persist_pct": 73.3,
+      "pct_oo": 7.0,
+      "pct_oe": 18.0,
+      "pct_eo": 20.0,
+      "pct_ee": 55.0
+    },
+    {
+      "era": "early_modern",
+      "n_trans": 434,
+      "orphic_persist_pct": 27.0,
+      "echo_persist_pct": 73.4,
+      "pct_oo": 6.9,
+      "pct_oe": 18.7,
+      "pct_eo": 19.8,
+      "pct_ee": 54.6
+    },
+    {
+      "era": "confessional",
+      "n_trans": 146,
+      "orphic_persist_pct": 26.2,
+      "echo_persist_pct": 69.2,
+      "pct_oo": 7.5,
+      "pct_oe": 21.2,
+      "pct_eo": 21.9,
+      "pct_ee": 49.3
+    },
+    {
+      "era": "18th_century",
+      "n_trans": 295,
+      "orphic_persist_pct": 25.9,
+      "echo_persist_pct": 71.9,
+      "pct_oo": 7.5,
+      "pct_oe": 21.4,
+      "pct_eo": 20.0,
+      "pct_ee": 51.2
+    },
+    {
+      "era": "nursery_rhyme",
+      "n_trans": 34,
+      "orphic_persist_pct": 25.0,
+      "echo_persist_pct": 73.1,
+      "pct_oo": 5.9,
+      "pct_oe": 17.6,
+      "pct_eo": 20.6,
+      "pct_ee": 55.9
+    },
+    {
+      "era": "dramatic_monologue",
+      "n_trans": 1006,
+      "orphic_persist_pct": 24.8,
+      "echo_persist_pct": 73.0,
+      "pct_oo": 6.6,
+      "pct_oe": 19.9,
+      "pct_eo": 19.9,
+      "pct_ee": 53.7
+    },
+    {
+      "era": "harlem_renaissance",
+      "n_trans": 162,
+      "orphic_persist_pct": 24.0,
+      "echo_persist_pct": 67.0,
+      "pct_oo": 7.4,
+      "pct_oe": 23.5,
+      "pct_eo": 22.8,
+      "pct_ee": 46.3
+    },
+    {
+      "era": "villanelle",
+      "n_trans": 68,
+      "orphic_persist_pct": 23.1,
+      "echo_persist_pct": 81.8,
+      "pct_oo": 4.4,
+      "pct_oe": 14.7,
+      "pct_eo": 14.7,
+      "pct_ee": 66.2
+    },
+    {
+      "era": "biblical",
+      "n_trans": 199,
+      "orphic_persist_pct": 22.4,
+      "echo_persist_pct": 74.7,
+      "pct_oo": 5.5,
+      "pct_oe": 19.1,
+      "pct_eo": 19.1,
+      "pct_ee": 56.3
+    },
+    {
+      "era": "rondeau",
+      "n_trans": 22,
+      "orphic_persist_pct": 22.2,
+      "echo_persist_pct": 46.2,
+      "pct_oo": 9.1,
+      "pct_oe": 31.8,
+      "pct_eo": 31.8,
+      "pct_ee": 27.3
+    },
+    {
+      "era": "korean_modernist",
+      "n_trans": 18,
+      "orphic_persist_pct": 20.0,
+      "echo_persist_pct": 69.2,
+      "pct_oo": 5.6,
+      "pct_oe": 22.2,
+      "pct_eo": 22.2,
+      "pct_ee": 50.0
+    },
+    {
+      "era": "persian",
+      "n_trans": 77,
+      "orphic_persist_pct": 20.0,
+      "echo_persist_pct": 70.2,
+      "pct_oo": 5.2,
+      "pct_oe": 20.8,
+      "pct_eo": 22.1,
+      "pct_ee": 51.9
+    },
+    {
+      "era": "latin_american",
+      "n_trans": 93,
+      "orphic_persist_pct": 19.2,
+      "echo_persist_pct": 67.2,
+      "pct_oo": 5.4,
+      "pct_oe": 22.6,
+      "pct_eo": 23.7,
+      "pct_ee": 48.4
+    },
+    {
+      "era": "ghazal",
+      "n_trans": 200,
+      "orphic_persist_pct": 18.9,
+      "echo_persist_pct": 72.1,
+      "pct_oo": 5.0,
+      "pct_oe": 21.5,
+      "pct_eo": 20.5,
+      "pct_ee": 53.0
+    },
+    {
+      "era": "double_dactyl",
+      "n_trans": 36,
+      "orphic_persist_pct": 15.4,
+      "echo_persist_pct": 69.6,
+      "pct_oo": 5.6,
+      "pct_oe": 30.6,
+      "pct_eo": 19.4,
+      "pct_ee": 44.4
+    },
+    {
+      "era": "cliche_control",
+      "n_trans": 58,
+      "orphic_persist_pct": 14.3,
+      "echo_persist_pct": 75.0,
+      "pct_oo": 3.4,
+      "pct_oe": 20.7,
+      "pct_eo": 19.0,
+      "pct_ee": 56.9
+    },
+    {
+      "era": "mid_century",
+      "n_trans": 111,
+      "orphic_persist_pct": 12.0,
+      "echo_persist_pct": 73.3,
+      "pct_oo": 2.7,
+      "pct_oe": 19.8,
+      "pct_eo": 20.7,
+      "pct_ee": 56.8
+    },
+    {
+      "era": "spoken_word",
+      "n_trans": 42,
+      "orphic_persist_pct": 10.0,
+      "echo_persist_pct": 75.0,
+      "pct_oo": 2.4,
+      "pct_oe": 21.4,
+      "pct_eo": 19.0,
+      "pct_ee": 57.1
+    },
+    {
+      "era": "classical_chinese",
+      "n_trans": 38,
+      "orphic_persist_pct": 9.1,
+      "echo_persist_pct": 66.7,
+      "pct_oo": 2.6,
+      "pct_oe": 26.3,
+      "pct_eo": 23.7,
+      "pct_ee": 47.4
+    },
+    {
+      "era": "deep_image",
+      "n_trans": 15,
+      "orphic_persist_pct": 0.0,
+      "echo_persist_pct": 66.7,
+      "pct_oo": 0.0,
+      "pct_oe": 20.0,
+      "pct_eo": 26.7,
+      "pct_ee": 53.3
+    },
+    {
+      "era": "parody_original",
+      "n_trans": 73,
+      "orphic_persist_pct": 0.0,
+      "echo_persist_pct": 72.4,
+      "pct_oo": 0.0,
+      "pct_oe": 20.5,
+      "pct_eo": 21.9,
+      "pct_ee": 57.5
+    }
+  ]
+}
