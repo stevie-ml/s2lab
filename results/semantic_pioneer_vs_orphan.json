@@ -1,0 +1,502 @@
+{
+  "poems_analyzed": 477,
+  "total_events": 978,
+  "global_taxonomy": {
+    "pioneer": {
+      "count": 160,
+      "pct": 16.36,
+      "avg_s2": 5.329
+    },
+    "orphan": {
+      "count": 691,
+      "pct": 70.65,
+      "avg_s2": 5.187
+    },
+    "arrival": {
+      "count": 99,
+      "pct": 10.12,
+      "avg_s2": 4.944
+    },
+    "confluence": {
+      "count": 28,
+      "pct": 2.86,
+      "avg_s2": 4.855
+    }
+  },
+  "examples": {
+    "pioneer": [
+      {
+        "token": "wing",
+        "s2": 2.78,
+        "fields": [
+          "nature"
+        ],
+        "context": "",
+        "title": "Ode to a Nightingale (stanza 1)",
+        "author": "John Keats"
+      },
+      {
+        "token": "wood",
+        "s2": 3.84,
+        "fields": [
+          "nature"
+        ],
+        "context": " under blankets and",
+        "title": "Citizen (excerpt)",
+        "author": "Claudia Rankine"
+      },
+      {
+        "token": "body",
+        "s2": 3.49,
+        "fields": [
+          "body"
+        ],
+        "context": "",
+        "title": "I Have Dreamed of You So Much",
+        "author": "Robert Desnos"
+      },
+      {
+        "token": "flesh",
+        "s2": 2.7,
+        "fields": [
+          "body"
+        ],
+        "context": "",
+        "title": "Somnambule Ballad",
+        "author": "Federico Garc\u00eda Lorca"
+      },
+      {
+        "token": "stars",
+        "s2": 4.22,
+        "fields": [
+          "nature"
+        ],
+        "context": "",
+        "title": "Somnambule Ballad",
+        "author": "Federico Garc\u00eda Lorca"
+      }
+    ],
+    "orphan": [
+      {
+        "token": "cloud",
+        "s2": 8.1,
+        "fields": [
+          "nature"
+        ],
+        "context": " lonely as a",
+        "title": "I Wandered Lonely as a Cloud",
+        "author": "William Wordsworth"
+      },
+      {
+        "token": "envy",
+        "s2": 3.43,
+        "fields": [
+          "emotional_psychological"
+        ],
+        "context": "",
+        "title": "Ode to a Nightingale (stanza 1)",
+        "author": "John Keats"
+      },
+      {
+        "token": "happiness",
+        "s2": 4.27,
+        "fields": [
+          "emotional_psychological"
+        ],
+        "context": "",
+        "title": "Ode to a Nightingale (stanza 1)",
+        "author": "John Keats"
+      },
+      {
+        "token": "Death",
+        "s2": 12.86,
+        "fields": [
+          "death_mortality"
+        ],
+        "context": " not stop for",
+        "title": "Because I could not stop for Death",
+        "author": "Emily Dickinson"
+      },
+      {
+        "token": "Car",
+        "s2": 3.16,
+        "fields": [
+          "urban_industrial"
+        ],
+        "context": "",
+        "title": "Because I could not stop for Death",
+        "author": "Emily Dickinson"
+      }
+    ],
+    "arrival": [
+      {
+        "token": "rose",
+        "s2": 2.5,
+        "fields": [
+          "nature"
+        ],
+        "context": "",
+        "title": "Anecdote of the Jar",
+        "author": "Wallace Stevens"
+      },
+      {
+        "token": "air",
+        "s2": 8.14,
+        "fields": [
+          "nature"
+        ],
+        "context": " a port in",
+        "title": "Anecdote of the Jar",
+        "author": "Wallace Stevens"
+      },
+      {
+        "token": "head",
+        "s2": 4.84,
+        "fields": [
+          "body"
+        ],
+        "context": "ger than the",
+        "title": "Self-Portrait in a Convex Mirror (opening)",
+        "author": "John Ashbery"
+      },
+      {
+        "token": "envy",
+        "s2": 8.68,
+        "fields": [
+          "emotional_psychological"
+        ],
+        "context": ",\nAnd",
+        "title": "The Instruction Manual",
+        "author": "John Ashbery"
+      },
+      {
+        "token": "day",
+        "s2": 5.84,
+        "fields": [
+          "time_history"
+        ],
+        "context": "",
+        "title": "The Day Lady Died",
+        "author": "Frank O'Hara"
+      }
+    ],
+    "confluence": [
+      {
+        "token": "Death",
+        "s2": 2.48,
+        "fields": [
+          "death_mortality"
+        ],
+        "context": "",
+        "title": "Death, Be Not Proud (Holy Sonnet X)",
+        "author": "John Donne"
+      },
+      {
+        "token": "time",
+        "s2": 2.26,
+        "fields": [
+          "time_history"
+        ],
+        "context": "",
+        "title": "S+7: Genesis (N+7 variant)",
+        "author": "Jean Lescure"
+      },
+      {
+        "token": "frost",
+        "s2": 13.28,
+        "fields": [
+          "nature"
+        ],
+        "context": "I think it",
+        "title": "Quiet Night Thoughts (literal trans.)",
+        "author": "Li Bai"
+      },
+      {
+        "token": "river",
+        "s2": 2.63,
+        "fields": [
+          "nature"
+        ],
+        "context": "",
+        "title": "On the Tower of Yellow Crane (literal trans.)",
+        "author": "Cui Hao"
+      },
+      {
+        "token": "leaves",
+        "s2": 4.58,
+        "fields": [
+          "nature"
+        ],
+        "context": "",
+        "title": "Rubaiyat of Omar Khayyam (stanzas 7\u201310)",
+        "author": "Omar Khayyam (trans. FitzGerald, 1859)"
+      }
+    ]
+  },
+  "era_breakdown": {
+    "romantic": {
+      "pioneer": {
+        "count": 7,
+        "pct": 9.86,
+        "avg_s2": 5.779
+      },
+      "orphan": {
+        "count": 53,
+        "pct": 74.65,
+        "avg_s2": 5.193
+      },
+      "arrival": {
+        "count": 10,
+        "pct": 14.08,
+        "avg_s2": 3.383
+      },
+      "confluence": {
+        "count": 1,
+        "pct": 1.41,
+        "avg_s2": 2.944
+      }
+    },
+    "19th_century": {
+      "pioneer": {
+        "count": 9,
+        "pct": 23.68,
+        "avg_s2": 4.351
+      },
+      "orphan": {
+        "count": 27,
+        "pct": 71.05,
+        "avg_s2": 5.595
+      },
+      "arrival": {
+        "count": 2,
+        "pct": 5.26,
+        "avg_s2": 4.91
+      },
+      "confluence": {
+        "count": 0,
+        "pct": 0.0,
+        "avg_s2": 0
+      }
+    },
+    "modernist": {
+      "pioneer": {
+        "count": 7,
+        "pct": 10.45,
+        "avg_s2": 3.913
+      },
+      "orphan": {
+        "count": 57,
+        "pct": 85.07,
+        "avg_s2": 5.408
+      },
+      "arrival": {
+        "count": 3,
+        "pct": 4.48,
+        "avg_s2": 4.353
+      },
+      "confluence": {
+        "count": 0,
+        "pct": 0.0,
+        "avg_s2": 0
+      }
+    },
+    "new_york_school": {
+      "pioneer": {
+        "count": 2,
+        "pct": 7.41,
+        "avg_s2": 5.006
+      },
+      "orphan": {
+        "count": 21,
+        "pct": 77.78,
+        "avg_s2": 5.886
+      },
+      "arrival": {
+        "count": 4,
+        "pct": 14.81,
+        "avg_s2": 5.644
+      },
+      "confluence": {
+        "count": 0,
+        "pct": 0.0,
+        "avg_s2": 0
+      }
+    },
+    "contemporary": {
+      "pioneer": {
+        "count": 9,
+        "pct": 14.75,
+        "avg_s2": 6.057
+      },
+      "orphan": {
+        "count": 43,
+        "pct": 70.49,
+        "avg_s2": 4.758
+      },
+      "arrival": {
+        "count": 8,
+        "pct": 13.11,
+        "avg_s2": 5.279
+      },
+      "confluence": {
+        "count": 1,
+        "pct": 1.64,
+        "avg_s2": 3.592
+      }
+    },
+    "victorian": {
+      "pioneer": {
+        "count": 20,
+        "pct": 16.39,
+        "avg_s2": 3.942
+      },
+      "orphan": {
+        "count": 85,
+        "pct": 69.67,
+        "avg_s2": 5.013
+      },
+      "arrival": {
+        "count": 16,
+        "pct": 13.11,
+        "avg_s2": 4.633
+      },
+      "confluence": {
+        "count": 1,
+        "pct": 0.82,
+        "avg_s2": 2.519
+      }
+    },
+    "metaphysical": {
+      "pioneer": {
+        "count": 2,
+        "pct": 10.0,
+        "avg_s2": 6.912
+      },
+      "orphan": {
+        "count": 14,
+        "pct": 70.0,
+        "avg_s2": 4.777
+      },
+      "arrival": {
+        "count": 2,
+        "pct": 10.0,
+        "avg_s2": 6.651
+      },
+      "confluence": {
+        "count": 2,
+        "pct": 10.0,
+        "avg_s2": 2.809
+      }
+    },
+    "early_modern": {
+      "pioneer": {
+        "count": 4,
+        "pct": 12.5,
+        "avg_s2": 4.34
+      },
+      "orphan": {
+        "count": 20,
+        "pct": 62.5,
+        "avg_s2": 4.347
+      },
+      "arrival": {
+        "count": 6,
+        "pct": 18.75,
+        "avg_s2": 5.496
+      },
+      "confluence": {
+        "count": 2,
+        "pct": 6.25,
+        "avg_s2": 7.602
+      }
+    },
+    "18th_century": {
+      "pioneer": {
+        "count": 1,
+        "pct": 4.76,
+        "avg_s2": 3.889
+      },
+      "orphan": {
+        "count": 18,
+        "pct": 85.71,
+        "avg_s2": 4.772
+      },
+      "arrival": {
+        "count": 2,
+        "pct": 9.52,
+        "avg_s2": 3.268
+      },
+      "confluence": {
+        "count": 0,
+        "pct": 0.0,
+        "avg_s2": 0
+      }
+    },
+    "dramatic_monologue": {
+      "pioneer": {
+        "count": 14,
+        "pct": 19.18,
+        "avg_s2": 5.555
+      },
+      "orphan": {
+        "count": 52,
+        "pct": 71.23,
+        "avg_s2": 4.811
+      },
+      "arrival": {
+        "count": 4,
+        "pct": 5.48,
+        "avg_s2": 5.602
+      },
+      "confluence": {
+        "count": 3,
+        "pct": 4.11,
+        "avg_s2": 2.986
+      }
+    },
+    "elegy": {
+      "pioneer": {
+        "count": 5,
+        "pct": 18.52,
+        "avg_s2": 4.934
+      },
+      "orphan": {
+        "count": 18,
+        "pct": 66.67,
+        "avg_s2": 4.654
+      },
+      "arrival": {
+        "count": 3,
+        "pct": 11.11,
+        "avg_s2": 8.635
+      },
+      "confluence": {
+        "count": 1,
+        "pct": 3.7,
+        "avg_s2": 3.966
+      }
+    },
+    "ekphrastic": {
+      "pioneer": {
+        "count": 7,
+        "pct": 22.58,
+        "avg_s2": 4.84
+      },
+      "orphan": {
+        "count": 17,
+        "pct": 54.84,
+        "avg_s2": 5.292
+      },
+      "arrival": {
+        "count": 4,
+        "pct": 12.9,
+        "avg_s2": 4.173
+      },
+      "confluence": {
+        "count": 3,
+        "pct": 9.68,
+        "avg_s2": 3.93
+      }
+    }
+  }
+}
