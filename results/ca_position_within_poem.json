@@ -1,0 +1,572 @@
+{
+  "metadata": {
+    "n_events": 10420,
+    "type_counts": {
+      "FL": 6473,
+      "MS": 3321,
+      "CA": 626
+    },
+    "s2_threshold": 3.0,
+    "ca_entropy_max": 3.0,
+    "fl_entropy_min": 6.0
+  },
+  "position_stats": {
+    "FL": {
+      "n": 6473,
+      "mean": 0.4608063784093314,
+      "median": 0.4453125,
+      "std": 0.2950316858093659,
+      "frac_first_third": 0.3934806117719759,
+      "frac_last_third": 0.2976981306967403,
+      "ks_stat": 0.06247438984100201,
+      "ks_p": 2.0902048431480525e-22
+    },
+    "MS": {
+      "n": 3321,
+      "mean": 0.4771244184830277,
+      "median": 0.4619289340101523,
+      "std": 0.29488490305068826,
+      "frac_first_third": 0.37398373983739835,
+      "frac_last_third": 0.3116531165311653,
+      "ks_stat": 0.0445089688992128,
+      "ks_p": 3.7282057935884426e-06
+    },
+    "CA": {
+      "n": 626,
+      "mean": 0.5039109676946087,
+      "median": 0.49604706747563887,
+      "std": 0.2902151979007361,
+      "frac_first_third": 0.3546325878594249,
+      "frac_last_third": 0.3402555910543131,
+      "ks_stat": 0.030608497668098866,
+      "ks_p": 0.58966528200318
+    }
+  },
+  "band_analysis": [
+    {
+      "band": 0,
+      "name": "Opening\n(0-20%)",
+      "ca": 124,
+      "fl": 1600,
+      "ms": 775,
+      "total": 2499,
+      "ca_pct": 0.04961984793917567,
+      "fl_pct": 0.6402561024409764,
+      "ca_to_fl_ratio": 0.0775
+    },
+    {
+      "band": 1,
+      "name": "Early\n(20-40%)",
+      "ca": 145,
+      "fl": 1374,
+      "ms": 681,
+      "total": 2200,
+      "ca_pct": 0.0659090909090909,
+      "fl_pct": 0.6245454545454545,
+      "ca_to_fl_ratio": 0.10553129548762737
+    },
+    {
+      "band": 2,
+      "name": "Middle\n(40-60%)",
+      "ca": 105,
+      "fl": 1198,
+      "ms": 611,
+      "total": 1914,
+      "ca_pct": 0.054858934169279,
+      "fl_pct": 0.625914315569488,
+      "ca_to_fl_ratio": 0.08764607679465776
+    },
+    {
+      "band": 3,
+      "name": "Late\n(60-80%)",
+      "ca": 119,
+      "fl": 1186,
+      "ms": 627,
+      "total": 1932,
+      "ca_pct": 0.06159420289855073,
+      "fl_pct": 0.6138716356107661,
+      "ca_to_fl_ratio": 0.10033726812816189
+    },
+    {
+      "band": 4,
+      "name": "Closing\n(80-100%)",
+      "ca": 133,
+      "fl": 1115,
+      "ms": 627,
+      "total": 1875,
+      "ca_pct": 0.07093333333333333,
+      "fl_pct": 0.5946666666666667,
+      "ca_to_fl_ratio": 0.11928251121076233
+    }
+  ],
+  "ks_tests": {
+    "CA_vs_FL": {
+      "statistic": 0.06821947544210433,
+      "p": 0.009353194069754827
+    },
+    "CA_vs_MS": {
+      "statistic": 0.05591487224776401,
+      "p": 0.07109593702866629
+    },
+    "FL_vs_MS": {
+      "statistic": 0.027353889756691063,
+      "p": 0.07316226065265022
+    }
+  },
+  "era_patterns": [
+    {
+      "era": "ballad",
+      "ca_n": 11,
+      "fl_n": 78,
+      "ca_mean": 0.52404940727843,
+      "fl_mean": 0.34663742444246637,
+      "ca_fl_gap": 0.1774119828359636,
+      "ca_last_third": 0.45454545454545453,
+      "fl_first_third": 0.5512820512820513
+    },
+    {
+      "era": "fixed_form",
+      "ca_n": 16,
+      "fl_n": 90,
+      "ca_mean": 0.5471885975982778,
+      "fl_mean": 0.41140951581752727,
+      "ca_fl_gap": 0.1357790817807505,
+      "ca_last_third": 0.375,
+      "fl_first_third": 0.4888888888888889
+    },
+    {
+      "era": "19th_century",
+      "ca_n": 25,
+      "fl_n": 339,
+      "ca_mean": 0.572987314374817,
+      "fl_mean": 0.45674866666886627,
+      "ca_fl_gap": 0.11623864770595072,
+      "ca_last_third": 0.4,
+      "fl_first_third": 0.41297935103244837
+    },
+    {
+      "era": "dramatic_monologue",
+      "ca_n": 27,
+      "fl_n": 558,
+      "ca_mean": 0.5857932643705341,
+      "fl_mean": 0.47954009214876486,
+      "ca_fl_gap": 0.10625317222176928,
+      "ca_last_third": 0.5185185185185185,
+      "fl_first_third": 0.3727598566308244
+    },
+    {
+      "era": "postcolonial",
+      "ca_n": 16,
+      "fl_n": 85,
+      "ca_mean": 0.5173284352214651,
+      "fl_mean": 0.4256215657441997,
+      "ca_fl_gap": 0.09170686947726542,
+      "ca_last_third": 0.25,
+      "fl_first_third": 0.4588235294117647
+    },
+    {
+      "era": "modernist",
+      "ca_n": 54,
+      "fl_n": 421,
+      "ca_mean": 0.5239706281789597,
+      "fl_mean": 0.4368700461588567,
+      "ca_fl_gap": 0.08710058202010296,
+      "ca_last_third": 0.35185185185185186,
+      "fl_first_third": 0.4085510688836104
+    },
+    {
+      "era": "romantic",
+      "ca_n": 48,
+      "fl_n": 457,
+      "ca_mean": 0.5499240477928258,
+      "fl_mean": 0.47583576545535894,
+      "ca_fl_gap": 0.07408828233746684,
+      "ca_last_third": 0.375,
+      "fl_first_third": 0.3741794310722101
+    },
+    {
+      "era": "oulipo",
+      "ca_n": 21,
+      "fl_n": 139,
+      "ca_mean": 0.5110809644554307,
+      "fl_mean": 0.44520807744313,
+      "ca_fl_gap": 0.06587288701230071,
+      "ca_last_third": 0.2857142857142857,
+      "fl_first_third": 0.37410071942446044
+    },
+    {
+      "era": "objectivist",
+      "ca_n": 17,
+      "fl_n": 67,
+      "ca_mean": 0.4968496836429299,
+      "fl_mean": 0.4332536777668932,
+      "ca_fl_gap": 0.0635960058760367,
+      "ca_last_third": 0.4117647058823529,
+      "fl_first_third": 0.44776119402985076
+    },
+    {
+      "era": "found_poetry",
+      "ca_n": 13,
+      "fl_n": 49,
+      "ca_mean": 0.47598281820369576,
+      "fl_mean": 0.4139597978106338,
+      "ca_fl_gap": 0.062023020393061956,
+      "ca_last_third": 0.38461538461538464,
+      "fl_first_third": 0.4489795918367347
+    },
+    {
+      "era": "surrealist",
+      "ca_n": 12,
+      "fl_n": 95,
+      "ca_mean": 0.49572524546045854,
+      "fl_mean": 0.46483318524752826,
+      "ca_fl_gap": 0.030892060212930283,
+      "ca_last_third": 0.3333333333333333,
+      "fl_first_third": 0.4
+    },
+    {
+      "era": "new_york_school",
+      "ca_n": 21,
+      "fl_n": 245,
+      "ca_mean": 0.4240841429262778,
+      "fl_mean": 0.40388227220579265,
+      "ca_fl_gap": 0.020201870720485127,
+      "ca_last_third": 0.2857142857142857,
+      "fl_first_third": 0.46530612244897956
+    },
+    {
+      "era": "victorian",
+      "ca_n": 74,
+      "fl_n": 778,
+      "ca_mean": 0.501911281868664,
+      "fl_mean": 0.49330927651439394,
+      "ca_fl_gap": 0.008602005354270026,
+      "ca_last_third": 0.3108108108108108,
+      "fl_first_third": 0.34318766066838047
+    },
+    {
+      "era": "beat",
+      "ca_n": 22,
+      "fl_n": 91,
+      "ca_mean": 0.48991777197352654,
+      "fl_mean": 0.48188277022064785,
+      "ca_fl_gap": 0.00803500175287869,
+      "ca_last_third": 0.36363636363636365,
+      "fl_first_third": 0.34065934065934067
+    },
+    {
+      "era": "contemporary",
+      "ca_n": 34,
+      "fl_n": 326,
+      "ca_mean": 0.4995164276749269,
+      "fl_mean": 0.4949555423436486,
+      "ca_fl_gap": 0.004560885331278297,
+      "ca_last_third": 0.3235294117647059,
+      "fl_first_third": 0.3558282208588957
+    },
+    {
+      "era": "prose_poetry",
+      "ca_n": 10,
+      "fl_n": 95,
+      "ca_mean": 0.486197862272814,
+      "fl_mean": 0.5053653784801893,
+      "ca_fl_gap": -0.01916751620737528,
+      "ca_last_third": 0.3,
+      "fl_first_third": 0.3263157894736842
+    },
+    {
+      "era": "early_modern",
+      "ca_n": 13,
+      "fl_n": 243,
+      "ca_mean": 0.4376974085437481,
+      "fl_mean": 0.4764938719029098,
+      "ca_fl_gap": -0.038796463359161704,
+      "ca_last_third": 0.3076923076923077,
+      "fl_first_third": 0.37448559670781895
+    },
+    {
+      "era": "ekphrastic",
+      "ca_n": 16,
+      "fl_n": 203,
+      "ca_mean": 0.45658968215549434,
+      "fl_mean": 0.4964808509808052,
+      "ca_fl_gap": -0.03989116882531085,
+      "ca_last_third": 0.125,
+      "fl_first_third": 0.3448275862068966
+    },
+    {
+      "era": "biblical",
+      "ca_n": 11,
+      "fl_n": 69,
+      "ca_mean": 0.40394507005214053,
+      "fl_mean": 0.4530767187972352,
+      "ca_fl_gap": -0.04913164874509468,
+      "ca_last_third": 0.18181818181818182,
+      "fl_first_third": 0.43478260869565216
+    },
+    {
+      "era": "concrete",
+      "ca_n": 14,
+      "fl_n": 13,
+      "ca_mean": 0.42785416553889466,
+      "fl_mean": 0.4801537048466468,
+      "ca_fl_gap": -0.05229953930775216,
+      "ca_last_third": 0.21428571428571427,
+      "fl_first_third": 0.46153846153846156
+    }
+  ],
+  "poems_late_ca": [
+    {
+      "title": "Dover Beach",
+      "author": "Matthew Arnold",
+      "era": "dramatic_monologue",
+      "n_events": 60,
+      "ca_pct": 0.06666666666666667,
+      "fl_pct": 0.6333333333333333,
+      "ca_mean_pos": 0.8570512820512821,
+      "fl_mean_pos": 0.5027665317139001
+    },
+    {
+      "title": "The Tyger",
+      "author": "William Blake",
+      "era": "romantic",
+      "n_events": 17,
+      "ca_pct": 0.29411764705882354,
+      "fl_pct": 0.6470588235294118,
+      "ca_mean_pos": 0.7537735849056604,
+      "fl_mean_pos": 0.3704974271012007
+    },
+    {
+      "title": "The Tyger (complete)",
+      "author": "William Blake",
+      "era": "romantic",
+      "n_events": 17,
+      "ca_pct": 0.29411764705882354,
+      "fl_pct": 0.6470588235294118,
+      "ca_mean_pos": 0.7537735849056604,
+      "fl_mean_pos": 0.3704974271012007
+    },
+    {
+      "title": "A Noiseless Patient Spider",
+      "author": "Walt Whitman",
+      "era": "19th_century",
+      "n_events": 30,
+      "ca_pct": 0.1,
+      "fl_pct": 0.8,
+      "ca_mean_pos": 0.7410071942446043,
+      "fl_mean_pos": 0.4424460431654677
+    },
+    {
+      "title": "Frankie and Johnny (opening stanzas)",
+      "author": "Traditional (American folk)",
+      "era": "song_lyrics",
+      "n_events": 25,
+      "ca_pct": 0.16,
+      "fl_pct": 0.52,
+      "ca_mean_pos": 0.7402597402597404,
+      "fl_mean_pos": 0.31435231435231437
+    },
+    {
+      "title": "\"A\"-1 (opening)",
+      "author": "Louis Zukofsky",
+      "era": "objectivist",
+      "n_events": 33,
+      "ca_pct": 0.15151515151515152,
+      "fl_pct": 0.3939393939393939,
+      "ca_mean_pos": 0.7391304347826088,
+      "fl_mean_pos": 0.4355544121430409
+    },
+    {
+      "title": "The Old Man's Comforts and How He Gained Them",
+      "author": "Robert Southey",
+      "era": "parody_original",
+      "n_events": 37,
+      "ca_pct": 0.10810810810810811,
+      "fl_pct": 0.6216216216216216,
+      "ca_mean_pos": 0.7385496183206106,
+      "fl_mean_pos": 0.41785595751742455
+    },
+    {
+      "title": "The Garden of Proserpine",
+      "author": "Algernon Charles Swinburne",
+      "era": "victorian",
+      "n_events": 37,
+      "ca_pct": 0.08108108108108109,
+      "fl_pct": 0.5945945945945946,
+      "ca_mean_pos": 0.7380073800738008,
+      "fl_mean_pos": 0.5139215028513923
+    }
+  ],
+  "poems_early_ca": [
+    {
+      "title": "Kleine Aster (Little Aster, trans. Ward)",
+      "author": "Gottfried Benn",
+      "era": "german_expressionist",
+      "n_events": 24,
+      "ca_pct": 0.125,
+      "fl_pct": 0.5833333333333334,
+      "ca_mean_pos": 0.17816091954022992,
+      "fl_mean_pos": 0.4704433497536945
+    },
+    {
+      "title": "After a Journey",
+      "author": "Thomas Hardy",
+      "era": "victorian",
+      "n_events": 47,
+      "ca_pct": 0.0851063829787234,
+      "fl_pct": 0.574468085106383,
+      "ca_mean_pos": 0.20131578947368423,
+      "fl_mean_pos": 0.5346978557504873
+    },
+    {
+      "title": "Dysraphism (excerpt)",
+      "author": "Charles Bernstein",
+      "era": "language",
+      "n_events": 15,
+      "ca_pct": 0.2,
+      "fl_pct": 0.4666666666666667,
+      "ca_mean_pos": 0.2032520325203252,
+      "fl_mean_pos": 0.5574912891986062
+    },
+    {
+      "title": "Psalm 136 (KJV)",
+      "author": "Anonymous (KJV translation)",
+      "era": "biblical",
+      "n_events": 42,
+      "ca_pct": 0.14285714285714285,
+      "fl_pct": 0.2619047619047619,
+      "ca_mean_pos": 0.20512820512820515,
+      "fl_mean_pos": 0.5623543123543122
+    },
+    {
+      "title": "Walking Around",
+      "author": "Pablo Neruda",
+      "era": "surrealist",
+      "n_events": 37,
+      "ca_pct": 0.08108108108108109,
+      "fl_pct": 0.4594594594594595,
+      "ca_mean_pos": 0.23832528180354265,
+      "fl_mean_pos": 0.41290139244103435
+    },
+    {
+      "title": "Villanelle of the Unsaid",
+      "author": "Synthetic (shadow-poem meta-poem)",
+      "era": "villanelle",
+      "n_events": 34,
+      "ca_pct": 0.08823529411764706,
+      "fl_pct": 0.7058823529411765,
+      "ca_mean_pos": 0.2559241706161137,
+      "fl_mean_pos": 0.4765007898894155
+    },
+    {
+      "title": "Leaving the Atocha Station",
+      "author": "John Ashbery",
+      "era": "new_york_school",
+      "n_events": 12,
+      "ca_pct": 0.25,
+      "fl_pct": 0.75,
+      "ca_mean_pos": 0.2654320987654321,
+      "fl_mean_pos": 0.4279835390946502
+    },
+    {
+      "title": "Dark Night of the Soul",
+      "author": "St. John of the Cross",
+      "era": "mystical",
+      "n_events": 19,
+      "ca_pct": 0.15789473684210525,
+      "fl_pct": 0.631578947368421,
+      "ca_mean_pos": 0.28571428571428575,
+      "fl_mean_pos": 0.5232426303854875
+    }
+  ],
+  "poems_fl_first_ca_later": [
+    {
+      "title": "Theocritus: A Villanelle (opening quatrains)",
+      "author": "Oscar Wilde",
+      "era": "fixed_form",
+      "n_events": 15,
+      "ca_pct": 0.13333333333333333,
+      "fl_pct": 0.7333333333333333,
+      "ca_mean_pos": 0.8088235294117647,
+      "fl_mean_pos": 0.3065953654188948,
+      "ca_fl_gap": 0.5022281639928698
+    },
+    {
+      "title": "S+7: Genesis (N+7 variant)",
+      "author": "Jean Lescure",
+      "era": "oulipo",
+      "n_events": 23,
+      "ca_pct": 0.08695652173913043,
+      "fl_pct": 0.5217391304347826,
+      "ca_mean_pos": 0.8955223880597015,
+      "fl_mean_pos": 0.41977611940298515,
+      "ca_fl_gap": 0.4757462686567164
+    },
+    {
+      "title": "MacFlecknoe (opening)",
+      "author": "John Dryden",
+      "era": "18th_century",
+      "n_events": 28,
+      "ca_pct": 0.07142857142857142,
+      "fl_pct": 0.7857142857142857,
+      "ca_mean_pos": 0.9230769230769231,
+      "fl_mean_pos": 0.4845571095571095,
+      "ca_fl_gap": 0.4385198135198136
+    },
+    {
+      "title": "Mnemosyne",
+      "author": "Trumbull Stickney",
+      "era": "early_modern",
+      "n_events": 44,
+      "ca_pct": 0.045454545454545456,
+      "fl_pct": 0.5909090909090909,
+      "ca_mean_pos": 0.86,
+      "fl_mean_pos": 0.4258741258741259,
+      "ca_fl_gap": 0.4341258741258741
+    },
+    {
+      "title": "She Had Some Horses",
+      "author": "Joy Harjo",
+      "era": "postcolonial",
+      "n_events": 13,
+      "ca_pct": 0.15384615384615385,
+      "fl_pct": 0.6923076923076923,
+      "ca_mean_pos": 0.7919708029197081,
+      "fl_mean_pos": 0.3609083536090836,
+      "ca_fl_gap": 0.43106244931062454
+    },
+    {
+      "title": "Makeup on Empty Space",
+      "author": "Anne Waldman",
+      "era": "new_york_school",
+      "n_events": 17,
+      "ca_pct": 0.11764705882352941,
+      "fl_pct": 0.5294117647058824,
+      "ca_mean_pos": 0.738562091503268,
+      "fl_mean_pos": 0.30864197530864196,
+      "ca_fl_gap": 0.42992011619462606
+    },
+    {
+      "title": "Frankie and Johnny (opening stanzas)",
+      "author": "Traditional (American folk)",
+      "era": "song_lyrics",
+      "n_events": 25,
+      "ca_pct": 0.16,
+      "fl_pct": 0.52,
+      "ca_mean_pos": 0.7402597402597404,
+      "fl_mean_pos": 0.31435231435231437,
+      "ca_fl_gap": 0.42590742590742603
+    },
+    {
+      "title": "Rubaiyat of Omar Khayyam (stanzas 7\u201310)",
+      "author": "Omar Khayyam (trans. FitzGerald, 1859)",
+      "era": "persian",
+      "n_events": 33,
+      "ca_pct": 0.06060606060606061,
+      "fl_pct": 0.7575757575757576,
+      "ca_mean_pos": 0.8820754716981132,
+      "fl_mean_pos": 0.47773584905660377,
+      "ca_fl_gap": 0.4043396226415094
+    }
+  ]
+}
