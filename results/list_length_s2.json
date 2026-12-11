@@ -1,0 +1,967 @@
+{
+  "bicolon": {
+    "n": 1120,
+    "by_position": [
+      {
+        "pos": 1,
+        "mean_s2": 0.3836225,
+        "median_s2": -0.4123,
+        "mean_h": 6.997405535714286
+      },
+      {
+        "pos": 2,
+        "mean_s2": -0.3055474107142857,
+        "median_s2": -0.7877000000000001,
+        "mean_h": 7.782474732142857
+      }
+    ],
+    "max_pos_distribution": [
+      {
+        "pos": 1,
+        "count": 587,
+        "pct": 52.410714285714285
+      },
+      {
+        "pos": 2,
+        "count": 533,
+        "pct": 47.589285714285715
+      }
+    ],
+    "h_last_lt_first_pct": 36.607142857142854,
+    "overall_mean_s2": 0.03903754464285714,
+    "top_hits": [
+      {
+        "s2": [
+          0.6622,
+          15.4898
+        ],
+        "tokens": [
+          "cold",
+          "rest"
+        ],
+        "phrase": "this cold economy of push and rest",
+        "author": "Synthetic (scientific register test case)",
+        "era": "contemporary"
+      },
+      {
+        "s2": [
+          -2.3979,
+          15.387
+        ],
+        "tokens": [
+          "seven",
+          "imagination"
+        ],
+        "phrase": "seven nine or imagination",
+        "author": "Wis\u0142awa Szymborska",
+        "era": "contemporary"
+      },
+      {
+        "s2": [
+          0.037,
+          13.143
+        ],
+        "tokens": [
+          "B",
+          "Ach"
+        ],
+        "phrase": "Barely daring to breathe or Achoo",
+        "author": "Sylvia Plath",
+        "era": "confessional"
+      },
+      {
+        "s2": [
+          -3.929,
+          11.9284
+        ],
+        "tokens": [
+          "omes",
+          "overheard"
+        ],
+        "phrase": "\nComes echoing aloft. And overheard",
+        "author": "Hart Crane",
+        "era": "modernist"
+      },
+      {
+        "s2": [
+          -1.0228,
+          11.3921
+        ],
+        "tokens": [
+          "My",
+          "ship"
+        ],
+        "phrase": "\nMy thought is drowned; and shipwreck in this sea",
+        "author": "Giacomo Leopardi",
+        "era": "romantic"
+      }
+    ]
+  },
+  "tricolon": {
+    "n": 232,
+    "by_position": [
+      {
+        "pos": 1,
+        "mean_s2": -0.12166724137931037,
+        "median_s2": -0.91655,
+        "mean_h": 7.305461637931034
+      },
+      {
+        "pos": 2,
+        "mean_s2": 0.279560775862069,
+        "median_s2": -0.6175999999999999,
+        "mean_h": 6.980953879310345
+      },
+      {
+        "pos": 3,
+        "mean_s2": -0.001056896551724136,
+        "median_s2": -0.5145,
+        "mean_h": 8.330121120689656
+      }
+    ],
+    "max_pos_distribution": [
+      {
+        "pos": 1,
+        "count": 78,
+        "pct": 33.62068965517241
+      },
+      {
+        "pos": 2,
+        "count": 74,
+        "pct": 31.896551724137932
+      },
+      {
+        "pos": 3,
+        "count": 80,
+        "pct": 34.48275862068966
+      }
+    ],
+    "h_last_lt_first_pct": 30.603448275862068,
+    "overall_mean_s2": 0.05227887931034483,
+    "top_hits": [
+      {
+        "s2": [
+          8.4428,
+          5.3475,
+          15.7328
+        ],
+        "tokens": [
+          "dynam",
+          "burns",
+          "hat"
+        ],
+        "phrase": "dynamite grooves, burns, and\n   hatchet strokes",
+        "author": "Marianne Moore",
+        "era": "modernist"
+      },
+      {
+        "s2": [
+          -4.2375,
+          -0.2169,
+          13.5945
+        ],
+        "tokens": [
+          "years",
+          "ten",
+          "passengers"
+        ],
+        "phrase": "Two years, ten years, and passengers ask the conductor:",
+        "author": "Carl Sandburg",
+        "era": "modernist"
+      },
+      {
+        "s2": [
+          9.6871,
+          5.803,
+          11.3151
+        ],
+        "tokens": [
+          "dynam",
+          "burns",
+          "hat"
+        ],
+        "phrase": "dynamite grooves, burns, and\n  hatchet strokes",
+        "author": "Marianne Moore",
+        "era": "modernist"
+      },
+      {
+        "s2": [
+          -1.1831,
+          -1.3774,
+          10.551
+        ],
+        "tokens": [
+          "Father",
+          "the",
+          "pleasures"
+        ],
+        "phrase": "Father William, the young man cried,\nAnd pleasures with youth pass away",
+        "author": "Robert Southey",
+        "era": "parody_original"
+      },
+      {
+        "s2": [
+          -3.568,
+          -4.3257,
+          10.0672
+        ],
+        "tokens": [
+          "The",
+          "and",
+          "hast"
+        ],
+        "phrase": "The sun also ariseth,\nand the sun goeth down,\nand hasteth to his place",
+        "author": "Anonymous (KJV, found text)",
+        "era": "found_poetry"
+      }
+    ]
+  },
+  "tetracolon": {
+    "n": 113,
+    "by_position": [
+      {
+        "pos": 1,
+        "mean_s2": -0.3050150442477876,
+        "median_s2": -1.0174,
+        "mean_h": 7.494458407079645
+      },
+      {
+        "pos": 2,
+        "mean_s2": 0.06435221238938053,
+        "median_s2": -0.5309,
+        "mean_h": 7.4327442477876104
+      },
+      {
+        "pos": 3,
+        "mean_s2": 0.5048097345132744,
+        "median_s2": -0.571,
+        "mean_h": 6.835826548672566
+      },
+      {
+        "pos": 4,
+        "mean_s2": -0.3203318584070796,
+        "median_s2": -1.2419,
+        "mean_h": 8.205714159292034
+      }
+    ],
+    "max_pos_distribution": [
+      {
+        "pos": 1,
+        "count": 22,
+        "pct": 19.469026548672566
+      },
+      {
+        "pos": 2,
+        "count": 29,
+        "pct": 25.663716814159294
+      },
+      {
+        "pos": 3,
+        "count": 31,
+        "pct": 27.43362831858407
+      },
+      {
+        "pos": 4,
+        "count": 31,
+        "pct": 27.43362831858407
+      }
+    ],
+    "h_last_lt_first_pct": 37.16814159292036,
+    "overall_mean_s2": -0.014046238938053086,
+    "top_hits": [
+      {
+        "s2": [
+          12.6442,
+          8.4428,
+          5.3475,
+          15.7328
+        ],
+        "tokens": [
+          "of",
+          "dynam",
+          "burns",
+          "hat"
+        ],
+        "phrase": "of cornice, dynamite grooves, burns, and\n   hatchet strokes",
+        "author": "Marianne Moore",
+        "era": "modernist"
+      },
+      {
+        "s2": [
+          9.2064,
+          9.6871,
+          5.803,
+          11.3151
+        ],
+        "tokens": [
+          "of",
+          "dynam",
+          "burns",
+          "hat"
+        ],
+        "phrase": "of cornice, dynamite grooves, burns, and\n  hatchet strokes",
+        "author": "Marianne Moore",
+        "era": "modernist"
+      },
+      {
+        "s2": [
+          -0.8128,
+          -1.1831,
+          -1.3774,
+          10.551
+        ],
+        "tokens": [
+          "You",
+          "Father",
+          "the",
+          "pleasures"
+        ],
+        "phrase": "You are old, Father William, the young man cried,\nAnd pleasures with youth pass away",
+        "author": "Robert Southey",
+        "era": "parody_original"
+      },
+      {
+        "s2": [
+          -0.724,
+          0.7053,
+          4.5492,
+          9.0541
+        ],
+        "tokens": [
+          "In",
+          "Father",
+          "remembered",
+          "abused"
+        ],
+        "phrase": "In the days of my youth, Father William replied,\nI remembered that youth would fly fast,\nAnd abused not my health and my",
+        "author": "Robert Southey",
+        "era": "parody_original"
+      },
+      {
+        "s2": [
+          -1.3178,
+          0.1415,
+          -2.8439,
+          8.8463
+        ],
+        "tokens": [
+          "For",
+          "there",
+          "my",
+          "straight"
+        ],
+        "phrase": "For when I look upon thee a moment,\nThen there is no longer any voice in my mouth,\nBut my tongue is broken, and straight",
+        "author": "Sappho",
+        "era": "ancient"
+      }
+    ]
+  },
+  "bicolon_by_era": [
+    {
+      "era": "song_lyrics",
+      "n": 4,
+      "last_max_pct": 100.0,
+      "mean_s2_by_pos": [
+        -3.306475,
+        -1.4264000000000001
+      ]
+    },
+    {
+      "era": "triolet",
+      "n": 7,
+      "last_max_pct": 85.71428571428571,
+      "mean_s2_by_pos": [
+        -2.698657142857143,
+        -0.4355571428571428
+      ]
+    },
+    {
+      "era": "villanelle",
+      "n": 16,
+      "last_max_pct": 75.0,
+      "mean_s2_by_pos": [
+        -1.18098125,
+        1.13595
+      ]
+    },
+    {
+      "era": "procedural",
+      "n": 4,
+      "last_max_pct": 75.0,
+      "mean_s2_by_pos": [
+        -0.433275,
+        0.7889
+      ]
+    },
+    {
+      "era": "harlem_renaissance",
+      "n": 21,
+      "last_max_pct": 71.42857142857143,
+      "mean_s2_by_pos": [
+        -2.0732619047619045,
+        0.8527857142857143
+      ]
+    },
+    {
+      "era": "riddle_poetry",
+      "n": 10,
+      "last_max_pct": 70.0,
+      "mean_s2_by_pos": [
+        -0.24851999999999994,
+        0.67718
+      ]
+    },
+    {
+      "era": "prose_poetry",
+      "n": 18,
+      "last_max_pct": 66.66666666666667,
+      "mean_s2_by_pos": [
+        -0.7542222222222222,
+        0.09137777777777775
+      ]
+    },
+    {
+      "era": "metaphysical",
+      "n": 21,
+      "last_max_pct": 66.66666666666667,
+      "mean_s2_by_pos": [
+        -1.065438095238095,
+        -0.27699523809523807
+      ]
+    },
+    {
+      "era": "spoken_word",
+      "n": 6,
+      "last_max_pct": 66.66666666666667,
+      "mean_s2_by_pos": [
+        4.191350000000001,
+        3.463833333333333
+      ]
+    },
+    {
+      "era": "fixed_form",
+      "n": 22,
+      "last_max_pct": 63.63636363636363,
+      "mean_s2_by_pos": [
+        -0.17444545454545457,
+        0.9626772727272727
+      ]
+    },
+    {
+      "era": "ballad",
+      "n": 7,
+      "last_max_pct": 57.142857142857146,
+      "mean_s2_by_pos": [
+        0.9789571428571427,
+        0.5568428571428572
+      ]
+    },
+    {
+      "era": "imagist",
+      "n": 7,
+      "last_max_pct": 57.142857142857146,
+      "mean_s2_by_pos": [
+        2.4741571428571425,
+        0.912557142857143
+      ]
+    },
+    {
+      "era": "parody",
+      "n": 7,
+      "last_max_pct": 57.142857142857146,
+      "mean_s2_by_pos": [
+        -1.3853857142857142,
+        -0.8856571428571429
+      ]
+    },
+    {
+      "era": "persian",
+      "n": 7,
+      "last_max_pct": 57.142857142857146,
+      "mean_s2_by_pos": [
+        0.5758714285714286,
+        0.6633571428571428
+      ]
+    },
+    {
+      "era": "confessional",
+      "n": 9,
+      "last_max_pct": 55.55555555555556,
+      "mean_s2_by_pos": [
+        -0.15236666666666673,
+        2.1180222222222223
+      ]
+    },
+    {
+      "era": "dramatic_monologue",
+      "n": 80,
+      "last_max_pct": 52.5,
+      "mean_s2_by_pos": [
+        -0.07152,
+        -0.43170375000000005
+      ]
+    },
+    {
+      "era": "plague_poetry",
+      "n": 35,
+      "last_max_pct": 51.42857142857143,
+      "mean_s2_by_pos": [
+        0.19512000000000004,
+        -0.9053571428571429
+      ]
+    },
+    {
+      "era": "ancient",
+      "n": 6,
+      "last_max_pct": 50.0,
+      "mean_s2_by_pos": [
+        1.1731,
+        0.7193333333333333
+      ]
+    },
+    {
+      "era": "nursery_rhyme",
+      "n": 4,
+      "last_max_pct": 50.0,
+      "mean_s2_by_pos": [
+        -1.568375,
+        -1.2947499999999998
+      ]
+    },
+    {
+      "era": "german_expressionist",
+      "n": 6,
+      "last_max_pct": 50.0,
+      "mean_s2_by_pos": [
+        -0.33618333333333345,
+        -0.04161666666666666
+      ]
+    },
+    {
+      "era": "war_poetry",
+      "n": 8,
+      "last_max_pct": 50.0,
+      "mean_s2_by_pos": [
+        2.3070875,
+        1.8568875000000002
+      ]
+    },
+    {
+      "era": "elegy",
+      "n": 14,
+      "last_max_pct": 50.0,
+      "mean_s2_by_pos": [
+        -0.58665,
+        -1.0170714285714286
+      ]
+    },
+    {
+      "era": "nonsense",
+      "n": 6,
+      "last_max_pct": 50.0,
+      "mean_s2_by_pos": [
+        2.521733333333333,
+        -1.1556333333333333
+      ]
+    },
+    {
+      "era": "mystical",
+      "n": 8,
+      "last_max_pct": 50.0,
+      "mean_s2_by_pos": [
+        1.673925,
+        0.7574625
+      ]
+    },
+    {
+      "era": "modernist",
+      "n": 65,
+      "last_max_pct": 49.23076923076923,
+      "mean_s2_by_pos": [
+        0.75934,
+        0.4510569230769231
+      ]
+    },
+    {
+      "era": "romantic",
+      "n": 89,
+      "last_max_pct": 48.31460674157304,
+      "mean_s2_by_pos": [
+        -0.2734775280898876,
+        -0.32194606741573034
+      ]
+    },
+    {
+      "era": "new_york_school",
+      "n": 44,
+      "last_max_pct": 47.72727272727273,
+      "mean_s2_by_pos": [
+        -0.2701727272727273,
+        -0.6873590909090909
+      ]
+    },
+    {
+      "era": "surrealist",
+      "n": 21,
+      "last_max_pct": 47.61904761904762,
+      "mean_s2_by_pos": [
+        0.7202666666666666,
+        -0.4449952380952381
+      ]
+    },
+    {
+      "era": "19th_century",
+      "n": 82,
+      "last_max_pct": 47.5609756097561,
+      "mean_s2_by_pos": [
+        -0.31899146341463414,
+        -0.9490646341463415
+      ]
+    },
+    {
+      "era": "objectivist",
+      "n": 15,
+      "last_max_pct": 46.666666666666664,
+      "mean_s2_by_pos": [
+        2.1345933333333336,
+        0.5430666666666667
+      ]
+    },
+    {
+      "era": "ekphrastic",
+      "n": 28,
+      "last_max_pct": 46.42857142857143,
+      "mean_s2_by_pos": [
+        -0.3930107142857143,
+        -0.9369892857142856
+      ]
+    },
+    {
+      "era": "cliche_control",
+      "n": 13,
+      "last_max_pct": 46.15384615384615,
+      "mean_s2_by_pos": [
+        -0.060753846153846096,
+        0.8107769230769232
+      ]
+    },
+    {
+      "era": "contemporary",
+      "n": 57,
+      "last_max_pct": 45.6140350877193,
+      "mean_s2_by_pos": [
+        -0.11879649122807016,
+        0.12217192982456143
+      ]
+    },
+    {
+      "era": "found_poetry",
+      "n": 22,
+      "last_max_pct": 45.45454545454545,
+      "mean_s2_by_pos": [
+        0.12963636363636358,
+        -0.3430454545454546
+      ]
+    },
+    {
+      "era": "early_modern",
+      "n": 27,
+      "last_max_pct": 44.44444444444444,
+      "mean_s2_by_pos": [
+        0.9031592592592593,
+        0.6750925925925926
+      ]
+    },
+    {
+      "era": "ghazal",
+      "n": 9,
+      "last_max_pct": 44.44444444444444,
+      "mean_s2_by_pos": [
+        -0.2632777777777777,
+        0.7277333333333335
+      ]
+    },
+    {
+      "era": "pantoum",
+      "n": 7,
+      "last_max_pct": 42.857142857142854,
+      "mean_s2_by_pos": [
+        0.4053714285714286,
+        -0.21705714285714287
+      ]
+    },
+    {
+      "era": "biblical",
+      "n": 20,
+      "last_max_pct": 40.0,
+      "mean_s2_by_pos": [
+        0.03147499999999999,
+        -0.9073100000000001
+      ]
+    },
+    {
+      "era": "parody_original",
+      "n": 5,
+      "last_max_pct": 40.0,
+      "mean_s2_by_pos": [
+        1.40474,
+        -1.2417799999999999
+      ]
+    },
+    {
+      "era": "victorian",
+      "n": 155,
+      "last_max_pct": 39.354838709677416,
+      "mean_s2_by_pos": [
+        1.3333451612903227,
+        -0.5494051612903226
+      ]
+    },
+    {
+      "era": "black_arts",
+      "n": 8,
+      "last_max_pct": 37.5,
+      "mean_s2_by_pos": [
+        1.43935,
+        -1.6489624999999999
+      ]
+    },
+    {
+      "era": "beat",
+      "n": 11,
+      "last_max_pct": 36.36363636363637,
+      "mean_s2_by_pos": [
+        6.438645454545454,
+        1.6085363636363637
+      ]
+    },
+    {
+      "era": "oulipo",
+      "n": 31,
+      "last_max_pct": 35.483870967741936,
+      "mean_s2_by_pos": [
+        0.5428193548387096,
+        -1.8169774193548387
+      ]
+    },
+    {
+      "era": "latin_american",
+      "n": 7,
+      "last_max_pct": 28.571428571428573,
+      "mean_s2_by_pos": [
+        0.3264285714285714,
+        -1.2006142857142856
+      ]
+    },
+    {
+      "era": "classical_chinese",
+      "n": 7,
+      "last_max_pct": 28.571428571428573,
+      "mean_s2_by_pos": [
+        -0.2590714285714285,
+        -2.537257142857143
+      ]
+    },
+    {
+      "era": "mid_century",
+      "n": 4,
+      "last_max_pct": 25.0,
+      "mean_s2_by_pos": [
+        -0.04389999999999999,
+        -0.6943750000000001
+      ]
+    },
+    {
+      "era": "old_english",
+      "n": 9,
+      "last_max_pct": 22.22222222222222,
+      "mean_s2_by_pos": [
+        2.379111111111111,
+        -0.8725555555555555
+      ]
+    },
+    {
+      "era": "18th_century",
+      "n": 11,
+      "last_max_pct": 18.181818181818183,
+      "mean_s2_by_pos": [
+        1.3787545454545453,
+        -1.6343181818181818
+      ]
+    },
+    {
+      "era": "postcolonial",
+      "n": 18,
+      "last_max_pct": 16.666666666666668,
+      "mean_s2_by_pos": [
+        3.885277777777778,
+        -2.0924277777777776
+      ]
+    },
+    {
+      "era": "limerick",
+      "n": 5,
+      "last_max_pct": 0.0,
+      "mean_s2_by_pos": [
+        3.8364800000000003,
+        -3.102
+      ]
+    }
+  ],
+  "tetracolon_by_era": [
+    {
+      "era": "parody_original",
+      "n": 4,
+      "last_max_pct": 100.0,
+      "mean_s2_by_pos": [
+        -2.3364,
+        -1.01865,
+        -0.560225,
+        5.687375
+      ]
+    },
+    {
+      "era": "modernist",
+      "n": 4,
+      "last_max_pct": 75.0,
+      "mean_s2_by_pos": [
+        3.34825,
+        6.020825,
+        2.030325,
+        7.784224999999999
+      ]
+    },
+    {
+      "era": "ballad",
+      "n": 5,
+      "last_max_pct": 40.0,
+      "mean_s2_by_pos": [
+        -2.23008,
+        -1.63348,
+        -1.38764,
+        -1.1450799999999999
+      ]
+    },
+    {
+      "era": "dramatic_monologue",
+      "n": 14,
+      "last_max_pct": 35.714285714285715,
+      "mean_s2_by_pos": [
+        -1.1820428571428572,
+        -0.3044285714285714,
+        0.1000428571428572,
+        -0.04305714285714287
+      ]
+    },
+    {
+      "era": "romantic",
+      "n": 12,
+      "last_max_pct": 25.0,
+      "mean_s2_by_pos": [
+        -0.15374166666666658,
+        2.336475,
+        2.4614249999999998,
+        -1.4929416666666668
+      ]
+    },
+    {
+      "era": "harlem_renaissance",
+      "n": 4,
+      "last_max_pct": 25.0,
+      "mean_s2_by_pos": [
+        1.16215,
+        1.0209250000000003,
+        -1.563675,
+        -0.04499999999999993
+      ]
+    },
+    {
+      "era": "metaphysical",
+      "n": 4,
+      "last_max_pct": 25.0,
+      "mean_s2_by_pos": [
+        0.04714999999999994,
+        1.53135,
+        0.09882499999999983,
+        2.231625
+      ]
+    },
+    {
+      "era": "parody",
+      "n": 4,
+      "last_max_pct": 25.0,
+      "mean_s2_by_pos": [
+        -2.50665,
+        2.9337750000000002,
+        0.08074999999999997,
+        1.37745
+      ]
+    },
+    {
+      "era": "elegy",
+      "n": 5,
+      "last_max_pct": 20.0,
+      "mean_s2_by_pos": [
+        0.12216000000000007,
+        -1.4556999999999998,
+        -0.40258000000000005,
+        -0.15739999999999998
+      ]
+    },
+    {
+      "era": "victorian",
+      "n": 12,
+      "last_max_pct": 16.666666666666668,
+      "mean_s2_by_pos": [
+        -1.3349583333333335,
+        -1.2361083333333334,
+        0.46073333333333344,
+        -2.4107666666666665
+      ]
+    },
+    {
+      "era": "ekphrastic",
+      "n": 7,
+      "last_max_pct": 14.285714285714286,
+      "mean_s2_by_pos": [
+        1.5848,
+        -0.8431285714285714,
+        0.40041428571428567,
+        -1.8518000000000001
+      ]
+    },
+    {
+      "era": "early_modern",
+      "n": 5,
+      "last_max_pct": 0.0,
+      "mean_s2_by_pos": [
+        -1.64512,
+        2.81716,
+        0.40360000000000007,
+        -1.54662
+      ]
+    },
+    {
+      "era": "18th_century",
+      "n": 4,
+      "last_max_pct": 0.0,
+      "mean_s2_by_pos": [
+        -1.1534,
+        -0.335175,
+        1.2958749999999999,
+        -0.6894500000000001
+      ]
+    },
+    {
+      "era": "plague_poetry",
+      "n": 5,
+      "last_max_pct": 0.0,
+      "mean_s2_by_pos": [
+        -1.2735400000000001,
+        -2.0970400000000002,
+        3.11334,
+        -0.63218
+      ]
+    }
+  ]
+}
