@@ -11336,6 +11336,159 @@ What opens up the sky is only rain.
 The drought was over. Where was I? Drinks were on the house.
 My father raised his glass and toasted: rain.""",
     },
+
+    # ─── NEW POEMS: DICKINSON EXTENDED CORPUS ──────────────────────────────
+    # Added 2026-12-11 to deepen PROPN analysis (capitalized abstractions)
+    {
+        "title": "Wild Nights — Wild Nights!",
+        "author": "Emily Dickinson",
+        "year": 1861,
+        "era": "19th_century",
+        "text": """Wild Nights — Wild Nights!
+Were I with thee
+Wild Nights should be
+Our luxury!
+
+Futile — the winds —
+To a Heart in port —
+Done with the Compass —
+Done with the Chart!
+
+Rowing in Eden —
+Ah, the Sea!
+Might I but moor — Tonight —
+In Thee!""",
+    },
+    {
+        "title": "Hope is the thing with feathers",
+        "author": "Emily Dickinson",
+        "year": 1861,
+        "era": "19th_century",
+        "text": """Hope is the thing with feathers —
+That perches in the soul —
+And sings the tune without the words —
+And never stops — at all —
+
+And sweetest — in the Gale — is heard —
+And sore must be the storm —
+That could abash the little Bird
+That kept so many warm —
+
+I've heard it in the chillest land —
+And on the strangest Sea —
+Yet — never — in Extremity,
+It asked a crumb — of me.""",
+    },
+    {
+        "title": "There's a certain Slant of light",
+        "author": "Emily Dickinson",
+        "year": 1861,
+        "era": "19th_century",
+        "text": """There's a certain Slant of light,
+Winter Afternoons —
+That oppresses, like the Heft
+Of Cathedral Tunes —
+
+Heavenly Hurt, it gives us —
+We can find no scar,
+But internal difference —
+Where the Meanings, are —
+
+None may teach it — Any —
+'Tis the Seal Despair —
+An imperial affliction
+Sent us of the Air —
+
+When it comes, the Landscape listens —
+Shadows — hold their breath —
+When it goes, 'tis like the Distance
+On the look of Death —""",
+    },
+    {
+        "title": "I dwell in Possibility —",
+        "author": "Emily Dickinson",
+        "year": 1862,
+        "era": "19th_century",
+        "text": """I dwell in Possibility —
+A fairer House than Prose —
+More numerous of Windows —
+Superior — for Doors —
+
+Of Chambers as the Cedars —
+Impregnable of eye —
+And for an everlasting Roof
+The Gambrels of the Sky —
+
+Of Visitors — the fairest —
+For Occupation — This —
+The spreading wide my narrow Hands
+To gather Paradise —""",
+    },
+    {
+        "title": "The Brain — is wider than the Sky —",
+        "author": "Emily Dickinson",
+        "year": 1862,
+        "era": "19th_century",
+        "text": """The Brain — is wider than the Sky —
+For — put them side by side —
+The one the other will contain
+With ease — and You — beside —
+
+The Brain is deeper than the sea —
+For — hold them — Blue to Blue —
+The one the other will absorb —
+As Sponges — Buckets — do —
+
+The Brain is just the weight of God —
+For — Heft them — Pound for Pound —
+And they will differ — if they do —
+As Syllable from Sound —""",
+    },
+
+    # ─── NEW POEMS: FORMAL CONSTRAINT FORMS ────────────────────────────────
+    # Villanelle and triolet additions for end-word decay analysis
+    {
+        "title": "How Great My Grief",
+        "author": "Thomas Hardy",
+        "year": 1902,
+        "era": "triolet",
+        "text": """How great my grief, my joys how few,
+Since first it was my fate to know thee!
+Have the slow years not brought to view
+How great my grief, my joys how few,
+Nor memory shaped old times anew,
+Nor loving-kindness helped to show thee?
+How great my grief, my joys how few,
+Since first it was my fate to know thee!""",
+    },
+    {
+        "title": "Birds at Winter Nightfall",
+        "author": "Thomas Hardy",
+        "year": 1902,
+        "era": "triolet",
+        "text": """Around the house the flakes fly faster,
+And all the berries now are gone
+From holly and cotoneaster
+Around the house. The flakes fly faster,
+Shutting indoors that crumb-outcaster
+We used to see upon the lawn
+Around the house. The flakes fly faster,
+And all the berries now are gone!""",
+    },
+    {
+        "title": "The Puzzled Game-Birds",
+        "author": "Thomas Hardy",
+        "year": 1902,
+        "era": "triolet",
+        "text": """They are not those who used to feed us
+When we were kept and also fed,
+Nor those who used to guard and heed us —
+They are not those who used to feed us;
+For did we cause them so to need us
+That now they hunger till we're dead,
+They are not those who used to feed us
+When we were kept and also fed.""",
+    },
 ]
 
 # Quick stats
