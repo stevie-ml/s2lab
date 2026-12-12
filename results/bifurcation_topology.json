@@ -1,0 +1,22 @@
+{
+  "type_counts": {
+    "ambush": 1000,
+    "binary_fork": 1847,
+    "semantic_fog": 9655,
+    "mixed": 2399
+  },
+  "type_mean_s2": {
+    "semantic_fog": 4.355293247022268,
+    "mixed": 5.1305952480200085,
+    "binary_fork": 5.5850358960476445,
+    "ambush": 6.9921066
+  },
+  "type_mean_entropy": {
+    "semantic_fog": 8.336060828586225,
+    "mixed": 5.725869028761984,
+    "binary_fork": 4.241786464537087,
+    "ambush": 1.8632175
+  },
+  "overall_total": 72376,
+  "overall_high_s2": 14901
+}
