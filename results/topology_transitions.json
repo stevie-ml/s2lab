@@ -1,0 +1,334 @@
+{
+  "poems_analyzed": 474,
+  "total_transitions": 14112,
+  "baseline_frequencies": {
+    "ambush": 0.06718771424653777,
+    "binary_fork": 0.12498286027697793,
+    "semantic_fog": 0.6461675579322638,
+    "mixed": 0.1616618675442205
+  },
+  "transition_matrix": {
+    "ambush": {
+      "ambush": 0.09528907922912205,
+      "binary_fork": 0.15524625267665954,
+      "semantic_fog": 0.5835117773019272,
+      "mixed": 0.16595289079229122
+    },
+    "binary_fork": {
+      "ambush": 0.0824270177447052,
+      "binary_fork": 0.1482541499713795,
+      "semantic_fog": 0.5815684029765312,
+      "mixed": 0.1877504293073841
+    },
+    "semantic_fog": {
+      "ambush": 0.06187254474028808,
+      "binary_fork": 0.11883457005674378,
+      "semantic_fog": 0.6633566128328241,
+      "mixed": 0.15593627237014404
+    },
+    "mixed": {
+      "ambush": 0.07454786060873402,
+      "binary_fork": 0.1340979267754742,
+      "semantic_fog": 0.6166740185266872,
+      "mixed": 0.17468019408910454
+    }
+  },
+  "transition_deviation": {
+    "ambush": {
+      "ambush": 0.02810136498258428,
+      "binary_fork": 0.030263392399681607,
+      "semantic_fog": -0.06265578063033661,
+      "mixed": 0.0042910232480707355
+    },
+    "binary_fork": {
+      "ambush": 0.015239303498167434,
+      "binary_fork": 0.02327128969440158,
+      "semantic_fog": -0.06459915495573254,
+      "mixed": 0.026088561763163598
+    },
+    "semantic_fog": {
+      "ambush": -0.0053151695062496895,
+      "binary_fork": -0.006148290220234151,
+      "semantic_fog": 0.01718905490056033,
+      "mixed": -0.005725595174076448
+    },
+    "mixed": {
+      "ambush": 0.007360146362196243,
+      "binary_fork": 0.009115066498496263,
+      "semantic_fog": -0.02949353940557653,
+      "mixed": 0.013018326544884051
+    }
+  },
+  "self_transition_rates": {
+    "ambush": 0.09528907922912205,
+    "binary_fork": 0.1482541499713795,
+    "semantic_fog": 0.6633566128328241,
+    "mixed": 0.17468019408910454
+  },
+  "position_gradient": {
+    "early": {
+      "ambush": 6.05724838411819,
+      "binary_fork": 11.431209602954755,
+      "semantic_fog": 65.94644506001846,
+      "mixed": 16.565096952908586
+    },
+    "mid": {
+      "ambush": 6.576692373607541,
+      "binary_fork": 13.410454155955442,
+      "semantic_fog": 64.52442159383034,
+      "mixed": 15.488431876606684
+    },
+    "late": {
+      "ambush": 7.661558960692871,
+      "binary_fork": 12.835887186320232,
+      "semantic_fog": 63.11347990228737,
+      "mixed": 16.389073950699533
+    }
+  },
+  "position_counts": {
+    "early": 5415,
+    "mid": 4668,
+    "late": 4503
+  },
+  "first_vs_last_arc": {
+    "first_3_events": {
+      "semantic_fog": 0.7011494252873564,
+      "mixed": 0.15732758620689655,
+      "binary_fork": 0.09913793103448276,
+      "ambush": 0.042385057471264365
+    },
+    "last_3_events": {
+      "mixed": 0.16882183908045978,
+      "semantic_fog": 0.5948275862068966,
+      "binary_fork": 0.14080459770114942,
+      "ambush": 0.09554597701149425
+    }
+  },
+  "poet_signatures": [
+    {
+      "author": "Robert Browning",
+      "total_events": 774,
+      "ambush_pct": 3.359173126614987,
+      "fog_pct": 69.12144702842377,
+      "ambush_to_fog": 73.07692307692308,
+      "fog_to_ambush": 3.2015065913371,
+      "top_transition": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "John Keats",
+      "total_events": 580,
+      "ambush_pct": 6.379310344827586,
+      "fog_pct": 70.51724137931035,
+      "ambush_to_fog": 69.44444444444444,
+      "fog_to_ambush": 5.925925925925926,
+      "top_transition": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Walt Whitman",
+      "total_events": 492,
+      "ambush_pct": 6.097560975609756,
+      "fog_pct": 61.99186991869919,
+      "ambush_to_fog": 41.37931034482759,
+      "fog_to_ambush": 5.016722408026756,
+      "top_transition": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Alfred Lord Tennyson",
+      "total_events": 410,
+      "ambush_pct": 2.926829268292683,
+      "fog_pct": 76.82926829268293,
+      "ambush_to_fog": 83.33333333333333,
+      "fog_to_ambush": 2.5559105431309903,
+      "top_transition": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Gerard Manley Hopkins",
+      "total_events": 336,
+      "ambush_pct": 4.464285714285714,
+      "fog_pct": 72.32142857142857,
+      "ambush_to_fog": 76.92307692307692,
+      "fog_to_ambush": 4.583333333333333,
+      "top_transition": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Thomas Hardy",
+      "total_events": 308,
+      "ambush_pct": 7.467532467532467,
+      "fog_pct": 67.20779220779221,
+      "ambush_to_fog": 71.42857142857143,
+      "fog_to_ambush": 8.955223880597014,
+      "top_transition": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "John Ashbery",
+      "total_events": 307,
+      "ambush_pct": 5.2117263843648205,
+      "fog_pct": 67.10097719869707,
+      "ambush_to_fog": 53.333333333333336,
+      "fog_to_ambush": 5.641025641025641,
+      "top_transition": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Edgar Allan Poe",
+      "total_events": 261,
+      "ambush_pct": 5.747126436781609,
+      "fog_pct": 66.28352490421456,
+      "ambush_to_fog": 61.53846153846154,
+      "fog_to_ambush": 6.358381502890174,
+      "top_transition": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Alfred, Lord Tennyson",
+      "total_events": 259,
+      "ambush_pct": 7.335907335907336,
+      "fog_pct": 67.95366795366796,
+      "ambush_to_fog": 73.6842105263158,
+      "fog_to_ambush": 6.395348837209302,
+      "top_transition": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Emily Dickinson",
+      "total_events": 249,
+      "ambush_pct": 4.016064257028113,
+      "fog_pct": 75.1004016064257,
+      "ambush_to_fog": 60.0,
+      "fog_to_ambush": 5.056179775280899,
+      "top_transition": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Christina Rossetti",
+      "total_events": 238,
+      "ambush_pct": 7.983193277310924,
+      "fog_pct": 61.34453781512605,
+      "ambush_to_fog": 78.94736842105263,
+      "fog_to_ambush": 6.944444444444445,
+      "top_transition": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "William Blake",
+      "total_events": 223,
+      "ambush_pct": 10.762331838565023,
+      "fog_pct": 65.02242152466367,
+      "ambush_to_fog": 54.54545454545455,
+      "fog_to_ambush": 9.090909090909092,
+      "top_transition": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Marianne Moore",
+      "total_events": 196,
+      "ambush_pct": 13.775510204081632,
+      "fog_pct": 46.42857142857143,
+      "ambush_to_fog": 62.96296296296296,
+      "fog_to_ambush": 20.0,
+      "top_transition": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Lewis Carroll",
+      "total_events": 195,
+      "ambush_pct": 9.23076923076923,
+      "fog_pct": 55.8974358974359,
+      "ambush_to_fog": 38.888888888888886,
+      "fog_to_ambush": 10.280373831775702,
+      "top_transition": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Anonymous (Hebrew Bible)",
+      "total_events": 187,
+      "ambush_pct": 9.62566844919786,
+      "fog_pct": 41.711229946524064,
+      "ambush_to_fog": 41.1764705882353,
+      "fog_to_ambush": 12.987012987012987,
+      "top_transition": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Alexander Pope",
+      "total_events": 180,
+      "ambush_pct": 2.2222222222222223,
+      "fog_pct": 80.55555555555556,
+      "ambush_to_fog": 100.0,
+      "fog_to_ambush": 2.816901408450704,
+      "top_transition": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "T.S. Eliot",
+      "total_events": 179,
+      "ambush_pct": 6.145251396648045,
+      "fog_pct": 67.59776536312849,
+      "ambush_to_fog": 63.63636363636363,
+      "fog_to_ambush": 3.4188034188034186,
+      "top_transition": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Percy Bysshe Shelley",
+      "total_events": 175,
+      "ambush_pct": 5.142857142857143,
+      "fog_pct": 68.0,
+      "ambush_to_fog": 87.5,
+      "fog_to_ambush": 6.837606837606837,
+      "top_transition": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Research Composition (S2 Lab)",
+      "total_events": 172,
+      "ambush_pct": 6.976744186046512,
+      "fog_pct": 54.651162790697676,
+      "ambush_to_fog": 75.0,
+      "fog_to_ambush": 4.3478260869565215,
+      "top_transition": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Algernon Charles Swinburne",
+      "total_events": 158,
+      "ambush_pct": 1.2658227848101267,
+      "fog_pct": 75.31645569620254,
+      "ambush_to_fog": 100.0,
+      "fog_to_ambush": 0.8547008547008547,
+      "top_transition": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Traditional (Scottish ballad)",
+      "total_events": 148,
+      "ambush_pct": 8.783783783783784,
+      "fog_pct": 61.486486486486484,
+      "ambush_to_fog": 38.46153846153846,
+      "fog_to_ambush": 8.98876404494382,
+      "top_transition": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "W.B. Yeats",
+      "total_events": 141,
+      "ambush_pct": 3.5460992907801416,
+      "fog_pct": 76.59574468085107,
+      "ambush_to_fog": 75.0,
+      "fog_to_ambush": 4.62962962962963,
+      "top_transition": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Francis Thompson",
+      "total_events": 133,
+      "ambush_pct": 12.030075187969924,
+      "fog_pct": 60.150375939849624,
+      "ambush_to_fog": 62.5,
+      "fog_to_ambush": 18.75,
+      "top_transition": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Gertrude Stein",
+      "total_events": 127,
+      "ambush_pct": 14.960629921259843,
+      "fog_pct": 49.60629921259842,
+      "ambush_to_fog": 36.8421052631579,
+      "fog_to_ambush": 9.67741935483871,
+      "top_transition": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Robert Frost",
+      "total_events": 126,
+      "ambush_pct": 4.761904761904762,
+      "fog_pct": 65.87301587301587,
+      "ambush_to_fog": 83.33333333333333,
+      "fog_to_ambush": 6.172839506172839,
+      "top_transition": "semantic_fog->semantic_fog"
+    }
+  ]
+}
