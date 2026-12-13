@@ -1,0 +1,663 @@
+{
+  "baseline_entropy_mean": 5.8884,
+  "baseline_entropy_std": 3.024,
+  "n_tokens_total": 72376,
+  "curves": {
+    "ambush": {
+      "label": "Ambush",
+      "n_events": 1000,
+      "mean_event_entropy_bits": 1.8632,
+      "mean_event_s2_bits": 6.9921,
+      "initial_delta_bits": 0.214,
+      "half_life_lags": null,
+      "recovery_lags": [
+        {
+          "lag": 1,
+          "mean_entropy": 6.1025,
+          "n": 990,
+          "delta_from_baseline": 0.214
+        },
+        {
+          "lag": 2,
+          "mean_entropy": 6.136,
+          "n": 984,
+          "delta_from_baseline": 0.2475
+        },
+        {
+          "lag": 3,
+          "mean_entropy": 6.2184,
+          "n": 977,
+          "delta_from_baseline": 0.3299
+        },
+        {
+          "lag": 4,
+          "mean_entropy": 6.0939,
+          "n": 968,
+          "delta_from_baseline": 0.2055
+        },
+        {
+          "lag": 5,
+          "mean_entropy": 6.0646,
+          "n": 958,
+          "delta_from_baseline": 0.1762
+        },
+        {
+          "lag": 6,
+          "mean_entropy": 6.1773,
+          "n": 947,
+          "delta_from_baseline": 0.2889
+        },
+        {
+          "lag": 7,
+          "mean_entropy": 6.0654,
+          "n": 933,
+          "delta_from_baseline": 0.1769
+        },
+        {
+          "lag": 8,
+          "mean_entropy": 6.1671,
+          "n": 922,
+          "delta_from_baseline": 0.2787
+        },
+        {
+          "lag": 9,
+          "mean_entropy": 6.2348,
+          "n": 912,
+          "delta_from_baseline": 0.3464
+        },
+        {
+          "lag": 10,
+          "mean_entropy": 6.0994,
+          "n": 901,
+          "delta_from_baseline": 0.211
+        }
+      ]
+    },
+    "binary_fork": {
+      "label": "Binary Fork",
+      "n_events": 1847,
+      "mean_event_entropy_bits": 4.2418,
+      "mean_event_s2_bits": 5.585,
+      "initial_delta_bits": 0.2302,
+      "half_life_lags": null,
+      "recovery_lags": [
+        {
+          "lag": 1,
+          "mean_entropy": 6.1187,
+          "n": 1837,
+          "delta_from_baseline": 0.2302
+        },
+        {
+          "lag": 2,
+          "mean_entropy": 6.4365,
+          "n": 1815,
+          "delta_from_baseline": 0.5481
+        },
+        {
+          "lag": 3,
+          "mean_entropy": 6.2096,
+          "n": 1800,
+          "delta_from_baseline": 0.3211
+        },
+        {
+          "lag": 4,
+          "mean_entropy": 6.331,
+          "n": 1782,
+          "delta_from_baseline": 0.4426
+        },
+        {
+          "lag": 5,
+          "mean_entropy": 6.3344,
+          "n": 1770,
+          "delta_from_baseline": 0.4459
+        },
+        {
+          "lag": 6,
+          "mean_entropy": 6.3036,
+          "n": 1754,
+          "delta_from_baseline": 0.4151
+        },
+        {
+          "lag": 7,
+          "mean_entropy": 6.2639,
+          "n": 1745,
+          "delta_from_baseline": 0.3755
+        },
+        {
+          "lag": 8,
+          "mean_entropy": 6.3215,
+          "n": 1736,
+          "delta_from_baseline": 0.433
+        },
+        {
+          "lag": 9,
+          "mean_entropy": 6.2975,
+          "n": 1718,
+          "delta_from_baseline": 0.4091
+        },
+        {
+          "lag": 10,
+          "mean_entropy": 6.2349,
+          "n": 1699,
+          "delta_from_baseline": 0.3465
+        }
+      ]
+    },
+    "semantic_fog": {
+      "label": "Semantic Fog",
+      "n_events": 9655,
+      "mean_event_entropy_bits": 8.3361,
+      "mean_event_s2_bits": 4.3553,
+      "initial_delta_bits": 0.1953,
+      "half_life_lags": null,
+      "recovery_lags": [
+        {
+          "lag": 1,
+          "mean_entropy": 6.0837,
+          "n": 9644,
+          "delta_from_baseline": 0.1953
+        },
+        {
+          "lag": 2,
+          "mean_entropy": 6.7785,
+          "n": 9564,
+          "delta_from_baseline": 0.8901
+        },
+        {
+          "lag": 3,
+          "mean_entropy": 6.8696,
+          "n": 9494,
+          "delta_from_baseline": 0.9811
+        },
+        {
+          "lag": 4,
+          "mean_entropy": 6.7615,
+          "n": 9427,
+          "delta_from_baseline": 0.8731
+        },
+        {
+          "lag": 5,
+          "mean_entropy": 6.7817,
+          "n": 9366,
+          "delta_from_baseline": 0.8933
+        },
+        {
+          "lag": 6,
+          "mean_entropy": 6.733,
+          "n": 9299,
+          "delta_from_baseline": 0.8445
+        },
+        {
+          "lag": 7,
+          "mean_entropy": 6.7721,
+          "n": 9241,
+          "delta_from_baseline": 0.8837
+        },
+        {
+          "lag": 8,
+          "mean_entropy": 6.7062,
+          "n": 9168,
+          "delta_from_baseline": 0.8178
+        },
+        {
+          "lag": 9,
+          "mean_entropy": 6.7237,
+          "n": 9106,
+          "delta_from_baseline": 0.8353
+        },
+        {
+          "lag": 10,
+          "mean_entropy": 6.6726,
+          "n": 9031,
+          "delta_from_baseline": 0.7841
+        }
+      ]
+    },
+    "mixed": {
+      "label": "Mixed",
+      "n_events": 2399,
+      "mean_event_entropy_bits": 5.7259,
+      "mean_event_s2_bits": 5.1306,
+      "initial_delta_bits": 0.0794,
+      "half_life_lags": null,
+      "recovery_lags": [
+        {
+          "lag": 1,
+          "mean_entropy": 5.9678,
+          "n": 2396,
+          "delta_from_baseline": 0.0794
+        },
+        {
+          "lag": 2,
+          "mean_entropy": 6.5509,
+          "n": 2370,
+          "delta_from_baseline": 0.6624
+        },
+        {
+          "lag": 3,
+          "mean_entropy": 6.5316,
+          "n": 2350,
+          "delta_from_baseline": 0.6432
+        },
+        {
+          "lag": 4,
+          "mean_entropy": 6.439,
+          "n": 2327,
+          "delta_from_baseline": 0.5506
+        },
+        {
+          "lag": 5,
+          "mean_entropy": 6.3929,
+          "n": 2301,
+          "delta_from_baseline": 0.5045
+        },
+        {
+          "lag": 6,
+          "mean_entropy": 6.4582,
+          "n": 2287,
+          "delta_from_baseline": 0.5697
+        },
+        {
+          "lag": 7,
+          "mean_entropy": 6.5004,
+          "n": 2271,
+          "delta_from_baseline": 0.612
+        },
+        {
+          "lag": 8,
+          "mean_entropy": 6.3752,
+          "n": 2246,
+          "delta_from_baseline": 0.4867
+        },
+        {
+          "lag": 9,
+          "mean_entropy": 6.4699,
+          "n": 2234,
+          "delta_from_baseline": 0.5815
+        },
+        {
+          "lag": 10,
+          "mean_entropy": 6.431,
+          "n": 2212,
+          "delta_from_baseline": 0.5425
+        }
+      ]
+    }
+  },
+  "ambush_by_magnitude": {
+    "moderate": [
+      {
+        "lag": 1,
+        "mean_entropy": 6.1776,
+        "n": 334,
+        "delta_from_baseline": 0.2892
+      },
+      {
+        "lag": 2,
+        "mean_entropy": 5.8994,
+        "n": 333,
+        "delta_from_baseline": 0.0109
+      },
+      {
+        "lag": 3,
+        "mean_entropy": 6.3477,
+        "n": 329,
+        "delta_from_baseline": 0.4592
+      },
+      {
+        "lag": 4,
+        "mean_entropy": 6.1628,
+        "n": 325,
+        "delta_from_baseline": 0.2743
+      },
+      {
+        "lag": 5,
+        "mean_entropy": 6.0456,
+        "n": 322,
+        "delta_from_baseline": 0.1572
+      },
+      {
+        "lag": 6,
+        "mean_entropy": 6.0588,
+        "n": 320,
+        "delta_from_baseline": 0.1704
+      },
+      {
+        "lag": 7,
+        "mean_entropy": 5.9422,
+        "n": 315,
+        "delta_from_baseline": 0.0538
+      },
+      {
+        "lag": 8,
+        "mean_entropy": 6.164,
+        "n": 311,
+        "delta_from_baseline": 0.2755
+      },
+      {
+        "lag": 9,
+        "mean_entropy": 6.3937,
+        "n": 307,
+        "delta_from_baseline": 0.5053
+      },
+      {
+        "lag": 10,
+        "mean_entropy": 5.9632,
+        "n": 303,
+        "delta_from_baseline": 0.0747
+      }
+    ],
+    "high": [
+      {
+        "lag": 1,
+        "mean_entropy": 6.2999,
+        "n": 339,
+        "delta_from_baseline": 0.4115
+      },
+      {
+        "lag": 2,
+        "mean_entropy": 5.9114,
+        "n": 337,
+        "delta_from_baseline": 0.023
+      },
+      {
+        "lag": 3,
+        "mean_entropy": 5.9998,
+        "n": 334,
+        "delta_from_baseline": 0.1113
+      },
+      {
+        "lag": 4,
+        "mean_entropy": 6.0766,
+        "n": 333,
+        "delta_from_baseline": 0.1882
+      },
+      {
+        "lag": 5,
+        "mean_entropy": 6.0682,
+        "n": 331,
+        "delta_from_baseline": 0.1797
+      },
+      {
+        "lag": 6,
+        "mean_entropy": 6.248,
+        "n": 328,
+        "delta_from_baseline": 0.3596
+      },
+      {
+        "lag": 7,
+        "mean_entropy": 5.9771,
+        "n": 323,
+        "delta_from_baseline": 0.0887
+      },
+      {
+        "lag": 8,
+        "mean_entropy": 6.1495,
+        "n": 318,
+        "delta_from_baseline": 0.2611
+      },
+      {
+        "lag": 9,
+        "mean_entropy": 6.2733,
+        "n": 317,
+        "delta_from_baseline": 0.3848
+      },
+      {
+        "lag": 10,
+        "mean_entropy": 6.0614,
+        "n": 313,
+        "delta_from_baseline": 0.173
+      }
+    ],
+    "extreme": [
+      {
+        "lag": 1,
+        "mean_entropy": 5.8121,
+        "n": 317,
+        "delta_from_baseline": -0.0763
+      },
+      {
+        "lag": 2,
+        "mean_entropy": 6.6279,
+        "n": 314,
+        "delta_from_baseline": 0.7394
+      },
+      {
+        "lag": 3,
+        "mean_entropy": 6.3154,
+        "n": 314,
+        "delta_from_baseline": 0.427
+      },
+      {
+        "lag": 4,
+        "mean_entropy": 6.0404,
+        "n": 310,
+        "delta_from_baseline": 0.152
+      },
+      {
+        "lag": 5,
+        "mean_entropy": 6.0807,
+        "n": 305,
+        "delta_from_baseline": 0.1923
+      },
+      {
+        "lag": 6,
+        "mean_entropy": 6.2264,
+        "n": 299,
+        "delta_from_baseline": 0.338
+      },
+      {
+        "lag": 7,
+        "mean_entropy": 6.2936,
+        "n": 295,
+        "delta_from_baseline": 0.4051
+      },
+      {
+        "lag": 8,
+        "mean_entropy": 6.1895,
+        "n": 293,
+        "delta_from_baseline": 0.301
+      },
+      {
+        "lag": 9,
+        "mean_entropy": 6.0231,
+        "n": 288,
+        "delta_from_baseline": 0.1347
+      },
+      {
+        "lag": 10,
+        "mean_entropy": 6.286,
+        "n": 285,
+        "delta_from_baseline": 0.3976
+      }
+    ]
+  },
+  "fog_by_magnitude": {
+    "moderate": [
+      {
+        "lag": 1,
+        "mean_entropy": 6.1779,
+        "n": 5313,
+        "delta_from_baseline": 0.2895
+      },
+      {
+        "lag": 2,
+        "mean_entropy": 6.7912,
+        "n": 5268,
+        "delta_from_baseline": 0.9028
+      },
+      {
+        "lag": 3,
+        "mean_entropy": 6.8093,
+        "n": 5228,
+        "delta_from_baseline": 0.9209
+      },
+      {
+        "lag": 4,
+        "mean_entropy": 6.7177,
+        "n": 5190,
+        "delta_from_baseline": 0.8292
+      },
+      {
+        "lag": 5,
+        "mean_entropy": 6.7818,
+        "n": 5160,
+        "delta_from_baseline": 0.8933
+      },
+      {
+        "lag": 6,
+        "mean_entropy": 6.6497,
+        "n": 5119,
+        "delta_from_baseline": 0.7612
+      },
+      {
+        "lag": 7,
+        "mean_entropy": 6.7312,
+        "n": 5089,
+        "delta_from_baseline": 0.8428
+      },
+      {
+        "lag": 8,
+        "mean_entropy": 6.6542,
+        "n": 5048,
+        "delta_from_baseline": 0.7657
+      },
+      {
+        "lag": 9,
+        "mean_entropy": 6.6988,
+        "n": 5016,
+        "delta_from_baseline": 0.8104
+      },
+      {
+        "lag": 10,
+        "mean_entropy": 6.6604,
+        "n": 4979,
+        "delta_from_baseline": 0.772
+      }
+    ],
+    "high": [
+      {
+        "lag": 1,
+        "mean_entropy": 5.9553,
+        "n": 3498,
+        "delta_from_baseline": 0.0669
+      },
+      {
+        "lag": 2,
+        "mean_entropy": 6.7495,
+        "n": 3474,
+        "delta_from_baseline": 0.8611
+      },
+      {
+        "lag": 3,
+        "mean_entropy": 6.9095,
+        "n": 3450,
+        "delta_from_baseline": 1.0211
+      },
+      {
+        "lag": 4,
+        "mean_entropy": 6.7533,
+        "n": 3425,
+        "delta_from_baseline": 0.8649
+      },
+      {
+        "lag": 5,
+        "mean_entropy": 6.7584,
+        "n": 3399,
+        "delta_from_baseline": 0.8699
+      },
+      {
+        "lag": 6,
+        "mean_entropy": 6.8601,
+        "n": 3379,
+        "delta_from_baseline": 0.9716
+      },
+      {
+        "lag": 7,
+        "mean_entropy": 6.7947,
+        "n": 3354,
+        "delta_from_baseline": 0.9063
+      },
+      {
+        "lag": 8,
+        "mean_entropy": 6.7559,
+        "n": 3330,
+        "delta_from_baseline": 0.8675
+      },
+      {
+        "lag": 9,
+        "mean_entropy": 6.728,
+        "n": 3310,
+        "delta_from_baseline": 0.8396
+      },
+      {
+        "lag": 10,
+        "mean_entropy": 6.6669,
+        "n": 3280,
+        "delta_from_baseline": 0.7784
+      }
+    ],
+    "extreme": [
+      {
+        "lag": 1,
+        "mean_entropy": 6.0223,
+        "n": 833,
+        "delta_from_baseline": 0.1338
+      },
+      {
+        "lag": 2,
+        "mean_entropy": 6.8201,
+        "n": 822,
+        "delta_from_baseline": 0.9317
+      },
+      {
+        "lag": 3,
+        "mean_entropy": 7.0869,
+        "n": 816,
+        "delta_from_baseline": 1.1985
+      },
+      {
+        "lag": 4,
+        "mean_entropy": 7.0767,
+        "n": 812,
+        "delta_from_baseline": 1.1883
+      },
+      {
+        "lag": 5,
+        "mean_entropy": 6.8796,
+        "n": 807,
+        "delta_from_baseline": 0.9912
+      },
+      {
+        "lag": 6,
+        "mean_entropy": 6.7292,
+        "n": 801,
+        "delta_from_baseline": 0.8408
+      },
+      {
+        "lag": 7,
+        "mean_entropy": 6.9381,
+        "n": 798,
+        "delta_from_baseline": 1.0496
+      },
+      {
+        "lag": 8,
+        "mean_entropy": 6.829,
+        "n": 790,
+        "delta_from_baseline": 0.9406
+      },
+      {
+        "lag": 9,
+        "mean_entropy": 6.8655,
+        "n": 780,
+        "delta_from_baseline": 0.9771
+      },
+      {
+        "lag": 10,
+        "mean_entropy": 6.7754,
+        "n": 772,
+        "delta_from_baseline": 0.887
+      }
+    ]
+  }
+}
