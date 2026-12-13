@@ -1,0 +1,666 @@
+{
+  "distribution": {
+    "n_lines": 6737,
+    "n_poems": 468,
+    "mean": -0.251,
+    "std": 1.45,
+    "p5": -2.292,
+    "p25": -1.202,
+    "p50": -0.391,
+    "p75": 0.528,
+    "p95": 2.216
+  },
+  "markov_transitions": {
+    "HH": 39.9,
+    "HL": 60.1,
+    "LH": 45.3,
+    "LL": 54.7,
+    "n_transitions": 6269
+  },
+  "era_summary": {
+    "clerihew": {
+      "n": 36,
+      "mean": 1.132,
+      "std": 2.935,
+      "pct_positive": 69.4
+    },
+    "beat": {
+      "n": 77,
+      "mean": 0.936,
+      "std": 2.332,
+      "pct_positive": 62.3
+    },
+    "haiku": {
+      "n": 18,
+      "mean": 0.273,
+      "std": 1.973,
+      "pct_positive": 44.4
+    },
+    "concrete": {
+      "n": 42,
+      "mean": 0.159,
+      "std": 2.3,
+      "pct_positive": 40.5
+    },
+    "objectivist": {
+      "n": 145,
+      "mean": 0.017,
+      "std": 2.241,
+      "pct_positive": 37.9
+    },
+    "german_expressionist": {
+      "n": 49,
+      "mean": 0.001,
+      "std": 1.203,
+      "pct_positive": 49.0
+    },
+    "black_arts": {
+      "n": 36,
+      "mean": -0.076,
+      "std": 1.759,
+      "pct_positive": 44.4
+    },
+    "oulipo": {
+      "n": 101,
+      "mean": -0.083,
+      "std": 1.369,
+      "pct_positive": 43.6
+    },
+    "mid_century": {
+      "n": 66,
+      "mean": -0.086,
+      "std": 1.327,
+      "pct_positive": 43.9
+    },
+    "persian": {
+      "n": 32,
+      "mean": -0.093,
+      "std": 1.384,
+      "pct_positive": 43.8
+    },
+    "old_english": {
+      "n": 58,
+      "mean": -0.103,
+      "std": 1.233,
+      "pct_positive": 43.1
+    },
+    "modernist": {
+      "n": 438,
+      "mean": -0.117,
+      "std": 1.765,
+      "pct_positive": 39.5
+    },
+    "victorian": {
+      "n": 690,
+      "mean": -0.118,
+      "std": 1.276,
+      "pct_positive": 45.5
+    },
+    "parody": {
+      "n": 64,
+      "mean": -0.13,
+      "std": 1.25,
+      "pct_positive": 42.2
+    },
+    "18th_century": {
+      "n": 118,
+      "mean": -0.152,
+      "std": 1.02,
+      "pct_positive": 39.8
+    },
+    "imagist": {
+      "n": 64,
+      "mean": -0.157,
+      "std": 1.887,
+      "pct_positive": 35.9
+    },
+    "war_poetry": {
+      "n": 56,
+      "mean": -0.174,
+      "std": 1.119,
+      "pct_positive": 44.6
+    },
+    "early_modern": {
+      "n": 209,
+      "mean": -0.199,
+      "std": 1.324,
+      "pct_positive": 38.8
+    },
+    "rondeau": {
+      "n": 15,
+      "mean": -0.202,
+      "std": 1.66,
+      "pct_positive": 33.3
+    },
+    "ancient": {
+      "n": 39,
+      "mean": -0.205,
+      "std": 1.045,
+      "pct_positive": 48.7
+    },
+    "postcolonial": {
+      "n": 91,
+      "mean": -0.212,
+      "std": 1.609,
+      "pct_positive": 37.4
+    },
+    "19th_century": {
+      "n": 356,
+      "mean": -0.233,
+      "std": 1.332,
+      "pct_positive": 41.0
+    },
+    "ghazal": {
+      "n": 100,
+      "mean": -0.237,
+      "std": 1.22,
+      "pct_positive": 37.0
+    },
+    "spoken_word": {
+      "n": 44,
+      "mean": -0.242,
+      "std": 1.992,
+      "pct_positive": 34.1
+    },
+    "parody_original": {
+      "n": 48,
+      "mean": -0.256,
+      "std": 1.389,
+      "pct_positive": 33.3
+    },
+    "harlem_renaissance": {
+      "n": 108,
+      "mean": -0.269,
+      "std": 1.316,
+      "pct_positive": 38.0
+    },
+    "ballad": {
+      "n": 96,
+      "mean": -0.269,
+      "std": 1.658,
+      "pct_positive": 35.4
+    },
+    "double_dactyl": {
+      "n": 40,
+      "mean": -0.274,
+      "std": 1.867,
+      "pct_positive": 35.0
+    },
+    "procedural": {
+      "n": 69,
+      "mean": -0.275,
+      "std": 1.263,
+      "pct_positive": 42.0
+    },
+    "dramatic_monologue": {
+      "n": 493,
+      "mean": -0.281,
+      "std": 1.214,
+      "pct_positive": 38.9
+    },
+    "riddle_poetry": {
+      "n": 56,
+      "mean": -0.286,
+      "std": 1.191,
+      "pct_positive": 32.1
+    },
+    "confessional": {
+      "n": 86,
+      "mean": -0.292,
+      "std": 1.536,
+      "pct_positive": 38.4
+    },
+    "contemporary": {
+      "n": 373,
+      "mean": -0.306,
+      "std": 1.434,
+      "pct_positive": 39.1
+    },
+    "elegy": {
+      "n": 121,
+      "mean": -0.31,
+      "std": 1.191,
+      "pct_positive": 35.5
+    },
+    "classical_chinese": {
+      "n": 24,
+      "mean": -0.314,
+      "std": 1.261,
+      "pct_positive": 33.3
+    },
+    "ekphrastic": {
+      "n": 186,
+      "mean": -0.315,
+      "std": 1.202,
+      "pct_positive": 36.6
+    },
+    "pantoum": {
+      "n": 32,
+      "mean": -0.316,
+      "std": 1.316,
+      "pct_positive": 37.5
+    },
+    "fixed_form": {
+      "n": 98,
+      "mean": -0.322,
+      "std": 1.548,
+      "pct_positive": 35.7
+    },
+    "latin_american": {
+      "n": 52,
+      "mean": -0.324,
+      "std": 1.237,
+      "pct_positive": 42.3
+    },
+    "romantic": {
+      "n": 446,
+      "mean": -0.329,
+      "std": 1.337,
+      "pct_positive": 37.0
+    },
+    "triolet": {
+      "n": 40,
+      "mean": -0.332,
+      "std": 1.562,
+      "pct_positive": 32.5
+    },
+    "plague_poetry": {
+      "n": 156,
+      "mean": -0.337,
+      "std": 1.356,
+      "pct_positive": 32.1
+    },
+    "villanelle": {
+      "n": 56,
+      "mean": -0.338,
+      "std": 1.392,
+      "pct_positive": 30.4
+    },
+    "surrealist": {
+      "n": 109,
+      "mean": -0.389,
+      "std": 1.415,
+      "pct_positive": 38.5
+    },
+    "biblical": {
+      "n": 69,
+      "mean": -0.392,
+      "std": 0.652,
+      "pct_positive": 29.0
+    },
+    "metaphysical": {
+      "n": 114,
+      "mean": -0.416,
+      "std": 1.192,
+      "pct_positive": 35.1
+    },
+    "new_york_school": {
+      "n": 281,
+      "mean": -0.472,
+      "std": 1.376,
+      "pct_positive": 33.1
+    },
+    "mystical": {
+      "n": 44,
+      "mean": -0.512,
+      "std": 1.032,
+      "pct_positive": 27.3
+    },
+    "language": {
+      "n": 48,
+      "mean": -0.52,
+      "std": 1.437,
+      "pct_positive": 33.3
+    },
+    "found_poetry": {
+      "n": 181,
+      "mean": -0.544,
+      "std": 1.408,
+      "pct_positive": 23.2
+    },
+    "nonsense": {
+      "n": 48,
+      "mean": -0.565,
+      "std": 1.119,
+      "pct_positive": 22.9
+    },
+    "song_lyrics": {
+      "n": 47,
+      "mean": -0.565,
+      "std": 1.081,
+      "pct_positive": 19.1
+    },
+    "prose_poetry": {
+      "n": 82,
+      "mean": -0.6,
+      "std": 1.382,
+      "pct_positive": 24.4
+    },
+    "protest_political": {
+      "n": 26,
+      "mean": -0.665,
+      "std": 1.407,
+      "pct_positive": 30.8
+    },
+    "limerick": {
+      "n": 50,
+      "mean": -0.688,
+      "std": 1.205,
+      "pct_positive": 20.0
+    },
+    "social_media_poetry": {
+      "n": 14,
+      "mean": -0.689,
+      "std": 2.261,
+      "pct_positive": 35.7
+    },
+    "japanese_classical": {
+      "n": 10,
+      "mean": -0.748,
+      "std": 1.426,
+      "pct_positive": 20.0
+    },
+    "nursery_rhyme": {
+      "n": 18,
+      "mean": -0.765,
+      "std": 1.219,
+      "pct_positive": 33.3
+    },
+    "korean_modernist": {
+      "n": 16,
+      "mean": -0.769,
+      "std": 1.663,
+      "pct_positive": 18.8
+    },
+    "cliche_control": {
+      "n": 50,
+      "mean": -0.906,
+      "std": 1.046,
+      "pct_positive": 18.0
+    }
+  },
+  "position_profile": [
+    {
+      "position": "opening (0-20%)",
+      "n": 1532,
+      "mean_s2": -0.027,
+      "pct_positive": 45.5
+    },
+    {
+      "position": "early (20-40%)",
+      "n": 1354,
+      "mean_s2": -0.259,
+      "pct_positive": 37.8
+    },
+    {
+      "position": "middle (40-60%)",
+      "n": 1349,
+      "mean_s2": -0.297,
+      "pct_positive": 36.6
+    },
+    {
+      "position": "late (60-80%)",
+      "n": 1354,
+      "mean_s2": -0.283,
+      "pct_positive": 36.6
+    },
+    {
+      "position": "closing (80-100%)",
+      "n": 1148,
+      "mean_s2": -0.447,
+      "pct_positive": 31.3
+    }
+  ],
+  "heavy_lines": {
+    "avg_content_ratio": 0.672,
+    "avg_line_length": 6.6,
+    "sample": [
+      {
+        "load": 12.78,
+        "text": "is  emptiness",
+        "author": "Robert Creeley",
+        "era": "beat"
+      },
+      {
+        "load": 11.3,
+        "text": "When  mild",
+        "author": "Edmund Clerihew Bentley",
+        "era": "clerihew"
+      },
+      {
+        "load": 8.19,
+        "text": "cigarette  smoke",
+        "author": "Charles Bukowski",
+        "era": "spoken_word"
+      },
+      {
+        "load": 8.08,
+        "text": "Sequ oit",
+        "author": "George Oppen",
+        "era": "modernist"
+      },
+      {
+        "load": 7.89,
+        "text": "He  netted  loneliness",
+        "author": "Lorine Niedecker",
+        "era": "objectivist"
+      },
+      {
+        "load": 7.69,
+        "text": "hum",
+        "author": "Kamau Brathwaite",
+        "era": "postcolonial"
+      },
+      {
+        "load": 7.63,
+        "text": "Ab ominated  gravy .",
+        "author": "Edmund Clerihew Bentley",
+        "era": "clerihew"
+      },
+      {
+        "load": 7.41,
+        "text": "glass ,  move  themselves  with  spotlight  swift ness",
+        "author": "Marianne Moore",
+        "era": "modernist"
+      },
+      {
+        "load": 7.36,
+        "text": "for  spacious  for",
+        "author": "Emmett Williams",
+        "era": "concrete"
+      },
+      {
+        "load": 7.18,
+        "text": "The ologically",
+        "author": "Synthetic (double dactyl test case)",
+        "era": "double_dactyl"
+      },
+      {
+        "load": 7.0,
+        "text": "It  would  upset  Francis",
+        "author": "Anonymous (found text)",
+        "era": "found_poetry"
+      },
+      {
+        "load": 6.97,
+        "text": "At  sums  involving  gravity \u2014",
+        "author": "Synthetic (clerihew test case)",
+        "era": "clerihew"
+      },
+      {
+        "load": 6.71,
+        "text": "broken  glass",
+        "author": "Synthetic (concrete poetry test)",
+        "era": "concrete"
+      },
+      {
+        "load": 6.38,
+        "text": "admirable  number  pi :",
+        "author": "Wis\u0142awa Szymborska",
+        "era": "contemporary"
+      },
+      {
+        "load": 6.37,
+        "text": "I  poured",
+        "author": "Lorine Niedecker",
+        "era": "objectivist"
+      },
+      {
+        "load": 6.33,
+        "text": "glass ,  move  themselves  with  spotlight  swift ness",
+        "author": "Marianne Moore",
+        "era": "modernist"
+      },
+      {
+        "load": 6.21,
+        "text": "Bon nie  George  Campbell",
+        "author": "Traditional (Scottish ballad)",
+        "era": "ballad"
+      },
+      {
+        "load": 6.15,
+        "text": "glass ,  move  themselves  with  spotlight  swift ness",
+        "author": "Marianne Moore",
+        "era": "modernist"
+      },
+      {
+        "load": 6.06,
+        "text": "or  board",
+        "author": "Lorine Niedecker",
+        "era": "objectivist"
+      },
+      {
+        "load": 5.96,
+        "text": "of  trade  wind",
+        "author": "Kamau Brathwaite",
+        "era": "postcolonial"
+      }
+    ]
+  },
+  "light_lines": {
+    "avg_content_ratio": 0.477,
+    "avg_line_length": 7.2,
+    "sample": [
+      {
+        "load": -6.27,
+        "text": "and  the  sea",
+        "author": "Kamau Brathwaite",
+        "era": "postcolonial"
+      },
+      {
+        "load": -6.0,
+        "text": "The  small  beauty",
+        "author": "George Oppen",
+        "era": "modernist"
+      },
+      {
+        "load": -4.71,
+        "text": "I  learned",
+        "author": "Lorine Niedecker",
+        "era": "imagist"
+      },
+      {
+        "load": -4.7,
+        "text": "My  father",
+        "author": "Lorine Niedecker",
+        "era": "objectivist"
+      },
+      {
+        "load": -4.28,
+        "text": "As  the  hollow  men",
+        "author": "T.S. Eliot",
+        "era": "modernist"
+      },
+      {
+        "load": -4.25,
+        "text": "their  thoughts",
+        "author": "David Antin",
+        "era": "prose_poetry"
+      },
+      {
+        "load": -4.15,
+        "text": "the  way  you  miss",
+        "author": "Synthetic (Instagram poetry style)",
+        "era": "social_media_poetry"
+      },
+      {
+        "load": -4.13,
+        "text": "I  am  the  grass .",
+        "author": "Carl Sandburg",
+        "era": "modernist"
+      },
+      {
+        "load": -4.13,
+        "text": "Among  the  red  and  yellow  flowers ?",
+        "author": "Sylvia Plath",
+        "era": "confessional"
+      },
+      {
+        "load": -4.05,
+        "text": ",  break ,  break ,",
+        "author": "Alfred, Lord Tennyson",
+        "era": "victorian"
+      },
+      {
+        "load": -4.05,
+        "text": "ola  Tesla",
+        "author": "Synthetic (clerihew test case)",
+        "era": "clerihew"
+      },
+      {
+        "load": -4.02,
+        "text": "for  spacious  skies",
+        "author": "Emmett Williams",
+        "era": "concrete"
+      },
+      {
+        "load": -3.89,
+        "text": "I  am  a  guest .",
+        "author": "Barbara Guest",
+        "era": "new_york_school"
+      },
+      {
+        "load": -3.88,
+        "text": "I  am  afraid .",
+        "author": "Ada Lim\u00f3n",
+        "era": "contemporary"
+      },
+      {
+        "load": -3.86,
+        "text": "of  the  man  who",
+        "author": "Anne Carson",
+        "era": "contemporary"
+      },
+      {
+        "load": -3.84,
+        "text": "the  place",
+        "author": "Lorine Niedecker",
+        "era": "objectivist"
+      },
+      {
+        "load": -3.78,
+        "text": "The  system  is  expected",
+        "author": "Anonymous (found text)",
+        "era": "found_poetry"
+      },
+      {
+        "load": -3.76,
+        "text": "Of  dying ,  and  being  dead ,",
+        "author": "Philip Larkin",
+        "era": "contemporary"
+      },
+      {
+        "load": -3.72,
+        "text": "in  this  world ,",
+        "author": "Ariwara no Narihira",
+        "era": "japanese_classical"
+      },
+      {
+        "load": -3.66,
+        "text": "Still  I 'll  rise .",
+        "author": "Maya Angelou",
+        "era": "protest_political"
+      }
+    ]
+  }
+}
