@@ -1,0 +1,1456 @@
+{
+  "poems_analyzed": 489,
+  "terminal_topology_counts": {
+    "semantic_fog": 270,
+    "binary_fork": 78,
+    "ambush": 47,
+    "mixed": 94
+  },
+  "opening_topology_counts": {
+    "semantic_fog": 401,
+    "binary_fork": 27,
+    "mixed": 50,
+    "ambush": 11
+  },
+  "arc_transitions": {
+    "semantic_fog->semantic_fog": 220,
+    "binary_fork->semantic_fog": 16,
+    "mixed->semantic_fog": 28,
+    "semantic_fog->binary_fork": 66,
+    "semantic_fog->ambush": 38,
+    "binary_fork->ambush": 4,
+    "semantic_fog->mixed": 77,
+    "mixed->binary_fork": 9,
+    "ambush->semantic_fog": 6,
+    "ambush->mixed": 5,
+    "mixed->mixed": 8,
+    "mixed->ambush": 5,
+    "binary_fork->binary_fork": 3,
+    "binary_fork->mixed": 4
+  },
+  "era_terminal_ambush": {
+    "romantic": {
+      "n": 25,
+      "ambush_pct": 20.0,
+      "fog_pct": 44.0
+    },
+    "19th_century": {
+      "n": 26,
+      "ambush_pct": 3.8461538461538463,
+      "fog_pct": 69.23076923076923
+    },
+    "modernist": {
+      "n": 33,
+      "ambush_pct": 9.090909090909092,
+      "fog_pct": 60.60606060606061
+    },
+    "beat": {
+      "n": 8,
+      "ambush_pct": 12.5,
+      "fog_pct": 62.5
+    },
+    "confessional": {
+      "n": 8,
+      "ambush_pct": 12.5,
+      "fog_pct": 62.5
+    },
+    "mid_century": {
+      "n": 6,
+      "ambush_pct": 16.666666666666668,
+      "fog_pct": 66.66666666666667
+    },
+    "new_york_school": {
+      "n": 26,
+      "ambush_pct": 7.6923076923076925,
+      "fog_pct": 61.53846153846154
+    },
+    "language": {
+      "n": 6,
+      "ambush_pct": 0.0,
+      "fog_pct": 33.333333333333336
+    },
+    "contemporary": {
+      "n": 25,
+      "ambush_pct": 12.0,
+      "fog_pct": 60.0
+    },
+    "harlem_renaissance": {
+      "n": 8,
+      "ambush_pct": 0.0,
+      "fog_pct": 75.0
+    },
+    "oulipo": {
+      "n": 13,
+      "ambush_pct": 15.384615384615385,
+      "fog_pct": 53.84615384615385
+    },
+    "surrealist": {
+      "n": 8,
+      "ambush_pct": 0.0,
+      "fog_pct": 87.5
+    },
+    "victorian": {
+      "n": 37,
+      "ambush_pct": 10.81081081081081,
+      "fog_pct": 59.45945945945946
+    },
+    "haiku": {
+      "n": 12,
+      "ambush_pct": 16.666666666666668,
+      "fog_pct": 25.0
+    },
+    "ancient": {
+      "n": 4,
+      "ambush_pct": 0.0,
+      "fog_pct": 100.0
+    },
+    "prose_poetry": {
+      "n": 12,
+      "ambush_pct": 16.666666666666668,
+      "fog_pct": 41.666666666666664
+    },
+    "ballad": {
+      "n": 6,
+      "ambush_pct": 0.0,
+      "fog_pct": 50.0
+    },
+    "song_lyrics": {
+      "n": 3,
+      "ambush_pct": 0.0,
+      "fog_pct": 66.66666666666667
+    },
+    "metaphysical": {
+      "n": 8,
+      "ambush_pct": 12.5,
+      "fog_pct": 62.5
+    },
+    "early_modern": {
+      "n": 13,
+      "ambush_pct": 0.0,
+      "fog_pct": 61.53846153846154
+    },
+    "spoken_word": {
+      "n": 3,
+      "ambush_pct": 0.0,
+      "fog_pct": 0.0
+    },
+    "found_poetry": {
+      "n": 9,
+      "ambush_pct": 11.11111111111111,
+      "fog_pct": 33.333333333333336
+    },
+    "fixed_form": {
+      "n": 8,
+      "ambush_pct": 37.5,
+      "fog_pct": 37.5
+    },
+    "cliche_control": {
+      "n": 4,
+      "ambush_pct": 25.0,
+      "fog_pct": 50.0
+    },
+    "18th_century": {
+      "n": 8,
+      "ambush_pct": 0.0,
+      "fog_pct": 75.0
+    },
+    "biblical": {
+      "n": 8,
+      "ambush_pct": 12.5,
+      "fog_pct": 12.5
+    },
+    "latin_american": {
+      "n": 4,
+      "ambush_pct": 0.0,
+      "fog_pct": 50.0
+    },
+    "imagist": {
+      "n": 8,
+      "ambush_pct": 0.0,
+      "fog_pct": 50.0
+    },
+    "german_expressionist": {
+      "n": 4,
+      "ambush_pct": 0.0,
+      "fog_pct": 75.0
+    },
+    "parody_original": {
+      "n": 3,
+      "ambush_pct": 33.333333333333336,
+      "fog_pct": 33.333333333333336
+    },
+    "parody": {
+      "n": 4,
+      "ambush_pct": 0.0,
+      "fog_pct": 50.0
+    },
+    "classical_chinese": {
+      "n": 4,
+      "ambush_pct": 0.0,
+      "fog_pct": 50.0
+    },
+    "limerick": {
+      "n": 10,
+      "ambush_pct": 10.0,
+      "fog_pct": 40.0
+    },
+    "old_english": {
+      "n": 5,
+      "ambush_pct": 20.0,
+      "fog_pct": 60.0
+    },
+    "ghazal": {
+      "n": 8,
+      "ambush_pct": 12.5,
+      "fog_pct": 37.5
+    },
+    "war_poetry": {
+      "n": 3,
+      "ambush_pct": 0.0,
+      "fog_pct": 100.0
+    },
+    "postcolonial": {
+      "n": 6,
+      "ambush_pct": 33.333333333333336,
+      "fog_pct": 33.333333333333336
+    },
+    "dramatic_monologue": {
+      "n": 12,
+      "ambush_pct": 0.0,
+      "fog_pct": 50.0
+    },
+    "elegy": {
+      "n": 8,
+      "ambush_pct": 0.0,
+      "fog_pct": 87.5
+    },
+    "clerihew": {
+      "n": 10,
+      "ambush_pct": 10.0,
+      "fog_pct": 70.0
+    },
+    "double_dactyl": {
+      "n": 5,
+      "ambush_pct": 0.0,
+      "fog_pct": 80.0
+    },
+    "ekphrastic": {
+      "n": 8,
+      "ambush_pct": 0.0,
+      "fog_pct": 50.0
+    },
+    "villanelle": {
+      "n": 3,
+      "ambush_pct": 33.333333333333336,
+      "fog_pct": 33.333333333333336
+    },
+    "triolet": {
+      "n": 5,
+      "ambush_pct": 80.0,
+      "fog_pct": 20.0
+    },
+    "procedural": {
+      "n": 8,
+      "ambush_pct": 12.5,
+      "fog_pct": 50.0
+    },
+    "objectivist": {
+      "n": 6,
+      "ambush_pct": 0.0,
+      "fog_pct": 83.33333333333333
+    },
+    "mystical": {
+      "n": 4,
+      "ambush_pct": 0.0,
+      "fog_pct": 50.0
+    },
+    "plague_poetry": {
+      "n": 5,
+      "ambush_pct": 0.0,
+      "fog_pct": 40.0
+    },
+    "riddle_poetry": {
+      "n": 8,
+      "ambush_pct": 0.0,
+      "fog_pct": 62.5
+    }
+  },
+  "form_terminal": {
+    "closed": {
+      "ambush": 13,
+      "binary_fork": 12,
+      "mixed": 12,
+      "semantic_fog": 27
+    },
+    "open": {
+      "semantic_fog": 243,
+      "binary_fork": 66,
+      "ambush": 34,
+      "mixed": 82
+    }
+  },
+  "global_ambush_terminal_pct": 9.611451942740286,
+  "global_ambush_opening_pct": 2.2494887525562373,
+  "terminal_s2_mean": 4.897398977505112,
+  "avg_s2_mean": 4.815782198601967,
+  "terminal_vs_avg_correlation": 0.2565936074795858,
+  "pct_terminal_exceeds_avg": 36.605316973415135,
+  "top_escalators": [
+    {
+      "author": "Chiyo-ni",
+      "title": "Morning Glory (Chiyo-ni, translated)",
+      "era": "haiku",
+      "ambush_escalation": 100.0,
+      "early_ambush": 0.0,
+      "late_ambush": 100.0
+    },
+    {
+      "author": "Arthur Symons",
+      "title": "The Wanderer's Litany",
+      "era": "triolet",
+      "ambush_escalation": 75.0,
+      "early_ambush": 0.0,
+      "late_ambush": 75.0
+    },
+    {
+      "author": "Synthetic (double dactyl test case)",
+      "title": "Alfred Lord Tennyson (Double Dactyl)",
+      "era": "double_dactyl",
+      "ambush_escalation": 66.66666666666667,
+      "early_ambush": 0.0,
+      "late_ambush": 66.66666666666667
+    },
+    {
+      "author": "Elizabeth Bishop",
+      "title": "One Art",
+      "era": "mid_century",
+      "ambush_escalation": 50.0,
+      "early_ambush": 0.0,
+      "late_ambush": 50.0
+    },
+    {
+      "author": "Ocean Vuong",
+      "title": "Night Sky with Exit Wounds (excerpt)",
+      "era": "contemporary",
+      "ambush_escalation": 50.0,
+      "early_ambush": 0.0,
+      "late_ambush": 50.0
+    },
+    {
+      "author": "Matsuo Bash\u014d",
+      "title": "Old Pond (Bash\u014d, translated)",
+      "era": "haiku",
+      "ambush_escalation": 50.0,
+      "early_ambush": 0.0,
+      "late_ambush": 50.0
+    },
+    {
+      "author": "Emmett Williams",
+      "title": "For Spacious Skies",
+      "era": "concrete",
+      "ambush_escalation": 50.0,
+      "early_ambush": 0.0,
+      "late_ambush": 50.0
+    },
+    {
+      "author": "Anonymous",
+      "title": "There Was a Young Lady of Niger",
+      "era": "limerick",
+      "ambush_escalation": 50.0,
+      "early_ambush": 0.0,
+      "late_ambush": 50.0
+    },
+    {
+      "author": "Edmund Clerihew Bentley",
+      "title": "Oscar Wilde",
+      "era": "clerihew",
+      "ambush_escalation": 50.0,
+      "early_ambush": 0.0,
+      "late_ambush": 50.0
+    },
+    {
+      "author": "Synthetic (double dactyl test case)",
+      "title": "William Carlos Williams (Double Dactyl)",
+      "era": "double_dactyl",
+      "ambush_escalation": 50.0,
+      "early_ambush": 0.0,
+      "late_ambush": 50.0
+    },
+    {
+      "author": "Synthetic (procedural test case)",
+      "title": "Protocol (Synthetic procedural test case III)",
+      "era": "procedural",
+      "ambush_escalation": 50.0,
+      "early_ambush": 0.0,
+      "late_ambush": 50.0
+    },
+    {
+      "author": "Vachel Lindsay",
+      "title": "The Congo (opening, sanitized excerpt)",
+      "era": "modernist",
+      "ambush_escalation": 40.0,
+      "early_ambush": 0.0,
+      "late_ambush": 40.0
+    },
+    {
+      "author": "Anonymous (Hebrew Bible)",
+      "title": "Psalm 19:1-6 (KJV)",
+      "era": "biblical",
+      "ambush_escalation": 40.0,
+      "early_ambush": 0.0,
+      "late_ambush": 40.0
+    },
+    {
+      "author": "Rae Armantrout",
+      "title": "Crossing (excerpt)",
+      "era": "prose_poetry",
+      "ambush_escalation": 37.5,
+      "early_ambush": 0.0,
+      "late_ambush": 37.5
+    },
+    {
+      "author": "Frank O'Hara",
+      "title": "Why I Am Not a Painter",
+      "era": "new_york_school",
+      "ambush_escalation": 33.333333333333336,
+      "early_ambush": 0.0,
+      "late_ambush": 33.333333333333336
+    },
+    {
+      "author": "Lucille Clifton",
+      "title": "Incantation",
+      "era": "contemporary",
+      "ambush_escalation": 33.333333333333336,
+      "early_ambush": 0.0,
+      "late_ambush": 33.333333333333336
+    },
+    {
+      "author": "Langston Hughes",
+      "title": "Harlem",
+      "era": "harlem_renaissance",
+      "ambush_escalation": 33.333333333333336,
+      "early_ambush": 0.0,
+      "late_ambush": 33.333333333333336
+    },
+    {
+      "author": "Georges Perec",
+      "title": "Variations on A (excerpt)",
+      "era": "oulipo",
+      "ambush_escalation": 33.333333333333336,
+      "early_ambush": 0.0,
+      "late_ambush": 33.333333333333336
+    },
+    {
+      "author": "Anne Sexton",
+      "title": "The Truth the Dead Know (opening)",
+      "era": "confessional",
+      "ambush_escalation": 33.333333333333336,
+      "early_ambush": 0.0,
+      "late_ambush": 33.333333333333336
+    },
+    {
+      "author": "Traditional (American folk)",
+      "title": "Frankie and Johnny (opening stanzas)",
+      "era": "song_lyrics",
+      "ambush_escalation": 33.333333333333336,
+      "early_ambush": 0.0,
+      "late_ambush": 33.333333333333336
+    }
+  ],
+  "top_terminal_ambush_events": [
+    {
+      "author": "Kamau Brathwaite",
+      "title": "Calypso",
+      "era": "postcolonial",
+      "topo": "ambush",
+      "token": "hum",
+      "suppressed": "",
+      "s2": 25.6548,
+      "entropy": 0.1923,
+      "position": 230,
+      "n_tokens": 230
+    },
+    {
+      "author": "Gerard Manley Hopkins",
+      "title": "Pied Beauty",
+      "era": "victorian",
+      "topo": "ambush",
+      "token": "Pra",
+      "suppressed": "",
+      "s2": 22.0877,
+      "entropy": 0.7956,
+      "position": 185,
+      "n_tokens": 188
+    },
+    {
+      "author": "Gerard Manley Hopkins",
+      "title": "Pied Beauty",
+      "era": "victorian",
+      "topo": "ambush",
+      "token": "Pra",
+      "suppressed": "",
+      "s2": 20.7175,
+      "entropy": 0.9613,
+      "position": 185,
+      "n_tokens": 188
+    },
+    {
+      "author": "Vachel Lindsay",
+      "title": "The Congo (opening, sanitized excerpt)",
+      "era": "modernist",
+      "topo": "ambush",
+      "token": "lay",
+      "suppressed": ",",
+      "s2": 18.85,
+      "entropy": 2.1382,
+      "position": 84,
+      "n_tokens": 94
+    },
+    {
+      "author": "Chiyo-ni",
+      "title": "Morning Glory (Chiyo-ni, translated)",
+      "era": "haiku",
+      "topo": "ambush",
+      "token": "entangled",
+      "suppressed": "ed",
+      "s2": 16.6473,
+      "entropy": 2.3912,
+      "position": 9,
+      "n_tokens": 16
+    },
+    {
+      "author": "Austin Dobson",
+      "title": "A Kiss",
+      "era": "triolet",
+      "topo": "ambush",
+      "token": ",\u2014",
+      "suppressed": ".",
+      "s2": 16.0014,
+      "entropy": 0.6078,
+      "position": 54,
+      "n_tokens": 63
+    },
+    {
+      "author": "William Blake",
+      "title": "The Tyger",
+      "era": "romantic",
+      "topo": "ambush",
+      "token": "frame",
+      "suppressed": "thy",
+      "s2": 14.7812,
+      "entropy": 0.5405,
+      "position": 208,
+      "n_tokens": 212
+    },
+    {
+      "author": "William Blake",
+      "title": "The Tyger (complete)",
+      "era": "romantic",
+      "topo": "ambush",
+      "token": "frame",
+      "suppressed": "thy",
+      "s2": 14.7812,
+      "entropy": 0.5405,
+      "position": 208,
+      "n_tokens": 212
+    },
+    {
+      "author": "Caedmon (trans. anon.)",
+      "title": "Caedmon's Hymn (modern prose translation)",
+      "era": "old_english",
+      "topo": "ambush",
+      "token": "Almighty",
+      "suppressed": "of",
+      "s2": 13.5807,
+      "entropy": 2.3528,
+      "position": 77,
+      "n_tokens": 78
+    },
+    {
+      "author": "Percy Bysshe Shelley",
+      "title": "To a Skylark (opening stanzas)",
+      "era": "romantic",
+      "topo": "ambush",
+      "token": "begun",
+      "suppressed": ".",
+      "s2": 11.0834,
+      "entropy": 2.9213,
+      "position": 127,
+      "n_tokens": 128
+    },
+    {
+      "author": "Synthetic (research test case)",
+      "title": "Life Is a Journey (synthetic clich\u00e9)",
+      "era": "cliche_control",
+      "topo": "ambush",
+      "token": "day",
+      "suppressed": "way",
+      "s2": 9.4655,
+      "entropy": 0.4755,
+      "position": 109,
+      "n_tokens": 110
+    },
+    {
+      "author": "Edwin Arlington Robinson",
+      "title": "The House on the Hill",
+      "era": "fixed_form",
+      "topo": "ambush",
+      "token": ":",
+      "suppressed": "fully",
+      "s2": 9.1317,
+      "entropy": 0.8288,
+      "position": 106,
+      "n_tokens": 114
+    },
+    {
+      "author": "Edgar Allan Poe",
+      "title": "Annabel Lee (opening stanzas)",
+      "era": "fixed_form",
+      "topo": "ambush",
+      "token": "ove",
+      "suppressed": "ame",
+      "s2": 9.0978,
+      "entropy": 1.4487,
+      "position": 113,
+      "n_tokens": 118
+    },
+    {
+      "author": "Heather McHugh",
+      "title": "Ghazal of the Better-Unbegun",
+      "era": "ghazal",
+      "topo": "ambush",
+      "token": ",",
+      "suppressed": "of",
+      "s2": 8.5125,
+      "entropy": 0.4348,
+      "position": 113,
+      "n_tokens": 118
+    },
+    {
+      "author": "Joy Harjo",
+      "title": "She Had Some Horses",
+      "era": "postcolonial",
+      "topo": "ambush",
+      "token": "at",
+      "suppressed": "for",
+      "s2": 7.7359,
+      "entropy": 1.3795,
+      "position": 131,
+      "n_tokens": 137
+    },
+    {
+      "author": "John Ashbery",
+      "title": "A Blessing in Disguise",
+      "era": "new_york_school",
+      "topo": "ambush",
+      "token": "blessing",
+      "suppressed": "curse",
+      "s2": 7.3804,
+      "entropy": 1.9249,
+      "position": 73,
+      "n_tokens": 76
+    },
+    {
+      "author": "Thomas Hardy",
+      "title": "The Puzzled Game-Birds",
+      "era": "triolet",
+      "topo": "ambush",
+      "token": ".",
+      "suppressed": ",",
+      "s2": 6.5355,
+      "entropy": 0.6983,
+      "position": 78,
+      "n_tokens": 78
+    },
+    {
+      "author": "Thomas Hardy",
+      "title": "How Great My Grief",
+      "era": "triolet",
+      "topo": "ambush",
+      "token": "Since",
+      "suppressed": "Nor",
+      "s2": 6.4773,
+      "entropy": 2.5023,
+      "position": 75,
+      "n_tokens": 84
+    },
+    {
+      "author": "Elizabeth Bishop",
+      "title": "One Art",
+      "era": "mid_century",
+      "topo": "ambush",
+      "token": ".",
+      "suppressed": ";",
+      "s2": 6.2661,
+      "entropy": 0.3192,
+      "position": 63,
+      "n_tokens": 63
+    },
+    {
+      "author": "Raymond Queneau",
+      "title": "Cent Mille Milliards de Po\u00e8mes (Sonnet 1, excerpt)",
+      "era": "oulipo",
+      "topo": "ambush",
+      "token": "j",
+      "suppressed": "pas",
+      "s2": 6.0885,
+      "entropy": 2.7081,
+      "position": 129,
+      "n_tokens": 135
+    },
+    {
+      "author": "Joy Harjo",
+      "title": "She Had Some Horses (opening)",
+      "era": "contemporary",
+      "topo": "ambush",
+      "token": ".",
+      "suppressed": "who",
+      "s2": 5.8299,
+      "entropy": 1.0876,
+      "position": 345,
+      "n_tokens": 345
+    },
+    {
+      "author": "Edgar Allan Poe",
+      "title": "The Bells (stanza 1)",
+      "era": "19th_century",
+      "topo": "ambush",
+      "token": "\u2014",
+      "suppressed": ",",
+      "s2": 5.6129,
+      "entropy": 1.1153,
+      "position": 130,
+      "n_tokens": 144
+    },
+    {
+      "author": "Isaac Watts",
+      "title": "How Doth the Little Busy Bee",
+      "era": "parody_original",
+      "topo": "ambush",
+      "token": "at",
+      "suppressed": "of",
+      "s2": 5.3687,
+      "entropy": 2.9848,
+      "position": 126,
+      "n_tokens": 128
+    },
+    {
+      "author": "Allen Ginsberg",
+      "title": "A Supermarket in California",
+      "era": "beat",
+      "topo": "ambush",
+      "token": "oc",
+      "suppressed": "iary",
+      "s2": 5.2888,
+      "entropy": 2.4308,
+      "position": 89,
+      "n_tokens": 96
+    },
+    {
+      "author": "John Keats",
+      "title": "La Belle Dame sans Merci",
+      "era": "romantic",
+      "topo": "ambush",
+      "token": "'s",
+      "suppressed": "side",
+      "s2": 5.0554,
+      "entropy": 2.6531,
+      "position": 428,
+      "n_tokens": 470
+    }
+  ],
+  "top_terminal_fog_events": [
+    {
+      "author": "William Wordsworth",
+      "title": "The World Is Too Much with Us",
+      "era": "romantic",
+      "topo": "semantic_fog",
+      "token": "\u00e8",
+      "suppressed": ",",
+      "s2": 16.7756,
+      "entropy": 6.136,
+      "position": 170,
+      "n_tokens": 173
+    },
+    {
+      "author": "Robert Creeley",
+      "title": "I Know a Man",
+      "era": "beat",
+      "topo": "semantic_fog",
+      "token": "yr",
+      "suppressed": "we",
+      "s2": 11.6797,
+      "entropy": 5.6148,
+      "position": 81,
+      "n_tokens": 83
+    },
+    {
+      "author": "Edmund Clerihew Bentley",
+      "title": "Sir Humphrey Davy",
+      "era": "clerihew",
+      "topo": "semantic_fog",
+      "token": "sodium",
+      "suppressed": "the",
+      "s2": 11.5161,
+      "entropy": 7.0825,
+      "position": 21,
+      "n_tokens": 22
+    },
+    {
+      "author": "Samuel Taylor Coleridge",
+      "title": "Kubla Khan (opening stanzas)",
+      "era": "romantic",
+      "topo": "semantic_fog",
+      "token": "mom",
+      "suppressed": "its",
+      "s2": 11.1996,
+      "entropy": 7.6429,
+      "position": 250,
+      "n_tokens": 255
+    },
+    {
+      "author": "Algernon Charles Swinburne",
+      "title": "The Garden of Proserpine",
+      "era": "victorian",
+      "topo": "semantic_fog",
+      "token": "deadly",
+      "suppressed": "and",
+      "s2": 11.1622,
+      "entropy": 7.4543,
+      "position": 269,
+      "n_tokens": 271
+    },
+    {
+      "author": "Omar Khayyam (trans. FitzGerald, 1859)",
+      "title": "Rubaiyat of Omar Khayyam (stanzas 11\u201314)",
+      "era": "persian",
+      "topo": "semantic_fog",
+      "token": "throw",
+      "suppressed": "of",
+      "s2": 10.6516,
+      "entropy": 6.8613,
+      "position": 202,
+      "n_tokens": 203
+    },
+    {
+      "author": "Pablo Neruda",
+      "title": "Ode to My Socks",
+      "era": "latin_american",
+      "topo": "semantic_fog",
+      "token": "honored",
+      "suppressed": "two",
+      "s2": 10.6326,
+      "entropy": 7.988,
+      "position": 102,
+      "n_tokens": 111
+    },
+    {
+      "author": "John Berryman",
+      "title": "Dream Song 14 (opening)",
+      "era": "confessional",
+      "topo": "semantic_fog",
+      "token": "bored",
+      "suppressed": ".",
+      "s2": 10.4502,
+      "entropy": 5.3304,
+      "position": 84,
+      "n_tokens": 85
+    },
+    {
+      "author": "Edmund Spenser",
+      "title": "Amoretti LXXV: One Day I Wrote Her Name",
+      "era": "early_modern",
+      "topo": "semantic_fog",
+      "token": "likewise",
+      "suppressed": ",",
+      "s2": 10.4189,
+      "entropy": 4.842,
+      "position": 86,
+      "n_tokens": 87
+    },
+    {
+      "author": "Robert Desnos",
+      "title": "I Have Dreamed of You So Much",
+      "era": "surrealist",
+      "topo": "semantic_fog",
+      "token": "balances",
+      "suppressed": ",",
+      "s2": 10.3761,
+      "entropy": 9.8148,
+      "position": 154,
+      "n_tokens": 155
+    },
+    {
+      "author": "Dante Gabriel Rossetti",
+      "title": "For a Venetian Pastoral by Giorgione",
+      "era": "ekphrastic",
+      "topo": "semantic_fog",
+      "token": "Imm",
+      "suppressed": "her",
+      "s2": 10.3192,
+      "entropy": 8.9976,
+      "position": 158,
+      "n_tokens": 160
+    },
+    {
+      "author": "Anonymous (Hebrew Bible)",
+      "title": "Psalm 46:1-5 (KJV)",
+      "era": "biblical",
+      "topo": "semantic_fog",
+      "token": "early",
+      "suppressed": "hand",
+      "s2": 10.2115,
+      "entropy": 6.9407,
+      "position": 113,
+      "n_tokens": 114
+    },
+    {
+      "author": "T.E. Hulme",
+      "title": "Above the Dock",
+      "era": "imagist",
+      "topo": "semantic_fog",
+      "token": "play",
+      "suppressed": "a",
+      "s2": 9.6243,
+      "entropy": 6.9085,
+      "position": 40,
+      "n_tokens": 41
+    },
+    {
+      "author": "Emily Dickinson",
+      "title": "A Route of Evanescence",
+      "era": "19th_century",
+      "topo": "semantic_fog",
+      "token": "Tunis",
+      "suppressed": "the",
+      "s2": 9.2866,
+      "entropy": 8.8058,
+      "position": 47,
+      "n_tokens": 57
+    },
+    {
+      "author": "William Stafford",
+      "title": "Traveling Through the Dark",
+      "era": "mid_century",
+      "topo": "semantic_fog",
+      "token": "sw",
+      "suppressed": "hope",
+      "s2": 9.2131,
+      "entropy": 8.0715,
+      "position": 201,
+      "n_tokens": 214
+    }
+  ],
+  "arc_data_sample": [
+    {
+      "title": "Morning Glory (Chiyo-ni, translated)",
+      "author": "Chiyo-ni",
+      "era": "haiku",
+      "n_events": 5,
+      "opening_topo": "semantic_fog",
+      "terminal_topo": "ambush",
+      "early_ambush_pct": 0.0,
+      "late_ambush_pct": 100.0,
+      "ambush_escalation": 100.0,
+      "terminal_s2": 16.6473,
+      "terminal_token": "entangled",
+      "terminal_suppressed": "ed",
+      "terminal_entropy": 2.3912,
+      "opening_s2": 7.4605,
+      "avg_s2": 7.8937
+    },
+    {
+      "title": "The Wanderer's Litany",
+      "author": "Arthur Symons",
+      "era": "triolet",
+      "n_events": 12,
+      "opening_topo": "semantic_fog",
+      "terminal_topo": "ambush",
+      "early_ambush_pct": 0.0,
+      "late_ambush_pct": 75.0,
+      "ambush_escalation": 75.0,
+      "terminal_s2": 3.9354,
+      "terminal_token": ".",
+      "terminal_suppressed": ";",
+      "terminal_entropy": 0.5246,
+      "opening_s2": 1.7957,
+      "avg_s2": 3.097208333333333
+    },
+    {
+      "title": "Alfred Lord Tennyson (Double Dactyl)",
+      "author": "Synthetic (double dactyl test case)",
+      "era": "double_dactyl",
+      "n_events": 8,
+      "opening_topo": "semantic_fog",
+      "terminal_topo": "semantic_fog",
+      "early_ambush_pct": 0.0,
+      "late_ambush_pct": 66.66666666666667,
+      "ambush_escalation": 66.66666666666667,
+      "terminal_s2": 2.7512,
+      "terminal_token": "concluded",
+      "terminal_suppressed": "said",
+      "terminal_entropy": 7.4192,
+      "opening_s2": 2.1792,
+      "avg_s2": 3.907075
+    },
+    {
+      "title": "One Art",
+      "author": "Elizabeth Bishop",
+      "era": "mid_century",
+      "n_events": 11,
+      "opening_topo": "binary_fork",
+      "terminal_topo": "ambush",
+      "early_ambush_pct": 0.0,
+      "late_ambush_pct": 50.0,
+      "ambush_escalation": 50.0,
+      "terminal_s2": 6.2661,
+      "terminal_token": ".",
+      "terminal_suppressed": ";",
+      "terminal_entropy": 0.3192,
+      "opening_s2": 2.3882,
+      "avg_s2": 7.217963636363636
+    },
+    {
+      "title": "Night Sky with Exit Wounds (excerpt)",
+      "author": "Ocean Vuong",
+      "era": "contemporary",
+      "n_events": 5,
+      "opening_topo": "semantic_fog",
+      "terminal_topo": "semantic_fog",
+      "early_ambush_pct": 0.0,
+      "late_ambush_pct": 50.0,
+      "ambush_escalation": 50.0,
+      "terminal_s2": 1.6073,
+      "terminal_token": "afford",
+      "terminal_suppressed": "understand",
+      "terminal_entropy": 6.2728,
+      "opening_s2": 2.2,
+      "avg_s2": 5.0227200000000005
+    },
+    {
+      "title": "Old Pond (Bash\u014d, translated)",
+      "author": "Matsuo Bash\u014d",
+      "era": "haiku",
+      "n_events": 6,
+      "opening_topo": "semantic_fog",
+      "terminal_topo": "mixed",
+      "early_ambush_pct": 0.0,
+      "late_ambush_pct": 50.0,
+      "ambush_escalation": 50.0,
+      "terminal_s2": 3.499,
+      "terminal_token": "again",
+      "terminal_suppressed": "!",
+      "terminal_entropy": 6.0619,
+      "opening_s2": 5.0405,
+      "avg_s2": 5.3022
+    },
+    {
+      "title": "For Spacious Skies",
+      "author": "Emmett Williams",
+      "era": "concrete",
+      "n_events": 6,
+      "opening_topo": "semantic_fog",
+      "terminal_topo": "semantic_fog",
+      "early_ambush_pct": 0.0,
+      "late_ambush_pct": 50.0,
+      "ambush_escalation": 50.0,
+      "terminal_s2": 3.6078,
+      "terminal_token": "sk",
+      "terminal_suppressed": "",
+      "terminal_entropy": 6.4747,
+      "opening_s2": 9.3373,
+      "avg_s2": 8.3364
+    },
+    {
+      "title": "There Was a Young Lady of Niger",
+      "author": "Anonymous",
+      "era": "limerick",
+      "n_events": 6,
+      "opening_topo": "semantic_fog",
+      "terminal_topo": "ambush",
+      "early_ambush_pct": 0.0,
+      "late_ambush_pct": 50.0,
+      "ambush_escalation": 50.0,
+      "terminal_s2": 3.1388,
+      "terminal_token": "the",
+      "terminal_suppressed": "her",
+      "terminal_entropy": 1.3226,
+      "opening_s2": 8.4957,
+      "avg_s2": 4.6395
+    },
+    {
+      "title": "Oscar Wilde",
+      "author": "Edmund Clerihew Bentley",
+      "era": "clerihew",
+      "n_events": 6,
+      "opening_topo": "semantic_fog",
+      "terminal_topo": "ambush",
+      "early_ambush_pct": 0.0,
+      "late_ambush_pct": 50.0,
+      "ambush_escalation": 50.0,
+      "terminal_s2": 2.6632,
+      "terminal_token": ".",
+      "terminal_suppressed": "be",
+      "terminal_entropy": 2.803,
+      "opening_s2": 4.9787,
+      "avg_s2": 5.146066666666667
+    },
+    {
+      "title": "William Carlos Williams (Double Dactyl)",
+      "author": "Synthetic (double dactyl test case)",
+      "era": "double_dactyl",
+      "n_events": 11,
+      "opening_topo": "semantic_fog",
+      "terminal_topo": "semantic_fog",
+      "early_ambush_pct": 0.0,
+      "late_ambush_pct": 50.0,
+      "ambush_escalation": 50.0,
+      "terminal_s2": 3.1457,
+      "terminal_token": "choice",
+      "terminal_suppressed": "",
+      "terminal_entropy": 9.5611,
+      "opening_s2": 2.1792,
+      "avg_s2": 3.346227272727273
+    },
+    {
+      "title": "Protocol (Synthetic procedural test case III)",
+      "author": "Synthetic (procedural test case)",
+      "era": "procedural",
+      "n_events": 5,
+      "opening_topo": "semantic_fog",
+      "terminal_topo": "semantic_fog",
+      "early_ambush_pct": 0.0,
+      "late_ambush_pct": 50.0,
+      "ambush_escalation": 50.0,
+      "terminal_s2": 3.2376,
+      "terminal_token": "refused",
+      "terminal_suppressed": "'ve",
+      "terminal_entropy": 5.4861,
+      "opening_s2": 7.2525,
+      "avg_s2": 5.8468
+    },
+    {
+      "title": "The Instruction Manual",
+      "author": "John Ashbery",
+      "era": "new_york_school",
+      "n_events": 17,
+      "opening_topo": "mixed",
+      "terminal_topo": "semantic_fog",
+      "early_ambush_pct": 60.0,
+      "late_ambush_pct": 16.666666666666668,
+      "ambush_escalation": -43.33333333333333,
+      "terminal_s2": 4.2657,
+      "terminal_token": "wandered",
+      "terminal_suppressed": "widen",
+      "terminal_entropy": 7.6807,
+      "opening_s2": 5.4329,
+      "avg_s2": 4.61314705882353
+    },
+    {
+      "title": "The Garden of Love",
+      "author": "William Blake",
+      "era": "romantic",
+      "n_events": 23,
+      "opening_topo": "ambush",
+      "terminal_topo": "semantic_fog",
+      "early_ambush_pct": 42.857142857142854,
+      "late_ambush_pct": 0.0,
+      "ambush_escalation": -42.857142857142854,
+      "terminal_s2": 2.5032,
+      "terminal_token": "joy",
+      "terminal_suppressed": "feet",
+      "terminal_entropy": 8.6876,
+      "opening_s2": 10.018,
+      "avg_s2": 4.296613043478261
+    },
+    {
+      "title": "The Congo (opening, sanitized excerpt)",
+      "author": "Vachel Lindsay",
+      "era": "modernist",
+      "n_events": 15,
+      "opening_topo": "semantic_fog",
+      "terminal_topo": "ambush",
+      "early_ambush_pct": 0.0,
+      "late_ambush_pct": 40.0,
+      "ambush_escalation": 40.0,
+      "terminal_s2": 18.85,
+      "terminal_token": "lay",
+      "terminal_suppressed": ",",
+      "terminal_entropy": 2.1382,
+      "opening_s2": 2.9179,
+      "avg_s2": 5.19746
+    },
+    {
+      "title": "Psalm 19:1-6 (KJV)",
+      "author": "Anonymous (Hebrew Bible)",
+      "era": "biblical",
+      "n_events": 29,
+      "opening_topo": "semantic_fog",
+      "terminal_topo": "ambush",
+      "early_ambush_pct": 0.0,
+      "late_ambush_pct": 40.0,
+      "ambush_escalation": 40.0,
+      "terminal_s2": 2.9376,
+      "terminal_token": "thereof",
+      "terminal_suppressed": "of",
+      "terminal_entropy": 2.3877,
+      "opening_s2": 3.659,
+      "avg_s2": 4.726420689655173
+    },
+    {
+      "title": "Crossing (excerpt)",
+      "author": "Rae Armantrout",
+      "era": "prose_poetry",
+      "n_events": 22,
+      "opening_topo": "mixed",
+      "terminal_topo": "ambush",
+      "early_ambush_pct": 0.0,
+      "late_ambush_pct": 37.5,
+      "ambush_escalation": 37.5,
+      "terminal_s2": 3.8832,
+      "terminal_token": "and",
+      "terminal_suppressed": ".",
+      "terminal_entropy": 1.7806,
+      "opening_s2": 2.7515,
+      "avg_s2": 3.6938954545454545
+    },
+    {
+      "title": "Of Being Numerous (opening)",
+      "author": "George Oppen",
+      "era": "objectivist",
+      "n_events": 19,
+      "opening_topo": "ambush",
+      "terminal_topo": "semantic_fog",
+      "early_ambush_pct": 50.0,
+      "late_ambush_pct": 14.285714285714286,
+      "ambush_escalation": -35.714285714285715,
+      "terminal_s2": 2.3978,
+      "terminal_token": "given",
+      "terminal_suppressed": "numb",
+      "terminal_entropy": 10.069,
+      "opening_s2": 9.6593,
+      "avg_s2": 7.286621052631578
+    },
+    {
+      "title": "Why I Am Not a Painter",
+      "author": "Frank O'Hara",
+      "era": "new_york_school",
+      "n_events": 16,
+      "opening_topo": "semantic_fog",
+      "terminal_topo": "mixed",
+      "early_ambush_pct": 0.0,
+      "late_ambush_pct": 33.333333333333336,
+      "ambush_escalation": 33.333333333333336,
+      "terminal_s2": 2.716,
+      "terminal_token": "the",
+      "terminal_suppressed": "",
+      "terminal_entropy": 5.6705,
+      "opening_s2": 1.5009,
+      "avg_s2": 4.8280875
+    },
+    {
+      "title": "The Day Lady Died",
+      "author": "Frank O'Hara",
+      "era": "new_york_school",
+      "n_events": 19,
+      "opening_topo": "semantic_fog",
+      "terminal_topo": "semantic_fog",
+      "early_ambush_pct": 33.333333333333336,
+      "late_ambush_pct": 0.0,
+      "ambush_escalation": -33.333333333333336,
+      "terminal_s2": 2.9906,
+      "terminal_token": "feed",
+      "terminal_suppressed": "be",
+      "terminal_entropy": 6.7048,
+      "opening_s2": 7.8169,
+      "avg_s2": 5.2512105263157896
+    },
+    {
+      "title": "Incantation",
+      "author": "Lucille Clifton",
+      "era": "contemporary",
+      "n_events": 7,
+      "opening_topo": "semantic_fog",
+      "terminal_topo": "binary_fork",
+      "early_ambush_pct": 0.0,
+      "late_ambush_pct": 33.333333333333336,
+      "ambush_escalation": 33.333333333333336,
+      "terminal_s2": 2.7801,
+      "terminal_token": "after",
+      "terminal_suppressed": ",",
+      "terminal_entropy": 3.6586,
+      "opening_s2": 4.6418,
+      "avg_s2": 4.601985714285715
+    },
+    {
+      "title": "Harlem",
+      "author": "Langston Hughes",
+      "era": "harlem_renaissance",
+      "n_events": 8,
+      "opening_topo": "semantic_fog",
+      "terminal_topo": "mixed",
+      "early_ambush_pct": 0.0,
+      "late_ambush_pct": 33.333333333333336,
+      "ambush_escalation": 33.333333333333336,
+      "terminal_s2": 1.9677,
+      "terminal_token": "Maybe",
+      "terminal_suppressed": "Or",
+      "terminal_entropy": 6.1424,
+      "opening_s2": 5.9544,
+      "avg_s2": 5.1369
+    },
+    {
+      "title": "Variations on A (excerpt)",
+      "author": "Georges Perec",
+      "era": "oulipo",
+      "n_events": 8,
+      "opening_topo": "mixed",
+      "terminal_topo": "semantic_fog",
+      "early_ambush_pct": 0.0,
+      "late_ambush_pct": 33.333333333333336,
+      "ambush_escalation": 33.333333333333336,
+      "terminal_s2": 6.1049,
+      "terminal_token": "cascade",
+      "terminal_suppressed": "man",
+      "terminal_entropy": 9.0252,
+      "opening_s2": 8.6813,
+      "avg_s2": 5.4799625
+    },
+    {
+      "title": "The Truth the Dead Know (opening)",
+      "author": "Anne Sexton",
+      "era": "confessional",
+      "n_events": 9,
+      "opening_topo": "mixed",
+      "terminal_topo": "semantic_fog",
+      "early_ambush_pct": 0.0,
+      "late_ambush_pct": 33.333333333333336,
+      "ambush_escalation": 33.333333333333336,
+      "terminal_s2": 4.2995,
+      "terminal_token": "brave",
+      "terminal_suppressed": "a",
+      "terminal_entropy": 9.254,
+      "opening_s2": 3.2794,
+      "avg_s2": 2.9402
+    },
+    {
+      "title": "Frankie and Johnny (opening stanzas)",
+      "author": "Traditional (American folk)",
+      "era": "song_lyrics",
+      "n_events": 26,
+      "opening_topo": "semantic_fog",
+      "terminal_topo": "semantic_fog",
+      "early_ambush_pct": 0.0,
+      "late_ambush_pct": 33.333333333333336,
+      "ambush_escalation": 33.333333333333336,
+      "terminal_s2": 4.0477,
+      "terminal_token": "making",
+      "terminal_suppressed": ",",
+      "terminal_entropy": 7.252,
+      "opening_s2": 3.6936,
+      "avg_s2": 5.3585692307692305
+    },
+    {
+      "title": "A Dream Deferred",
+      "author": "Langston Hughes",
+      "era": "harlem_renaissance",
+      "n_events": 8,
+      "opening_topo": "semantic_fog",
+      "terminal_topo": "mixed",
+      "early_ambush_pct": 0.0,
+      "late_ambush_pct": 33.333333333333336,
+      "ambush_escalation": 33.333333333333336,
+      "terminal_s2": 1.9677,
+      "terminal_token": "Maybe",
+      "terminal_suppressed": "Or",
+      "terminal_entropy": 6.1424,
+      "opening_s2": 5.9544,
+      "avg_s2": 5.1369
+    },
+    {
+      "title": "Peony Falling (Buson, translated)",
+      "author": "Yosa Buson",
+      "era": "haiku",
+      "n_events": 7,
+      "opening_topo": "semantic_fog",
+      "terminal_topo": "mixed",
+      "early_ambush_pct": 0.0,
+      "late_ambush_pct": 33.333333333333336,
+      "ambush_escalation": 33.333333333333336,
+      "terminal_s2": 4.5746,
+      "terminal_token": "at",
+      "terminal_suppressed": ",",
+      "terminal_entropy": 6.138,
+      "opening_s2": 4.2101,
+      "avg_s2": 4.426414285714285
+    },
+    {
+      "title": "Self-Evident Truths (Found Poem from Declaration of Independence, 1776)",
+      "author": "Thomas Jefferson (found text)",
+      "era": "found_poetry",
+      "n_events": 8,
+      "opening_topo": "semantic_fog",
+      "terminal_topo": "mixed",
+      "early_ambush_pct": 0.0,
+      "late_ambush_pct": 33.333333333333336,
+      "ambush_escalation": 33.333333333333336,
+      "terminal_s2": 6.1413,
+      "terminal_token": "them",
+      "terminal_suppressed": "the",
+      "terminal_entropy": 4.514,
+      "opening_s2": 5.8277,
+      "avg_s2": 6.7104125
+    },
+    {
+      "title": "Annabel Lee (opening stanzas)",
+      "author": "Edgar Allan Poe",
+      "era": "fixed_form",
+      "n_events": 18,
+      "opening_topo": "semantic_fog",
+      "terminal_topo": "ambush",
+      "early_ambush_pct": 0.0,
+      "late_ambush_pct": 33.333333333333336,
+      "ambush_escalation": 33.333333333333336,
+      "terminal_s2": 9.0978,
+      "terminal_token": "ove",
+      "terminal_suppressed": "ame",
+      "terminal_entropy": 1.4487,
+      "opening_s2": 4.2685,
+      "avg_s2": 4.280094444444445
+    },
+    {
+      "title": "Life Is a Journey (synthetic clich\u00e9)",
+      "author": "Synthetic (research test case)",
+      "era": "cliche_control",
+      "n_events": 16,
+      "opening_topo": "semantic_fog",
+      "terminal_topo": "ambush",
+      "early_ambush_pct": 0.0,
+      "late_ambush_pct": 33.333333333333336,
+      "ambush_escalation": 33.333333333333336,
+      "terminal_s2": 9.4655,
+      "terminal_token": "day",
+      "terminal_suppressed": "way",
+      "terminal_entropy": 0.4755,
+      "opening_s2": 7.3145,
+      "avg_s2": 5.11089375
+    },
+    {
+      "title": "Marriage",
+      "author": "Gregory Corso",
+      "era": "beat",
+      "n_events": 37,
+      "opening_topo": "semantic_fog",
+      "terminal_topo": "semantic_fog",
+      "early_ambush_pct": 33.333333333333336,
+      "late_ambush_pct": 0.0,
+      "ambush_escalation": -33.333333333333336,
+      "terminal_s2": 5.187,
+      "terminal_token": "const",
+      "terminal_suppressed": "night",
+      "terminal_entropy": 9.3516,
+      "opening_s2": 2.6417,
+      "avg_s2": 6.0334378378378375
+    }
+  ]
+}

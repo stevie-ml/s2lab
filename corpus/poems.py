@@ -5388,6 +5388,128 @@ And laughter, learnt of friends; and gentleness,
 In hearts at peace, under an English heaven."""
     },
 
+    # ─── WAR POETRY (additional) ──────────────────────────────────────────
+    # Expanding war_poetry to compare registers: Sassoon's satire,
+    # Rosenberg's trench realism, Komunyakaa's Vietnam, Whitman's Civil War.
+    # Hypothesis: idealism (Brooke) → low S2; horror/satire → high S2 Ambush.
+    {
+        "title": "They",
+        "author": "Siegfried Sassoon",
+        "year": 1917,
+        "era": "war_poetry",
+        "text": """The Bishop tells us: 'When the boys come back
+They will not be the same; for they'll have fought
+In a just cause: they lead the last attack
+On Anti-Christ; their comrades' blood has bought
+New right to breed an honourable race,
+They have challenged Death and dared him face to face.'
+
+'We're none of us the same!' the boys reply.
+'For George lost both his legs; and Bill's stone blind;
+Poor Jim's shot through the lungs and like to die;
+And Bert's gone syphilitic: you'll not find
+A chap who's served that hasn't found some change.'
+And the Bishop said: 'The ways of God are strange!'""",
+    },
+    {
+        "title": "Break of Day in the Trenches",
+        "author": "Isaac Rosenberg",
+        "year": 1916,
+        "era": "war_poetry",
+        "text": """The darkness crumbles away.
+It is the same old druid Time as ever,
+Only a live thing leaps my hand,
+A queer sardonic rat,
+As I pull the parapet's poppy
+To stick behind my ear.
+Droll rat, they would shoot you if they knew
+Your cosmopolitan sympathies.
+Now you have touched this English hand
+You will do the same to a German
+Soon, no doubt, if it be your pleasure
+To cross the sleeping green between.
+It seems you inwardly grin as you pass
+Strong eyes, fine limbs, haughty athletes,
+Less chanced than you for life,
+Bonds to the whims of murder,
+Sprawled in the bowels of the earth,
+The torn fields of France.
+What do you see in our eyes
+At the shrieking iron and flame
+Hurled through still heavens?
+What quaver—what heart aghast?
+Poppies whose roots are in man's veins
+Drop, and are ever dropping;
+But mine in my ear is safe—
+Just a little white with the dust.""",
+    },
+    {
+        "title": "Facing It",
+        "author": "Yusef Komunyakaa",
+        "year": 1988,
+        "era": "war_poetry",
+        "text": """My black face fades,
+hiding inside the black granite.
+I said I wouldn't
+dammit: No tears.
+I'm stone. I'm flesh.
+My clouded reflection eyes me
+like a bird of prey, the profile of night
+slanted against morning. I turn
+this way—the stone lets me go.
+I turn that way—I'm inside
+the Vietnam Veterans Memorial
+again, depending on the light
+to make a difference.
+I go down the 58,022 names,
+half-expecting to find
+my own in letters like smoke.
+I touch the name Andrew Johnson;
+I see the booby trap's white flash.
+Names shimmer on a woman's blouse
+but when she walks away
+the names stay on the wall.
+Brushstrokes flash, a red bird's
+wings cutting across my stare.
+The sky. A plane in the sky.
+A white vet's image floats
+closer to me, then his pale eyes
+look through mine. I'm a window.
+He's lost his right arm
+inside the stone. In the black mirror
+a woman's trying to erase names:
+No, she's brushing a boy's hair.""",
+    },
+    {
+        "title": "Beat! Beat! Drums!",
+        "author": "Walt Whitman",
+        "year": 1861,
+        "era": "war_poetry",
+        "text": """Beat! beat! drums!—blow! bugles! blow!
+Through the windows—through doors—burst like a ruthless force,
+Into the solemn church, and scatter the congregation,
+Into the school where the scholar is studying,
+Leave not the bridegroom quiet—no happiness must he have now with his bride,
+Nor the peaceful farmer any peace, ploughing his field or gathering his grain,
+So fierce you whirr and pound you drums—so shrill you bugles blow.
+
+Beat! beat! drums!—blow! bugles! blow!
+Over the traffic of cities—over the rumble of wheels in the streets;
+Are beds prepared for sleepers at night in the houses? no sleepers must sleep in those beds,
+No bargainers' bargains by day—no brokers or speculators—would they continue?
+Would the talkers be talking? would the singer attempt to sing?
+Would the lawyer rise in the court to state his case before the judge?
+Then rattle quicker, heavier drums—you bugles wilder blow.
+
+Beat! beat! drums!—blow! bugles! blow!
+Make no parley—stop for no expostulation,
+Mind not the timid—mind not the weeper or prayer,
+Mind not the old man beseeching the young man,
+Let not the child's voice be heard, nor the mother's entreaties,
+Make even the trestles to shake the dead where they lie awaiting the hearses,
+So strong you thump O terrible drums—so loud you bugles blow.""",
+    },
+
     # ─── OLD ENGLISH (additional) ──────────────────────────────────────────
     # Beowulf opening in Hall's 1892 public-domain prose translation.
     # Testing: do battle scenes differ from devotional Old English (Caedmon)?
