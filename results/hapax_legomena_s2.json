@@ -1,0 +1,3376 @@
+{
+  "n_poems_analyzed": 500,
+  "global_frequency_tier_summary": {
+    "hapax": {
+      "n_poems": 498,
+      "weighted_mean_s2": 1.7418
+    },
+    "low_repeat_2_3": {
+      "n_poems": 481,
+      "weighted_mean_s2": 0.1997
+    },
+    "mid_repeat_4_9": {
+      "n_poems": 411,
+      "weighted_mean_s2": -0.662
+    },
+    "high_repeat_10plus": {
+      "n_poems": 149,
+      "weighted_mean_s2": -1.0622
+    }
+  },
+  "global_occurrence_decay_summary": {
+    "first_occurrence": {
+      "n_poems": 500,
+      "weighted_mean_s2": 1.507
+    },
+    "second_occurrence": {
+      "n_poems": 485,
+      "weighted_mean_s2": -0.5243
+    },
+    "third_plus_occurrence": {
+      "n_poems": 460,
+      "weighted_mean_s2": -0.8065
+    }
+  },
+  "era_summary": {
+    "double_dactyl": {
+      "n_poems": 5,
+      "hapax_weighted_mean_s2": 3.9345,
+      "repeat_weighted_mean_s2": -0.2411,
+      "hapax_advantage": 4.1756
+    },
+    "social_media_poetry": {
+      "n_poems": 3,
+      "hapax_weighted_mean_s2": 5.8989,
+      "repeat_weighted_mean_s2": 2.1672,
+      "hapax_advantage": 3.7317
+    },
+    "mid_century": {
+      "n_poems": 6,
+      "hapax_weighted_mean_s2": 3.0833,
+      "repeat_weighted_mean_s2": -0.5371,
+      "hapax_advantage": 3.6204
+    },
+    "deep_image": {
+      "n_poems": 1,
+      "hapax_weighted_mean_s2": 1.4315,
+      "repeat_weighted_mean_s2": -2.0352,
+      "hapax_advantage": 3.4667
+    },
+    "confessional": {
+      "n_poems": 8,
+      "hapax_weighted_mean_s2": 1.8834,
+      "repeat_weighted_mean_s2": -1.4023,
+      "hapax_advantage": 3.2856
+    },
+    "korean_modernist": {
+      "n_poems": 1,
+      "hapax_weighted_mean_s2": 2.5576,
+      "repeat_weighted_mean_s2": -0.7058,
+      "hapax_advantage": 3.2634
+    },
+    "imagist": {
+      "n_poems": 8,
+      "hapax_weighted_mean_s2": 1.672,
+      "repeat_weighted_mean_s2": -1.4466,
+      "hapax_advantage": 3.1185
+    },
+    "mystical": {
+      "n_poems": 4,
+      "hapax_weighted_mean_s2": 1.3039,
+      "repeat_weighted_mean_s2": -1.5651,
+      "hapax_advantage": 2.869
+    },
+    "concrete": {
+      "n_poems": 4,
+      "hapax_weighted_mean_s2": 2.6079,
+      "repeat_weighted_mean_s2": -0.2089,
+      "hapax_advantage": 2.8167
+    },
+    "beat": {
+      "n_poems": 8,
+      "hapax_weighted_mean_s2": 3.2922,
+      "repeat_weighted_mean_s2": 0.4763,
+      "hapax_advantage": 2.816
+    },
+    "modernist": {
+      "n_poems": 33,
+      "hapax_weighted_mean_s2": 2.551,
+      "repeat_weighted_mean_s2": -0.2194,
+      "hapax_advantage": 2.7704
+    },
+    "clerihew": {
+      "n_poems": 10,
+      "hapax_weighted_mean_s2": 2.6597,
+      "repeat_weighted_mean_s2": -0.0962,
+      "hapax_advantage": 2.756
+    },
+    "18th_century": {
+      "n_poems": 8,
+      "hapax_weighted_mean_s2": 1.3843,
+      "repeat_weighted_mean_s2": -1.3576,
+      "hapax_advantage": 2.7419
+    },
+    "german_expressionist": {
+      "n_poems": 4,
+      "hapax_weighted_mean_s2": 1.9608,
+      "repeat_weighted_mean_s2": -0.7793,
+      "hapax_advantage": 2.7401
+    },
+    "language": {
+      "n_poems": 6,
+      "hapax_weighted_mean_s2": 1.2262,
+      "repeat_weighted_mean_s2": -1.4267,
+      "hapax_advantage": 2.6529
+    },
+    "riddle_poetry": {
+      "n_poems": 8,
+      "hapax_weighted_mean_s2": 1.2353,
+      "repeat_weighted_mean_s2": -1.3881,
+      "hapax_advantage": 2.6234
+    },
+    "triolet": {
+      "n_poems": 5,
+      "hapax_weighted_mean_s2": 1.8343,
+      "repeat_weighted_mean_s2": -0.7634,
+      "hapax_advantage": 2.5977
+    },
+    "old_english": {
+      "n_poems": 5,
+      "hapax_weighted_mean_s2": 1.3798,
+      "repeat_weighted_mean_s2": -1.1635,
+      "hapax_advantage": 2.5433
+    },
+    "surrealist": {
+      "n_poems": 8,
+      "hapax_weighted_mean_s2": 1.9735,
+      "repeat_weighted_mean_s2": -0.5473,
+      "hapax_advantage": 2.5208
+    },
+    "dramatic_monologue": {
+      "n_poems": 12,
+      "hapax_weighted_mean_s2": 1.6272,
+      "repeat_weighted_mean_s2": -0.89,
+      "hapax_advantage": 2.5172
+    },
+    "limerick": {
+      "n_poems": 10,
+      "hapax_weighted_mean_s2": 1.0911,
+      "repeat_weighted_mean_s2": -1.2569,
+      "hapax_advantage": 2.348
+    },
+    "persian": {
+      "n_poems": 2,
+      "hapax_weighted_mean_s2": 2.2111,
+      "repeat_weighted_mean_s2": -0.134,
+      "hapax_advantage": 2.3451
+    },
+    "early_modern": {
+      "n_poems": 13,
+      "hapax_weighted_mean_s2": 1.7138,
+      "repeat_weighted_mean_s2": -0.6056,
+      "hapax_advantage": 2.3193
+    },
+    "victorian": {
+      "n_poems": 37,
+      "hapax_weighted_mean_s2": 1.9393,
+      "repeat_weighted_mean_s2": -0.3783,
+      "hapax_advantage": 2.3177
+    },
+    "objectivist": {
+      "n_poems": 6,
+      "hapax_weighted_mean_s2": 3.688,
+      "repeat_weighted_mean_s2": 1.4023,
+      "hapax_advantage": 2.2857
+    },
+    "haiku": {
+      "n_poems": 13,
+      "hapax_weighted_mean_s2": 3.4672,
+      "repeat_weighted_mean_s2": 1.1915,
+      "hapax_advantage": 2.2757
+    },
+    "19th_century": {
+      "n_poems": 26,
+      "hapax_weighted_mean_s2": 1.8928,
+      "repeat_weighted_mean_s2": -0.3777,
+      "hapax_advantage": 2.2706
+    },
+    "villanelle": {
+      "n_poems": 3,
+      "hapax_weighted_mean_s2": 2.9725,
+      "repeat_weighted_mean_s2": 0.7357,
+      "hapax_advantage": 2.2369
+    },
+    "procedural": {
+      "n_poems": 8,
+      "hapax_weighted_mean_s2": 1.0362,
+      "repeat_weighted_mean_s2": -1.101,
+      "hapax_advantage": 2.1372
+    },
+    "classical_chinese": {
+      "n_poems": 4,
+      "hapax_weighted_mean_s2": 0.9748,
+      "repeat_weighted_mean_s2": -1.1327,
+      "hapax_advantage": 2.1076
+    },
+    "contemporary": {
+      "n_poems": 25,
+      "hapax_weighted_mean_s2": 1.6471,
+      "repeat_weighted_mean_s2": -0.4329,
+      "hapax_advantage": 2.08
+    },
+    "war_poetry": {
+      "n_poems": 7,
+      "hapax_weighted_mean_s2": 1.3851,
+      "repeat_weighted_mean_s2": -0.6182,
+      "hapax_advantage": 2.0032
+    },
+    "latin_american": {
+      "n_poems": 4,
+      "hapax_weighted_mean_s2": 1.9122,
+      "repeat_weighted_mean_s2": -0.0603,
+      "hapax_advantage": 1.9724
+    },
+    "new_york_school": {
+      "n_poems": 26,
+      "hapax_weighted_mean_s2": 1.1471,
+      "repeat_weighted_mean_s2": -0.8094,
+      "hapax_advantage": 1.9565
+    },
+    "prose_poetry": {
+      "n_poems": 12,
+      "hapax_weighted_mean_s2": 1.1932,
+      "repeat_weighted_mean_s2": -0.7529,
+      "hapax_advantage": 1.9461
+    },
+    "ekphrastic": {
+      "n_poems": 8,
+      "hapax_weighted_mean_s2": 1.3861,
+      "repeat_weighted_mean_s2": -0.4621,
+      "hapax_advantage": 1.8482
+    },
+    "rondeau": {
+      "n_poems": 1,
+      "hapax_weighted_mean_s2": 1.8995,
+      "repeat_weighted_mean_s2": 0.0638,
+      "hapax_advantage": 1.8357
+    },
+    "oulipo": {
+      "n_poems": 13,
+      "hapax_weighted_mean_s2": 1.6353,
+      "repeat_weighted_mean_s2": -0.1817,
+      "hapax_advantage": 1.817
+    },
+    "ghazal": {
+      "n_poems": 8,
+      "hapax_weighted_mean_s2": 2.0392,
+      "repeat_weighted_mean_s2": 0.2721,
+      "hapax_advantage": 1.7671
+    },
+    "biblical": {
+      "n_poems": 8,
+      "hapax_weighted_mean_s2": 0.9864,
+      "repeat_weighted_mean_s2": -0.7715,
+      "hapax_advantage": 1.7579
+    },
+    "ballad": {
+      "n_poems": 6,
+      "hapax_weighted_mean_s2": 2.5333,
+      "repeat_weighted_mean_s2": 0.8011,
+      "hapax_advantage": 1.7321
+    },
+    "nonsense": {
+      "n_poems": 2,
+      "hapax_weighted_mean_s2": 2.1935,
+      "repeat_weighted_mean_s2": 0.4841,
+      "hapax_advantage": 1.7094
+    },
+    "found_poetry": {
+      "n_poems": 9,
+      "hapax_weighted_mean_s2": 0.9502,
+      "repeat_weighted_mean_s2": -0.6903,
+      "hapax_advantage": 1.6404
+    },
+    "elegy": {
+      "n_poems": 8,
+      "hapax_weighted_mean_s2": 1.4718,
+      "repeat_weighted_mean_s2": -0.1393,
+      "hapax_advantage": 1.6111
+    },
+    "fixed_form": {
+      "n_poems": 8,
+      "hapax_weighted_mean_s2": 2.0024,
+      "repeat_weighted_mean_s2": 0.4965,
+      "hapax_advantage": 1.5059
+    },
+    "pantoum": {
+      "n_poems": 2,
+      "hapax_weighted_mean_s2": 1.3147,
+      "repeat_weighted_mean_s2": -0.1478,
+      "hapax_advantage": 1.4625
+    },
+    "plague_poetry": {
+      "n_poems": 5,
+      "hapax_weighted_mean_s2": 2.2977,
+      "repeat_weighted_mean_s2": 0.8738,
+      "hapax_advantage": 1.4239
+    },
+    "control": {
+      "n_poems": 4,
+      "hapax_weighted_mean_s2": -1.6031,
+      "repeat_weighted_mean_s2": -2.995,
+      "hapax_advantage": 1.392
+    },
+    "song_lyrics": {
+      "n_poems": 3,
+      "hapax_weighted_mean_s2": 1.4821,
+      "repeat_weighted_mean_s2": 0.0905,
+      "hapax_advantage": 1.3915
+    },
+    "ancient": {
+      "n_poems": 4,
+      "hapax_weighted_mean_s2": 1.1128,
+      "repeat_weighted_mean_s2": -0.2217,
+      "hapax_advantage": 1.3346
+    },
+    "postcolonial": {
+      "n_poems": 6,
+      "hapax_weighted_mean_s2": 1.9873,
+      "repeat_weighted_mean_s2": 0.6712,
+      "hapax_advantage": 1.3161
+    },
+    "metaphysical": {
+      "n_poems": 8,
+      "hapax_weighted_mean_s2": 1.1157,
+      "repeat_weighted_mean_s2": -0.1797,
+      "hapax_advantage": 1.2954
+    },
+    "protest_political": {
+      "n_poems": 2,
+      "hapax_weighted_mean_s2": 1.4116,
+      "repeat_weighted_mean_s2": 0.1375,
+      "hapax_advantage": 1.2741
+    },
+    "spoken_word": {
+      "n_poems": 3,
+      "hapax_weighted_mean_s2": 0.8573,
+      "repeat_weighted_mean_s2": -0.3307,
+      "hapax_advantage": 1.188
+    },
+    "romantic": {
+      "n_poems": 25,
+      "hapax_weighted_mean_s2": 1.466,
+      "repeat_weighted_mean_s2": 0.298,
+      "hapax_advantage": 1.168
+    },
+    "nursery_rhyme": {
+      "n_poems": 1,
+      "hapax_weighted_mean_s2": 1.1002,
+      "repeat_weighted_mean_s2": 0.0575,
+      "hapax_advantage": 1.0427
+    },
+    "black_arts": {
+      "n_poems": 2,
+      "hapax_weighted_mean_s2": 2.5291,
+      "repeat_weighted_mean_s2": 1.6668,
+      "hapax_advantage": 0.8622
+    },
+    "cliche_control": {
+      "n_poems": 4,
+      "hapax_weighted_mean_s2": 0.4567,
+      "repeat_weighted_mean_s2": -0.3843,
+      "hapax_advantage": 0.841
+    },
+    "parody_original": {
+      "n_poems": 3,
+      "hapax_weighted_mean_s2": 1.8297,
+      "repeat_weighted_mean_s2": 0.998,
+      "hapax_advantage": 0.8317
+    },
+    "harlem_renaissance": {
+      "n_poems": 8,
+      "hapax_weighted_mean_s2": 1.2353,
+      "repeat_weighted_mean_s2": 0.5265,
+      "hapax_advantage": 0.7089
+    },
+    "parody": {
+      "n_poems": 4,
+      "hapax_weighted_mean_s2": 1.8459,
+      "repeat_weighted_mean_s2": 1.4126,
+      "hapax_advantage": 0.4333
+    },
+    "japanese_classical": {
+      "n_poems": 2,
+      "hapax_weighted_mean_s2": -0.5491,
+      "repeat_weighted_mean_s2": 0.5444,
+      "hapax_advantage": -1.0936
+    }
+  },
+  "hapax_ratio_vs_poem_mean_s2_pearson_r": 0.1339,
+  "top20_poems_hapax_advantage": [
+    {
+      "title": "We Real Cool",
+      "author": "Gwendolyn Brooks",
+      "era": "mid_century",
+      "hapax_mean_s2": 8.4197,
+      "repeat_mean_s2": -3.1581,
+      "advantage": 11.5778,
+      "hapax_ratio": 0.7407
+    },
+    {
+      "title": "We Real Cool",
+      "author": "Gwendolyn Brooks",
+      "era": "mid_century",
+      "hapax_mean_s2": 8.4197,
+      "repeat_mean_s2": -3.1581,
+      "advantage": 11.5778,
+      "hapax_ratio": 0.7407
+    },
+    {
+      "title": "Instagram Poem 1 (minimalist, contemporary)",
+      "author": "Synthetic (Instagram poetry style)",
+      "era": "social_media_poetry",
+      "hapax_mean_s2": 12.6031,
+      "repeat_mean_s2": 1.5673,
+      "advantage": 11.0358,
+      "hapax_ratio": 0.6364
+    },
+    {
+      "title": "Three Haiku (Issa, translated)",
+      "author": "Kobayashi Issa",
+      "era": "haiku",
+      "hapax_mean_s2": 8.1068,
+      "repeat_mean_s2": -0.4532,
+      "advantage": 8.56,
+      "hapax_ratio": 0.5429
+    },
+    {
+      "title": "Tell all the truth but tell it slant",
+      "author": "Emily Dickinson",
+      "era": "19th_century",
+      "hapax_mean_s2": 2.8264,
+      "repeat_mean_s2": -4.6532,
+      "advantage": 7.4796,
+      "hapax_ratio": 0.8444
+    },
+    {
+      "title": "Howl (opening)",
+      "author": "Allen Ginsberg",
+      "era": "beat",
+      "hapax_mean_s2": 3.1129,
+      "repeat_mean_s2": -3.8277,
+      "advantage": 6.9406,
+      "hapax_ratio": 0.8125
+    },
+    {
+      "title": "William Carlos Williams (Double Dactyl)",
+      "author": "Synthetic (double dactyl test case)",
+      "era": "double_dactyl",
+      "hapax_mean_s2": 5.7999,
+      "repeat_mean_s2": -1.0816,
+      "advantage": 6.8814,
+      "hapax_ratio": 0.697
+    },
+    {
+      "title": "A Route of Evanescence",
+      "author": "Emily Dickinson",
+      "era": "19th_century",
+      "hapax_mean_s2": 2.6191,
+      "repeat_mean_s2": -4.0109,
+      "advantage": 6.63,
+      "hapax_ratio": 0.8095
+    },
+    {
+      "title": "Diamond Concrete Poem (shape poem)",
+      "author": "Synthetic (concrete poetry test)",
+      "era": "concrete",
+      "hapax_mean_s2": 7.4007,
+      "repeat_mean_s2": 0.7874,
+      "advantage": 6.6132,
+      "hapax_ratio": 0.375
+    },
+    {
+      "title": "My Life by Water",
+      "author": "Lorine Niedecker",
+      "era": "objectivist",
+      "hapax_mean_s2": 7.3974,
+      "repeat_mean_s2": 0.886,
+      "advantage": 6.5113,
+      "hapax_ratio": 0.7761
+    },
+    {
+      "title": "There's a certain Slant of light",
+      "author": "Emily Dickinson",
+      "era": "19th_century",
+      "hapax_mean_s2": 5.3289,
+      "repeat_mean_s2": -0.8961,
+      "advantage": 6.2251,
+      "hapax_ratio": 0.6824
+    },
+    {
+      "title": "No Sky (Shiki, translated)",
+      "author": "Masaoka Shiki",
+      "era": "haiku",
+      "hapax_mean_s2": 4.3012,
+      "repeat_mean_s2": -1.5545,
+      "advantage": 5.8557,
+      "hapax_ratio": 0.7143
+    },
+    {
+      "title": "I Know a Man",
+      "author": "Robert Creeley",
+      "era": "beat",
+      "hapax_mean_s2": 6.1292,
+      "repeat_mean_s2": 0.5194,
+      "advantage": 5.6098,
+      "hapax_ratio": 0.8182
+    },
+    {
+      "title": "Triad",
+      "author": "Adelaide Crapsey",
+      "era": "imagist",
+      "hapax_mean_s2": 1.942,
+      "repeat_mean_s2": -3.6112,
+      "advantage": 5.5532,
+      "hapax_ratio": 0.7
+    },
+    {
+      "title": "Recipe (Synthetic procedural test case I)",
+      "author": "Synthetic (procedural test case)",
+      "era": "procedural",
+      "hapax_mean_s2": 1.4353,
+      "repeat_mean_s2": -4.0389,
+      "advantage": 5.4743,
+      "hapax_ratio": 0.9
+    },
+    {
+      "title": "Eunoia: Chapter E (excerpt)",
+      "author": "Christian B\u00f6k",
+      "era": "oulipo",
+      "hapax_mean_s2": 4.8723,
+      "repeat_mean_s2": -0.5348,
+      "advantage": 5.4071,
+      "hapax_ratio": 0.7042
+    },
+    {
+      "title": "Above the Dock",
+      "author": "T.E. Hulme",
+      "era": "imagist",
+      "hapax_mean_s2": 1.8367,
+      "repeat_mean_s2": -3.3579,
+      "advantage": 5.1946,
+      "hapax_ratio": 0.7879
+    },
+    {
+      "title": "Oread",
+      "author": "H.D. (Hilda Doolittle)",
+      "era": "modernist",
+      "hapax_mean_s2": 3.5468,
+      "repeat_mean_s2": -1.6115,
+      "advantage": 5.1583,
+      "hapax_ratio": 0.6129
+    },
+    {
+      "title": "Sunday Morning (stanza 1)",
+      "author": "Wallace Stevens",
+      "era": "modernist",
+      "hapax_mean_s2": 1.5592,
+      "repeat_mean_s2": -3.537,
+      "advantage": 5.0963,
+      "hapax_ratio": 0.6818
+    },
+    {
+      "title": "A Flea and a Fly in a Flue",
+      "author": "Anonymous",
+      "era": "limerick",
+      "hapax_mean_s2": 3.4453,
+      "repeat_mean_s2": -1.5386,
+      "advantage": 4.9839,
+      "hapax_ratio": 0.2439
+    }
+  ],
+  "bottom20_poems_hapax_advantage": [
+    {
+      "title": "The Tyger (complete)",
+      "author": "William Blake",
+      "era": "romantic",
+      "hapax_mean_s2": 1.342,
+      "repeat_mean_s2": 2.0732,
+      "advantage": -0.7312,
+      "hapax_ratio": 0.3355
+    },
+    {
+      "title": "Theocritus: A Villanelle (opening quatrains)",
+      "author": "Oscar Wilde",
+      "era": "fixed_form",
+      "hapax_mean_s2": 1.5368,
+      "repeat_mean_s2": 2.3484,
+      "advantage": -0.8116,
+      "hapax_ratio": 0.525
+    },
+    {
+      "title": "Dover Beach (closing stanzas)",
+      "author": "Matthew Arnold",
+      "era": "victorian",
+      "hapax_mean_s2": 0.1315,
+      "repeat_mean_s2": 1.087,
+      "advantage": -0.9555,
+      "hapax_ratio": 0.6417
+    },
+    {
+      "title": "Tanka on longing (Ki no Tsurayuki, literal trans.)",
+      "author": "Ki no Tsurayuki",
+      "era": "japanese_classical",
+      "hapax_mean_s2": -0.4627,
+      "repeat_mean_s2": 0.5444,
+      "advantage": -1.0071,
+      "hapax_ratio": 0.6923
+    },
+    {
+      "title": "N+7: Death Poem (N+7 variant of Dickinson)",
+      "author": "Synthetic (OuLiPo N+7 of Dickinson)",
+      "era": "oulipo",
+      "hapax_mean_s2": 1.4869,
+      "repeat_mean_s2": 2.5434,
+      "advantage": -1.0565,
+      "hapax_ratio": 0.7447
+    },
+    {
+      "title": "My Heart Burns for You (synthetic clich\u00e9)",
+      "author": "Synthetic (research test case)",
+      "era": "cliche_control",
+      "hapax_mean_s2": 0.1683,
+      "repeat_mean_s2": 1.3786,
+      "advantage": -1.2103,
+      "hapax_ratio": 0.4405
+    },
+    {
+      "title": "Break, Break, Break",
+      "author": "Alfred, Lord Tennyson",
+      "era": "victorian",
+      "hapax_mean_s2": 0.4568,
+      "repeat_mean_s2": 1.6778,
+      "advantage": -1.221,
+      "hapax_ratio": 0.4336
+    },
+    {
+      "title": "Lady Lazarus (opening)",
+      "author": "Sylvia Plath",
+      "era": "confessional",
+      "hapax_mean_s2": 2.7894,
+      "repeat_mean_s2": 4.2919,
+      "advantage": -1.5025,
+      "hapax_ratio": 0.7805
+    },
+    {
+      "title": "Buffalo Bill 's",
+      "author": "E.E. Cummings",
+      "era": "modernist",
+      "hapax_mean_s2": 2.5956,
+      "repeat_mean_s2": 4.1484,
+      "advantage": -1.5529,
+      "hapax_ratio": 0.8545
+    },
+    {
+      "title": "To a Mouse (closing stanzas)",
+      "author": "Robert Burns",
+      "era": "romantic",
+      "hapax_mean_s2": 1.6326,
+      "repeat_mean_s2": 3.294,
+      "advantage": -1.6614,
+      "hapax_ratio": 0.7326
+    },
+    {
+      "title": "Cicadas (Bash\u014d, translated)",
+      "author": "Matsuo Bash\u014d",
+      "era": "haiku",
+      "hapax_mean_s2": 1.8759,
+      "repeat_mean_s2": 3.7663,
+      "advantage": -1.8904,
+      "hapax_ratio": 0.7692
+    },
+    {
+      "title": "On the Uncertainty Principle",
+      "author": "Synthetic (scientific register test case)",
+      "era": "contemporary",
+      "hapax_mean_s2": 1.8401,
+      "repeat_mean_s2": 3.8859,
+      "advantage": -2.0457,
+      "hapax_ratio": 0.5833
+    },
+    {
+      "title": "What Is Poetry",
+      "author": "John Ashbery",
+      "era": "new_york_school",
+      "hapax_mean_s2": 1.4424,
+      "repeat_mean_s2": 3.9082,
+      "advantage": -2.4658,
+      "hapax_ratio": 0.7843
+    },
+    {
+      "title": "There Was an Old Man of the Coast",
+      "author": "Edward Lear",
+      "era": "limerick",
+      "hapax_mean_s2": -0.0654,
+      "repeat_mean_s2": 3.0957,
+      "advantage": -3.1612,
+      "hapax_ratio": 0.8788
+    },
+    {
+      "title": "a list of the delusions of the insane (excerpt)",
+      "author": "David Antin",
+      "era": "prose_poetry",
+      "hapax_mean_s2": 0.147,
+      "repeat_mean_s2": 3.605,
+      "advantage": -3.458,
+      "hapax_ratio": 0.4059
+    },
+    {
+      "title": "Three Haiku (Basho, translated)",
+      "author": "Matsuo Basho",
+      "era": "haiku",
+      "hapax_mean_s2": 3.0549,
+      "repeat_mean_s2": 6.6622,
+      "advantage": -3.6073,
+      "hapax_ratio": 0.725
+    },
+    {
+      "title": "Postcard from Kashmir",
+      "author": "Agha Shahid Ali",
+      "era": "postcolonial",
+      "hapax_mean_s2": 0.8145,
+      "repeat_mean_s2": 5.3311,
+      "advantage": -4.5167,
+      "hapax_ratio": 0.6316
+    },
+    {
+      "title": "Harlem",
+      "author": "Langston Hughes",
+      "era": "harlem_renaissance",
+      "hapax_mean_s2": 0.0962,
+      "repeat_mean_s2": 5.7477,
+      "advantage": -5.6516,
+      "hapax_ratio": 0.6
+    },
+    {
+      "title": "A Dream Deferred",
+      "author": "Langston Hughes",
+      "era": "harlem_renaissance",
+      "hapax_mean_s2": 0.0962,
+      "repeat_mean_s2": 5.7477,
+      "advantage": -5.6516,
+      "hapax_ratio": 0.6
+    },
+    {
+      "title": "Fog",
+      "author": "Carl Sandburg",
+      "era": "modernist",
+      "hapax_mean_s2": 3.8557,
+      "repeat_mean_s2": 12.7888,
+      "advantage": -8.9331,
+      "hapax_ratio": 0.7619
+    }
+  ],
+  "per_poem_results": [
+    {
+      "title": "I Wandered Lonely as a Cloud",
+      "author": "William Wordsworth",
+      "era": "romantic",
+      "year": 1807,
+      "n_clean_tokens": 46,
+      "hapax_ratio": 0.7826,
+      "freq_tiers": {
+        "hapax_n": 36,
+        "hapax_mean_s2": 0.6005250000000001,
+        "low_rep_n": 10,
+        "low_rep_mean_s2": -2.3748299999999998,
+        "mid_rep_n": 0,
+        "mid_rep_mean_s2": null,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 40,
+        "occ1_mean_s2": 0.3115200000000001,
+        "occ2_n": 4,
+        "occ2_mean_s2": -2.7125,
+        "occ3plus_n": 2,
+        "occ3plus_mean_s2": -1.8700999999999999
+      }
+    },
+    {
+      "title": "Ode to a Nightingale (stanza 1)",
+      "author": "John Keats",
+      "era": "romantic",
+      "year": 1819,
+      "n_clean_tokens": 92,
+      "hapax_ratio": 0.7717,
+      "freq_tiers": {
+        "hapax_n": 71,
+        "hapax_mean_s2": 0.6550774647887324,
+        "low_rep_n": 16,
+        "low_rep_mean_s2": -2.1015375,
+        "mid_rep_n": 5,
+        "mid_rep_mean_s2": -1.26358,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 79,
+        "occ1_mean_s2": 0.5216278481012658,
+        "occ2_n": 8,
+        "occ2_mean_s2": -2.4794,
+        "occ3plus_n": 5,
+        "occ3plus_mean_s2": -2.96108
+      }
+    },
+    {
+      "title": "Because I could not stop for Death",
+      "author": "Emily Dickinson",
+      "era": "19th_century",
+      "year": 1863,
+      "n_clean_tokens": 44,
+      "hapax_ratio": 0.7273,
+      "freq_tiers": {
+        "hapax_n": 32,
+        "hapax_mean_s2": 1.309978125,
+        "low_rep_n": 12,
+        "low_rep_mean_s2": 0.7281416666666666,
+        "mid_rep_n": 0,
+        "mid_rep_mean_s2": null,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 37,
+        "occ1_mean_s2": 1.665835135135135,
+        "occ2_n": 5,
+        "occ2_mean_s2": -2.2999,
+        "occ3plus_n": 2,
+        "occ3plus_mean_s2": 0.2603
+      }
+    },
+    {
+      "title": "I felt a Funeral, in my Brain",
+      "author": "Emily Dickinson",
+      "era": "19th_century",
+      "year": 1861,
+      "n_clean_tokens": 49,
+      "hapax_ratio": 0.5714,
+      "freq_tiers": {
+        "hapax_n": 28,
+        "hapax_mean_s2": 1.3273892857142855,
+        "low_rep_n": 21,
+        "low_rep_mean_s2": 1.4861761904761905,
+        "mid_rep_n": 0,
+        "mid_rep_mean_s2": null,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 38,
+        "occ1_mean_s2": 1.3358131578947368,
+        "occ2_n": 10,
+        "occ2_mean_s2": 2.2739900000000004,
+        "occ3plus_n": 1,
+        "occ3plus_mean_s2": -5.1242
+      }
+    },
+    {
+      "title": "Song of Myself (section 1)",
+      "author": "Walt Whitman",
+      "era": "19th_century",
+      "year": 1855,
+      "n_clean_tokens": 44,
+      "hapax_ratio": 0.5227,
+      "freq_tiers": {
+        "hapax_n": 23,
+        "hapax_mean_s2": 2.4358304347826087,
+        "low_rep_n": 17,
+        "low_rep_mean_s2": 1.948,
+        "mid_rep_n": 4,
+        "mid_rep_mean_s2": 1.91505,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 32,
+        "occ1_mean_s2": 2.328878125,
+        "occ2_n": 9,
+        "occ2_mean_s2": 0.6848777777777777,
+        "occ3plus_n": 3,
+        "occ3plus_mean_s2": 5.3707666666666665
+      }
+    },
+    {
+      "title": "Dover Beach",
+      "author": "Matthew Arnold",
+      "era": "19th_century",
+      "year": 1867,
+      "n_clean_tokens": 53,
+      "hapax_ratio": 0.6792,
+      "freq_tiers": {
+        "hapax_n": 36,
+        "hapax_mean_s2": 0.9254555555555555,
+        "low_rep_n": 4,
+        "low_rep_mean_s2": -0.7941999999999999,
+        "mid_rep_n": 13,
+        "mid_rep_mean_s2": -1.7089615384615384,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 40,
+        "occ1_mean_s2": 0.9477924999999999,
+        "occ2_n": 4,
+        "occ2_mean_s2": -2.329075,
+        "occ3plus_n": 9,
+        "occ3plus_mean_s2": -2.2969222222222223
+      }
+    },
+    {
+      "title": "Ozymandias",
+      "author": "Percy Bysshe Shelley",
+      "era": "romantic",
+      "year": 1818,
+      "n_clean_tokens": 123,
+      "hapax_ratio": 0.6911,
+      "freq_tiers": {
+        "hapax_n": 85,
+        "hapax_mean_s2": 1.776398823529412,
+        "low_rep_n": 10,
+        "low_rep_mean_s2": -0.7439600000000001,
+        "mid_rep_n": 28,
+        "mid_rep_mean_s2": -3.050475,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 95,
+        "occ1_mean_s2": 1.4295926315789473,
+        "occ2_n": 10,
+        "occ2_mean_s2": -1.389,
+        "occ3plus_n": 18,
+        "occ3plus_mean_s2": -3.54335
+      }
+    },
+    {
+      "title": "The Love Song of J. Alfred Prufrock (opening)",
+      "author": "T.S. Eliot",
+      "era": "modernist",
+      "year": 1915,
+      "n_clean_tokens": 55,
+      "hapax_ratio": 0.7636,
+      "freq_tiers": {
+        "hapax_n": 42,
+        "hapax_mean_s2": 1.0036595238095238,
+        "low_rep_n": 13,
+        "low_rep_mean_s2": -3.034446153846154,
+        "mid_rep_n": 0,
+        "mid_rep_mean_s2": null,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 48,
+        "occ1_mean_s2": 0.5441291666666667,
+        "occ2_n": 6,
+        "occ2_mean_s2": -3.5585500000000003,
+        "occ3plus_n": 1,
+        "occ3plus_mean_s2": -2.061
+      }
+    },
+    {
+      "title": "The Waste Land (opening)",
+      "author": "T.S. Eliot",
+      "era": "modernist",
+      "year": 1922,
+      "n_clean_tokens": 45,
+      "hapax_ratio": 0.9111,
+      "freq_tiers": {
+        "hapax_n": 41,
+        "hapax_mean_s2": 1.0402048780487805,
+        "low_rep_n": 4,
+        "low_rep_mean_s2": -3.759875,
+        "mid_rep_n": 0,
+        "mid_rep_mean_s2": null,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 43,
+        "occ1_mean_s2": 0.8464883720930232,
+        "occ2_n": 2,
+        "occ2_mean_s2": -4.3950499999999995,
+        "occ3plus_n": 0,
+        "occ3plus_mean_s2": null
+      }
+    },
+    {
+      "title": "In a Station of the Metro",
+      "author": "Ezra Pound",
+      "era": "modernist",
+      "year": 1913,
+      "n_clean_tokens": 16,
+      "hapax_ratio": 1.0,
+      "freq_tiers": {
+        "hapax_n": 16,
+        "hapax_mean_s2": 0.6776437499999999,
+        "low_rep_n": 0,
+        "low_rep_mean_s2": null,
+        "mid_rep_n": 0,
+        "mid_rep_mean_s2": null,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 16,
+        "occ1_mean_s2": 0.6776437499999999,
+        "occ2_n": 0,
+        "occ2_mean_s2": null,
+        "occ3plus_n": 0,
+        "occ3plus_mean_s2": null
+      }
+    },
+    {
+      "title": "The Red Wheelbarrow",
+      "author": "William Carlos Williams",
+      "era": "modernist",
+      "year": 1923,
+      "n_clean_tokens": 20,
+      "hapax_ratio": 1.0,
+      "freq_tiers": {
+        "hapax_n": 20,
+        "hapax_mean_s2": 5.7873399999999995,
+        "low_rep_n": 0,
+        "low_rep_mean_s2": null,
+        "mid_rep_n": 0,
+        "mid_rep_mean_s2": null,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 20,
+        "occ1_mean_s2": 5.7873399999999995,
+        "occ2_n": 0,
+        "occ2_mean_s2": null,
+        "occ3plus_n": 0,
+        "occ3plus_mean_s2": null
+      }
+    },
+    {
+      "title": "Anecdote of the Jar",
+      "author": "Wallace Stevens",
+      "era": "modernist",
+      "year": 1919,
+      "n_clean_tokens": 51,
+      "hapax_ratio": 0.4314,
+      "freq_tiers": {
+        "hapax_n": 22,
+        "hapax_mean_s2": 2.2497045454545455,
+        "low_rep_n": 21,
+        "low_rep_mean_s2": -0.6773857142857143,
+        "mid_rep_n": 8,
+        "mid_rep_mean_s2": 5.7303749999999996,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 33,
+        "occ1_mean_s2": 1.8491333333333333,
+        "occ2_n": 11,
+        "occ2_mean_s2": 0.6517636363636365,
+        "occ3plus_n": 7,
+        "occ3plus_mean_s2": 1.8457999999999999
+      }
+    },
+    {
+      "title": "The Emperor of Ice-Cream",
+      "author": "Wallace Stevens",
+      "era": "modernist",
+      "year": 1922,
+      "n_clean_tokens": 80,
+      "hapax_ratio": 0.4375,
+      "freq_tiers": {
+        "hapax_n": 35,
+        "hapax_mean_s2": 1.9744685714285715,
+        "low_rep_n": 20,
+        "low_rep_mean_s2": -1.5688900000000001,
+        "mid_rep_n": 25,
+        "mid_rep_mean_s2": 0.4961759999999999,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 49,
+        "occ1_mean_s2": 1.6444877551020407,
+        "occ2_n": 14,
+        "occ2_mean_s2": -2.4412714285714285,
+        "occ3plus_n": 17,
+        "occ3plus_mean_s2": 0.2194647058823528
+      }
+    },
+    {
+      "title": "Sunday Morning (stanza 1)",
+      "author": "Wallace Stevens",
+      "era": "modernist",
+      "year": 1915,
+      "n_clean_tokens": 66,
+      "hapax_ratio": 0.6818,
+      "freq_tiers": {
+        "hapax_n": 45,
+        "hapax_mean_s2": 1.5592066666666666,
+        "low_rep_n": 4,
+        "low_rep_mean_s2": -1.544375,
+        "mid_rep_n": 17,
+        "mid_rep_mean_s2": -4.005911764705882,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 51,
+        "occ1_mean_s2": 0.9744176470588236,
+        "occ2_n": 6,
+        "occ2_mean_s2": -4.179033333333333,
+        "occ3plus_n": 9,
+        "occ3plus_mean_s2": -3.1927555555555553
+      }
+    },
+    {
+      "title": "Howl (opening)",
+      "author": "Allen Ginsberg",
+      "era": "beat",
+      "year": 1956,
+      "n_clean_tokens": 48,
+      "hapax_ratio": 0.8125,
+      "freq_tiers": {
+        "hapax_n": 39,
+        "hapax_mean_s2": 3.1128692307692307,
+        "low_rep_n": 4,
+        "low_rep_mean_s2": -2.38165,
+        "mid_rep_n": 5,
+        "mid_rep_mean_s2": -4.98456,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 42,
+        "occ1_mean_s2": 2.6711071428571427,
+        "occ2_n": 3,
+        "occ2_mean_s2": -3.2403666666666666,
+        "occ3plus_n": 3,
+        "occ3plus_mean_s2": -5.170966666666667
+      }
+    },
+    {
+      "title": "Daddy (opening)",
+      "author": "Sylvia Plath",
+      "era": "confessional",
+      "year": 1962,
+      "n_clean_tokens": 70,
+      "hapax_ratio": 0.6714,
+      "freq_tiers": {
+        "hapax_n": 47,
+        "hapax_mean_s2": 2.8937382978723405,
+        "low_rep_n": 19,
+        "low_rep_mean_s2": -1.6495842105263159,
+        "mid_rep_n": 4,
+        "mid_rep_mean_s2": -2.5725499999999997,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 56,
+        "occ1_mean_s2": 1.869182142857143,
+        "occ2_n": 9,
+        "occ2_mean_s2": -2.2335666666666665,
+        "occ3plus_n": 5,
+        "occ3plus_mean_s2": 1.96026
+      }
+    },
+    {
+      "title": "Lady Lazarus (opening)",
+      "author": "Sylvia Plath",
+      "era": "confessional",
+      "year": 1962,
+      "n_clean_tokens": 41,
+      "hapax_ratio": 0.7805,
+      "freq_tiers": {
+        "hapax_n": 32,
+        "hapax_mean_s2": 2.789409375,
+        "low_rep_n": 5,
+        "low_rep_mean_s2": 10.70146,
+        "mid_rep_n": 4,
+        "mid_rep_mean_s2": -3.71995,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 35,
+        "occ1_mean_s2": 2.4658228571428573,
+        "occ2_n": 3,
+        "occ2_mean_s2": 7.667633333333333,
+        "occ3plus_n": 3,
+        "occ3plus_mean_s2": 6.193966666666667
+      }
+    },
+    {
+      "title": "One Art",
+      "author": "Elizabeth Bishop",
+      "era": "mid_century",
+      "year": 1976,
+      "n_clean_tokens": 51,
+      "hapax_ratio": 0.5294,
+      "freq_tiers": {
+        "hapax_n": 27,
+        "hapax_mean_s2": 2.830522222222222,
+        "low_rep_n": 20,
+        "low_rep_mean_s2": -0.2632749999999999,
+        "mid_rep_n": 4,
+        "mid_rep_mean_s2": 3.3789250000000006,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 37,
+        "occ1_mean_s2": 1.600881081081081,
+        "occ2_n": 10,
+        "occ2_mean_s2": 0.4659200000000001,
+        "occ3plus_n": 4,
+        "occ3plus_mean_s2": 5.195625000000001
+      }
+    },
+    {
+      "title": "A Supermarket in California",
+      "author": "Allen Ginsberg",
+      "era": "beat",
+      "year": 1955,
+      "n_clean_tokens": 81,
+      "hapax_ratio": 0.642,
+      "freq_tiers": {
+        "hapax_n": 52,
+        "hapax_mean_s2": 2.292117307692308,
+        "low_rep_n": 23,
+        "low_rep_mean_s2": -0.2749695652173913,
+        "mid_rep_n": 6,
+        "mid_rep_mean_s2": -4.4248666666666665,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 63,
+        "occ1_mean_s2": 2.0966761904761904,
+        "occ2_n": 11,
+        "occ2_mean_s2": -1.4477272727272728,
+        "occ3plus_n": 7,
+        "occ3plus_mean_s2": -4.264142857142857
+      }
+    },
+    {
+      "title": "Self-Portrait in a Convex Mirror (opening)",
+      "author": "John Ashbery",
+      "era": "new_york_school",
+      "year": 1975,
+      "n_clean_tokens": 61,
+      "hapax_ratio": 0.7541,
+      "freq_tiers": {
+        "hapax_n": 46,
+        "hapax_mean_s2": 1.2727434782608695,
+        "low_rep_n": 9,
+        "low_rep_mean_s2": -1.2090666666666667,
+        "mid_rep_n": 6,
+        "mid_rep_mean_s2": -4.618533333333334,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 51,
+        "occ1_mean_s2": 1.0028254901960785,
+        "occ2_n": 5,
+        "occ2_mean_s2": -3.2409399999999997,
+        "occ3plus_n": 5,
+        "occ3plus_mean_s2": -2.9972
+      }
+    },
+    {
+      "title": "Some Trees",
+      "author": "John Ashbery",
+      "era": "new_york_school",
+      "year": 1956,
+      "n_clean_tokens": 33,
+      "hapax_ratio": 0.5758,
+      "freq_tiers": {
+        "hapax_n": 19,
+        "hapax_mean_s2": 0.7291684210526317,
+        "low_rep_n": 10,
+        "low_rep_mean_s2": -0.99726,
+        "mid_rep_n": 4,
+        "mid_rep_mean_s2": -2.844725,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 24,
+        "occ1_mean_s2": 0.6041125,
+        "occ2_n": 5,
+        "occ2_mean_s2": -2.90932,
+        "occ3plus_n": 4,
+        "occ3plus_mean_s2": -1.8623500000000002
+      }
+    },
+    {
+      "title": "The Painter",
+      "author": "John Ashbery",
+      "era": "new_york_school",
+      "year": 1956,
+      "n_clean_tokens": 56,
+      "hapax_ratio": 0.6786,
+      "freq_tiers": {
+        "hapax_n": 38,
+        "hapax_mean_s2": 1.1668394736842105,
+        "low_rep_n": 9,
+        "low_rep_mean_s2": -1.0783222222222222,
+        "mid_rep_n": 9,
+        "mid_rep_mean_s2": -2.2030333333333334,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 44,
+        "occ1_mean_s2": 1.3393590909090909,
+        "occ2_n": 6,
+        "occ2_mean_s2": -2.3386666666666667,
+        "occ3plus_n": 6,
+        "occ3plus_mean_s2": -5.01535
+      }
+    },
+    {
+      "title": "Soonest Mended",
+      "author": "John Ashbery",
+      "era": "new_york_school",
+      "year": 1970,
+      "n_clean_tokens": 65,
+      "hapax_ratio": 0.6615,
+      "freq_tiers": {
+        "hapax_n": 43,
+        "hapax_mean_s2": 0.8667767441860464,
+        "low_rep_n": 9,
+        "low_rep_mean_s2": -1.4562,
+        "mid_rep_n": 13,
+        "mid_rep_mean_s2": -0.24089999999999995,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 50,
+        "occ1_mean_s2": 0.915196,
+        "occ2_n": 7,
+        "occ2_mean_s2": -0.5784857142857142,
+        "occ3plus_n": 8,
+        "occ3plus_mean_s2": -2.5845625
+      }
+    },
+    {
+      "title": "The Instruction Manual",
+      "author": "John Ashbery",
+      "era": "new_york_school",
+      "year": 1956,
+      "n_clean_tokens": 91,
+      "hapax_ratio": 0.5055,
+      "freq_tiers": {
+        "hapax_n": 46,
+        "hapax_mean_s2": -0.6087065217391304,
+        "low_rep_n": 22,
+        "low_rep_mean_s2": -0.6240045454545455,
+        "mid_rep_n": 23,
+        "mid_rep_mean_s2": -1.9060739130434783,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 62,
+        "occ1_mean_s2": -0.7992774193548388,
+        "occ2_n": 16,
+        "occ2_mean_s2": 0.1354874999999999,
+        "occ3plus_n": 13,
+        "occ3plus_mean_s2": -2.9369923076923077
+      }
+    },
+    {
+      "title": "What Is Poetry",
+      "author": "John Ashbery",
+      "era": "new_york_school",
+      "year": 1977,
+      "n_clean_tokens": 51,
+      "hapax_ratio": 0.7843,
+      "freq_tiers": {
+        "hapax_n": 40,
+        "hapax_mean_s2": 1.44244,
+        "low_rep_n": 11,
+        "low_rep_mean_s2": 3.9082363636363637,
+        "mid_rep_n": 0,
+        "mid_rep_mean_s2": null,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 45,
+        "occ1_mean_s2": 2.0916955555555554,
+        "occ2_n": 5,
+        "occ2_mean_s2": 1.8465600000000002,
+        "occ3plus_n": 1,
+        "occ3plus_mean_s2": -2.6709
+      }
+    },
+    {
+      "title": "Paradoxes and Oxymorons",
+      "author": "John Ashbery",
+      "era": "new_york_school",
+      "year": 1981,
+      "n_clean_tokens": 123,
+      "hapax_ratio": 0.4228,
+      "freq_tiers": {
+        "hapax_n": 52,
+        "hapax_mean_s2": 3.190384615384615,
+        "low_rep_n": 32,
+        "low_rep_mean_s2": 0.5588531250000001,
+        "mid_rep_n": 39,
+        "mid_rep_mean_s2": -2.1980589743589745,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 72,
+        "occ1_mean_s2": 2.3657305555555554,
+        "occ2_n": 20,
+        "occ2_mean_s2": 0.14528500000000005,
+        "occ3plus_n": 31,
+        "occ3plus_mean_s2": -2.4251387096774195
+      }
+    },
+    {
+      "title": "And Ut Pictura Poesis Is Her Name",
+      "author": "John Ashbery",
+      "era": "new_york_school",
+      "year": 1977,
+      "n_clean_tokens": 74,
+      "hapax_ratio": 0.6622,
+      "freq_tiers": {
+        "hapax_n": 49,
+        "hapax_mean_s2": 0.6086326530612245,
+        "low_rep_n": 12,
+        "low_rep_mean_s2": -1.5703,
+        "mid_rep_n": 13,
+        "mid_rep_mean_s2": -1.7971076923076923,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 57,
+        "occ1_mean_s2": 0.37474736842105266,
+        "occ2_n": 8,
+        "occ2_mean_s2": -2.1894125,
+        "occ3plus_n": 9,
+        "occ3plus_mean_s2": -1.8031444444444444
+      }
+    },
+    {
+      "title": "Self-Portrait in a Convex Mirror (middle passage)",
+      "author": "John Ashbery",
+      "era": "new_york_school",
+      "year": 1975,
+      "n_clean_tokens": 65,
+      "hapax_ratio": 0.5692,
+      "freq_tiers": {
+        "hapax_n": 37,
+        "hapax_mean_s2": 0.5998621621621621,
+        "low_rep_n": 24,
+        "low_rep_mean_s2": -0.014649999999999982,
+        "mid_rep_n": 4,
+        "mid_rep_mean_s2": -2.2924,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 48,
+        "occ1_mean_s2": 0.8223333333333334,
+        "occ2_n": 11,
+        "occ2_mean_s2": -1.3366727272727272,
+        "occ3plus_n": 6,
+        "occ3plus_mean_s2": -2.015816666666667
+      }
+    },
+    {
+      "title": "Self-Portrait in a Convex Mirror (closing)",
+      "author": "John Ashbery",
+      "era": "new_york_school",
+      "year": 1975,
+      "n_clean_tokens": 74,
+      "hapax_ratio": 0.6757,
+      "freq_tiers": {
+        "hapax_n": 50,
+        "hapax_mean_s2": 1.82046,
+        "low_rep_n": 11,
+        "low_rep_mean_s2": -1.6739363636363636,
+        "mid_rep_n": 13,
+        "mid_rep_mean_s2": -3.8921,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 57,
+        "occ1_mean_s2": 1.3856035087719298,
+        "occ2_n": 7,
+        "occ2_mean_s2": -2.7918142857142856,
+        "occ3plus_n": 10,
+        "occ3plus_mean_s2": -3.74243
+      }
+    },
+    {
+      "title": "The One Thing That Can Save America",
+      "author": "John Ashbery",
+      "era": "new_york_school",
+      "year": 1975,
+      "n_clean_tokens": 66,
+      "hapax_ratio": 0.7121,
+      "freq_tiers": {
+        "hapax_n": 47,
+        "hapax_mean_s2": 0.49203404255319155,
+        "low_rep_n": 15,
+        "low_rep_mean_s2": -1.82276,
+        "mid_rep_n": 4,
+        "mid_rep_mean_s2": -3.85265,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 55,
+        "occ1_mean_s2": -0.050725454545454525,
+        "occ2_n": 8,
+        "occ2_mean_s2": -1.1589875,
+        "occ3plus_n": 3,
+        "occ3plus_mean_s2": -2.521533333333333
+      }
+    },
+    {
+      "title": "A Wave (opening)",
+      "author": "John Ashbery",
+      "era": "new_york_school",
+      "year": 1984,
+      "n_clean_tokens": 55,
+      "hapax_ratio": 0.5818,
+      "freq_tiers": {
+        "hapax_n": 32,
+        "hapax_mean_s2": 0.616721875,
+        "low_rep_n": 16,
+        "low_rep_mean_s2": -2.2058625,
+        "mid_rep_n": 7,
+        "mid_rep_mean_s2": -4.979357142857143,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 41,
+        "occ1_mean_s2": -0.2031,
+        "occ2_n": 9,
+        "occ2_mean_s2": -2.1079444444444446,
+        "occ3plus_n": 5,
+        "occ3plus_mean_s2": -4.62312
+      }
+    },
+    {
+      "title": "Rivers and Mountains",
+      "author": "John Ashbery",
+      "era": "new_york_school",
+      "year": 1966,
+      "n_clean_tokens": 50,
+      "hapax_ratio": 0.64,
+      "freq_tiers": {
+        "hapax_n": 32,
+        "hapax_mean_s2": 1.045340625,
+        "low_rep_n": 7,
+        "low_rep_mean_s2": -2.1283714285714286,
+        "mid_rep_n": 11,
+        "mid_rep_mean_s2": -2.1999636363636363,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 37,
+        "occ1_mean_s2": 0.6246432432432433,
+        "occ2_n": 5,
+        "occ2_mean_s2": -1.22086,
+        "occ3plus_n": 8,
+        "occ3plus_mean_s2": -2.83185
+      }
+    },
+    {
+      "title": "Leaving the Atocha Station",
+      "author": "John Ashbery",
+      "era": "new_york_school",
+      "year": 1962,
+      "n_clean_tokens": 44,
+      "hapax_ratio": 0.2727,
+      "freq_tiers": {
+        "hapax_n": 12,
+        "hapax_mean_s2": 2.5513583333333334,
+        "low_rep_n": 21,
+        "low_rep_mean_s2": -0.006219047619047545,
+        "mid_rep_n": 11,
+        "mid_rep_mean_s2": -3.3210454545454544,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 23,
+        "occ1_mean_s2": 2.086713043478261,
+        "occ2_n": 11,
+        "occ2_mean_s2": -2.077909090909091,
+        "occ3plus_n": 10,
+        "occ3plus_mean_s2": -3.11832
+      }
+    },
+    {
+      "title": "A Blessing in Disguise",
+      "author": "John Ashbery",
+      "era": "new_york_school",
+      "year": 1962,
+      "n_clean_tokens": 61,
+      "hapax_ratio": 0.5246,
+      "freq_tiers": {
+        "hapax_n": 32,
+        "hapax_mean_s2": -0.34724062499999997,
+        "low_rep_n": 23,
+        "low_rep_mean_s2": -0.5686434782608696,
+        "mid_rep_n": 6,
+        "mid_rep_mean_s2": -4.454666666666667,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 43,
+        "occ1_mean_s2": -0.36297674418604653,
+        "occ2_n": 11,
+        "occ2_mean_s2": -1.5021272727272728,
+        "occ3plus_n": 7,
+        "occ3plus_mean_s2": -2.6838714285714285
+      }
+    },
+    {
+      "title": "Wet Casements",
+      "author": "John Ashbery",
+      "era": "new_york_school",
+      "year": 1977,
+      "n_clean_tokens": 66,
+      "hapax_ratio": 0.7273,
+      "freq_tiers": {
+        "hapax_n": 48,
+        "hapax_mean_s2": 0.9953270833333333,
+        "low_rep_n": 14,
+        "low_rep_mean_s2": 0.1136857142857143,
+        "mid_rep_n": 4,
+        "mid_rep_mean_s2": -4.552625,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 56,
+        "occ1_mean_s2": 0.9092910714285714,
+        "occ2_n": 8,
+        "occ2_mean_s2": -1.5350375,
+        "occ3plus_n": 2,
+        "occ3plus_mean_s2": -3.7416
+      }
+    },
+    {
+      "title": "Why I Am Not a Painter",
+      "author": "Frank O'Hara",
+      "era": "new_york_school",
+      "year": 1957,
+      "n_clean_tokens": 73,
+      "hapax_ratio": 0.4384,
+      "freq_tiers": {
+        "hapax_n": 32,
+        "hapax_mean_s2": 2.350090625,
+        "low_rep_n": 28,
+        "low_rep_mean_s2": 0.5486714285714286,
+        "mid_rep_n": 13,
+        "mid_rep_mean_s2": -1.6506923076923077,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 46,
+        "occ1_mean_s2": 1.7412217391304348,
+        "occ2_n": 14,
+        "occ2_mean_s2": 0.38050000000000006,
+        "occ3plus_n": 13,
+        "occ3plus_mean_s2": -1.2551153846153846
+      }
+    },
+    {
+      "title": "The Day Lady Died",
+      "author": "Frank O'Hara",
+      "era": "new_york_school",
+      "year": 1959,
+      "n_clean_tokens": 58,
+      "hapax_ratio": 0.6552,
+      "freq_tiers": {
+        "hapax_n": 38,
+        "hapax_mean_s2": 1.845757894736842,
+        "low_rep_n": 20,
+        "low_rep_mean_s2": -1.24669,
+        "mid_rep_n": 0,
+        "mid_rep_mean_s2": null,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 47,
+        "occ1_mean_s2": 1.5496148936170213,
+        "occ2_n": 9,
+        "occ2_mean_s2": -2.0692333333333335,
+        "occ3plus_n": 2,
+        "occ3plus_mean_s2": -4.5019
+      }
+    },
+    {
+      "title": "My Life (excerpt)",
+      "author": "Lyn Hejinian",
+      "era": "language",
+      "year": 1980,
+      "n_clean_tokens": 37,
+      "hapax_ratio": 0.6757,
+      "freq_tiers": {
+        "hapax_n": 25,
+        "hapax_mean_s2": -0.261324,
+        "low_rep_n": 8,
+        "low_rep_mean_s2": 1.4506999999999999,
+        "mid_rep_n": 4,
+        "mid_rep_mean_s2": -3.77825,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 30,
+        "occ1_mean_s2": -0.15801666666666667,
+        "occ2_n": 5,
+        "occ2_mean_s2": 0.42329999999999995,
+        "occ3plus_n": 2,
+        "occ3plus_mean_s2": -3.70825
+      }
+    },
+    {
+      "title": "Ketjak (excerpt)",
+      "author": "Ron Silliman",
+      "era": "language",
+      "year": 1978,
+      "n_clean_tokens": 41,
+      "hapax_ratio": 0.7317,
+      "freq_tiers": {
+        "hapax_n": 30,
+        "hapax_mean_s2": 1.4155433333333334,
+        "low_rep_n": 5,
+        "low_rep_mean_s2": -1.47882,
+        "mid_rep_n": 6,
+        "mid_rep_mean_s2": -3.2460833333333334,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 33,
+        "occ1_mean_s2": 1.072451515151515,
+        "occ2_n": 3,
+        "occ2_mean_s2": -2.835866666666667,
+        "occ3plus_n": 5,
+        "occ3plus_mean_s2": -2.25752
+      }
+    },
+    {
+      "title": "Islets/Irritations (excerpt)",
+      "author": "Bruce Andrews",
+      "era": "language",
+      "year": 1983,
+      "n_clean_tokens": 35,
+      "hapax_ratio": 0.8857,
+      "freq_tiers": {
+        "hapax_n": 31,
+        "hapax_mean_s2": 2.7605677419354837,
+        "low_rep_n": 4,
+        "low_rep_mean_s2": 2.287775,
+        "mid_rep_n": 0,
+        "mid_rep_mean_s2": null,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 33,
+        "occ1_mean_s2": 2.7236969696969697,
+        "occ2_n": 2,
+        "occ2_mean_s2": 2.42335,
+        "occ3plus_n": 0,
+        "occ3plus_mean_s2": null
+      }
+    },
+    {
+      "title": "Citizen (excerpt)",
+      "author": "Claudia Rankine",
+      "era": "contemporary",
+      "year": 2014,
+      "n_clean_tokens": 53,
+      "hapax_ratio": 0.6415,
+      "freq_tiers": {
+        "hapax_n": 34,
+        "hapax_mean_s2": 1.679829411764706,
+        "low_rep_n": 13,
+        "low_rep_mean_s2": -2.1387,
+        "mid_rep_n": 6,
+        "mid_rep_mean_s2": -3.3318,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 40,
+        "occ1_mean_s2": 1.2070775,
+        "occ2_n": 6,
+        "occ2_mean_s2": -2.80215,
+        "occ3plus_n": 7,
+        "occ3plus_mean_s2": -3.1642714285714284
+      }
+    },
+    {
+      "title": "Catalog of Unabashed Gratitude (excerpt)",
+      "author": "Ross Gay",
+      "era": "contemporary",
+      "year": 2015,
+      "n_clean_tokens": 45,
+      "hapax_ratio": 0.6,
+      "freq_tiers": {
+        "hapax_n": 27,
+        "hapax_mean_s2": 0.6156592592592592,
+        "low_rep_n": 14,
+        "low_rep_mean_s2": -0.5559214285714287,
+        "mid_rep_n": 4,
+        "mid_rep_mean_s2": -3.43675,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 34,
+        "occ1_mean_s2": 0.6530323529411765,
+        "occ2_n": 7,
+        "occ2_mean_s2": -2.134457142857143,
+        "occ3plus_n": 4,
+        "occ3plus_mean_s2": -3.04225
+      }
+    },
+    {
+      "title": "Whereas (excerpt)",
+      "author": "Layli Long Soldier",
+      "era": "contemporary",
+      "year": 2017,
+      "n_clean_tokens": 44,
+      "hapax_ratio": 0.2273,
+      "freq_tiers": {
+        "hapax_n": 10,
+        "hapax_mean_s2": 4.6934,
+        "low_rep_n": 16,
+        "low_rep_mean_s2": 1.3773875,
+        "mid_rep_n": 18,
+        "mid_rep_mean_s2": -1.5745,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 21,
+        "occ1_mean_s2": 3.0255761904761904,
+        "occ2_n": 11,
+        "occ2_mean_s2": -0.1321636363636363,
+        "occ3plus_n": 12,
+        "occ3plus_mean_s2": -1.787675
+      }
+    },
+    {
+      "title": "Night Sky with Exit Wounds (excerpt)",
+      "author": "Ocean Vuong",
+      "era": "contemporary",
+      "year": 2016,
+      "n_clean_tokens": 32,
+      "hapax_ratio": 0.375,
+      "freq_tiers": {
+        "hapax_n": 12,
+        "hapax_mean_s2": 0.9315,
+        "low_rep_n": 14,
+        "low_rep_mean_s2": -0.5426285714285713,
+        "mid_rep_n": 6,
+        "mid_rep_mean_s2": 0.21001666666666677,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 19,
+        "occ1_mean_s2": 1.2244894736842105,
+        "occ2_n": 7,
+        "occ2_mean_s2": -2.7812,
+        "occ3plus_n": 6,
+        "occ3plus_mean_s2": 0.1740666666666668
+      }
+    },
+    {
+      "title": "Incantation",
+      "author": "Lucille Clifton",
+      "era": "contemporary",
+      "year": 2000,
+      "n_clean_tokens": 44,
+      "hapax_ratio": 0.4545,
+      "freq_tiers": {
+        "hapax_n": 20,
+        "hapax_mean_s2": 0.05658,
+        "low_rep_n": 4,
+        "low_rep_mean_s2": -0.19487499999999996,
+        "mid_rep_n": 20,
+        "mid_rep_mean_s2": -0.08981000000000007,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 27,
+        "occ1_mean_s2": 0.5892740740740741,
+        "occ2_n": 7,
+        "occ2_mean_s2": -1.382957142857143,
+        "occ3plus_n": 10,
+        "occ3plus_mean_s2": -0.76738
+      }
+    },
+    {
+      "title": "Harlem",
+      "author": "Langston Hughes",
+      "era": "harlem_renaissance",
+      "year": 1951,
+      "n_clean_tokens": 55,
+      "hapax_ratio": 0.6,
+      "freq_tiers": {
+        "hapax_n": 33,
+        "hapax_mean_s2": 0.09616363636363638,
+        "low_rep_n": 8,
+        "low_rep_mean_s2": 13.801025,
+        "mid_rep_n": 14,
+        "mid_rep_mean_s2": 1.145835714285714,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 39,
+        "occ1_mean_s2": 1.980951282051282,
+        "occ2_n": 6,
+        "occ2_mean_s2": 8.589466666666667,
+        "occ3plus_n": 10,
+        "occ3plus_mean_s2": 0.08293999999999983
+      }
+    },
+    {
+      "title": "The Negro Speaks of Rivers",
+      "author": "Langston Hughes",
+      "era": "harlem_renaissance",
+      "year": 1921,
+      "n_clean_tokens": 97,
+      "hapax_ratio": 0.5567,
+      "freq_tiers": {
+        "hapax_n": 54,
+        "hapax_mean_s2": 1.3215333333333332,
+        "low_rep_n": 23,
+        "low_rep_mean_s2": -1.2695608695652174,
+        "mid_rep_n": 10,
+        "mid_rep_mean_s2": 5.58427,
+        "high_rep_n": 10,
+        "high_rep_mean_s2": -4.5731
+      },
+      "occurrence_decay": {
+        "occ1_n": 67,
+        "occ1_mean_s2": 1.1923447761194028,
+        "occ2_n": 13,
+        "occ2_mean_s2": -2.8425384615384615,
+        "occ3plus_n": 17,
+        "occ3plus_mean_s2": 0.5494411764705882
+      }
+    },
+    {
+      "title": "We Real Cool",
+      "author": "Gwendolyn Brooks",
+      "era": "mid_century",
+      "year": 1960,
+      "n_clean_tokens": 27,
+      "hapax_ratio": 0.7407,
+      "freq_tiers": {
+        "hapax_n": 20,
+        "hapax_mean_s2": 8.419715,
+        "low_rep_n": 0,
+        "low_rep_mean_s2": null,
+        "mid_rep_n": 7,
+        "mid_rep_mean_s2": -3.1580714285714286,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 21,
+        "occ1_mean_s2": 7.8521857142857145,
+        "occ2_n": 1,
+        "occ2_mean_s2": -4.658,
+        "occ3plus_n": 5,
+        "occ3plus_mean_s2": -2.79002
+      }
+    },
+    {
+      "title": "Variations on A (excerpt)",
+      "author": "Georges Perec",
+      "era": "oulipo",
+      "year": 1969,
+      "n_clean_tokens": 37,
+      "hapax_ratio": 0.5946,
+      "freq_tiers": {
+        "hapax_n": 22,
+        "hapax_mean_s2": 1.0829,
+        "low_rep_n": 6,
+        "low_rep_mean_s2": 0.8667666666666666,
+        "mid_rep_n": 9,
+        "mid_rep_mean_s2": -0.6599333333333335,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 26,
+        "occ1_mean_s2": 1.0338153846153846,
+        "occ2_n": 4,
+        "occ2_mean_s2": -0.930625,
+        "occ3plus_n": 7,
+        "occ3plus_mean_s2": -0.010242857142857378
+      }
+    },
+    {
+      "title": "Free Union (excerpt)",
+      "author": "Andr\u00e9 Breton",
+      "era": "surrealist",
+      "year": 1931,
+      "n_clean_tokens": 54,
+      "hapax_ratio": 0.4815,
+      "freq_tiers": {
+        "hapax_n": 26,
+        "hapax_mean_s2": 1.1302076923076922,
+        "low_rep_n": 8,
+        "low_rep_mean_s2": -1.663,
+        "mid_rep_n": 20,
+        "mid_rep_mean_s2": -1.18079,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 34,
+        "occ1_mean_s2": 1.0145676470588236,
+        "occ2_n": 8,
+        "occ2_mean_s2": -1.7949375,
+        "occ3plus_n": 12,
+        "occ3plus_mean_s2": -2.30585
+      }
+    },
+    {
+      "title": "I Have Dreamed of You So Much",
+      "author": "Robert Desnos",
+      "era": "surrealist",
+      "year": 1926,
+      "n_clean_tokens": 131,
+      "hapax_ratio": 0.3435,
+      "freq_tiers": {
+        "hapax_n": 45,
+        "hapax_mean_s2": 1.6598155555555556,
+        "low_rep_n": 41,
+        "low_rep_mean_s2": -0.4483487804878049,
+        "mid_rep_n": 35,
+        "mid_rep_mean_s2": -1.7146428571428571,
+        "high_rep_n": 10,
+        "high_rep_mean_s2": -1.2771700000000001
+      },
+      "occurrence_decay": {
+        "occ1_n": 71,
+        "occ1_mean_s2": 1.045769014084507,
+        "occ2_n": 26,
+        "occ2_mean_s2": -1.4687653846153848,
+        "occ3plus_n": 34,
+        "occ3plus_mean_s2": -1.5451911764705883
+      }
+    },
+    {
+      "title": "Somnambule Ballad",
+      "author": "Federico Garc\u00eda Lorca",
+      "era": "surrealist",
+      "year": 1928,
+      "n_clean_tokens": 135,
+      "hapax_ratio": 0.4074,
+      "freq_tiers": {
+        "hapax_n": 55,
+        "hapax_mean_s2": 1.540030909090909,
+        "low_rep_n": 34,
+        "low_rep_mean_s2": -0.7591058823529412,
+        "mid_rep_n": 23,
+        "mid_rep_mean_s2": -1.1777521739130434,
+        "high_rep_n": 23,
+        "high_rep_mean_s2": -1.312678260869565
+      },
+      "occurrence_decay": {
+        "occ1_n": 76,
+        "occ1_mean_s2": 1.4114907894736843,
+        "occ2_n": 21,
+        "occ2_mean_s2": -1.2320047619047618,
+        "occ3plus_n": 38,
+        "occ3plus_mean_s2": -2.0997105263157896
+      }
+    },
+    {
+      "title": "Black Stone Lying on a White Stone",
+      "author": "C\u00e9sar Vallejo",
+      "era": "surrealist",
+      "year": 1939,
+      "n_clean_tokens": 119,
+      "hapax_ratio": 0.5042,
+      "freq_tiers": {
+        "hapax_n": 60,
+        "hapax_mean_s2": 3.206088333333333,
+        "low_rep_n": 35,
+        "low_rep_mean_s2": 0.4446771428571428,
+        "mid_rep_n": 24,
+        "mid_rep_mean_s2": -0.2576958333333334,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 80,
+        "occ1_mean_s2": 2.4582924999999998,
+        "occ2_n": 20,
+        "occ2_mean_s2": 0.996655,
+        "occ3plus_n": 19,
+        "occ3plus_mean_s2": -0.7816947368421053
+      }
+    },
+    {
+      "title": "The Curve of Your Eyes",
+      "author": "Paul \u00c9luard",
+      "era": "surrealist",
+      "year": 1926,
+      "n_clean_tokens": 114,
+      "hapax_ratio": 0.6053,
+      "freq_tiers": {
+        "hapax_n": 69,
+        "hapax_mean_s2": 2.641523188405797,
+        "low_rep_n": 24,
+        "low_rep_mean_s2": 1.9595541666666665,
+        "mid_rep_n": 10,
+        "mid_rep_mean_s2": -3.8394999999999997,
+        "high_rep_n": 11,
+        "high_rep_mean_s2": -3.258227272727273
+      },
+      "occurrence_decay": {
+        "occ1_n": 83,
+        "occ1_mean_s2": 2.316790361445783,
+        "occ2_n": 14,
+        "occ2_mean_s2": 0.21108571428571413,
+        "occ3plus_n": 17,
+        "occ3plus_mean_s2": -2.3641117647058825
+      }
+    },
+    {
+      "title": "Walking Around",
+      "author": "Pablo Neruda",
+      "era": "surrealist",
+      "year": 1935,
+      "n_clean_tokens": 171,
+      "hapax_ratio": 0.4152,
+      "freq_tiers": {
+        "hapax_n": 71,
+        "hapax_mean_s2": 2.0733619718309857,
+        "low_rep_n": 37,
+        "low_rep_mean_s2": -1.0929378378378378,
+        "mid_rep_n": 63,
+        "mid_rep_mean_s2": 0.4289936507936508,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 99,
+        "occ1_mean_s2": 1.2788888888888887,
+        "occ2_n": 28,
+        "occ2_mean_s2": 0.27709999999999996,
+        "occ3plus_n": 44,
+        "occ3plus_mean_s2": -0.013004545454545402
+      }
+    },
+    {
+      "title": "Departure",
+      "author": "Pierre Reverdy",
+      "era": "surrealist",
+      "year": 1918,
+      "n_clean_tokens": 56,
+      "hapax_ratio": 0.6607,
+      "freq_tiers": {
+        "hapax_n": 37,
+        "hapax_mean_s2": 0.6860459459459459,
+        "low_rep_n": 9,
+        "low_rep_mean_s2": 1.1603555555555556,
+        "mid_rep_n": 0,
+        "mid_rep_mean_s2": null,
+        "high_rep_n": 10,
+        "high_rep_mean_s2": -0.1332799999999999
+      },
+      "occurrence_decay": {
+        "occ1_n": 42,
+        "occ1_mean_s2": 0.6302642857142857,
+        "occ2_n": 5,
+        "occ2_mean_s2": 0.2057599999999998,
+        "occ3plus_n": 9,
+        "occ3plus_mean_s2": 0.7771333333333335
+      }
+    },
+    {
+      "title": "The Sleeper in the Valley",
+      "author": "Arthur Rimbaud",
+      "era": "surrealist",
+      "year": 1870,
+      "n_clean_tokens": 143,
+      "hapax_ratio": 0.5804,
+      "freq_tiers": {
+        "hapax_n": 83,
+        "hapax_mean_s2": 1.7370012048192771,
+        "low_rep_n": 28,
+        "low_rep_mean_s2": -0.24963214285714277,
+        "mid_rep_n": 21,
+        "mid_rep_mean_s2": -0.059923809523809546,
+        "high_rep_n": 11,
+        "high_rep_mean_s2": -1.7742454545454545
+      },
+      "occurrence_decay": {
+        "occ1_n": 100,
+        "occ1_mean_s2": 1.355937,
+        "occ2_n": 17,
+        "occ2_mean_s2": -1.4855176470588234,
+        "occ3plus_n": 26,
+        "occ3plus_mean_s2": 0.2333230769230769
+      }
+    },
+    {
+      "title": "Driving Toward the Lac Qui Parle River",
+      "author": "Robert Bly",
+      "era": "deep_image",
+      "year": 1962,
+      "n_clean_tokens": 49,
+      "hapax_ratio": 0.7551,
+      "freq_tiers": {
+        "hapax_n": 37,
+        "hapax_mean_s2": 1.431545945945946,
+        "low_rep_n": 6,
+        "low_rep_mean_s2": -2.682533333333333,
+        "mid_rep_n": 6,
+        "mid_rep_mean_s2": -1.3877833333333331,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 41,
+        "occ1_mean_s2": 1.3964268292682926,
+        "occ2_n": 4,
+        "occ2_mean_s2": -2.823425,
+        "occ3plus_n": 4,
+        "occ3plus_mean_s2": -4.353625
+      }
+    },
+    {
+      "title": "Simple narrative prose",
+      "author": "Control",
+      "era": "control",
+      "year": 2024,
+      "n_clean_tokens": 33,
+      "hapax_ratio": 0.5758,
+      "freq_tiers": {
+        "hapax_n": 19,
+        "hapax_mean_s2": -1.800521052631579,
+        "low_rep_n": 9,
+        "low_rep_mean_s2": -2.180088888888889,
+        "mid_rep_n": 5,
+        "mid_rep_mean_s2": -3.08004,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 24,
+        "occ1_mean_s2": -1.8113708333333334,
+        "occ2_n": 5,
+        "occ2_mean_s2": -3.0422800000000003,
+        "occ3plus_n": 4,
+        "occ3plus_mean_s2": -2.63665
+      }
+    },
+    {
+      "title": "News article prose",
+      "author": "Control",
+      "era": "control",
+      "year": 2024,
+      "n_clean_tokens": 27,
+      "hapax_ratio": 0.8889,
+      "freq_tiers": {
+        "hapax_n": 24,
+        "hapax_mean_s2": -1.400975,
+        "low_rep_n": 3,
+        "low_rep_mean_s2": -3.2538666666666667,
+        "mid_rep_n": 0,
+        "mid_rep_mean_s2": null,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 25,
+        "occ1_mean_s2": -1.495268,
+        "occ2_n": 1,
+        "occ2_mean_s2": -3.0355,
+        "occ3plus_n": 1,
+        "occ3plus_mean_s2": -2.9678
+      }
+    },
+    {
+      "title": "Academic prose",
+      "author": "Control",
+      "era": "control",
+      "year": 2024,
+      "n_clean_tokens": 27,
+      "hapax_ratio": 0.8148,
+      "freq_tiers": {
+        "hapax_n": 22,
+        "hapax_mean_s2": -2.2195727272727273,
+        "low_rep_n": 5,
+        "low_rep_mean_s2": -3.11316,
+        "mid_rep_n": 0,
+        "mid_rep_mean_s2": null,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 24,
+        "occ1_mean_s2": -2.257,
+        "occ2_n": 2,
+        "occ2_mean_s2": -4.61825,
+        "occ3plus_n": 1,
+        "occ3plus_mean_s2": -0.9919
+      }
+    },
+    {
+      "title": "Technical prose",
+      "author": "Control",
+      "era": "control",
+      "year": 2024,
+      "n_clean_tokens": 28,
+      "hapax_ratio": 0.7143,
+      "freq_tiers": {
+        "hapax_n": 20,
+        "hapax_mean_s2": -0.9799,
+        "low_rep_n": 2,
+        "low_rep_mean_s2": -1.4562,
+        "mid_rep_n": 6,
+        "mid_rep_mean_s2": -3.9187666666666665,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 22,
+        "occ1_mean_s2": -1.2035090909090909,
+        "occ2_n": 2,
+        "occ2_mean_s2": -1.66595,
+        "occ3plus_n": 4,
+        "occ3plus_mean_s2": -4.053475
+      }
+    },
+    {
+      "title": "The Windhover",
+      "author": "Gerard Manley Hopkins",
+      "era": "victorian",
+      "year": 1877,
+      "n_clean_tokens": 139,
+      "hapax_ratio": 0.6187,
+      "freq_tiers": {
+        "hapax_n": 86,
+        "hapax_mean_s2": 2.2687802325581394,
+        "low_rep_n": 26,
+        "low_rep_mean_s2": -0.8221423076923077,
+        "mid_rep_n": 27,
+        "mid_rep_mean_s2": -2.195577777777778,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 103,
+        "occ1_mean_s2": 1.641216504854369,
+        "occ2_n": 17,
+        "occ2_mean_s2": -0.45858235294117644,
+        "occ3plus_n": 19,
+        "occ3plus_mean_s2": -2.462663157894737
+      }
+    },
+    {
+      "title": "Ulysses (opening)",
+      "author": "Alfred Lord Tennyson",
+      "era": "victorian",
+      "year": 1833,
+      "n_clean_tokens": 78,
+      "hapax_ratio": 0.6795,
+      "freq_tiers": {
+        "hapax_n": 53,
+        "hapax_mean_s2": 1.964356603773585,
+        "low_rep_n": 16,
+        "low_rep_mean_s2": -1.40149375,
+        "mid_rep_n": 9,
+        "mid_rep_mean_s2": -2.863633333333333,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 62,
+        "occ1_mean_s2": 1.520540322580645,
+        "occ2_n": 9,
+        "occ2_mean_s2": -1.633811111111111,
+        "occ3plus_n": 7,
+        "occ3plus_mean_s2": -3.3792714285714283
+      }
+    },
+    {
+      "title": "We Wear the Mask",
+      "author": "Paul Laurence Dunbar",
+      "era": "victorian",
+      "year": 1896,
+      "n_clean_tokens": 66,
+      "hapax_ratio": 0.6667,
+      "freq_tiers": {
+        "hapax_n": 44,
+        "hapax_mean_s2": 2.3940431818181818,
+        "low_rep_n": 17,
+        "low_rep_mean_s2": -0.8990235294117648,
+        "mid_rep_n": 5,
+        "mid_rep_mean_s2": -3.10618,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 52,
+        "occ1_mean_s2": 1.7970211538461538,
+        "occ2_n": 8,
+        "occ2_mean_s2": -2.2024125,
+        "occ3plus_n": 6,
+        "occ3plus_mean_s2": -0.2170333333333335
+      }
+    },
+    {
+      "title": "The Convergence of the Twain (excerpt)",
+      "author": "Thomas Hardy",
+      "era": "victorian",
+      "year": 1912,
+      "n_clean_tokens": 67,
+      "hapax_ratio": 0.7015,
+      "freq_tiers": {
+        "hapax_n": 47,
+        "hapax_mean_s2": 4.572351063829787,
+        "low_rep_n": 14,
+        "low_rep_mean_s2": 2.1022,
+        "mid_rep_n": 6,
+        "mid_rep_mean_s2": -1.2140166666666667,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 54,
+        "occ1_mean_s2": 3.7957185185185187,
+        "occ2_n": 7,
+        "occ2_mean_s2": 0.8677142857142858,
+        "occ3plus_n": 6,
+        "occ3plus_mean_s2": 4.334066666666667
+      }
+    },
+    {
+      "title": "My Last Duchess (opening)",
+      "author": "Robert Browning",
+      "era": "victorian",
+      "year": 1842,
+      "n_clean_tokens": 73,
+      "hapax_ratio": 0.6575,
+      "freq_tiers": {
+        "hapax_n": 48,
+        "hapax_mean_s2": 1.5554604166666666,
+        "low_rep_n": 25,
+        "low_rep_mean_s2": 0.43091999999999997,
+        "mid_rep_n": 0,
+        "mid_rep_mean_s2": null,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 60,
+        "occ1_mean_s2": 1.3507033333333331,
+        "occ2_n": 12,
+        "occ2_mean_s2": 0.31835,
+        "occ3plus_n": 1,
+        "occ3plus_mean_s2": 0.5727
+      }
+    },
+    {
+      "title": "The Truth the Dead Know (opening)",
+      "author": "Anne Sexton",
+      "era": "confessional",
+      "year": 1962,
+      "n_clean_tokens": 34,
+      "hapax_ratio": 0.8235,
+      "freq_tiers": {
+        "hapax_n": 28,
+        "hapax_mean_s2": 0.9826571428571429,
+        "low_rep_n": 2,
+        "low_rep_mean_s2": -4.0126,
+        "mid_rep_n": 4,
+        "mid_rep_mean_s2": -3.186,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 30,
+        "occ1_mean_s2": 0.7980600000000001,
+        "occ2_n": 2,
+        "occ2_mean_s2": -3.934,
+        "occ3plus_n": 2,
+        "occ3plus_mean_s2": -4.6643
+      }
+    },
+    {
+      "title": "Oread",
+      "author": "H.D. (Hilda Doolittle)",
+      "era": "modernist",
+      "year": 1914,
+      "n_clean_tokens": 31,
+      "hapax_ratio": 0.6129,
+      "freq_tiers": {
+        "hapax_n": 19,
+        "hapax_mean_s2": 3.5468157894736843,
+        "low_rep_n": 8,
+        "low_rep_mean_s2": -0.796225,
+        "mid_rep_n": 4,
+        "mid_rep_mean_s2": -3.2419000000000002,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 24,
+        "occ1_mean_s2": 2.9428125,
+        "occ2_n": 5,
+        "occ2_mean_s2": -2.4641,
+        "occ3plus_n": 2,
+        "occ3plus_mean_s2": -5.12745
+      }
+    },
+    {
+      "title": "The Fish",
+      "author": "Marianne Moore",
+      "era": "modernist",
+      "year": 1921,
+      "n_clean_tokens": 190,
+      "hapax_ratio": 0.6579,
+      "freq_tiers": {
+        "hapax_n": 125,
+        "hapax_mean_s2": 4.057236,
+        "low_rep_n": 31,
+        "low_rep_mean_s2": 1.8996322580645162,
+        "mid_rep_n": 17,
+        "mid_rep_mean_s2": 1.686164705882353,
+        "high_rep_n": 17,
+        "high_rep_mean_s2": -2.807270588235294
+      },
+      "occurrence_decay": {
+        "occ1_n": 143,
+        "occ1_mean_s2": 3.8656335664335666,
+        "occ2_n": 18,
+        "occ2_mean_s2": 0.2785666666666667,
+        "occ3plus_n": 29,
+        "occ3plus_mean_s2": -0.37294827586206897
+      }
+    },
+    {
+      "title": "When I Heard the Learn'd Astronomer",
+      "author": "Walt Whitman",
+      "era": "romantic",
+      "year": 1865,
+      "n_clean_tokens": 90,
+      "hapax_ratio": 0.6,
+      "freq_tiers": {
+        "hapax_n": 54,
+        "hapax_mean_s2": 1.4878296296296296,
+        "low_rep_n": 14,
+        "low_rep_mean_s2": 3.5616999999999996,
+        "mid_rep_n": 22,
+        "mid_rep_mean_s2": -2.3725636363636364,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 64,
+        "occ1_mean_s2": 1.749925,
+        "occ2_n": 10,
+        "occ2_mean_s2": 0.12307999999999997,
+        "occ3plus_n": 16,
+        "occ3plus_mean_s2": -2.2009875
+      }
+    },
+    {
+      "title": "Poetry (opening)",
+      "author": "Marianne Moore",
+      "era": "modernist",
+      "year": 1919,
+      "n_clean_tokens": 34,
+      "hapax_ratio": 0.6471,
+      "freq_tiers": {
+        "hapax_n": 22,
+        "hapax_mean_s2": 1.617159090909091,
+        "low_rep_n": 8,
+        "low_rep_mean_s2": -2.0522125,
+        "mid_rep_n": 4,
+        "mid_rep_mean_s2": -2.9549,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 27,
+        "occ1_mean_s2": 0.8502444444444445,
+        "occ2_n": 5,
+        "occ2_mean_s2": -2.2692,
+        "occ3plus_n": 2,
+        "occ3plus_mean_s2": -2.1352
+      }
+    },
+    {
+      "title": "Susie Asado",
+      "author": "Gertrude Stein",
+      "era": "modernist",
+      "year": 1913,
+      "n_clean_tokens": 69,
+      "hapax_ratio": 0.3333,
+      "freq_tiers": {
+        "hapax_n": 23,
+        "hapax_mean_s2": 3.3098391304347827,
+        "low_rep_n": 26,
+        "low_rep_mean_s2": -0.09385,
+        "mid_rep_n": 20,
+        "mid_rep_mean_s2": -3.46357,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 36,
+        "occ1_mean_s2": 2.5640055555555556,
+        "occ2_n": 13,
+        "occ2_mean_s2": -1.9607923076923077,
+        "occ3plus_n": 20,
+        "occ3plus_mean_s2": -3.119955
+      }
+    },
+    {
+      "title": "Buffalo Bill 's",
+      "author": "E.E. Cummings",
+      "era": "modernist",
+      "year": 1920,
+      "n_clean_tokens": 55,
+      "hapax_ratio": 0.8545,
+      "freq_tiers": {
+        "hapax_n": 47,
+        "hapax_mean_s2": 2.5955574468085105,
+        "low_rep_n": 8,
+        "low_rep_mean_s2": 4.148425,
+        "mid_rep_n": 0,
+        "mid_rep_mean_s2": null,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 51,
+        "occ1_mean_s2": 2.449949019607843,
+        "occ2_n": 4,
+        "occ2_mean_s2": 7.557799999999999,
+        "occ3plus_n": 0,
+        "occ3plus_mean_s2": null
+      }
+    },
+    {
+      "title": "Three Haiku (Basho, translated)",
+      "author": "Matsuo Basho",
+      "era": "haiku",
+      "year": 1686,
+      "n_clean_tokens": 40,
+      "hapax_ratio": 0.725,
+      "freq_tiers": {
+        "hapax_n": 29,
+        "hapax_mean_s2": 3.0548758620689656,
+        "low_rep_n": 7,
+        "low_rep_mean_s2": 12.524242857142857,
+        "mid_rep_n": 4,
+        "mid_rep_mean_s2": -3.5963249999999998,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 33,
+        "occ1_mean_s2": 3.2064757575757574,
+        "occ2_n": 4,
+        "occ2_mean_s2": 10.100275,
+        "occ3plus_n": 3,
+        "occ3plus_mean_s2": 5.2203333333333335
+      }
+    },
+    {
+      "title": "Three Haiku (Issa, translated)",
+      "author": "Kobayashi Issa",
+      "era": "haiku",
+      "year": 1819,
+      "n_clean_tokens": 35,
+      "hapax_ratio": 0.5429,
+      "freq_tiers": {
+        "hapax_n": 19,
+        "hapax_mean_s2": 8.106768421052632,
+        "low_rep_n": 16,
+        "low_rep_mean_s2": -0.45320625,
+        "mid_rep_n": 0,
+        "mid_rep_mean_s2": null,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 27,
+        "occ1_mean_s2": 6.155548148148148,
+        "occ2_n": 8,
+        "occ2_mean_s2": -2.4278125,
+        "occ3plus_n": 0,
+        "occ3plus_mean_s2": null
+      }
+    },
+    {
+      "title": "The Congo (opening, sanitized excerpt)",
+      "author": "Vachel Lindsay",
+      "era": "modernist",
+      "year": 1914,
+      "n_clean_tokens": 69,
+      "hapax_ratio": 0.3913,
+      "freq_tiers": {
+        "hapax_n": 27,
+        "hapax_mean_s2": 0.8164814814814815,
+        "low_rep_n": 34,
+        "low_rep_mean_s2": -0.8558441176470588,
+        "mid_rep_n": 8,
+        "mid_rep_mean_s2": -3.345275,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 44,
+        "occ1_mean_s2": 0.20179090909090913,
+        "occ2_n": 17,
+        "occ2_mean_s2": -1.371364705882353,
+        "occ3plus_n": 8,
+        "occ3plus_mean_s2": -2.4226875
+      }
+    },
+    {
+      "title": "Fragment 31 (translated)",
+      "author": "Sappho",
+      "era": "ancient",
+      "year": -600,
+      "n_clean_tokens": 68,
+      "hapax_ratio": 0.7206,
+      "freq_tiers": {
+        "hapax_n": 49,
+        "hapax_mean_s2": 0.9029326530612245,
+        "low_rep_n": 9,
+        "low_rep_mean_s2": -0.6008222222222223,
+        "mid_rep_n": 10,
+        "mid_rep_mean_s2": -0.51606,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 55,
+        "occ1_mean_s2": 0.7299890909090909,
+        "occ2_n": 6,
+        "occ2_mean_s2": -1.2454166666666666,
+        "occ3plus_n": 7,
+        "occ3plus_mean_s2": 0.14268571428571428
+      }
+    },
+    {
+      "title": "The Stranger (prose poem, translated)",
+      "author": "Charles Baudelaire",
+      "era": "prose_poetry",
+      "year": 1869,
+      "n_clean_tokens": 99,
+      "hapax_ratio": 0.4848,
+      "freq_tiers": {
+        "hapax_n": 48,
+        "hapax_mean_s2": 1.8162979166666666,
+        "low_rep_n": 32,
+        "low_rep_mean_s2": -1.69136875,
+        "mid_rep_n": 19,
+        "mid_rep_mean_s2": -2.197563157894737,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 66,
+        "occ1_mean_s2": 1.0243651515151515,
+        "occ2_n": 18,
+        "occ2_mean_s2": -2.3786944444444447,
+        "occ3plus_n": 15,
+        "occ3plus_mean_s2": -2.2324533333333334
+      }
+    },
+    {
+      "title": "A Route of Evanescence",
+      "author": "Emily Dickinson",
+      "era": "19th_century",
+      "year": 1879,
+      "n_clean_tokens": 42,
+      "hapax_ratio": 0.8095,
+      "freq_tiers": {
+        "hapax_n": 34,
+        "hapax_mean_s2": 2.6190617647058825,
+        "low_rep_n": 8,
+        "low_rep_mean_s2": -4.0109375,
+        "mid_rep_n": 0,
+        "mid_rep_mean_s2": null,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 37,
+        "occ1_mean_s2": 2.0021864864864867,
+        "occ2_n": 3,
+        "occ2_mean_s2": -3.7081000000000004,
+        "occ3plus_n": 2,
+        "occ3plus_mean_s2": -2.998
+      }
+    },
+    {
+      "title": "A Noiseless Patient Spider",
+      "author": "Walt Whitman",
+      "era": "19th_century",
+      "year": 1868,
+      "n_clean_tokens": 108,
+      "hapax_ratio": 0.5833,
+      "freq_tiers": {
+        "hapax_n": 63,
+        "hapax_mean_s2": 1.8902555555555556,
+        "low_rep_n": 32,
+        "low_rep_mean_s2": -0.13121249999999998,
+        "mid_rep_n": 13,
+        "mid_rep_mean_s2": -1.5016692307692308,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 81,
+        "occ1_mean_s2": 1.8072975308641974,
+        "occ2_n": 18,
+        "occ2_mean_s2": -1.4105222222222222,
+        "occ3plus_n": 9,
+        "occ3plus_mean_s2": -2.8484555555555557
+      }
+    },
+    {
+      "title": "The Tyger",
+      "author": "William Blake",
+      "era": "romantic",
+      "year": 1794,
+      "n_clean_tokens": 155,
+      "hapax_ratio": 0.3355,
+      "freq_tiers": {
+        "hapax_n": 52,
+        "hapax_mean_s2": 1.3420134615384616,
+        "low_rep_n": 55,
+        "low_rep_mean_s2": 3.150798181818182,
+        "mid_rep_n": 21,
+        "mid_rep_mean_s2": 0.9654999999999999,
+        "high_rep_n": 27,
+        "high_rep_mean_s2": 0.7396925925925926
+      },
+      "occurrence_decay": {
+        "occ1_n": 84,
+        "occ1_mean_s2": 1.5488285714285714,
+        "occ2_n": 32,
+        "occ2_mean_s2": 2.1998156250000003,
+        "occ3plus_n": 39,
+        "occ3plus_mean_s2": 2.123848717948718
+      }
+    },
+    {
+      "title": "The Raven (opening stanzas)",
+      "author": "Edgar Allan Poe",
+      "era": "19th_century",
+      "year": 1845,
+      "n_clean_tokens": 571,
+      "hapax_ratio": 0.352,
+      "freq_tiers": {
+        "hapax_n": 201,
+        "hapax_mean_s2": 2.307889054726368,
+        "low_rep_n": 144,
+        "low_rep_mean_s2": 2.222622916666667,
+        "mid_rep_n": 125,
+        "mid_rep_mean_s2": -0.1343576,
+        "high_rep_n": 101,
+        "high_rep_mean_s2": -2.0748940594059406
+      },
+      "occurrence_decay": {
+        "occ1_n": 290,
+        "occ1_mean_s2": 2.210618275862069,
+        "occ2_n": 89,
+        "occ2_mean_s2": 1.478211235955056,
+        "occ3plus_n": 192,
+        "occ3plus_mean_s2": -1.1200817708333333
+      }
+    },
+    {
+      "title": "Remember",
+      "author": "Christina Rossetti",
+      "era": "victorian",
+      "year": 1849,
+      "n_clean_tokens": 116,
+      "hapax_ratio": 0.4138,
+      "freq_tiers": {
+        "hapax_n": 48,
+        "hapax_mean_s2": 1.4335354166666667,
+        "low_rep_n": 43,
+        "low_rep_mean_s2": 0.1728441860465116,
+        "mid_rep_n": 25,
+        "mid_rep_mean_s2": -1.844828,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 72,
+        "occ1_mean_s2": 1.2227694444444444,
+        "occ2_n": 24,
+        "occ2_mean_s2": -0.9825083333333333,
+        "occ3plus_n": 20,
+        "occ3plus_mean_s2": -1.716895
+      }
+    },
+    {
+      "title": "London",
+      "author": "William Blake",
+      "era": "romantic",
+      "year": 1794,
+      "n_clean_tokens": 84,
+      "hapax_ratio": 0.5833,
+      "freq_tiers": {
+        "hapax_n": 49,
+        "hapax_mean_s2": 2.0213448979591835,
+        "low_rep_n": 14,
+        "low_rep_mean_s2": 3.057057142857143,
+        "mid_rep_n": 21,
+        "mid_rep_mean_s2": 2.547228571428571,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 59,
+        "occ1_mean_s2": 1.964579661016949,
+        "occ2_n": 10,
+        "occ2_mean_s2": 2.97601,
+        "occ3plus_n": 15,
+        "occ3plus_mean_s2": 3.31108
+      }
+    },
+    {
+      "title": "I heard a Fly buzz \u2014 when I died",
+      "author": "Emily Dickinson",
+      "era": "19th_century",
+      "year": 1896,
+      "n_clean_tokens": 103,
+      "hapax_ratio": 0.5146,
+      "freq_tiers": {
+        "hapax_n": 53,
+        "hapax_mean_s2": 2.9435037735849057,
+        "low_rep_n": 35,
+        "low_rep_mean_s2": 1.3155457142857143,
+        "mid_rep_n": 5,
+        "mid_rep_mean_s2": 4.809620000000001,
+        "high_rep_n": 10,
+        "high_rep_mean_s2": -2.37222
+      },
+      "occurrence_decay": {
+        "occ1_n": 71,
+        "occ1_mean_s2": 2.689030985915493,
+        "occ2_n": 18,
+        "occ2_mean_s2": 0.7763999999999999,
+        "occ3plus_n": 14,
+        "occ3plus_mean_s2": -0.18004999999999996
+      }
+    },
+    {
+      "title": "The Oxen",
+      "author": "Thomas Hardy",
+      "era": "victorian",
+      "year": 1915,
+      "n_clean_tokens": 119,
+      "hapax_ratio": 0.6218,
+      "freq_tiers": {
+        "hapax_n": 74,
+        "hapax_mean_s2": 2.523495945945946,
+        "low_rep_n": 33,
+        "low_rep_mean_s2": 0.9298363636363637,
+        "mid_rep_n": 12,
+        "mid_rep_mean_s2": -1.2990333333333333,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 91,
+        "occ1_mean_s2": 1.9137461538461538,
+        "occ2_n": 17,
+        "occ2_mean_s2": 2.064341176470588,
+        "occ3plus_n": 11,
+        "occ3plus_mean_s2": -0.6736181818181818
+      }
+    },
+    {
+      "title": "The Listeners",
+      "author": "Walter de la Mare",
+      "era": "19th_century",
+      "year": 1912,
+      "n_clean_tokens": 101,
+      "hapax_ratio": 0.4653,
+      "freq_tiers": {
+        "hapax_n": 47,
+        "hapax_mean_s2": 1.3231382978723405,
+        "low_rep_n": 35,
+        "low_rep_mean_s2": -0.5494085714285715,
+        "mid_rep_n": 9,
+        "mid_rep_mean_s2": -0.9996555555555555,
+        "high_rep_n": 10,
+        "high_rep_mean_s2": -3.40878
+      },
+      "occurrence_decay": {
+        "occ1_n": 66,
+        "occ1_mean_s2": 0.5561181818181818,
+        "occ2_n": 19,
+        "occ2_mean_s2": -0.1811894736842105,
+        "occ3plus_n": 16,
+        "occ3plus_mean_s2": -2.08673125
+      }
+    },
+    {
+      "title": "If We Must Die",
+      "author": "Claude McKay",
+      "era": "harlem_renaissance",
+      "year": 1919,
+      "n_clean_tokens": 127,
+      "hapax_ratio": 0.5984,
+      "freq_tiers": {
+        "hapax_n": 76,
+        "hapax_mean_s2": 1.6162644736842104,
+        "low_rep_n": 34,
+        "low_rep_mean_s2": -1.0583941176470588,
+        "mid_rep_n": 17,
+        "mid_rep_mean_s2": -2.4477294117647057,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 93,
+        "occ1_mean_s2": 1.2267989247311828,
+        "occ2_n": 17,
+        "occ2_mean_s2": -1.7551294117647058,
+        "occ3plus_n": 17,
+        "occ3plus_mean_s2": -2.2950470588235294
+      }
+    },
+    {
+      "title": "Yet Do I Marvel",
+      "author": "Countee Cullen",
+      "era": "harlem_renaissance",
+      "year": 1925,
+      "n_clean_tokens": 118,
+      "hapax_ratio": 0.7458,
+      "freq_tiers": {
+        "hapax_n": 88,
+        "hapax_mean_s2": 0.9692477272727272,
+        "low_rep_n": 25,
+        "low_rep_mean_s2": -0.818064,
+        "mid_rep_n": 5,
+        "mid_rep_mean_s2": -3.18396,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 100,
+        "occ1_mean_s2": 1.015113,
+        "occ2_n": 12,
+        "occ2_mean_s2": -2.387625,
+        "occ3plus_n": 6,
+        "occ3plus_mean_s2": -3.9895666666666667
+      }
+    },
+    {
+      "title": "A Red, Red Rose",
+      "author": "Robert Burns",
+      "era": "romantic",
+      "year": 1794,
+      "n_clean_tokens": 121,
+      "hapax_ratio": 0.3223,
+      "freq_tiers": {
+        "hapax_n": 39,
+        "hapax_mean_s2": 2.6155307692307694,
+        "low_rep_n": 46,
+        "low_rep_mean_s2": -1.1062021739130434,
+        "mid_rep_n": 36,
+        "mid_rep_mean_s2": 1.4697,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 67,
+        "occ1_mean_s2": 2.164755223880597,
+        "occ2_n": 28,
+        "occ2_mean_s2": -1.6911714285714285,
+        "occ3plus_n": 26,
+        "occ3plus_mean_s2": 0.24399230769230762
+      }
+    },
+    {
+      "title": "Neutral Tones",
+      "author": "Thomas Hardy",
+      "era": "victorian",
+      "year": 1898,
+      "n_clean_tokens": 138,
+      "hapax_ratio": 0.5,
+      "freq_tiers": {
+        "hapax_n": 69,
+        "hapax_mean_s2": 2.854350724637681,
+        "low_rep_n": 39,
+        "low_rep_mean_s2": -0.353548717948718,
+        "mid_rep_n": 20,
+        "mid_rep_mean_s2": 0.17738500000000004,
+        "high_rep_n": 10,
+        "high_rep_mean_s2": 8.99047
+      },
+      "occurrence_decay": {
+        "occ1_n": 92,
+        "occ1_mean_s2": 2.084025,
+        "occ2_n": 23,
+        "occ2_mean_s2": -1.2786652173913045,
+        "occ3plus_n": 23,
+        "occ3plus_mean_s2": 4.969269565217392
+      }
+    },
+    {
+      "title": "The Hollow Men (opening)",
+      "author": "T.S. Eliot",
+      "era": "modernist",
+      "year": 1925,
+      "n_clean_tokens": 88,
+      "hapax_ratio": 0.625,
+      "freq_tiers": {
+        "hapax_n": 55,
+        "hapax_mean_s2": 1.76346,
+        "low_rep_n": 25,
+        "low_rep_mean_s2": -0.32589200000000007,
+        "mid_rep_n": 8,
+        "mid_rep_mean_s2": -3.1100375,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 68,
+        "occ1_mean_s2": 1.808120588235294,
+        "occ2_n": 13,
+        "occ2_mean_s2": -3.146569230769231,
+        "occ3plus_n": 7,
+        "occ3plus_mean_s2": -2.583442857142857
+      }
+    },
+    {
+      "title": "This Is Just to Say",
+      "author": "William Carlos Williams",
+      "era": "modernist",
+      "year": 1934,
+      "n_clean_tokens": 30,
+      "hapax_ratio": 0.6333,
+      "freq_tiers": {
+        "hapax_n": 19,
+        "hapax_mean_s2": 4.458410526315789,
+        "low_rep_n": 11,
+        "low_rep_mean_s2": 4.7446,
+        "mid_rep_n": 0,
+        "mid_rep_mean_s2": null,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 24,
+        "occ1_mean_s2": 5.5947458333333335,
+        "occ2_n": 5,
+        "occ2_mean_s2": 1.30744,
+        "occ3plus_n": 1,
+        "occ3plus_mean_s2": -3.9107
+      }
+    },
+    {
+      "title": "anyone lived in a pretty how town",
+      "author": "E.E. Cummings",
+      "era": "modernist",
+      "year": 1940,
+      "n_clean_tokens": 83,
+      "hapax_ratio": 0.6265,
+      "freq_tiers": {
+        "hapax_n": 52,
+        "hapax_mean_s2": 2.784675,
+        "low_rep_n": 27,
+        "low_rep_mean_s2": -0.40384814814814807,
+        "mid_rep_n": 4,
+        "mid_rep_mean_s2": 1.4165999999999996,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 66,
+        "occ1_mean_s2": 2.4247939393939393,
+        "occ2_n": 14,
+        "occ2_mean_s2": -1.99455,
+        "occ3plus_n": 3,
+        "occ3plus_mean_s2": 2.4843
+      }
+    },
+    {
+      "title": "Aubade (opening)",
+      "author": "Philip Larkin",
+      "era": "contemporary",
+      "year": 1977,
+      "n_clean_tokens": 82,
+      "hapax_ratio": 0.7805,
+      "freq_tiers": {
+        "hapax_n": 64,
+        "hapax_mean_s2": 1.1222296875,
+        "low_rep_n": 13,
+        "low_rep_mean_s2": -0.8085923076923077,
+        "mid_rep_n": 5,
+        "mid_rep_mean_s2": -2.9179,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 71,
+        "occ1_mean_s2": 0.9294478873239437,
+        "occ2_n": 7,
+        "occ2_mean_s2": -1.1575142857142857,
+        "occ3plus_n": 4,
+        "occ3plus_mean_s2": -2.791675
+      }
+    },
+    {
+      "title": "Digging",
+      "author": "Seamus Heaney",
+      "era": "contemporary",
+      "year": 1966,
+      "n_clean_tokens": 112,
+      "hapax_ratio": 0.7679,
+      "freq_tiers": {
+        "hapax_n": 86,
+        "hapax_mean_s2": 3.163293023255814,
+        "low_rep_n": 14,
+        "low_rep_mean_s2": 0.7352428571428572,
+        "mid_rep_n": 12,
+        "mid_rep_mean_s2": 1.0850916666666668,
+        "high_rep_n": 0,
+        "high_rep_mean_s2": null
+      },
+      "occurrence_decay": {
+        "occ1_n": 95,
+        "occ1_mean_s2": 2.8235663157894737,
+        "occ2_n": 9,
+        "occ2_mean_s2": 1.7204666666666666,
+        "occ3plus_n": 8,
+        "occ3plus_mean_s2": 1.4543375
+      }
+    },
+    {
+      "title": "Possibilities",
+      "author": "Wislawa Szymborska",
+      "era": "contemporary",
+      "year": 1972,
+      "n_clean_tokens": 98,
+      "hapax_ratio": 0.4898,
+      "freq_tiers": {
+        "hapax_n": 48,
+        "hapax_mean_s2": 1.9788666666666668,
+        "low_rep_n": 12,
+        "low_rep_mean_s2": -1.5732249999999999,
+        "mid_rep_n": 13,
+        "mid_rep_mean_s2": -3.4670384615384617,
+        "high_rep_n": 25,
+        "high_rep_mean_s2": -1.373656
+      },
+      "occurrence_decay": {
+        "occ1_n": 58,
+        "occ1_mean_s2": 1.760955172413793,
+        "occ2_n": 10,
+        "occ2_mean_s2": -2.24212,
+        "occ3plus_n": 30,
+        "occ3plus_mean_s2": -2.76734
+      }
+    },
+    {
+      "title": "The Summer Day",
+      "author": "Mary Oliver",
+      "era": "contemporary",
+      "year": 1990,
+      "n_clean_tokens": 157,
+      "hapax_ratio": 0.4522,
+      "freq_tiers": {
+        "hapax_n": 71,
+        "hapax_mean_s2": 0.7928450704225353,
+        "low_rep_n": 31,
+        "low_rep_mean_s2": -1.2668290322580644,
+        "mid_rep_n": 45,
+        "mid_rep_mean_s2": -1.7758711111111112,
+        "high_rep_n": 10,
+        "high_rep_mean_s2": -2.15798
+      },
+      "occurrence_decay": {
+        "occ1_n": 93,
+        "occ1_mean_s2": 0.47920430107526885,
+        "occ2_n": 22,
+        "occ2_mean_s2": -1.4183863636363636,
+        "occ3plus_n": 42,
+        "occ3plus_mean_s2": -2.329409523809524
+      }
+    },
+    {
+      "title": "The Second Coming",
+      "author": "W.B. Yeats",
+      "era": "modernist",
+      "year": 1920,
+      "n_clean_tokens": 187,
+      "hapax_ratio": 0.5561,
+      "freq_tiers": {
+        "hapax_n": 104,
+        "hapax_mean_s2": 0.9721990384615384,
+        "low_rep_n": 44,
+        "low_rep_mean_s2": -0.5328454545454545,
+        "mid_rep_n": 23,
+        "mid_rep_mean_s2": -3.196791304347826,
+        "high_rep_n": 16,
+        "high_rep_mean_s2": -0.6267
+      },
+      "occurrence_decay": {
+        "occ1_n": 130,
+        "occ1_mean_s2": 0.5960146153846154,
+        "occ2_n": 26,
+        "occ2_mean_s2": -0.5305269230769231,
+        "occ3plus_n": 31,
+        "occ3plus_mean_s2": -2.2444548387096774
+      }
+    }
+  ]
+}

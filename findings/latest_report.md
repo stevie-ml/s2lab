@@ -1,6 +1,6 @@
 # S₂ Lab Research Report
-**Generated:** 2026-12-13 18:47:41
-**Corpus:** 506 texts analyzed with GPT-2
+**Generated:** 2026-12-14 00:49:51
+**Corpus:** 510 texts analyzed with GPT-2
 **Model:** gpt2 (117M parameters)
 
 ---
@@ -47,7 +47,6 @@ Do different literary movements produce systematically different information-the
 | contemporary | 25 | 0.26 | **-0.44** | 36% | 33.21 |
 | confessional | 8 | 0.26 | **-0.48** | 39% | 35.23 |
 | deep_image | 1 | 0.25 | **0.07** | 45% | 12.62 |
-| war_poetry | 3 | 0.19 | **-0.34** | 41% | 33.05 |
 | ancient | 4 | 0.18 | **-0.33** | 41% | 24.76 |
 | romantic | 25 | 0.17 | **-0.46** | 36% | 33.80 |
 | surrealist | 8 | 0.16 | **-0.50** | 34% | 37.05 |
@@ -56,6 +55,7 @@ Do different literary movements produce systematically different information-the
 | nursery_rhyme | 1 | 0.10 | **-0.82** | 32% | 26.92 |
 | song_lyrics | 3 | 0.09 | **-0.68** | 25% | 29.34 |
 | latin_american | 4 | 0.08 | **-0.48** | 33% | 36.73 |
+| war_poetry | 7 | -0.03 | **-0.42** | 38% | 33.05 |
 | ekphrastic | 8 | -0.04 | **-0.51** | 38% | 33.65 |
 | pantoum | 2 | -0.05 | **-0.43** | 30% | 20.85 |
 | metaphysical | 8 | -0.06 | **-0.61** | 37% | 32.93 |
@@ -203,23 +203,23 @@ Do high-S₂ moments cluster at beginnings, endings, or enjambments?
 
 | Position in poem | Avg S₂ | Median S₂ | n tokens |
 |---|---|---|---|
-| first_10% | 0.87 | -0.64 | 6995 |
-| 10-25% | 0.16 | -1.14 | 10857 |
-| 25-50% | 0.11 | -1.05 | 18127 |
-| 50-75% | 0.16 | -0.98 | 17994 |
-| 75-90% | 0.32 | -0.92 | 10792 |
-| last_10% | 0.18 | -1.01 | 7447 |
+| first_10% | 0.87 | -0.64 | 7091 |
+| 10-25% | 0.15 | -1.14 | 11004 |
+| 25-50% | 0.11 | -1.05 | 18373 |
+| 50-75% | 0.16 | -0.98 | 18239 |
+| 75-90% | 0.31 | -0.93 | 10938 |
+| last_10% | 0.17 | -1.01 | 7547 |
 
 ### Line break analysis:
-- Avg S₂ at newline tokens: **-1.67** (n=7135)
-- Avg S₂ at tokens immediately after newline (raw): **6.63** (n=7135)
-- Avg S₂ at tokens immediately after newline (**artifact-free**): **0.15** (n=4384)
-- Avg S₂ at all other tokens: **0.45** (n=65077)
+- Avg S₂ at newline tokens: **-1.68** (n=7224)
+- Avg S₂ at tokens immediately after newline (raw): **6.58** (n=7224)
+- Avg S₂ at tokens immediately after newline (**artifact-free**): **0.15** (n=4460)
+- Avg S₂ at all other tokens: **0.44** (n=65968)
 
 > ⚠️ The raw post-newline figure is dominated by the stanza-break artifact (see `findings/stanza_break_artifact.md`). The artifact-free value is near-zero. **The enjambment finding does not survive artifact removal.**
 
 ### Finding
-Artifact-free post-newline S₂ = 0.15 vs other tokens = 0.45. Line-head tokens are at or below baseline once artifact positions are removed. The Straussian gap is distributed throughout the poem, not concentrated at line breaks.
+Artifact-free post-newline S₂ = 0.15 vs other tokens = 0.44. Line-head tokens are at or below baseline once artifact positions are removed. The Straussian gap is distributed throughout the poem, not concentrated at line breaks.
 
 ---
 
@@ -306,7 +306,7 @@ Does each poet have a distinctive information-theoretic fingerprint?
 | Austin Dobson | 2 | 0.01 | 4.77 | 30% | 18.61 | mild deviation |
 | Matthew Arnold | 3 | 0.00 | 4.22 | 37% | 19.59 | mild deviation |
 | Claudia Rankine | 2 | -0.00 | 4.25 | 36% | 18.16 | smooth/conventional |
-| Walt Whitman | 10 | -0.00 | 4.52 | 37% | 21.57 | smooth/conventional |
+| Walt Whitman | 11 | -0.00 | 4.54 | 37% | 21.95 | smooth/conventional |
 | Edgar Allan Poe | 4 | -0.02 | 5.47 | 32% | 28.96 | volatile but conforming |
 | John Donne | 2 | -0.03 | 4.85 | 35% | 24.90 | smooth/conventional |
 | Anonymous (found text) | 4 | -0.03 | 4.39 | 29% | 25.26 | smooth/conventional |
@@ -348,13 +348,13 @@ Do 'great' poems have distinctive S₂ profiles?
 
 > ⚠️ **Stanza-break artifact:** Raw S₂ numbers are inflated by layout positions. See `findings/stanza_break_artifact.md` for details.
 
-- Poetry avg S₂ (raw): **0.35** (σ=0.88, n=501)
+- Poetry avg S₂ (raw): **0.35** (σ=0.88, n=505)
 - Control prose avg S₂ (raw): **-1.66** (σ=0.67, n=5)
-- Gap (raw): **2.02**
+- Gap (raw): **2.01**
 
-- Poetry avg S₂ (artifact-free): **-0.420**
+- Poetry avg S₂ (artifact-free): **-0.421**
 - Control prose avg S₂ (artifact-free): **-1.721**
-- Gap (artifact-free): **1.300** (64% of raw gap survives)
+- Gap (artifact-free): **1.300** (65% of raw gap survives)
 
 - Poetry: 36% of tokens have positive S₂ (raw)
 - Control prose: 20% of tokens have positive S₂ (raw)
