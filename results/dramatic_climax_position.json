@@ -1,0 +1,1257 @@
+{
+  "overall": {
+    "n_poems": 510,
+    "mean_climax_pos": 0.44,
+    "median_climax_pos": 0.406,
+    "std_climax_pos": 0.307,
+    "first_third": 0.429,
+    "mid_third": 0.292,
+    "final_third": 0.278
+  },
+  "era_stats": [
+    {
+      "era": "metaphysical",
+      "n_poems": 8,
+      "mean_climax_pos": 0.2,
+      "median_climax_pos": 0.142,
+      "std_climax_pos": 0.204,
+      "q25_pos": 0.1,
+      "q75_pos": 0.245,
+      "mean_max_s2": 10.32,
+      "first_third": 0.75,
+      "mid_third": 0.25,
+      "final_third": 0.0,
+      "volta_zone": 0.125
+    },
+    {
+      "era": "18th_century",
+      "n_poems": 8,
+      "mean_climax_pos": 0.272,
+      "median_climax_pos": 0.225,
+      "std_climax_pos": 0.249,
+      "q25_pos": 0.093,
+      "q75_pos": 0.385,
+      "mean_max_s2": 16.27,
+      "first_third": 0.625,
+      "mid_third": 0.25,
+      "final_third": 0.125,
+      "volta_zone": 0.0
+    },
+    {
+      "era": "ballad",
+      "n_poems": 6,
+      "mean_climax_pos": 0.297,
+      "median_climax_pos": 0.108,
+      "std_climax_pos": 0.352,
+      "q25_pos": 0.087,
+      "q75_pos": 0.511,
+      "mean_max_s2": 16.19,
+      "first_third": 0.667,
+      "mid_third": 0.167,
+      "final_third": 0.167,
+      "volta_zone": 0.167
+    },
+    {
+      "era": "ghazal",
+      "n_poems": 8,
+      "mean_climax_pos": 0.3,
+      "median_climax_pos": 0.171,
+      "std_climax_pos": 0.324,
+      "q25_pos": 0.131,
+      "q75_pos": 0.333,
+      "mean_max_s2": 12.61,
+      "first_third": 0.75,
+      "mid_third": 0.0,
+      "final_third": 0.25,
+      "volta_zone": 0.125
+    },
+    {
+      "era": "clerihew",
+      "n_poems": 10,
+      "mean_climax_pos": 0.308,
+      "median_climax_pos": 0.311,
+      "std_climax_pos": 0.207,
+      "q25_pos": 0.112,
+      "q75_pos": 0.479,
+      "mean_max_s2": 11.7,
+      "first_third": 0.5,
+      "mid_third": 0.5,
+      "final_third": 0.0,
+      "volta_zone": 0.2
+    },
+    {
+      "era": "language",
+      "n_poems": 6,
+      "mean_climax_pos": 0.323,
+      "median_climax_pos": 0.202,
+      "std_climax_pos": 0.296,
+      "q25_pos": 0.139,
+      "q75_pos": 0.458,
+      "mean_max_s2": 11.13,
+      "first_third": 0.667,
+      "mid_third": 0.167,
+      "final_third": 0.167,
+      "volta_zone": 0.0
+    },
+    {
+      "era": "harlem_renaissance",
+      "n_poems": 8,
+      "mean_climax_pos": 0.338,
+      "median_climax_pos": 0.322,
+      "std_climax_pos": 0.286,
+      "q25_pos": 0.243,
+      "q75_pos": 0.365,
+      "mean_max_s2": 11.82,
+      "first_third": 0.625,
+      "mid_third": 0.25,
+      "final_third": 0.125,
+      "volta_zone": 0.0
+    },
+    {
+      "era": "elegy",
+      "n_poems": 8,
+      "mean_climax_pos": 0.341,
+      "median_climax_pos": 0.321,
+      "std_climax_pos": 0.296,
+      "q25_pos": 0.063,
+      "q75_pos": 0.545,
+      "mean_max_s2": 13.18,
+      "first_third": 0.5,
+      "mid_third": 0.25,
+      "final_third": 0.25,
+      "volta_zone": 0.25
+    },
+    {
+      "era": "fixed_form",
+      "n_poems": 8,
+      "mean_climax_pos": 0.344,
+      "median_climax_pos": 0.212,
+      "std_climax_pos": 0.322,
+      "q25_pos": 0.087,
+      "q75_pos": 0.562,
+      "mean_max_s2": 12.41,
+      "first_third": 0.625,
+      "mid_third": 0.25,
+      "final_third": 0.125,
+      "volta_zone": 0.125
+    },
+    {
+      "era": "ekphrastic",
+      "n_poems": 8,
+      "mean_climax_pos": 0.349,
+      "median_climax_pos": 0.267,
+      "std_climax_pos": 0.367,
+      "q25_pos": 0.048,
+      "q75_pos": 0.562,
+      "mean_max_s2": 14.06,
+      "first_third": 0.5,
+      "mid_third": 0.25,
+      "final_third": 0.25,
+      "volta_zone": 0.0
+    },
+    {
+      "era": "riddle_poetry",
+      "n_poems": 8,
+      "mean_climax_pos": 0.35,
+      "median_climax_pos": 0.261,
+      "std_climax_pos": 0.297,
+      "q25_pos": 0.171,
+      "q75_pos": 0.451,
+      "mean_max_s2": 10.57,
+      "first_third": 0.625,
+      "mid_third": 0.25,
+      "final_third": 0.125,
+      "volta_zone": 0.125
+    },
+    {
+      "era": "parody",
+      "n_poems": 4,
+      "mean_climax_pos": 0.353,
+      "median_climax_pos": 0.351,
+      "std_climax_pos": 0.295,
+      "q25_pos": 0.119,
+      "q75_pos": 0.585,
+      "mean_max_s2": 10.8,
+      "first_third": 0.5,
+      "mid_third": 0.5,
+      "final_third": 0.0,
+      "volta_zone": 0.5
+    },
+    {
+      "era": "concrete",
+      "n_poems": 5,
+      "mean_climax_pos": 0.355,
+      "median_climax_pos": 0.346,
+      "std_climax_pos": 0.4,
+      "q25_pos": 0.043,
+      "q75_pos": 0.386,
+      "mean_max_s2": 12.32,
+      "first_third": 0.4,
+      "mid_third": 0.4,
+      "final_third": 0.2,
+      "volta_zone": 0.0
+    },
+    {
+      "era": "victorian",
+      "n_poems": 37,
+      "mean_climax_pos": 0.366,
+      "median_climax_pos": 0.39,
+      "std_climax_pos": 0.266,
+      "q25_pos": 0.124,
+      "q75_pos": 0.526,
+      "mean_max_s2": 13.99,
+      "first_third": 0.459,
+      "mid_third": 0.405,
+      "final_third": 0.135,
+      "volta_zone": 0.108
+    },
+    {
+      "era": "villanelle",
+      "n_poems": 3,
+      "mean_climax_pos": 0.372,
+      "median_climax_pos": 0.234,
+      "std_climax_pos": 0.407,
+      "q25_pos": 0.143,
+      "q75_pos": 0.532,
+      "mean_max_s2": 12.59,
+      "first_third": 0.667,
+      "mid_third": 0.0,
+      "final_third": 0.333,
+      "volta_zone": 0.0
+    },
+    {
+      "era": "imagist",
+      "n_poems": 8,
+      "mean_climax_pos": 0.389,
+      "median_climax_pos": 0.238,
+      "std_climax_pos": 0.383,
+      "q25_pos": 0.134,
+      "q75_pos": 0.582,
+      "mean_max_s2": 10.63,
+      "first_third": 0.625,
+      "mid_third": 0.125,
+      "final_third": 0.25,
+      "volta_zone": 0.0
+    },
+    {
+      "era": "war_poetry",
+      "n_poems": 7,
+      "mean_climax_pos": 0.394,
+      "median_climax_pos": 0.439,
+      "std_climax_pos": 0.161,
+      "q25_pos": 0.27,
+      "q75_pos": 0.477,
+      "mean_max_s2": 13.89,
+      "first_third": 0.429,
+      "mid_third": 0.571,
+      "final_third": 0.0,
+      "volta_zone": 0.143
+    },
+    {
+      "era": "contemporary",
+      "n_poems": 25,
+      "mean_climax_pos": 0.395,
+      "median_climax_pos": 0.261,
+      "std_climax_pos": 0.312,
+      "q25_pos": 0.169,
+      "q75_pos": 0.692,
+      "mean_max_s2": 13.3,
+      "first_third": 0.6,
+      "mid_third": 0.12,
+      "final_third": 0.28,
+      "volta_zone": 0.08
+    },
+    {
+      "era": "song_lyrics",
+      "n_poems": 3,
+      "mean_climax_pos": 0.402,
+      "median_climax_pos": 0.297,
+      "std_climax_pos": 0.337,
+      "q25_pos": 0.214,
+      "q75_pos": 0.538,
+      "mean_max_s2": 10.87,
+      "first_third": 0.667,
+      "mid_third": 0.0,
+      "final_third": 0.333,
+      "volta_zone": 0.0
+    },
+    {
+      "era": "ancient",
+      "n_poems": 4,
+      "mean_climax_pos": 0.403,
+      "median_climax_pos": 0.362,
+      "std_climax_pos": 0.12,
+      "q25_pos": 0.328,
+      "q75_pos": 0.437,
+      "mean_max_s2": 10.93,
+      "first_third": 0.25,
+      "mid_third": 0.75,
+      "final_third": 0.0,
+      "volta_zone": 0.25
+    },
+    {
+      "era": "new_york_school",
+      "n_poems": 26,
+      "mean_climax_pos": 0.408,
+      "median_climax_pos": 0.337,
+      "std_climax_pos": 0.304,
+      "q25_pos": 0.181,
+      "q75_pos": 0.601,
+      "mean_max_s2": 11.63,
+      "first_third": 0.5,
+      "mid_third": 0.269,
+      "final_third": 0.231,
+      "volta_zone": 0.077
+    },
+    {
+      "era": "procedural",
+      "n_poems": 8,
+      "mean_climax_pos": 0.409,
+      "median_climax_pos": 0.358,
+      "std_climax_pos": 0.276,
+      "q25_pos": 0.206,
+      "q75_pos": 0.509,
+      "mean_max_s2": 10.69,
+      "first_third": 0.5,
+      "mid_third": 0.25,
+      "final_third": 0.25,
+      "volta_zone": 0.125
+    },
+    {
+      "era": "romantic",
+      "n_poems": 25,
+      "mean_climax_pos": 0.41,
+      "median_climax_pos": 0.217,
+      "std_climax_pos": 0.392,
+      "q25_pos": 0.051,
+      "q75_pos": 0.876,
+      "mean_max_s2": 13.32,
+      "first_third": 0.52,
+      "mid_third": 0.16,
+      "final_third": 0.32,
+      "volta_zone": 0.04
+    },
+    {
+      "era": "oulipo",
+      "n_poems": 13,
+      "mean_climax_pos": 0.411,
+      "median_climax_pos": 0.474,
+      "std_climax_pos": 0.294,
+      "q25_pos": 0.115,
+      "q75_pos": 0.553,
+      "mean_max_s2": 12.1,
+      "first_third": 0.385,
+      "mid_third": 0.462,
+      "final_third": 0.154,
+      "volta_zone": 0.154
+    },
+    {
+      "era": "19th_century",
+      "n_poems": 26,
+      "mean_climax_pos": 0.436,
+      "median_climax_pos": 0.422,
+      "std_climax_pos": 0.338,
+      "q25_pos": 0.125,
+      "q75_pos": 0.682,
+      "mean_max_s2": 14.53,
+      "first_third": 0.423,
+      "mid_third": 0.308,
+      "final_third": 0.269,
+      "volta_zone": 0.154
+    },
+    {
+      "era": "surrealist",
+      "n_poems": 8,
+      "mean_climax_pos": 0.438,
+      "median_climax_pos": 0.463,
+      "std_climax_pos": 0.307,
+      "q25_pos": 0.312,
+      "q75_pos": 0.552,
+      "mean_max_s2": 12.14,
+      "first_third": 0.25,
+      "mid_third": 0.625,
+      "final_third": 0.125,
+      "volta_zone": 0.25
+    },
+    {
+      "era": "found_poetry",
+      "n_poems": 9,
+      "mean_climax_pos": 0.441,
+      "median_climax_pos": 0.421,
+      "std_climax_pos": 0.257,
+      "q25_pos": 0.302,
+      "q75_pos": 0.711,
+      "mean_max_s2": 12.49,
+      "first_third": 0.333,
+      "mid_third": 0.333,
+      "final_third": 0.333,
+      "volta_zone": 0.333
+    },
+    {
+      "era": "limerick",
+      "n_poems": 10,
+      "mean_climax_pos": 0.446,
+      "median_climax_pos": 0.329,
+      "std_climax_pos": 0.33,
+      "q25_pos": 0.162,
+      "q75_pos": 0.776,
+      "mean_max_s2": 8.92,
+      "first_third": 0.5,
+      "mid_third": 0.1,
+      "final_third": 0.4,
+      "volta_zone": 0.1
+    },
+    {
+      "era": "dramatic_monologue",
+      "n_poems": 12,
+      "mean_climax_pos": 0.451,
+      "median_climax_pos": 0.342,
+      "std_climax_pos": 0.339,
+      "q25_pos": 0.203,
+      "q75_pos": 0.778,
+      "mean_max_s2": 16.39,
+      "first_third": 0.5,
+      "mid_third": 0.083,
+      "final_third": 0.417,
+      "volta_zone": 0.083
+    },
+    {
+      "era": "german_symbolist",
+      "n_poems": 3,
+      "mean_climax_pos": 0.454,
+      "median_climax_pos": 0.303,
+      "std_climax_pos": 0.465,
+      "q25_pos": 0.193,
+      "q75_pos": 0.639,
+      "mean_max_s2": 17.8,
+      "first_third": 0.667,
+      "mid_third": 0.0,
+      "final_third": 0.333,
+      "volta_zone": 0.0
+    },
+    {
+      "era": "modernist",
+      "n_poems": 33,
+      "mean_climax_pos": 0.475,
+      "median_climax_pos": 0.558,
+      "std_climax_pos": 0.287,
+      "q25_pos": 0.288,
+      "q75_pos": 0.698,
+      "mean_max_s2": 12.54,
+      "first_third": 0.364,
+      "mid_third": 0.303,
+      "final_third": 0.333,
+      "volta_zone": 0.303
+    },
+    {
+      "era": "latin_american",
+      "n_poems": 4,
+      "mean_climax_pos": 0.487,
+      "median_climax_pos": 0.471,
+      "std_climax_pos": 0.383,
+      "q25_pos": 0.34,
+      "q75_pos": 0.618,
+      "mean_max_s2": 12.36,
+      "first_third": 0.25,
+      "mid_third": 0.5,
+      "final_third": 0.25,
+      "volta_zone": 0.0
+    },
+    {
+      "era": "german_expressionist",
+      "n_poems": 6,
+      "mean_climax_pos": 0.49,
+      "median_climax_pos": 0.465,
+      "std_climax_pos": 0.297,
+      "q25_pos": 0.265,
+      "q75_pos": 0.682,
+      "mean_max_s2": 12.91,
+      "first_third": 0.5,
+      "mid_third": 0.167,
+      "final_third": 0.333,
+      "volta_zone": 0.333
+    },
+    {
+      "era": "beat",
+      "n_poems": 8,
+      "mean_climax_pos": 0.524,
+      "median_climax_pos": 0.625,
+      "std_climax_pos": 0.324,
+      "q25_pos": 0.185,
+      "q75_pos": 0.781,
+      "mean_max_s2": 18.83,
+      "first_third": 0.375,
+      "mid_third": 0.25,
+      "final_third": 0.375,
+      "volta_zone": 0.25
+    },
+    {
+      "era": "early_modern",
+      "n_poems": 13,
+      "mean_climax_pos": 0.525,
+      "median_climax_pos": 0.628,
+      "std_climax_pos": 0.342,
+      "q25_pos": 0.203,
+      "q75_pos": 0.746,
+      "mean_max_s2": 12.03,
+      "first_third": 0.308,
+      "mid_third": 0.231,
+      "final_third": 0.462,
+      "volta_zone": 0.308
+    },
+    {
+      "era": "cliche_control",
+      "n_poems": 4,
+      "mean_climax_pos": 0.528,
+      "median_climax_pos": 0.5,
+      "std_climax_pos": 0.235,
+      "q25_pos": 0.374,
+      "q75_pos": 0.654,
+      "mean_max_s2": 10.22,
+      "first_third": 0.25,
+      "mid_third": 0.5,
+      "final_third": 0.25,
+      "volta_zone": 0.25
+    },
+    {
+      "era": "haiku",
+      "n_poems": 14,
+      "mean_climax_pos": 0.528,
+      "median_climax_pos": 0.667,
+      "std_climax_pos": 0.299,
+      "q25_pos": 0.305,
+      "q75_pos": 0.711,
+      "mean_max_s2": 8.83,
+      "first_third": 0.286,
+      "mid_third": 0.286,
+      "final_third": 0.429,
+      "volta_zone": 0.5
+    },
+    {
+      "era": "double_dactyl",
+      "n_poems": 5,
+      "mean_climax_pos": 0.53,
+      "median_climax_pos": 0.604,
+      "std_climax_pos": 0.224,
+      "q25_pos": 0.429,
+      "q75_pos": 0.646,
+      "mean_max_s2": 9.47,
+      "first_third": 0.2,
+      "mid_third": 0.6,
+      "final_third": 0.2,
+      "volta_zone": 0.4
+    },
+    {
+      "era": "triolet",
+      "n_poems": 5,
+      "mean_climax_pos": 0.539,
+      "median_climax_pos": 0.515,
+      "std_climax_pos": 0.189,
+      "q25_pos": 0.485,
+      "q75_pos": 0.526,
+      "mean_max_s2": 12.65,
+      "first_third": 0.2,
+      "mid_third": 0.6,
+      "final_third": 0.2,
+      "volta_zone": 0.0
+    },
+    {
+      "era": "prose_poetry",
+      "n_poems": 12,
+      "mean_climax_pos": 0.547,
+      "median_climax_pos": 0.523,
+      "std_climax_pos": 0.241,
+      "q25_pos": 0.431,
+      "q75_pos": 0.697,
+      "mean_max_s2": 10.96,
+      "first_third": 0.167,
+      "mid_third": 0.5,
+      "final_third": 0.333,
+      "volta_zone": 0.25
+    },
+    {
+      "era": "spoken_word",
+      "n_poems": 3,
+      "mean_climax_pos": 0.559,
+      "median_climax_pos": 0.633,
+      "std_climax_pos": 0.289,
+      "q25_pos": 0.437,
+      "q75_pos": 0.719,
+      "mean_max_s2": 15.51,
+      "first_third": 0.333,
+      "mid_third": 0.333,
+      "final_third": 0.333,
+      "volta_zone": 0.333
+    },
+    {
+      "era": "biblical",
+      "n_poems": 8,
+      "mean_climax_pos": 0.567,
+      "median_climax_pos": 0.646,
+      "std_climax_pos": 0.306,
+      "q25_pos": 0.366,
+      "q75_pos": 0.753,
+      "mean_max_s2": 12.37,
+      "first_third": 0.25,
+      "mid_third": 0.25,
+      "final_third": 0.5,
+      "volta_zone": 0.375
+    },
+    {
+      "era": "classical_chinese",
+      "n_poems": 4,
+      "mean_climax_pos": 0.572,
+      "median_climax_pos": 0.579,
+      "std_climax_pos": 0.275,
+      "q25_pos": 0.423,
+      "q75_pos": 0.728,
+      "mean_max_s2": 11.66,
+      "first_third": 0.25,
+      "mid_third": 0.25,
+      "final_third": 0.5,
+      "volta_zone": 0.25
+    },
+    {
+      "era": "postcolonial",
+      "n_poems": 6,
+      "mean_climax_pos": 0.585,
+      "median_climax_pos": 0.674,
+      "std_climax_pos": 0.417,
+      "q25_pos": 0.223,
+      "q75_pos": 0.929,
+      "mean_max_s2": 15.01,
+      "first_third": 0.333,
+      "mid_third": 0.167,
+      "final_third": 0.5,
+      "volta_zone": 0.333
+    },
+    {
+      "era": "confessional",
+      "n_poems": 8,
+      "mean_climax_pos": 0.591,
+      "median_climax_pos": 0.637,
+      "std_climax_pos": 0.262,
+      "q25_pos": 0.427,
+      "q75_pos": 0.803,
+      "mean_max_s2": 11.37,
+      "first_third": 0.25,
+      "mid_third": 0.25,
+      "final_third": 0.5,
+      "volta_zone": 0.25
+    },
+    {
+      "era": "mystical",
+      "n_poems": 4,
+      "mean_climax_pos": 0.628,
+      "median_climax_pos": 0.654,
+      "std_climax_pos": 0.314,
+      "q25_pos": 0.391,
+      "q75_pos": 0.89,
+      "mean_max_s2": 11.79,
+      "first_third": 0.25,
+      "mid_third": 0.25,
+      "final_third": 0.5,
+      "volta_zone": 0.0
+    },
+    {
+      "era": "plague_poetry",
+      "n_poems": 5,
+      "mean_climax_pos": 0.631,
+      "median_climax_pos": 0.555,
+      "std_climax_pos": 0.232,
+      "q25_pos": 0.464,
+      "q75_pos": 0.709,
+      "mean_max_s2": 12.56,
+      "first_third": 0.0,
+      "mid_third": 0.6,
+      "final_third": 0.4,
+      "volta_zone": 0.4
+    },
+    {
+      "era": "mid_century",
+      "n_poems": 6,
+      "mean_climax_pos": 0.635,
+      "median_climax_pos": 0.711,
+      "std_climax_pos": 0.257,
+      "q25_pos": 0.486,
+      "q75_pos": 0.843,
+      "mean_max_s2": 13.92,
+      "first_third": 0.167,
+      "mid_third": 0.333,
+      "final_third": 0.5,
+      "volta_zone": 0.167
+    },
+    {
+      "era": "old_english",
+      "n_poems": 5,
+      "mean_climax_pos": 0.665,
+      "median_climax_pos": 0.816,
+      "std_climax_pos": 0.308,
+      "q25_pos": 0.361,
+      "q75_pos": 0.852,
+      "mean_max_s2": 14.71,
+      "first_third": 0.2,
+      "mid_third": 0.2,
+      "final_third": 0.6,
+      "volta_zone": 0.0
+    },
+    {
+      "era": "social_media_poetry",
+      "n_poems": 3,
+      "mean_climax_pos": 0.674,
+      "median_climax_pos": 0.8,
+      "std_climax_pos": 0.298,
+      "q25_pos": 0.567,
+      "q75_pos": 0.844,
+      "mean_max_s2": 8.78,
+      "first_third": 0.0,
+      "mid_third": 0.333,
+      "final_third": 0.667,
+      "volta_zone": 0.0
+    },
+    {
+      "era": "parody_original",
+      "n_poems": 3,
+      "mean_climax_pos": 0.685,
+      "median_climax_pos": 0.617,
+      "std_climax_pos": 0.14,
+      "q25_pos": 0.604,
+      "q75_pos": 0.731,
+      "mean_max_s2": 10.68,
+      "first_third": 0.0,
+      "mid_third": 0.667,
+      "final_third": 0.333,
+      "volta_zone": 0.667
+    },
+    {
+      "era": "objectivist",
+      "n_poems": 6,
+      "mean_climax_pos": 0.692,
+      "median_climax_pos": 0.744,
+      "std_climax_pos": 0.281,
+      "q25_pos": 0.512,
+      "q75_pos": 0.918,
+      "mean_max_s2": 17.65,
+      "first_third": 0.167,
+      "mid_third": 0.333,
+      "final_third": 0.5,
+      "volta_zone": 0.167
+    },
+    {
+      "era": "control",
+      "n_poems": 5,
+      "mean_climax_pos": 0.799,
+      "median_climax_pos": 0.893,
+      "std_climax_pos": 0.166,
+      "q25_pos": 0.727,
+      "q75_pos": 0.906,
+      "mean_max_s2": 3.8,
+      "first_third": 0.0,
+      "mid_third": 0.2,
+      "final_third": 0.8,
+      "volta_zone": 0.2
+    }
+  ],
+  "volta_test": {
+    "fixed_form": {
+      "era": "fixed_form",
+      "n": 8,
+      "near_petrarchan_volta": 0.125,
+      "near_shakespearean_couplet": 0.125
+    },
+    "early_modern": {
+      "era": "early_modern",
+      "n": 13,
+      "near_petrarchan_volta": 0.154,
+      "near_shakespearean_couplet": 0.154
+    },
+    "victorian": {
+      "era": "victorian",
+      "n": 37,
+      "near_petrarchan_volta": 0.081,
+      "near_shakespearean_couplet": 0.027
+    },
+    "romantic": {
+      "era": "romantic",
+      "n": 25,
+      "near_petrarchan_volta": 0.04,
+      "near_shakespearean_couplet": 0.28
+    }
+  },
+  "haiku_kireji": {
+    "n_haiku": 14,
+    "near_kireji_line1": 0.143,
+    "near_kireji_line2": 0.5,
+    "positions": [
+      0.0,
+      0.0,
+      0.25,
+      0.255,
+      0.455,
+      0.5,
+      0.667,
+      0.667,
+      0.692,
+      0.7,
+      0.714,
+      0.744,
+      0.75,
+      1.0
+    ]
+  },
+  "poet_consistency": [
+    {
+      "author": "Anonymous (trans. from Old English)",
+      "n_poems": 5,
+      "mean_pos": 0.17,
+      "std_pos": 0.108,
+      "positions": [
+        0.0,
+        0.153,
+        0.177,
+        0.243,
+        0.278
+      ]
+    },
+    {
+      "author": "Control",
+      "n_poems": 5,
+      "mean_pos": 0.799,
+      "std_pos": 0.166,
+      "positions": [
+        0.538,
+        0.727,
+        0.893,
+        0.906,
+        0.931
+      ]
+    },
+    {
+      "author": "Anonymous (found text)",
+      "n_poems": 4,
+      "mean_pos": 0.585,
+      "std_pos": 0.168,
+      "positions": [
+        0.406,
+        0.48,
+        0.711,
+        0.744
+      ]
+    },
+    {
+      "author": "T.S. Eliot",
+      "n_poems": 5,
+      "mean_pos": 0.286,
+      "std_pos": 0.172,
+      "positions": [
+        0.111,
+        0.223,
+        0.236,
+        0.288,
+        0.57
+      ]
+    },
+    {
+      "author": "Lewis Carroll",
+      "n_poems": 5,
+      "mean_pos": 0.279,
+      "std_pos": 0.198,
+      "positions": [
+        0.062,
+        0.137,
+        0.263,
+        0.368,
+        0.565
+      ]
+    },
+    {
+      "author": "Synthetic (clerihew test case)",
+      "n_poems": 7,
+      "mean_pos": 0.381,
+      "std_pos": 0.203,
+      "positions": [
+        0.087,
+        0.105,
+        0.4,
+        0.476,
+        0.48,
+        0.55,
+        0.571
+      ]
+    },
+    {
+      "author": "Thomas Hardy",
+      "n_poems": 9,
+      "mean_pos": 0.425,
+      "std_pos": 0.211,
+      "positions": [
+        0.124,
+        0.223,
+        0.324,
+        0.348,
+        0.397,
+        0.485,
+        0.526,
+        0.544,
+        0.85
+      ]
+    },
+    {
+      "author": "Synthetic (double dactyl test case)",
+      "n_poems": 5,
+      "mean_pos": 0.53,
+      "std_pos": 0.224,
+      "positions": [
+        0.196,
+        0.429,
+        0.604,
+        0.646,
+        0.776
+      ]
+    },
+    {
+      "author": "Christina Rossetti",
+      "n_poems": 5,
+      "mean_pos": 0.582,
+      "std_pos": 0.24,
+      "positions": [
+        0.252,
+        0.494,
+        0.594,
+        0.659,
+        0.911
+      ]
+    },
+    {
+      "author": "Gertrude Stein",
+      "n_poems": 4,
+      "mean_pos": 0.37,
+      "std_pos": 0.246,
+      "positions": [
+        0.101,
+        0.337,
+        0.346,
+        0.698
+      ]
+    },
+    {
+      "author": "Marianne Moore",
+      "n_poems": 4,
+      "mean_pos": 0.491,
+      "std_pos": 0.247,
+      "positions": [
+        0.284,
+        0.304,
+        0.573,
+        0.805
+      ]
+    },
+    {
+      "author": "Alfred Lord Tennyson",
+      "n_poems": 5,
+      "mean_pos": 0.569,
+      "std_pos": 0.275,
+      "positions": [
+        0.263,
+        0.278,
+        0.72,
+        0.763,
+        0.822
+      ]
+    },
+    {
+      "author": "Alfred, Lord Tennyson",
+      "n_poems": 5,
+      "mean_pos": 0.446,
+      "std_pos": 0.286,
+      "positions": [
+        0.029,
+        0.405,
+        0.476,
+        0.484,
+        0.833
+      ]
+    },
+    {
+      "author": "Synthetic (procedural test case)",
+      "n_poems": 5,
+      "mean_pos": 0.506,
+      "std_pos": 0.292,
+      "positions": [
+        0.203,
+        0.323,
+        0.392,
+        0.7,
+        0.912
+      ]
+    },
+    {
+      "author": "Edgar Allan Poe",
+      "n_poems": 4,
+      "mean_pos": 0.656,
+      "std_pos": 0.296,
+      "positions": [
+        0.275,
+        0.664,
+        0.689,
+        0.997
+      ]
+    }
+  ],
+  "front_loaded": [
+    {
+      "title": "I felt a Funeral, in my Brain",
+      "author": "Emily Dickinson",
+      "era": "19th_century",
+      "climax_pos": 0.0,
+      "token": " Fun",
+      "max_s2": 18.9
+    },
+    {
+      "title": "The Red Wheelbarrow",
+      "author": "William Carlos Williams",
+      "era": "modernist",
+      "climax_pos": 0.0,
+      "token": "\n",
+      "max_s2": 12.22
+    },
+    {
+      "title": "Edward, Edward",
+      "author": "Traditional (Scottish ballad)",
+      "era": "ballad",
+      "climax_pos": 0.0,
+      "token": "is",
+      "max_s2": 17.47
+    },
+    {
+      "title": "On First Looking into Chapman's Homer",
+      "author": "John Keats",
+      "era": "romantic",
+      "climax_pos": 0.0,
+      "token": " trave",
+      "max_s2": 16.51
+    },
+    {
+      "title": "Peony Falling (Buson, translated)",
+      "author": "Yosa Buson",
+      "era": "haiku",
+      "climax_pos": 0.0,
+      "token": "ony",
+      "max_s2": 7.49
+    },
+    {
+      "title": "Temple Bells (Buson, translated)",
+      "author": "Yosa Buson",
+      "era": "haiku",
+      "climax_pos": 0.0,
+      "token": " die",
+      "max_s2": 5.7
+    },
+    {
+      "title": "The Sick Rose",
+      "author": "William Blake",
+      "era": "romantic",
+      "climax_pos": 0.0,
+      "token": " thou",
+      "max_s2": 5.79
+    },
+    {
+      "title": "To His Coy Mistress (opening)",
+      "author": "Andrew Marvell",
+      "era": "metaphysical",
+      "climax_pos": 0.0,
+      "token": " world",
+      "max_s2": 7.9
+    },
+    {
+      "title": "silencio",
+      "author": "Eugen Gomringer",
+      "era": "concrete",
+      "climax_pos": 0.0,
+      "token": " sil",
+      "max_s2": 8.87
+    },
+    {
+      "title": "From Ten Thousand Lives: Three Portraits",
+      "author": "Ko Un (trans. Brother Anthony of Taiz\u00e9)",
+      "era": "korean_modernist",
+      "climax_pos": 0.0,
+      "token": " Gim",
+      "max_s2": 16.07
+    }
+  ],
+  "end_loaded": [
+    {
+      "title": "The World of Dew (Issa, translated)",
+      "author": "Kobayashi Issa",
+      "era": "haiku",
+      "climax_pos": 1.0,
+      "token": "\u2014",
+      "max_s2": 4.66
+    },
+    {
+      "title": "l(a",
+      "author": "E.E. Cummings",
+      "era": "concrete",
+      "climax_pos": 1.0,
+      "token": "iness",
+      "max_s2": 10.34
+    },
+    {
+      "title": "The New Colossus",
+      "author": "Emma Lazarus",
+      "era": "protest_political",
+      "climax_pos": 1.0,
+      "token": " ",
+      "max_s2": 10.87
+    },
+    {
+      "title": "Calypso",
+      "author": "Kamau Brathwaite",
+      "era": "postcolonial",
+      "climax_pos": 1.0,
+      "token": " hum",
+      "max_s2": 25.65
+    },
+    {
+      "title": "In the Desert (from The Black Riders)",
+      "author": "Stephen Crane",
+      "era": "19th_century",
+      "climax_pos": 1.0,
+      "token": " ",
+      "max_s2": 10.23
+    },
+    {
+      "title": "The Conqueror Worm",
+      "author": "Edgar Allan Poe",
+      "era": "plague_poetry",
+      "climax_pos": 0.997,
+      "token": " Worm",
+      "max_s2": 14.39
+    },
+    {
+      "title": "Remember",
+      "author": "Joy Harjo",
+      "era": "postcolonial",
+      "climax_pos": 0.994,
+      "token": " poems",
+      "max_s2": 18.06
+    },
+    {
+      "title": "I Have Dreamed of You So Much",
+      "author": "Robert Desnos",
+      "era": "surrealist",
+      "climax_pos": 0.993,
+      "token": " balances",
+      "max_s2": 10.38
+    },
+    {
+      "title": "To a Skylark (opening stanzas)",
+      "author": "Percy Bysshe Shelley",
+      "era": "romantic",
+      "climax_pos": 0.991,
+      "token": " begun",
+      "max_s2": 11.08
+    },
+    {
+      "title": "Psalm 46:1-5 (KJV)",
+      "author": "Anonymous (Hebrew Bible)",
+      "era": "biblical",
+      "climax_pos": 0.991,
+      "token": " early",
+      "max_s2": 10.21
+    }
+  ],
+  "strongest": [
+    {
+      "title": "In Goya's greatest scenes",
+      "author": "Lawrence Ferlinghetti",
+      "era": "beat",
+      "climax_pos": 0.765,
+      "token": " gro",
+      "unsaid": " ",
+      "max_s2": 36.66
+    },
+    {
+      "title": "Constantly Risking Absurdity",
+      "author": "Lawrence Ferlinghetti",
+      "era": "beat",
+      "climax_pos": 0.593,
+      "token": " climbs",
+      "unsaid": " ",
+      "max_s2": 28.25
+    },
+    {
+      "title": "Bluebird",
+      "author": "Charles Bukowski",
+      "era": "spoken_word",
+      "climax_pos": 0.633,
+      "token": " pour",
+      "unsaid": "'m",
+      "max_s2": 27.73
+    },
+    {
+      "title": "The Fish",
+      "author": "Marianne Moore",
+      "era": "modernist",
+      "climax_pos": 0.573,
+      "token": " glass",
+      "unsaid": " ",
+      "max_s2": 25.8
+    },
+    {
+      "title": "Calypso",
+      "author": "Kamau Brathwaite",
+      "era": "postcolonial",
+      "climax_pos": 1.0,
+      "token": " hum",
+      "unsaid": " ",
+      "max_s2": 25.65
+    },
+    {
+      "title": "The Fish",
+      "author": "Marianne Moore",
+      "era": "modernist",
+      "climax_pos": 0.284,
+      "token": " glass",
+      "unsaid": " ",
+      "max_s2": 25.63
+    },
+    {
+      "title": "Pied Beauty",
+      "author": "Gerard Manley Hopkins",
+      "era": "victorian",
+      "climax_pos": 0.22,
+      "token": "Fresh",
+      "unsaid": "\n",
+      "max_s2": 25.48
+    },
+    {
+      "title": "The Hound of Heaven (opening)",
+      "author": "Francis Thompson",
+      "era": "victorian",
+      "climax_pos": 0.564,
+      "token": " From",
+      "unsaid": " ",
+      "max_s2": 25.34
+    },
+    {
+      "title": "My Life by Water",
+      "author": "Lorine Niedecker",
+      "era": "objectivist",
+      "climax_pos": 0.574,
+      "token": " write",
+      "unsaid": " ",
+      "max_s2": 23.69
+    },
+    {
+      "title": "Komm in den totgesagten park und schau",
+      "author": "Stefan George",
+      "era": "german_symbolist",
+      "climax_pos": 0.083,
+      "token": " ferner",
+      "unsaid": "t",
+      "max_s2": 23.4
+    }
+  ]
+}
