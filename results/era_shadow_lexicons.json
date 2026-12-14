@@ -1,0 +1,2526 @@
+{
+  "metadata": {
+    "s2_threshold": 2.5,
+    "rank_threshold": 50,
+    "description": "Shadow lexicon = GPT-2 top alternatives at high-S2 moments, by era"
+  },
+  "universal_shadow_top30": [
+    [
+      "the",
+      1628
+    ],
+    [
+      "and",
+      1202
+    ],
+    [
+      "a",
+      793
+    ],
+    [
+      "in",
+      545
+    ],
+    [
+      "i",
+      522
+    ],
+    [
+      "of",
+      398
+    ],
+    [
+      "to",
+      279
+    ],
+    [
+      "my",
+      265
+    ],
+    [
+      "is",
+      250
+    ],
+    [
+      "that",
+      237
+    ],
+    [
+      "'s",
+      185
+    ],
+    [
+      "his",
+      180
+    ],
+    [
+      "it",
+      179
+    ],
+    [
+      "with",
+      169
+    ],
+    [
+      "all",
+      141
+    ],
+    [
+      "you",
+      138
+    ],
+    [
+      "was",
+      136
+    ],
+    [
+      "he",
+      124
+    ],
+    [
+      "but",
+      122
+    ],
+    [
+      "are",
+      116
+    ],
+    [
+      "on",
+      111
+    ],
+    [
+      "have",
+      107
+    ],
+    [
+      "we",
+      100
+    ],
+    [
+      "this",
+      96
+    ],
+    [
+      "their",
+      96
+    ],
+    [
+      "not",
+      94
+    ],
+    [
+      "an",
+      87
+    ],
+    [
+      "man",
+      87
+    ],
+    [
+      "as",
+      84
+    ],
+    [
+      "be",
+      84
+    ]
+  ],
+  "universal_actual_top20": [
+    [
+      "and",
+      59
+    ],
+    [
+      "\u2014",
+      39
+    ],
+    [
+      "i",
+      29
+    ],
+    [
+      "of",
+      23
+    ],
+    [
+      "the",
+      22
+    ],
+    [
+      "on",
+      17
+    ],
+    [
+      "o",
+      16
+    ],
+    [
+      "my",
+      16
+    ],
+    [
+      "but",
+      16
+    ],
+    [
+      "for",
+      16
+    ],
+    [
+      "or",
+      16
+    ],
+    [
+      "they",
+      15
+    ],
+    [
+      "that",
+      14
+    ],
+    [
+      "in",
+      14
+    ],
+    [
+      "down",
+      14
+    ],
+    [
+      "m",
+      14
+    ],
+    [
+      "she",
+      14
+    ],
+    [
+      "among",
+      14
+    ],
+    [
+      "survey",
+      14
+    ],
+    [
+      "what",
+      13
+    ]
+  ],
+  "era_results": {
+    "romantic": {
+      "label": "Romantic",
+      "n_poems": 25,
+      "n_tokens": 4411,
+      "n_high_s2": 783,
+      "s2_rate_pct": 17.75,
+      "top_shadow_words": [
+        [
+          "the",
+          283
+        ],
+        [
+          "and",
+          180
+        ],
+        [
+          "a",
+          138
+        ],
+        [
+          "in",
+          118
+        ],
+        [
+          "of",
+          81
+        ],
+        [
+          "i",
+          61
+        ],
+        [
+          "to",
+          58
+        ],
+        [
+          "with",
+          48
+        ],
+        [
+          "that",
+          47
+        ],
+        [
+          "his",
+          43
+        ],
+        [
+          "my",
+          40
+        ],
+        [
+          "was",
+          31
+        ],
+        [
+          "'s",
+          30
+        ],
+        [
+          "he",
+          28
+        ],
+        [
+          "is",
+          28
+        ],
+        [
+          "their",
+          24
+        ],
+        [
+          "all",
+          22
+        ],
+        [
+          "her",
+          20
+        ],
+        [
+          "an",
+          19
+        ],
+        [
+          "on",
+          17
+        ]
+      ],
+      "top_actual_words": [
+        [
+          "and",
+          25
+        ],
+        [
+          "o",
+          6
+        ],
+        [
+          "on",
+          6
+        ],
+        [
+          "what",
+          6
+        ],
+        [
+          "the",
+          6
+        ],
+        [
+          "did",
+          5
+        ],
+        [
+          "with",
+          5
+        ],
+        [
+          "that",
+          4
+        ],
+        [
+          "'d",
+          4
+        ],
+        [
+          "ty",
+          4
+        ],
+        [
+          "burning",
+          4
+        ],
+        [
+          "frame",
+          4
+        ],
+        [
+          "dare",
+          4
+        ],
+        [
+          "in",
+          4
+        ],
+        [
+          "d",
+          4
+        ]
+      ],
+      "shadow_category_pct": {
+        "function": 59.7,
+        "other_content": 27.7,
+        "nature": 4.3,
+        "abstract": 3.0,
+        "body": 3.0,
+        "verbal": 1.1,
+        "agent": 0.7,
+        "abstract_derived": 0.3,
+        "adverb": 0.2
+      },
+      "function_shadow_rate": 59.7,
+      "shadow_actual_overlap": 4
+    },
+    "victorian": {
+      "label": "Victorian",
+      "n_poems": 37,
+      "n_tokens": 6299,
+      "n_high_s2": 1197,
+      "s2_rate_pct": 19.0,
+      "top_shadow_words": [
+        [
+          "the",
+          405
+        ],
+        [
+          "and",
+          346
+        ],
+        [
+          "a",
+          168
+        ],
+        [
+          "i",
+          140
+        ],
+        [
+          "in",
+          135
+        ],
+        [
+          "of",
+          102
+        ],
+        [
+          "my",
+          76
+        ],
+        [
+          "that",
+          74
+        ],
+        [
+          "to",
+          61
+        ],
+        [
+          "his",
+          57
+        ],
+        [
+          "'s",
+          52
+        ],
+        [
+          "all",
+          51
+        ],
+        [
+          "is",
+          43
+        ],
+        [
+          "he",
+          42
+        ],
+        [
+          "with",
+          41
+        ],
+        [
+          "it",
+          36
+        ],
+        [
+          "you",
+          36
+        ],
+        [
+          "but",
+          35
+        ],
+        [
+          "are",
+          34
+        ],
+        [
+          "we",
+          29
+        ]
+      ],
+      "top_actual_words": [
+        [
+          "and",
+          11
+        ],
+        [
+          "\u2014",
+          10
+        ],
+        [
+          "of",
+          8
+        ],
+        [
+          "fresh",
+          7
+        ],
+        [
+          "down",
+          7
+        ],
+        [
+          "air",
+          6
+        ],
+        [
+          "i",
+          6
+        ],
+        [
+          "app",
+          6
+        ],
+        [
+          "\u00e8",
+          6
+        ],
+        [
+          "feet",
+          6
+        ],
+        [
+          ",\u2014",
+          5
+        ],
+        [
+          "over",
+          5
+        ],
+        [
+          "his",
+          5
+        ],
+        [
+          "o",
+          5
+        ],
+        [
+          "forth",
+          4
+        ]
+      ],
+      "shadow_category_pct": {
+        "function": 56.6,
+        "other_content": 29.4,
+        "nature": 6.0,
+        "abstract": 3.1,
+        "body": 1.8,
+        "verbal": 1.6,
+        "abstract_derived": 0.6,
+        "agent": 0.6,
+        "adverb": 0.2
+      },
+      "function_shadow_rate": 56.6,
+      "shadow_actual_overlap": 3
+    },
+    "19th_century": {
+      "label": "19th Century",
+      "n_poems": 26,
+      "n_tokens": 3755,
+      "n_high_s2": 664,
+      "s2_rate_pct": 17.68,
+      "top_shadow_words": [
+        [
+          "the",
+          204
+        ],
+        [
+          "and",
+          152
+        ],
+        [
+          "i",
+          88
+        ],
+        [
+          "a",
+          84
+        ],
+        [
+          "in",
+          55
+        ],
+        [
+          "of",
+          53
+        ],
+        [
+          "is",
+          49
+        ],
+        [
+          "my",
+          49
+        ],
+        [
+          "to",
+          37
+        ],
+        [
+          "'s",
+          31
+        ],
+        [
+          "was",
+          29
+        ],
+        [
+          "man",
+          28
+        ],
+        [
+          "we",
+          21
+        ],
+        [
+          "are",
+          21
+        ],
+        [
+          "have",
+          21
+        ],
+        [
+          "captain",
+          21
+        ],
+        [
+          "that",
+          20
+        ],
+        [
+          "with",
+          20
+        ],
+        [
+          "his",
+          20
+        ],
+        [
+          "it",
+          19
+        ]
+      ],
+      "top_actual_words": [
+        [
+          "\u2014",
+          10
+        ],
+        [
+          "for",
+          7
+        ],
+        [
+          "but",
+          6
+        ],
+        [
+          "m",
+          5
+        ],
+        [
+          "my",
+          5
+        ],
+        [
+          "and",
+          5
+        ],
+        [
+          "\u2013",
+          4
+        ],
+        [
+          "while",
+          4
+        ],
+        [
+          "here",
+          4
+        ],
+        [
+          "per",
+          4
+        ],
+        [
+          "every",
+          3
+        ],
+        [
+          "'d",
+          3
+        ],
+        [
+          "sur",
+          3
+        ],
+        [
+          "d",
+          3
+        ],
+        [
+          "r",
+          3
+        ]
+      ],
+      "shadow_category_pct": {
+        "function": 53.7,
+        "other_content": 29.8,
+        "nature": 5.1,
+        "abstract": 4.6,
+        "body": 2.8,
+        "verbal": 1.8,
+        "agent": 1.6,
+        "abstract_derived": 0.5,
+        "adverb": 0.1
+      },
+      "function_shadow_rate": 53.7,
+      "shadow_actual_overlap": 2
+    },
+    "modernist": {
+      "label": "Modernist",
+      "n_poems": 33,
+      "n_tokens": 3387,
+      "n_high_s2": 715,
+      "s2_rate_pct": 21.11,
+      "top_shadow_words": [
+        [
+          "the",
+          242
+        ],
+        [
+          "and",
+          182
+        ],
+        [
+          "a",
+          122
+        ],
+        [
+          "in",
+          94
+        ],
+        [
+          "of",
+          64
+        ],
+        [
+          "i",
+          48
+        ],
+        [
+          "to",
+          35
+        ],
+        [
+          "is",
+          34
+        ],
+        [
+          "that",
+          31
+        ],
+        [
+          "'s",
+          22
+        ],
+        [
+          "it",
+          22
+        ],
+        [
+          "with",
+          21
+        ],
+        [
+          "my",
+          21
+        ],
+        [
+          "their",
+          20
+        ],
+        [
+          "you",
+          17
+        ],
+        [
+          "but",
+          17
+        ],
+        [
+          "like",
+          17
+        ],
+        [
+          "its",
+          16
+        ],
+        [
+          "on",
+          15
+        ],
+        [
+          "this",
+          15
+        ]
+      ],
+      "top_actual_words": [
+        [
+          "\u2014",
+          10
+        ],
+        [
+          "and",
+          7
+        ],
+        [
+          "of",
+          6
+        ],
+        [
+          "through",
+          5
+        ],
+        [
+          "the",
+          5
+        ],
+        [
+          "upon",
+          4
+        ],
+        [
+          "water",
+          4
+        ],
+        [
+          "bes",
+          4
+        ],
+        [
+          "on",
+          4
+        ],
+        [
+          "black",
+          4
+        ],
+        [
+          "ash",
+          4
+        ],
+        [
+          "cannot",
+          4
+        ],
+        [
+          "glass",
+          4
+        ],
+        [
+          "they",
+          4
+        ],
+        [
+          "bar",
+          3
+        ]
+      ],
+      "shadow_category_pct": {
+        "function": 59.4,
+        "other_content": 29.2,
+        "nature": 4.3,
+        "abstract": 2.9,
+        "body": 2.0,
+        "agent": 0.9,
+        "abstract_derived": 0.6,
+        "verbal": 0.5,
+        "adverb": 0.1
+      },
+      "function_shadow_rate": 59.4,
+      "shadow_actual_overlap": 3
+    },
+    "imagist": {
+      "label": "Imagist",
+      "n_poems": 8,
+      "n_tokens": 452,
+      "n_high_s2": 81,
+      "s2_rate_pct": 17.92,
+      "top_shadow_words": [
+        [
+          "the",
+          26
+        ],
+        [
+          "a",
+          17
+        ],
+        [
+          "and",
+          15
+        ],
+        [
+          "i",
+          10
+        ],
+        [
+          "my",
+          7
+        ],
+        [
+          "in",
+          6
+        ],
+        [
+          "that",
+          5
+        ],
+        [
+          "to",
+          4
+        ],
+        [
+          "it",
+          4
+        ],
+        [
+          "eyes",
+          4
+        ],
+        [
+          "an",
+          4
+        ],
+        [
+          "sky",
+          3
+        ],
+        [
+          "of",
+          3
+        ],
+        [
+          "but",
+          3
+        ],
+        [
+          "no",
+          3
+        ],
+        [
+          "is",
+          2
+        ],
+        [
+          "'s",
+          2
+        ],
+        [
+          "me",
+          2
+        ],
+        [
+          "on",
+          2
+        ],
+        [
+          "you",
+          2
+        ]
+      ],
+      "top_actual_words": [
+        [
+          "pattern",
+          2
+        ],
+        [
+          "cond",
+          2
+        ],
+        [
+          "beats",
+          1
+        ],
+        [
+          "dead",
+          1
+        ],
+        [
+          "slack",
+          1
+        ],
+        [
+          "against",
+          1
+        ],
+        [
+          "ut",
+          1
+        ],
+        [
+          "rid",
+          1
+        ],
+        [
+          "stre",
+          1
+        ],
+        [
+          "coming",
+          1
+        ],
+        [
+          "fast",
+          1
+        ],
+        [
+          "lamps",
+          1
+        ],
+        [
+          "prick",
+          1
+        ],
+        [
+          "wound",
+          1
+        ],
+        [
+          "garden",
+          1
+        ]
+      ],
+      "shadow_category_pct": {
+        "function": 45.3,
+        "other_content": 33.5,
+        "nature": 9.9,
+        "abstract": 3.4,
+        "body": 3.4,
+        "verbal": 2.5,
+        "abstract_derived": 0.9,
+        "agent": 0.9
+      },
+      "function_shadow_rate": 45.3,
+      "shadow_actual_overlap": 0
+    },
+    "confessional": {
+      "label": "Confessional",
+      "n_poems": 8,
+      "n_tokens": 674,
+      "n_high_s2": 128,
+      "s2_rate_pct": 18.99,
+      "top_shadow_words": [
+        [
+          "the",
+          37
+        ],
+        [
+          "and",
+          34
+        ],
+        [
+          "a",
+          21
+        ],
+        [
+          "i",
+          18
+        ],
+        [
+          "in",
+          15
+        ],
+        [
+          "of",
+          10
+        ],
+        [
+          "have",
+          8
+        ],
+        [
+          "we",
+          8
+        ],
+        [
+          "to",
+          7
+        ],
+        [
+          "are",
+          7
+        ],
+        [
+          "you",
+          6
+        ],
+        [
+          "not",
+          5
+        ],
+        [
+          "our",
+          5
+        ],
+        [
+          "on",
+          5
+        ],
+        [
+          "they",
+          5
+        ],
+        [
+          "my",
+          4
+        ],
+        [
+          "but",
+          4
+        ],
+        [
+          "white",
+          4
+        ],
+        [
+          "black",
+          4
+        ],
+        [
+          "'ve",
+          4
+        ]
+      ],
+      "top_actual_words": [
+        [
+          "my",
+          4
+        ],
+        [
+          "\u2014\u2014",
+          2
+        ],
+        [
+          "heavy",
+          2
+        ],
+        [
+          "gray",
+          2
+        ],
+        [
+          "brave",
+          2
+        ],
+        [
+          "year",
+          2
+        ],
+        [
+          "in",
+          2
+        ],
+        [
+          "l",
+          2
+        ],
+        [
+          "white",
+          2
+        ],
+        [
+          "com",
+          2
+        ],
+        [
+          "cells",
+          2
+        ],
+        [
+          "any",
+          1
+        ],
+        [
+          "black",
+          1
+        ],
+        [
+          "shoe",
+          1
+        ],
+        [
+          "poor",
+          1
+        ]
+      ],
+      "shadow_category_pct": {
+        "function": 56.0,
+        "other_content": 30.1,
+        "abstract": 3.4,
+        "body": 3.2,
+        "verbal": 3.0,
+        "nature": 2.4,
+        "agent": 1.0,
+        "abstract_derived": 0.6,
+        "adverb": 0.4
+      },
+      "function_shadow_rate": 56.0,
+      "shadow_actual_overlap": 1
+    },
+    "beat": {
+      "label": "Beat",
+      "n_poems": 8,
+      "n_tokens": 618,
+      "n_high_s2": 170,
+      "s2_rate_pct": 27.51,
+      "top_shadow_words": [
+        [
+          "the",
+          47
+        ],
+        [
+          "and",
+          41
+        ],
+        [
+          "i",
+          25
+        ],
+        [
+          "a",
+          19
+        ],
+        [
+          "to",
+          14
+        ],
+        [
+          "in",
+          13
+        ],
+        [
+          "you",
+          13
+        ],
+        [
+          "of",
+          10
+        ],
+        [
+          "with",
+          7
+        ],
+        [
+          "is",
+          7
+        ],
+        [
+          "your",
+          7
+        ],
+        [
+          "my",
+          6
+        ],
+        [
+          "his",
+          6
+        ],
+        [
+          "'s",
+          5
+        ],
+        [
+          "have",
+          5
+        ],
+        [
+          "time",
+          5
+        ],
+        [
+          "night",
+          4
+        ],
+        [
+          "sky",
+          4
+        ],
+        [
+          "was",
+          4
+        ],
+        [
+          "house",
+          4
+        ]
+      ],
+      "top_actual_words": [
+        [
+          "to",
+          3
+        ],
+        [
+          "sd",
+          3
+        ],
+        [
+          "looking",
+          2
+        ],
+        [
+          "angry",
+          2
+        ],
+        [
+          "shopping",
+          2
+        ],
+        [
+          "above",
+          2
+        ],
+        [
+          "of",
+          2
+        ],
+        [
+          "the",
+          2
+        ],
+        [
+          "they",
+          2
+        ],
+        [
+          "it",
+          2
+        ],
+        [
+          "i",
+          2
+        ],
+        [
+          "minds",
+          1
+        ],
+        [
+          "destroyed",
+          1
+        ],
+        [
+          "starving",
+          1
+        ],
+        [
+          "hysterical",
+          1
+        ]
+      ],
+      "shadow_category_pct": {
+        "function": 53.3,
+        "other_content": 33.2,
+        "nature": 4.7,
+        "abstract": 4.5,
+        "abstract_derived": 1.0,
+        "body": 1.0,
+        "agent": 0.9,
+        "verbal": 0.9,
+        "adverb": 0.3
+      },
+      "function_shadow_rate": 53.3,
+      "shadow_actual_overlap": 3
+    },
+    "contemporary": {
+      "label": "Contemporary",
+      "n_poems": 25,
+      "n_tokens": 3463,
+      "n_high_s2": 584,
+      "s2_rate_pct": 16.86,
+      "top_shadow_words": [
+        [
+          "the",
+          178
+        ],
+        [
+          "and",
+          141
+        ],
+        [
+          "a",
+          92
+        ],
+        [
+          "in",
+          62
+        ],
+        [
+          "i",
+          57
+        ],
+        [
+          "of",
+          45
+        ],
+        [
+          "is",
+          43
+        ],
+        [
+          "my",
+          39
+        ],
+        [
+          "to",
+          35
+        ],
+        [
+          "that",
+          27
+        ],
+        [
+          "it",
+          26
+        ],
+        [
+          "his",
+          21
+        ],
+        [
+          "be",
+          19
+        ],
+        [
+          "but",
+          18
+        ],
+        [
+          "on",
+          17
+        ],
+        [
+          "have",
+          17
+        ],
+        [
+          "'s",
+          17
+        ],
+        [
+          "not",
+          16
+        ],
+        [
+          "all",
+          16
+        ],
+        [
+          "like",
+          16
+        ]
+      ],
+      "top_actual_words": [
+        [
+          "she",
+          13
+        ],
+        [
+          "i",
+          11
+        ],
+        [
+          "my",
+          4
+        ],
+        [
+          "the",
+          4
+        ],
+        [
+          "among",
+          3
+        ],
+        [
+          "this",
+          3
+        ],
+        [
+          "when",
+          3
+        ],
+        [
+          "where",
+          3
+        ],
+        [
+          "sl",
+          3
+        ],
+        [
+          "three",
+          3
+        ],
+        [
+          "most",
+          3
+        ],
+        [
+          "beneath",
+          3
+        ],
+        [
+          "even",
+          2
+        ],
+        [
+          "nest",
+          2
+        ],
+        [
+          "for",
+          2
+        ]
+      ],
+      "shadow_category_pct": {
+        "function": 54.1,
+        "other_content": 30.4,
+        "nature": 4.0,
+        "abstract": 3.8,
+        "body": 3.0,
+        "verbal": 1.8,
+        "agent": 1.5,
+        "abstract_derived": 1.1,
+        "adverb": 0.4
+      },
+      "function_shadow_rate": 54.1,
+      "shadow_actual_overlap": 3
+    },
+    "harlem_renaissance": {
+      "label": "Harlem Renaissance",
+      "n_poems": 8,
+      "n_tokens": 887,
+      "n_high_s2": 156,
+      "s2_rate_pct": 17.59,
+      "top_shadow_words": [
+        [
+          "the",
+          48
+        ],
+        [
+          "and",
+          27
+        ],
+        [
+          "a",
+          26
+        ],
+        [
+          "that",
+          14
+        ],
+        [
+          "in",
+          13
+        ],
+        [
+          "is",
+          10
+        ],
+        [
+          "it",
+          10
+        ],
+        [
+          "he",
+          10
+        ],
+        [
+          "i",
+          9
+        ],
+        [
+          "we",
+          8
+        ],
+        [
+          "this",
+          7
+        ],
+        [
+          "with",
+          7
+        ],
+        [
+          "of",
+          7
+        ],
+        [
+          "our",
+          6
+        ],
+        [
+          "not",
+          6
+        ],
+        [
+          "are",
+          5
+        ],
+        [
+          "him",
+          5
+        ],
+        [
+          "for",
+          5
+        ],
+        [
+          "'s",
+          5
+        ],
+        [
+          "his",
+          5
+        ]
+      ],
+      "top_actual_words": [
+        [
+          "and",
+          6
+        ],
+        [
+          "like",
+          4
+        ],
+        [
+          "or",
+          4
+        ],
+        [
+          "deferred",
+          2
+        ],
+        [
+          "dry",
+          2
+        ],
+        [
+          "f",
+          2
+        ],
+        [
+          "\u2014",
+          2
+        ],
+        [
+          "does",
+          2
+        ],
+        [
+          "over",
+          2
+        ],
+        [
+          "dawn",
+          2
+        ],
+        [
+          "s",
+          2
+        ],
+        [
+          "i",
+          2
+        ],
+        [
+          "black",
+          2
+        ],
+        [
+          "rivers",
+          1
+        ],
+        [
+          ":",
+          1
+        ]
+      ],
+      "shadow_category_pct": {
+        "function": 59.0,
+        "other_content": 29.9,
+        "nature": 4.8,
+        "verbal": 2.5,
+        "abstract": 1.6,
+        "body": 1.2,
+        "agent": 0.7,
+        "abstract_derived": 0.4
+      },
+      "function_shadow_rate": 59.0,
+      "shadow_actual_overlap": 1
+    },
+    "new_york_school": {
+      "label": "New York School",
+      "n_poems": 26,
+      "n_tokens": 2593,
+      "n_high_s2": 389,
+      "s2_rate_pct": 15.0,
+      "top_shadow_words": [
+        [
+          "the",
+          134
+        ],
+        [
+          "a",
+          94
+        ],
+        [
+          "and",
+          73
+        ],
+        [
+          "i",
+          56
+        ],
+        [
+          "it",
+          32
+        ],
+        [
+          "in",
+          29
+        ],
+        [
+          "is",
+          27
+        ],
+        [
+          "you",
+          25
+        ],
+        [
+          "to",
+          23
+        ],
+        [
+          "of",
+          19
+        ],
+        [
+          "this",
+          19
+        ],
+        [
+          "'s",
+          16
+        ],
+        [
+          "not",
+          16
+        ],
+        [
+          "but",
+          16
+        ],
+        [
+          "my",
+          16
+        ],
+        [
+          "was",
+          15
+        ],
+        [
+          "that",
+          12
+        ],
+        [
+          "an",
+          12
+        ],
+        [
+          "all",
+          10
+        ],
+        [
+          "his",
+          10
+        ]
+      ],
+      "top_actual_words": [
+        [
+          "survey",
+          14
+        ],
+        [
+          "a",
+          4
+        ],
+        [
+          "one",
+          4
+        ],
+        [
+          "thunder",
+          3
+        ],
+        [
+          "of",
+          3
+        ],
+        [
+          "i",
+          3
+        ],
+        [
+          "it",
+          3
+        ],
+        [
+          "painting",
+          2
+        ],
+        [
+          "silence",
+          2
+        ],
+        [
+          "se",
+          2
+        ],
+        [
+          "sur",
+          2
+        ],
+        [
+          "f",
+          2
+        ],
+        [
+          "p",
+          2
+        ],
+        [
+          "all",
+          2
+        ],
+        [
+          "in",
+          2
+        ]
+      ],
+      "shadow_category_pct": {
+        "function": 56.8,
+        "other_content": 29.6,
+        "nature": 4.1,
+        "abstract": 2.7,
+        "verbal": 2.5,
+        "agent": 1.6,
+        "body": 1.4,
+        "abstract_derived": 0.9,
+        "adverb": 0.2
+      },
+      "function_shadow_rate": 56.8,
+      "shadow_actual_overlap": 4
+    },
+    "language": {
+      "label": "Language Poetry",
+      "n_poems": 6,
+      "n_tokens": 460,
+      "n_high_s2": 68,
+      "s2_rate_pct": 14.78,
+      "top_shadow_words": [
+        [
+          "the",
+          24
+        ],
+        [
+          "it",
+          13
+        ],
+        [
+          "a",
+          12
+        ],
+        [
+          "and",
+          11
+        ],
+        [
+          "i",
+          10
+        ],
+        [
+          "in",
+          5
+        ],
+        [
+          "of",
+          4
+        ],
+        [
+          "we",
+          4
+        ],
+        [
+          "my",
+          3
+        ],
+        [
+          "world",
+          3
+        ],
+        [
+          "this",
+          3
+        ],
+        [
+          "same",
+          3
+        ],
+        [
+          "is",
+          3
+        ],
+        [
+          "'s",
+          2
+        ],
+        [
+          "she",
+          2
+        ],
+        [
+          "he",
+          2
+        ],
+        [
+          "way",
+          2
+        ],
+        [
+          "earth",
+          2
+        ],
+        [
+          "number",
+          2
+        ],
+        [
+          "first",
+          2
+        ]
+      ],
+      "top_actual_words": [
+        [
+          "time",
+          2
+        ],
+        [
+          "surface",
+          2
+        ],
+        [
+          "pause",
+          1
+        ],
+        [
+          "rose",
+          1
+        ],
+        [
+          "yellow",
+          1
+        ],
+        [
+          "four",
+          1
+        ],
+        [
+          "when",
+          1
+        ],
+        [
+          "greeting",
+          1
+        ],
+        [
+          "are",
+          1
+        ],
+        [
+          "f",
+          1
+        ],
+        [
+          "financial",
+          1
+        ],
+        [
+          "al",
+          1
+        ],
+        [
+          "need",
+          1
+        ],
+        [
+          "night",
+          1
+        ],
+        [
+          "flames",
+          1
+        ]
+      ],
+      "shadow_category_pct": {
+        "function": 50.4,
+        "other_content": 35.9,
+        "abstract": 7.0,
+        "agent": 2.6,
+        "verbal": 1.9,
+        "nature": 1.5,
+        "abstract_derived": 0.4,
+        "body": 0.4
+      },
+      "function_shadow_rate": 50.4,
+      "shadow_actual_overlap": 0
+    }
+  },
+  "era_divergence": {
+    "romantic": {
+      "over_represented": [
+        [
+          "th",
+          3.73
+        ],
+        [
+          "thou",
+          3.47
+        ],
+        [
+          "thy",
+          3.34
+        ],
+        [
+          "o",
+          3.23
+        ],
+        [
+          "w",
+          2.76
+        ],
+        [
+          "sweet",
+          2.0
+        ],
+        [
+          "with",
+          1.83
+        ],
+        [
+          "her",
+          1.82
+        ],
+        [
+          "heart",
+          1.82
+        ],
+        [
+          "ly",
+          1.82
+        ]
+      ],
+      "under_represented": [
+        [
+          "it",
+          0.43
+        ]
+      ]
+    },
+    "victorian": {
+      "over_represented": [
+        [
+          "green",
+          2.7
+        ],
+        [
+          "d",
+          2.14
+        ],
+        [
+          "t",
+          2.08
+        ],
+        [
+          "come",
+          1.96
+        ],
+        [
+          "sea",
+          1.54
+        ]
+      ],
+      "under_represented": []
+    },
+    "19th_century": {
+      "over_represented": [
+        [
+          "captain",
+          7.2
+        ],
+        [
+          "heart",
+          2.5
+        ],
+        [
+          "man",
+          2.32
+        ],
+        [
+          "time",
+          2.26
+        ],
+        [
+          "more",
+          1.98
+        ],
+        [
+          "then",
+          1.84
+        ],
+        [
+          "will",
+          1.73
+        ],
+        [
+          "up",
+          1.72
+        ],
+        [
+          "one",
+          1.66
+        ],
+        [
+          "light",
+          1.64
+        ]
+      ],
+      "under_represented": []
+    },
+    "modernist": {
+      "over_represented": [
+        [
+          "l",
+          3.44
+        ],
+        [
+          "good",
+          2.9
+        ],
+        [
+          "water",
+          2.37
+        ],
+        [
+          "light",
+          2.29
+        ],
+        [
+          "its",
+          2.03
+        ],
+        [
+          "who",
+          1.94
+        ],
+        [
+          "little",
+          1.88
+        ],
+        [
+          "like",
+          1.76
+        ],
+        [
+          "great",
+          1.76
+        ],
+        [
+          "more",
+          1.74
+        ]
+      ],
+      "under_represented": []
+    },
+    "imagist": {
+      "over_represented": [
+        [
+          "flowers",
+          6.05
+        ],
+        [
+          "air",
+          5.75
+        ],
+        [
+          "sky",
+          4.66
+        ],
+        [
+          "love",
+          4.42
+        ],
+        [
+          "out",
+          4.26
+        ],
+        [
+          "moon",
+          4.26
+        ],
+        [
+          "eyes",
+          4.11
+        ],
+        [
+          "white",
+          3.97
+        ],
+        [
+          "first",
+          3.97
+        ],
+        [
+          "no",
+          3.75
+        ]
+      ],
+      "under_represented": [
+        [
+          "of",
+          0.43
+        ],
+        [
+          "is",
+          0.46
+        ]
+      ]
+    },
+    "confessional": {
+      "over_represented": [
+        [
+          "black",
+          6.15
+        ],
+        [
+          "white",
+          5.09
+        ],
+        [
+          "hands",
+          4.43
+        ],
+        [
+          "'m",
+          3.69
+        ],
+        [
+          "she",
+          3.57
+        ],
+        [
+          "were",
+          3.28
+        ],
+        [
+          "say",
+          3.21
+        ],
+        [
+          "our",
+          3.02
+        ],
+        [
+          "we",
+          2.95
+        ],
+        [
+          "have",
+          2.76
+        ]
+      ],
+      "under_represented": [
+        [
+          "that",
+          0.31
+        ]
+      ]
+    },
+    "beat": {
+      "over_represented": [
+        [
+          "house",
+          5.18
+        ],
+        [
+          "your",
+          3.91
+        ],
+        [
+          "sky",
+          3.5
+        ],
+        [
+          "'m",
+          3.24
+        ],
+        [
+          "time",
+          3.17
+        ],
+        [
+          "see",
+          3.08
+        ],
+        [
+          "thing",
+          3.08
+        ],
+        [
+          "you",
+          3.05
+        ],
+        [
+          "know",
+          2.94
+        ],
+        [
+          "can",
+          2.88
+        ]
+      ],
+      "under_represented": [
+        [
+          "that",
+          0.41
+        ]
+      ]
+    },
+    "contemporary": {
+      "over_represented": [
+        [
+          "people",
+          3.86
+        ],
+        [
+          "first",
+          2.25
+        ],
+        [
+          "be",
+          1.84
+        ],
+        [
+          "hand",
+          1.84
+        ],
+        [
+          "sky",
+          1.76
+        ],
+        [
+          "like",
+          1.74
+        ],
+        [
+          "head",
+          1.71
+        ],
+        [
+          "there",
+          1.52
+        ]
+      ],
+      "under_represented": []
+    },
+    "harlem_renaissance": {
+      "over_represented": [
+        [
+          "him",
+          7.76
+        ],
+        [
+          "make",
+          4.89
+        ],
+        [
+          "water",
+          3.62
+        ],
+        [
+          "our",
+          3.21
+        ],
+        [
+          "go",
+          3.1
+        ],
+        [
+          "sun",
+          2.79
+        ],
+        [
+          "for",
+          2.76
+        ],
+        [
+          "he",
+          2.63
+        ],
+        [
+          "we",
+          2.61
+        ],
+        [
+          "then",
+          2.51
+        ]
+      ],
+      "under_represented": [
+        [
+          "to",
+          0.47
+        ],
+        [
+          "my",
+          0.49
+        ]
+      ]
+    },
+    "new_york_school": {
+      "over_represented": [
+        [
+          "new",
+          3.64
+        ],
+        [
+          "'m",
+          2.69
+        ],
+        [
+          "at",
+          2.66
+        ],
+        [
+          "am",
+          2.41
+        ],
+        [
+          "can",
+          2.31
+        ],
+        [
+          "this",
+          2.28
+        ],
+        [
+          "other",
+          2.16
+        ],
+        [
+          "been",
+          2.16
+        ],
+        [
+          "you",
+          2.09
+        ],
+        [
+          "it",
+          2.06
+        ]
+      ],
+      "under_represented": [
+        [
+          "with",
+          0.48
+        ]
+      ]
+    },
+    "language": {
+      "over_represented": [
+        [
+          "same",
+          9.8
+        ],
+        [
+          "people",
+          7.22
+        ],
+        [
+          "thing",
+          6.53
+        ],
+        [
+          "only",
+          5.71
+        ],
+        [
+          "it",
+          4.98
+        ],
+        [
+          "first",
+          4.73
+        ],
+        [
+          "she",
+          4.42
+        ],
+        [
+          "when",
+          4.42
+        ],
+        [
+          "world",
+          3.67
+        ],
+        [
+          "way",
+          3.43
+        ]
+      ],
+      "under_represented": [
+        [
+          "his",
+          0.38
+        ]
+      ]
+    }
+  }
+}
