@@ -1,0 +1,977 @@
+{
+  "total_poems": 510,
+  "poems_with_colors": 233,
+  "total_color_tokens": 531,
+  "baseline_s2": {
+    "n": 69418,
+    "mean": -0.424,
+    "pct_positive": 33.6,
+    "max": 36.66,
+    "min": -8.55
+  },
+  "tier_summary": {
+    "common": {
+      "n": 449,
+      "mean": 0.125,
+      "pct_positive": 41.4,
+      "max": 17.95,
+      "min": -6.69
+    },
+    "elevated": {
+      "n": 72,
+      "mean": 1.15,
+      "pct_positive": 55.6,
+      "max": 11.08,
+      "min": -5.32
+    },
+    "archaic": {
+      "n": 10,
+      "mean": 1.582,
+      "pct_positive": 50.0,
+      "max": 10.15,
+      "min": -2.46
+    }
+  },
+  "top_color_words": [
+    {
+      "color": "brown",
+      "n": 8,
+      "mean": 4.109,
+      "pct_positive": 75.0,
+      "max": 11.95,
+      "min": -1.25
+    },
+    {
+      "color": "yellow",
+      "n": 18,
+      "mean": 2.136,
+      "pct_positive": 66.7,
+      "max": 14.52,
+      "min": -3.22
+    },
+    {
+      "color": "gray",
+      "n": 20,
+      "mean": 1.975,
+      "pct_positive": 65.0,
+      "max": 7.64,
+      "min": -4.61
+    },
+    {
+      "color": "gold",
+      "n": 17,
+      "mean": 1.84,
+      "pct_positive": 76.5,
+      "max": 7.36,
+      "min": -5.32
+    },
+    {
+      "color": "deep",
+      "n": 22,
+      "mean": 1.538,
+      "pct_positive": 54.5,
+      "max": 10.61,
+      "min": -2.98
+    },
+    {
+      "color": "grey",
+      "n": 10,
+      "mean": 1.516,
+      "pct_positive": 70.0,
+      "max": 8.77,
+      "min": -4.77
+    },
+    {
+      "color": "silver",
+      "n": 13,
+      "mean": 1.153,
+      "pct_positive": 46.2,
+      "max": 7.56,
+      "min": -2.01
+    },
+    {
+      "color": "blue",
+      "n": 27,
+      "mean": 0.927,
+      "pct_positive": 51.9,
+      "max": 15.38,
+      "min": -5.46
+    },
+    {
+      "color": "pale",
+      "n": 8,
+      "mean": 0.804,
+      "pct_positive": 62.5,
+      "max": 5.5,
+      "min": -3.6
+    },
+    {
+      "color": "bright",
+      "n": 32,
+      "mean": 0.721,
+      "pct_positive": 50.0,
+      "max": 12.14,
+      "min": -4.35
+    },
+    {
+      "color": "rose",
+      "n": 23,
+      "mean": 0.574,
+      "pct_positive": 56.5,
+      "max": 5.58,
+      "min": -4.95
+    },
+    {
+      "color": "green",
+      "n": 47,
+      "mean": 0.523,
+      "pct_positive": 38.3,
+      "max": 14.0,
+      "min": -5.35
+    },
+    {
+      "color": "black",
+      "n": 43,
+      "mean": -0.182,
+      "pct_positive": 39.5,
+      "max": 11.55,
+      "min": -5.16
+    },
+    {
+      "color": "red",
+      "n": 45,
+      "mean": -0.184,
+      "pct_positive": 35.6,
+      "max": 17.95,
+      "min": -5.82
+    },
+    {
+      "color": "golden",
+      "n": 12,
+      "mean": -0.209,
+      "pct_positive": 25.0,
+      "max": 5.24,
+      "min": -3.58
+    },
+    {
+      "color": "umber",
+      "n": 7,
+      "mean": -0.472,
+      "pct_positive": 28.6,
+      "max": 2.19,
+      "min": -2.46
+    },
+    {
+      "color": "white",
+      "n": 42,
+      "mean": -0.548,
+      "pct_positive": 38.1,
+      "max": 6.0,
+      "min": -4.69
+    },
+    {
+      "color": "dark",
+      "n": 54,
+      "mean": -0.848,
+      "pct_positive": 31.5,
+      "max": 10.16,
+      "min": -6.69
+    },
+    {
+      "color": "light",
+      "n": 68,
+      "mean": -1.512,
+      "pct_positive": 20.6,
+      "max": 13.75,
+      "min": -5.82
+    }
+  ],
+  "era_summary": {
+    "language": {
+      "n": 3,
+      "mean": 6.535,
+      "pct_positive": 100.0,
+      "max": 14.52,
+      "min": 1.76
+    },
+    "ballad": {
+      "n": 4,
+      "mean": 5.989,
+      "pct_positive": 75.0,
+      "max": 17.95,
+      "min": -5.82
+    },
+    "new_york_school": {
+      "n": 7,
+      "mean": 4.56,
+      "pct_positive": 71.4,
+      "max": 11.08,
+      "min": -3.21
+    },
+    "biblical": {
+      "n": 6,
+      "mean": 3.391,
+      "pct_positive": 66.7,
+      "max": 8.99,
+      "min": -1.53
+    },
+    "parody": {
+      "n": 6,
+      "mean": 3.019,
+      "pct_positive": 83.3,
+      "max": 8.77,
+      "min": -2.46
+    },
+    "elegy": {
+      "n": 5,
+      "mean": 2.974,
+      "pct_positive": 60.0,
+      "max": 11.95,
+      "min": -2.04
+    },
+    "confessional": {
+      "n": 13,
+      "mean": 2.428,
+      "pct_positive": 61.5,
+      "max": 12.14,
+      "min": -3.99
+    },
+    "19th_century": {
+      "n": 21,
+      "mean": 1.96,
+      "pct_positive": 57.1,
+      "max": 15.38,
+      "min": -3.33
+    },
+    "prose_poetry": {
+      "n": 14,
+      "mean": 1.512,
+      "pct_positive": 57.1,
+      "max": 7.45,
+      "min": -4.1
+    },
+    "german_expressionist": {
+      "n": 9,
+      "mean": 1.465,
+      "pct_positive": 55.6,
+      "max": 8.5,
+      "min": -4.46
+    },
+    "song_lyrics": {
+      "n": 4,
+      "mean": 1.107,
+      "pct_positive": 75.0,
+      "max": 6.67,
+      "min": -2.84
+    },
+    "classical_chinese": {
+      "n": 14,
+      "mean": 1.048,
+      "pct_positive": 57.1,
+      "max": 11.53,
+      "min": -5.35
+    },
+    "parody_original": {
+      "n": 3,
+      "mean": 1.025,
+      "pct_positive": 66.7,
+      "max": 3.36,
+      "min": -0.42
+    },
+    "victorian": {
+      "n": 60,
+      "mean": 0.962,
+      "pct_positive": 53.3,
+      "max": 10.61,
+      "min": -4.61
+    },
+    "contemporary": {
+      "n": 31,
+      "mean": 0.922,
+      "pct_positive": 58.1,
+      "max": 10.16,
+      "min": -5.5
+    },
+    "modernist": {
+      "n": 40,
+      "mean": 0.546,
+      "pct_positive": 57.5,
+      "max": 11.55,
+      "min": -5.42
+    },
+    "fixed_form": {
+      "n": 3,
+      "mean": 0.506,
+      "pct_positive": 33.3,
+      "max": 4.51,
+      "min": -1.64
+    },
+    "ekphrastic": {
+      "n": 19,
+      "mean": 0.085,
+      "pct_positive": 47.4,
+      "max": 4.69,
+      "min": -4.63
+    },
+    "latin_american": {
+      "n": 11,
+      "mean": 0.033,
+      "pct_positive": 27.3,
+      "max": 14.0,
+      "min": -4.59
+    },
+    "romantic": {
+      "n": 46,
+      "mean": 0.015,
+      "pct_positive": 37.0,
+      "max": 5.8,
+      "min": -5.38
+    },
+    "spoken_word": {
+      "n": 3,
+      "mean": -0.145,
+      "pct_positive": 66.7,
+      "max": 3.12,
+      "min": -5.46
+    },
+    "dramatic_monologue": {
+      "n": 35,
+      "mean": -0.356,
+      "pct_positive": 37.1,
+      "max": 11.58,
+      "min": -4.8
+    },
+    "postcolonial": {
+      "n": 16,
+      "mean": -0.394,
+      "pct_positive": 43.8,
+      "max": 5.99,
+      "min": -6.56
+    },
+    "cliche_control": {
+      "n": 6,
+      "mean": -0.557,
+      "pct_positive": 33.3,
+      "max": 2.17,
+      "min": -2.82
+    },
+    "surrealist": {
+      "n": 22,
+      "mean": -0.688,
+      "pct_positive": 18.2,
+      "max": 14.0,
+      "min": -4.22
+    },
+    "imagist": {
+      "n": 7,
+      "mean": -0.785,
+      "pct_positive": 28.6,
+      "max": 2.34,
+      "min": -2.71
+    },
+    "harlem_renaissance": {
+      "n": 9,
+      "mean": -0.913,
+      "pct_positive": 33.3,
+      "max": 5.24,
+      "min": -5.56
+    },
+    "metaphysical": {
+      "n": 7,
+      "mean": -0.933,
+      "pct_positive": 28.6,
+      "max": 6.56,
+      "min": -4.35
+    },
+    "riddle_poetry": {
+      "n": 6,
+      "mean": -1.072,
+      "pct_positive": 16.7,
+      "max": 5.78,
+      "min": -3.4
+    },
+    "oulipo": {
+      "n": 18,
+      "mean": -1.113,
+      "pct_positive": 27.8,
+      "max": 6.57,
+      "min": -4.93
+    },
+    "early_modern": {
+      "n": 15,
+      "mean": -1.231,
+      "pct_positive": 26.7,
+      "max": 3.91,
+      "min": -5.73
+    },
+    "pantoum": {
+      "n": 5,
+      "mean": -1.356,
+      "pct_positive": 20.0,
+      "max": 4.71,
+      "min": -5.72
+    },
+    "mystical": {
+      "n": 6,
+      "mean": -1.391,
+      "pct_positive": 16.7,
+      "max": 3.93,
+      "min": -5.82
+    },
+    "persian": {
+      "n": 4,
+      "mean": -1.557,
+      "pct_positive": 25.0,
+      "max": 3.69,
+      "min": -4.95
+    },
+    "procedural": {
+      "n": 3,
+      "mean": -1.639,
+      "pct_positive": 33.3,
+      "max": 0.24,
+      "min": -3.08
+    },
+    "war_poetry": {
+      "n": 14,
+      "mean": -2.243,
+      "pct_positive": 7.1,
+      "max": 0.36,
+      "min": -5.16
+    },
+    "mid_century": {
+      "n": 4,
+      "mean": -2.572,
+      "pct_positive": 0.0,
+      "max": -1.4,
+      "min": -3.61
+    },
+    "plague_poetry": {
+      "n": 3,
+      "mean": -2.667,
+      "pct_positive": 0.0,
+      "max": -0.02,
+      "min": -5.21
+    },
+    "double_dactyl": {
+      "n": 3,
+      "mean": -3.354,
+      "pct_positive": 0.0,
+      "max": -2.04,
+      "min": -4.69
+    },
+    "ghazal": {
+      "n": 9,
+      "mean": -4.185,
+      "pct_positive": 11.1,
+      "max": 3.43,
+      "min": -6.69
+    }
+  },
+  "author_summary": {
+    "Georg Trakl": {
+      "n": 3,
+      "mean": 7.518,
+      "pct_positive": 100.0,
+      "max": 8.5,
+      "min": 6.7
+    },
+    "Lyn Hejinian": {
+      "n": 3,
+      "mean": 6.535,
+      "pct_positive": 100.0,
+      "max": 14.52,
+      "min": 1.76
+    },
+    "James Schuyler": {
+      "n": 3,
+      "mean": 4.663,
+      "pct_positive": 66.7,
+      "max": 9.55,
+      "min": -3.21
+    },
+    "Emily Dickinson": {
+      "n": 7,
+      "mean": 4.233,
+      "pct_positive": 71.4,
+      "max": 15.38,
+      "min": -2.63
+    },
+    "John Milton": {
+      "n": 4,
+      "mean": 4.229,
+      "pct_positive": 75.0,
+      "max": 11.95,
+      "min": -4.26
+    },
+    "Carolyn Forche": {
+      "n": 3,
+      "mean": 3.785,
+      "pct_positive": 100.0,
+      "max": 7.37,
+      "min": 1.34
+    },
+    "Lewis Carroll": {
+      "n": 4,
+      "mean": 3.307,
+      "pct_positive": 75.0,
+      "max": 8.77,
+      "min": -2.46
+    },
+    "Anonymous (Hebrew Bible)": {
+      "n": 4,
+      "mean": 3.18,
+      "pct_positive": 50.0,
+      "max": 8.99,
+      "min": -1.53
+    },
+    "Robert Frost": {
+      "n": 4,
+      "mean": 2.728,
+      "pct_positive": 75.0,
+      "max": 11.55,
+      "min": -2.98
+    },
+    "Gerard Manley Hopkins": {
+      "n": 13,
+      "mean": 2.555,
+      "pct_positive": 69.2,
+      "max": 7.8,
+      "min": -2.96
+    },
+    "Marianne Moore": {
+      "n": 8,
+      "mean": 2.297,
+      "pct_positive": 100.0,
+      "max": 3.14,
+      "min": 1.51
+    },
+    "Wang Wei": {
+      "n": 3,
+      "mean": 2.257,
+      "pct_positive": 66.7,
+      "max": 6.06,
+      "min": -0.84
+    },
+    "Edgar Allan Poe": {
+      "n": 3,
+      "mean": 2.095,
+      "pct_positive": 66.7,
+      "max": 4.81,
+      "min": -2.77
+    },
+    "Sylvia Plath": {
+      "n": 11,
+      "mean": 1.842,
+      "pct_positive": 54.5,
+      "max": 12.14,
+      "min": -3.99
+    },
+    "William Shakespeare": {
+      "n": 10,
+      "mean": 1.714,
+      "pct_positive": 50.0,
+      "max": 10.15,
+      "min": -4.21
+    },
+    "Walt Whitman": {
+      "n": 8,
+      "mean": 1.318,
+      "pct_positive": 75.0,
+      "max": 5.66,
+      "min": -2.29
+    },
+    "Brewster Higley": {
+      "n": 4,
+      "mean": 1.107,
+      "pct_positive": 75.0,
+      "max": 6.67,
+      "min": -2.84
+    },
+    "Li Bai": {
+      "n": 3,
+      "mean": 1.095,
+      "pct_positive": 33.3,
+      "max": 8.93,
+      "min": -4.82
+    },
+    "Jean Lescure": {
+      "n": 3,
+      "mean": 1.089,
+      "pct_positive": 66.7,
+      "max": 6.57,
+      "min": -3.61
+    },
+    "Samuel Taylor Coleridge": {
+      "n": 3,
+      "mean": 1.069,
+      "pct_positive": 33.3,
+      "max": 4.86,
+      "min": -1.46
+    }
+  },
+  "top_surprise_moments": [
+    {
+      "token": "red",
+      "tier": "common",
+      "s2": 17.9539,
+      "surprisal": 19.9128,
+      "entropy": 1.9589,
+      "prob": 1e-06,
+      "rank": 3690,
+      "top_alt": "Sp",
+      "top_alt_prob": 0.6997162103652954,
+      "era": "ballad",
+      "author": "Traditional (Scottish ballad)",
+      "title": "Sir Patrick Spens"
+    },
+    {
+      "token": "blue",
+      "tier": "common",
+      "s2": 15.3763,
+      "surprisal": 19.3319,
+      "entropy": 3.9556,
+      "prob": 2e-06,
+      "rank": 6040,
+      "top_alt": "",
+      "top_alt_prob": 0.6407738924026489,
+      "era": "19th_century",
+      "author": "Emily Dickinson",
+      "title": "The Brain \u2014 is wider than the Sky \u2014"
+    },
+    {
+      "token": "yellow",
+      "tier": "common",
+      "s2": 14.52,
+      "surprisal": 18.796,
+      "entropy": 4.276,
+      "prob": 2e-06,
+      "rank": 2182,
+      "top_alt": ",",
+      "top_alt_prob": 0.22441844642162323,
+      "era": "language",
+      "author": "Lyn Hejinian",
+      "title": "My Life (excerpt)"
+    },
+    {
+      "token": "green",
+      "tier": "common",
+      "s2": 14.0029,
+      "surprisal": 16.5725,
+      "entropy": 2.5697,
+      "prob": 1e-05,
+      "rank": 926,
+      "top_alt": "to",
+      "top_alt_prob": 0.7540138959884644,
+      "era": "surrealist",
+      "author": "Federico Garc\u00eda Lorca",
+      "title": "Somnambule Ballad"
+    },
+    {
+      "token": "green",
+      "tier": "common",
+      "s2": 14.0029,
+      "surprisal": 16.5725,
+      "entropy": 2.5697,
+      "prob": 1e-05,
+      "rank": 926,
+      "top_alt": "to",
+      "top_alt_prob": 0.7540138959884644,
+      "era": "latin_american",
+      "author": "Federico Garc\u00eda Lorca (trans. Stephen Spender & J.L. Gili)",
+      "title": "Somnambulistic Ballad (excerpt)"
+    },
+    {
+      "token": "light",
+      "tier": "common",
+      "s2": 13.7517,
+      "surprisal": 15.7247,
+      "entropy": 1.973,
+      "prob": 1.8e-05,
+      "rank": 932,
+      "top_alt": "",
+      "top_alt_prob": 0.8626573085784912,
+      "era": "concrete",
+      "author": "Synthetic (concrete poetry test)",
+      "title": "Diamond Concrete Poem (shape poem)"
+    },
+    {
+      "token": "bright",
+      "tier": "common",
+      "s2": 12.1373,
+      "surprisal": 14.1407,
+      "entropy": 2.0034,
+      "prob": 5.5e-05,
+      "rank": 345,
+      "top_alt": "",
+      "top_alt_prob": 0.8339412808418274,
+      "era": "confessional",
+      "author": "Sylvia Plath",
+      "title": "Lady Lazarus (opening)"
+    },
+    {
+      "token": "brown",
+      "tier": "common",
+      "s2": 11.9451,
+      "surprisal": 17.3891,
+      "entropy": 5.444,
+      "prob": 6e-06,
+      "rank": 4962,
+      "top_alt": ",",
+      "top_alt_prob": 0.4932921230792999,
+      "era": "elegy",
+      "author": "John Milton",
+      "title": "Lycidas (opening and lament)"
+    },
+    {
+      "token": "blue",
+      "tier": "common",
+      "s2": 11.5782,
+      "surprisal": 16.7475,
+      "entropy": 5.1693,
+      "prob": 9e-06,
+      "rank": 3514,
+      "top_alt": "ness",
+      "top_alt_prob": 0.5683397650718689,
+      "era": "dramatic_monologue",
+      "author": "Robert Browning",
+      "title": "Andrea del Sarto"
+    },
+    {
+      "token": "black",
+      "tier": "common",
+      "s2": 11.5467,
+      "surprisal": 16.2039,
+      "entropy": 4.6572,
+      "prob": 1.3e-05,
+      "rank": 648,
+      "top_alt": ",",
+      "top_alt_prob": 0.3797982633113861,
+      "era": "modernist",
+      "author": "Robert Frost",
+      "title": "The Road Not Taken"
+    },
+    {
+      "token": "yellow",
+      "tier": "common",
+      "s2": 11.5275,
+      "surprisal": 18.6139,
+      "entropy": 7.0864,
+      "prob": 2e-06,
+      "rank": 7586,
+      "top_alt": "",
+      "top_alt_prob": 0.1816146820783615,
+      "era": "classical_chinese",
+      "author": "Cui Hao",
+      "title": "On the Tower of Yellow Crane (literal trans.)"
+    },
+    {
+      "token": "coral",
+      "tier": "elevated",
+      "s2": 11.0777,
+      "surprisal": 16.7162,
+      "entropy": 5.6385,
+      "prob": 9e-06,
+      "rank": 2099,
+      "top_alt": "no",
+      "top_alt_prob": 0.22271952033042908,
+      "era": "new_york_school",
+      "author": "Barbara Guest",
+      "title": "Parachutes, My Love, Could Carry Us Higher"
+    },
+    {
+      "token": "deep",
+      "tier": "common",
+      "s2": 10.6089,
+      "surprisal": 12.6787,
+      "entropy": 2.0699,
+      "prob": 0.000153,
+      "rank": 130,
+      "top_alt": "",
+      "top_alt_prob": 0.8368218541145325,
+      "era": "victorian",
+      "author": "Alfred, Lord Tennyson",
+      "title": "Tears, Idle Tears"
+    },
+    {
+      "token": "dark",
+      "tier": "common",
+      "s2": 10.1637,
+      "surprisal": 13.468,
+      "entropy": 3.3043,
+      "prob": 8.8e-05,
+      "rank": 294,
+      "top_alt": "last",
+      "top_alt_prob": 0.6038991808891296,
+      "era": "contemporary",
+      "author": "Terrance Hayes",
+      "title": "Wind in a Box (excerpt)"
+    },
+    {
+      "token": "dun",
+      "tier": "archaic",
+      "s2": 10.1522,
+      "surprisal": 17.0402,
+      "entropy": 6.888,
+      "prob": 7e-06,
+      "rank": 2980,
+      "top_alt": "white",
+      "top_alt_prob": 0.193568155169487,
+      "era": "victorian",
+      "author": "William Shakespeare",
+      "title": "Sonnet 130 (My mistress' eyes)"
+    },
+    {
+      "token": "green",
+      "tier": "common",
+      "s2": 9.5529,
+      "surprisal": 12.3814,
+      "entropy": 2.8285,
+      "prob": 0.000187,
+      "rank": 122,
+      "top_alt": "much",
+      "top_alt_prob": 0.5873726606369019,
+      "era": "new_york_school",
+      "author": "James Schuyler",
+      "title": "A Few Days"
+    },
+    {
+      "token": "green",
+      "tier": "common",
+      "s2": 8.9856,
+      "surprisal": 14.082,
+      "entropy": 5.0964,
+      "prob": 5.8e-05,
+      "rank": 574,
+      "top_alt": "the",
+      "top_alt_prob": 0.32364216446876526,
+      "era": "biblical",
+      "author": "Anonymous (Hebrew Bible)",
+      "title": "Psalm 23 (KJV)"
+    },
+    {
+      "token": "bright",
+      "tier": "common",
+      "s2": 8.9274,
+      "surprisal": 14.176,
+      "entropy": 5.2486,
+      "prob": 5.4e-05,
+      "rank": 684,
+      "top_alt": "I",
+      "top_alt_prob": 0.48942673206329346,
+      "era": "classical_chinese",
+      "author": "Li Bai",
+      "title": "Quiet Night Thoughts (literal trans.)"
+    },
+    {
+      "token": "grey",
+      "tier": "common",
+      "s2": 8.7689,
+      "surprisal": 12.8004,
+      "entropy": 4.0316,
+      "prob": 0.00014,
+      "rank": 314,
+      "top_alt": "head",
+      "top_alt_prob": 0.6341811418533325,
+      "era": "parody",
+      "author": "Lewis Carroll",
+      "title": "You Are Old, Father William"
+    },
+    {
+      "token": "dun",
+      "tier": "archaic",
+      "s2": 8.497,
+      "surprisal": 17.8069,
+      "entropy": 9.3099,
+      "prob": 4e-06,
+      "rank": 5436,
+      "top_alt": "Worte",
+      "top_alt_prob": 0.05237047001719475,
+      "era": "german_expressionist",
+      "author": "Georg Trakl",
+      "title": "Grodek"
+    }
+  ],
+  "top_alternatives_at_color_positions": [
+    {
+      "token": "the",
+      "count": 60
+    },
+    {
+      "token": ",",
+      "count": 28
+    },
+    {
+      "token": "green",
+      "count": 16
+    },
+    {
+      "token": "light",
+      "count": 16
+    },
+    {
+      "token": "and",
+      "count": 15
+    },
+    {
+      "token": "white",
+      "count": 14
+    },
+    {
+      "token": "red",
+      "count": 10
+    },
+    {
+      "token": "a",
+      "count": 10
+    },
+    {
+      "token": "sea",
+      "count": 9
+    },
+    {
+      "token": "i",
+      "count": 9
+    },
+    {
+      "token": "dark",
+      "count": 9
+    },
+    {
+      "token": "man",
+      "count": 8
+    },
+    {
+      "token": ".",
+      "count": 6
+    },
+    {
+      "token": "of",
+      "count": 6
+    },
+    {
+      "token": "sky",
+      "count": 6
+    },
+    {
+      "token": "world",
+      "count": 6
+    },
+    {
+      "token": "long",
+      "count": 6
+    },
+    {
+      "token": "sun",
+      "count": 5
+    },
+    {
+      "token": "to",
+      "count": 5
+    },
+    {
+      "token": "wind",
+      "count": 5
+    }
+  ]
+}
