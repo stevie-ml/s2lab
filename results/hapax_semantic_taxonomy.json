@@ -1,0 +1,6745 @@
+{
+  "global_summary": {
+    "unclassified": {
+      "n": 16736,
+      "mean_s2": 2.251,
+      "median_s2": 1.389,
+      "pct_positive": 62.7
+    },
+    "nature": {
+      "n": 982,
+      "mean_s2": 0.625,
+      "median_s2": -0.139,
+      "pct_positive": 48.8
+    },
+    "time_memory": {
+      "n": 679,
+      "mean_s2": 1.535,
+      "median_s2": 0.434,
+      "pct_positive": 54.1
+    },
+    "urban_industrial": {
+      "n": 314,
+      "mean_s2": 0.164,
+      "median_s2": -0.333,
+      "pct_positive": 46.2
+    },
+    "color_light": {
+      "n": 380,
+      "mean_s2": 1.268,
+      "median_s2": 0.095,
+      "pct_positive": 50.5
+    },
+    "body": {
+      "n": 597,
+      "mean_s2": -0.327,
+      "median_s2": -1.02,
+      "pct_positive": 39.5
+    },
+    "mind_thought": {
+      "n": 214,
+      "mean_s2": 1.051,
+      "median_s2": 0.202,
+      "pct_positive": 52.3
+    },
+    "death_loss": {
+      "n": 361,
+      "mean_s2": 1.103,
+      "median_s2": 0.179,
+      "pct_positive": 52.1
+    },
+    "sound_music": {
+      "n": 248,
+      "mean_s2": 1.202,
+      "median_s2": 0.692,
+      "pct_positive": 56.9
+    },
+    "spiritual_transcendent": {
+      "n": 177,
+      "mean_s2": 1.527,
+      "median_s2": 1.122,
+      "pct_positive": 57.6
+    },
+    "love_desire": {
+      "n": 191,
+      "mean_s2": 1.559,
+      "median_s2": 0.971,
+      "pct_positive": 60.7
+    }
+  },
+  "era_summaries": {
+    "romantic": {
+      "unclassified": {
+        "n": 1160,
+        "mean_s2": 2.082,
+        "median_s2": 1.165,
+        "pct_positive": 60.9
+      },
+      "nature": {
+        "n": 89,
+        "mean_s2": 0.094,
+        "median_s2": -0.728,
+        "pct_positive": 40.4
+      },
+      "time_memory": {
+        "n": 41,
+        "mean_s2": 1.268,
+        "median_s2": 0.135,
+        "pct_positive": 53.7
+      },
+      "urban_industrial": {
+        "n": 14,
+        "mean_s2": -1.791,
+        "median_s2": -1.935,
+        "pct_positive": 14.3
+      },
+      "color_light": {
+        "n": 31,
+        "mean_s2": 0.076,
+        "median_s2": -0.782,
+        "pct_positive": 38.7
+      },
+      "body": {
+        "n": 42,
+        "mean_s2": -0.727,
+        "median_s2": -1.592,
+        "pct_positive": 45.2
+      },
+      "mind_thought": {
+        "n": 6,
+        "mean_s2": 1.783,
+        "median_s2": 1.891,
+        "pct_positive": 83.3
+      },
+      "death_loss": {
+        "n": 30,
+        "mean_s2": 0.592,
+        "median_s2": 0.334,
+        "pct_positive": 50.0
+      },
+      "sound_music": {
+        "n": 20,
+        "mean_s2": 1.644,
+        "median_s2": -0.112,
+        "pct_positive": 50.0
+      },
+      "spiritual_transcendent": {
+        "n": 21,
+        "mean_s2": 1.427,
+        "median_s2": 1.165,
+        "pct_positive": 61.9
+      },
+      "love_desire": {
+        "n": 21,
+        "mean_s2": 1.632,
+        "median_s2": 2.412,
+        "pct_positive": 61.9
+      }
+    },
+    "19th_century": {
+      "unclassified": {
+        "n": 983,
+        "mean_s2": 2.083,
+        "median_s2": 1.272,
+        "pct_positive": 61.7
+      },
+      "death_loss": {
+        "n": 18,
+        "mean_s2": 0.971,
+        "median_s2": 0.517,
+        "pct_positive": 55.6
+      },
+      "urban_industrial": {
+        "n": 21,
+        "mean_s2": 1.323,
+        "median_s2": 2.148,
+        "pct_positive": 57.1
+      },
+      "mind_thought": {
+        "n": 8,
+        "mean_s2": 0.871,
+        "median_s2": -0.268,
+        "pct_positive": 50.0
+      },
+      "sound_music": {
+        "n": 18,
+        "mean_s2": 0.244,
+        "median_s2": 0.046,
+        "pct_positive": 55.6
+      },
+      "spiritual_transcendent": {
+        "n": 11,
+        "mean_s2": 1.479,
+        "median_s2": 0.762,
+        "pct_positive": 63.6
+      },
+      "nature": {
+        "n": 55,
+        "mean_s2": 0.299,
+        "median_s2": -0.611,
+        "pct_positive": 47.3
+      },
+      "color_light": {
+        "n": 21,
+        "mean_s2": 3.796,
+        "median_s2": 1.034,
+        "pct_positive": 61.9
+      },
+      "love_desire": {
+        "n": 9,
+        "mean_s2": 1.843,
+        "median_s2": 1.316,
+        "pct_positive": 77.8
+      },
+      "body": {
+        "n": 27,
+        "mean_s2": -0.034,
+        "median_s2": -1.068,
+        "pct_positive": 40.7
+      },
+      "time_memory": {
+        "n": 21,
+        "mean_s2": 1.261,
+        "median_s2": 0.164,
+        "pct_positive": 57.1
+      }
+    },
+    "modernist": {
+      "nature": {
+        "n": 85,
+        "mean_s2": 1.348,
+        "median_s2": 0.688,
+        "pct_positive": 56.5
+      },
+      "unclassified": {
+        "n": 989,
+        "mean_s2": 3.154,
+        "median_s2": 1.832,
+        "pct_positive": 65.7
+      },
+      "urban_industrial": {
+        "n": 14,
+        "mean_s2": 1.306,
+        "median_s2": 0.642,
+        "pct_positive": 64.3
+      },
+      "death_loss": {
+        "n": 17,
+        "mean_s2": 1.321,
+        "median_s2": 0.28,
+        "pct_positive": 58.8
+      },
+      "time_memory": {
+        "n": 38,
+        "mean_s2": 1.46,
+        "median_s2": 0.955,
+        "pct_positive": 63.2
+      },
+      "love_desire": {
+        "n": 11,
+        "mean_s2": 0.502,
+        "median_s2": 0.563,
+        "pct_positive": 63.6
+      },
+      "color_light": {
+        "n": 36,
+        "mean_s2": 1.077,
+        "median_s2": 1.183,
+        "pct_positive": 63.9
+      },
+      "mind_thought": {
+        "n": 10,
+        "mean_s2": 0.29,
+        "median_s2": -0.595,
+        "pct_positive": 30.0
+      },
+      "body": {
+        "n": 23,
+        "mean_s2": 1.414,
+        "median_s2": -0.414,
+        "pct_positive": 47.8
+      },
+      "sound_music": {
+        "n": 12,
+        "mean_s2": 1.473,
+        "median_s2": 1.281,
+        "pct_positive": 58.3
+      }
+    },
+    "beat": {
+      "unclassified": {
+        "n": 224,
+        "mean_s2": 4.267,
+        "median_s2": 2.144,
+        "pct_positive": 63.8
+      },
+      "time_memory": {
+        "n": 8,
+        "mean_s2": 2.534,
+        "median_s2": 0.574,
+        "pct_positive": 50.0
+      },
+      "urban_industrial": {
+        "n": 6,
+        "mean_s2": 2.393,
+        "median_s2": 2.554,
+        "pct_positive": 83.3
+      },
+      "nature": {
+        "n": 15,
+        "mean_s2": -0.912,
+        "median_s2": -1.223,
+        "pct_positive": 26.7
+      },
+      "body": {
+        "n": 6,
+        "mean_s2": 7.327,
+        "median_s2": 5.532,
+        "pct_positive": 83.3
+      }
+    },
+    "confessional": {
+      "unclassified": {
+        "n": 194,
+        "mean_s2": 3.004,
+        "median_s2": 2.101,
+        "pct_positive": 66.5
+      },
+      "color_light": {
+        "n": 9,
+        "mean_s2": 3.338,
+        "median_s2": 4.858,
+        "pct_positive": 66.7
+      },
+      "body": {
+        "n": 13,
+        "mean_s2": 2.203,
+        "median_s2": 1.109,
+        "pct_positive": 84.6
+      },
+      "time_memory": {
+        "n": 11,
+        "mean_s2": -0.089,
+        "median_s2": -1.696,
+        "pct_positive": 27.3
+      },
+      "nature": {
+        "n": 12,
+        "mean_s2": -0.676,
+        "median_s2": -1.423,
+        "pct_positive": 41.7
+      }
+    },
+    "mid_century": {
+      "unclassified": {
+        "n": 160,
+        "mean_s2": 3.441,
+        "median_s2": 1.597,
+        "pct_positive": 68.8
+      },
+      "death_loss": {
+        "n": 6,
+        "mean_s2": 11.697,
+        "median_s2": 2.868,
+        "pct_positive": 66.7
+      },
+      "time_memory": {
+        "n": 8,
+        "mean_s2": 0.511,
+        "median_s2": -0.356,
+        "pct_positive": 50.0
+      },
+      "body": {
+        "n": 7,
+        "mean_s2": -0.506,
+        "median_s2": -0.98,
+        "pct_positive": 28.6
+      },
+      "nature": {
+        "n": 12,
+        "mean_s2": 2.104,
+        "median_s2": 2.931,
+        "pct_positive": 75.0
+      }
+    },
+    "new_york_school": {
+      "unclassified": {
+        "n": 655,
+        "mean_s2": 1.728,
+        "median_s2": 0.985,
+        "pct_positive": 59.8
+      },
+      "body": {
+        "n": 18,
+        "mean_s2": -1.608,
+        "median_s2": -1.903,
+        "pct_positive": 27.8
+      },
+      "urban_industrial": {
+        "n": 20,
+        "mean_s2": 0.031,
+        "median_s2": -0.553,
+        "pct_positive": 45.0
+      },
+      "time_memory": {
+        "n": 35,
+        "mean_s2": 2.715,
+        "median_s2": -0.559,
+        "pct_positive": 48.6
+      },
+      "death_loss": {
+        "n": 8,
+        "mean_s2": 1.514,
+        "median_s2": 0.815,
+        "pct_positive": 62.5
+      },
+      "mind_thought": {
+        "n": 15,
+        "mean_s2": 1.951,
+        "median_s2": 1.972,
+        "pct_positive": 53.3
+      },
+      "sound_music": {
+        "n": 6,
+        "mean_s2": 3.005,
+        "median_s2": 3.902,
+        "pct_positive": 66.7
+      },
+      "nature": {
+        "n": 19,
+        "mean_s2": 0.838,
+        "median_s2": -0.249,
+        "pct_positive": 47.4
+      },
+      "color_light": {
+        "n": 6,
+        "mean_s2": 5.24,
+        "median_s2": 7.321,
+        "pct_positive": 66.7
+      }
+    },
+    "language": {
+      "unclassified": {
+        "n": 112,
+        "mean_s2": 2.096,
+        "median_s2": 1.183,
+        "pct_positive": 60.7
+      },
+      "nature": {
+        "n": 6,
+        "mean_s2": 1.198,
+        "median_s2": 2.216,
+        "pct_positive": 66.7
+      },
+      "time_memory": {
+        "n": 5,
+        "mean_s2": 4.318,
+        "median_s2": 2.445,
+        "pct_positive": 80.0
+      },
+      "urban_industrial": {
+        "n": 6,
+        "mean_s2": -0.821,
+        "median_s2": -0.836,
+        "pct_positive": 50.0
+      }
+    },
+    "contemporary": {
+      "unclassified": {
+        "n": 920,
+        "mean_s2": 2.073,
+        "median_s2": 1.235,
+        "pct_positive": 61.7
+      },
+      "time_memory": {
+        "n": 34,
+        "mean_s2": 0.501,
+        "median_s2": -0.083,
+        "pct_positive": 50.0
+      },
+      "urban_industrial": {
+        "n": 17,
+        "mean_s2": -0.046,
+        "median_s2": -1.782,
+        "pct_positive": 41.2
+      },
+      "body": {
+        "n": 36,
+        "mean_s2": -0.86,
+        "median_s2": -0.941,
+        "pct_positive": 36.1
+      },
+      "mind_thought": {
+        "n": 21,
+        "mean_s2": 1.553,
+        "median_s2": 2.177,
+        "pct_positive": 52.4
+      },
+      "nature": {
+        "n": 54,
+        "mean_s2": 0.67,
+        "median_s2": -0.063,
+        "pct_positive": 46.3
+      },
+      "death_loss": {
+        "n": 17,
+        "mean_s2": 0.456,
+        "median_s2": -1.537,
+        "pct_positive": 41.2
+      },
+      "spiritual_transcendent": {
+        "n": 10,
+        "mean_s2": 5.044,
+        "median_s2": 4.732,
+        "pct_positive": 90.0
+      },
+      "sound_music": {
+        "n": 15,
+        "mean_s2": 2.31,
+        "median_s2": 2.11,
+        "pct_positive": 66.7
+      },
+      "color_light": {
+        "n": 24,
+        "mean_s2": 1.021,
+        "median_s2": 1.454,
+        "pct_positive": 62.5
+      },
+      "love_desire": {
+        "n": 7,
+        "mean_s2": 2.873,
+        "median_s2": 2.917,
+        "pct_positive": 85.7
+      }
+    },
+    "harlem_renaissance": {
+      "unclassified": {
+        "n": 268,
+        "mean_s2": 1.762,
+        "median_s2": 0.722,
+        "pct_positive": 60.1
+      },
+      "mind_thought": {
+        "n": 6,
+        "mean_s2": -1.228,
+        "median_s2": -1.261,
+        "pct_positive": 50.0
+      },
+      "nature": {
+        "n": 16,
+        "mean_s2": 0.097,
+        "median_s2": 0.024,
+        "pct_positive": 50.0
+      },
+      "time_memory": {
+        "n": 12,
+        "mean_s2": 1.448,
+        "median_s2": 0.894,
+        "pct_positive": 66.7
+      },
+      "body": {
+        "n": 13,
+        "mean_s2": -2.009,
+        "median_s2": -2.17,
+        "pct_positive": 7.7
+      },
+      "death_loss": {
+        "n": 7,
+        "mean_s2": -1.653,
+        "median_s2": -3.316,
+        "pct_positive": 28.6
+      },
+      "sound_music": {
+        "n": 5,
+        "mean_s2": -0.083,
+        "median_s2": -2.657,
+        "pct_positive": 40.0
+      },
+      "color_light": {
+        "n": 9,
+        "mean_s2": 6.099,
+        "median_s2": 2.908,
+        "pct_positive": 55.6
+      }
+    },
+    "oulipo": {
+      "unclassified": {
+        "n": 291,
+        "mean_s2": 2.445,
+        "median_s2": 1.913,
+        "pct_positive": 63.9
+      },
+      "body": {
+        "n": 11,
+        "mean_s2": -0.356,
+        "median_s2": -0.039,
+        "pct_positive": 45.5
+      },
+      "color_light": {
+        "n": 7,
+        "mean_s2": -0.653,
+        "median_s2": -1.0,
+        "pct_positive": 42.9
+      },
+      "mind_thought": {
+        "n": 5,
+        "mean_s2": 0.617,
+        "median_s2": -0.154,
+        "pct_positive": 40.0
+      },
+      "time_memory": {
+        "n": 6,
+        "mean_s2": 1.283,
+        "median_s2": 2.072,
+        "pct_positive": 83.3
+      },
+      "nature": {
+        "n": 10,
+        "mean_s2": 0.05,
+        "median_s2": -0.594,
+        "pct_positive": 30.0
+      }
+    },
+    "surrealist": {
+      "unclassified": {
+        "n": 236,
+        "mean_s2": 2.829,
+        "median_s2": 1.496,
+        "pct_positive": 62.3
+      },
+      "body": {
+        "n": 21,
+        "mean_s2": 0.964,
+        "median_s2": 0.282,
+        "pct_positive": 52.4
+      },
+      "nature": {
+        "n": 29,
+        "mean_s2": 0.581,
+        "median_s2": -0.423,
+        "pct_positive": 48.3
+      },
+      "mind_thought": {
+        "n": 6,
+        "mean_s2": 2.097,
+        "median_s2": 1.956,
+        "pct_positive": 66.7
+      },
+      "time_memory": {
+        "n": 11,
+        "mean_s2": 3.0,
+        "median_s2": -0.206,
+        "pct_positive": 45.5
+      },
+      "color_light": {
+        "n": 9,
+        "mean_s2": 0.028,
+        "median_s2": -1.067,
+        "pct_positive": 22.2
+      },
+      "urban_industrial": {
+        "n": 11,
+        "mean_s2": 0.324,
+        "median_s2": -0.208,
+        "pct_positive": 45.5
+      }
+    },
+    "deep_image": {
+      "unclassified": {
+        "n": 19,
+        "mean_s2": 1.635,
+        "median_s2": 1.222,
+        "pct_positive": 57.9
+      }
+    },
+    "control": {
+      "unclassified": {
+        "n": 73,
+        "mean_s2": -1.023,
+        "median_s2": -1.45,
+        "pct_positive": 32.9
+      }
+    },
+    "german_symbolist": {
+      "unclassified": {
+        "n": 155,
+        "mean_s2": 1.555,
+        "median_s2": 1.17,
+        "pct_positive": 62.6
+      }
+    },
+    "german_expressionist": {
+      "unclassified": {
+        "n": 285,
+        "mean_s2": 2.122,
+        "median_s2": 1.29,
+        "pct_positive": 63.9
+      },
+      "color_light": {
+        "n": 7,
+        "mean_s2": 1.632,
+        "median_s2": 0.054,
+        "pct_positive": 57.1
+      },
+      "body": {
+        "n": 13,
+        "mean_s2": 3.747,
+        "median_s2": 3.16,
+        "pct_positive": 69.2
+      },
+      "urban_industrial": {
+        "n": 11,
+        "mean_s2": 0.993,
+        "median_s2": -0.188,
+        "pct_positive": 45.5
+      },
+      "nature": {
+        "n": 5,
+        "mean_s2": 1.159,
+        "median_s2": 0.258,
+        "pct_positive": 60.0
+      }
+    },
+    "german_modernist": {
+      "unclassified": {
+        "n": 105,
+        "mean_s2": 2.467,
+        "median_s2": 1.253,
+        "pct_positive": 65.7
+      }
+    },
+    "victorian": {
+      "unclassified": {
+        "n": 1647,
+        "mean_s2": 2.643,
+        "median_s2": 1.986,
+        "pct_positive": 66.7
+      },
+      "body": {
+        "n": 82,
+        "mean_s2": -0.264,
+        "median_s2": -1.208,
+        "pct_positive": 43.9
+      },
+      "death_loss": {
+        "n": 46,
+        "mean_s2": 0.473,
+        "median_s2": -0.692,
+        "pct_positive": 47.8
+      },
+      "nature": {
+        "n": 102,
+        "mean_s2": 0.783,
+        "median_s2": -0.051,
+        "pct_positive": 50.0
+      },
+      "color_light": {
+        "n": 43,
+        "mean_s2": 1.652,
+        "median_s2": 0.419,
+        "pct_positive": 53.5
+      },
+      "time_memory": {
+        "n": 82,
+        "mean_s2": 2.043,
+        "median_s2": 0.633,
+        "pct_positive": 53.7
+      },
+      "mind_thought": {
+        "n": 23,
+        "mean_s2": -0.678,
+        "median_s2": -0.373,
+        "pct_positive": 43.5
+      },
+      "urban_industrial": {
+        "n": 12,
+        "mean_s2": 0.65,
+        "median_s2": 0.164,
+        "pct_positive": 50.0
+      },
+      "sound_music": {
+        "n": 26,
+        "mean_s2": -0.114,
+        "median_s2": -0.441,
+        "pct_positive": 46.2
+      },
+      "love_desire": {
+        "n": 18,
+        "mean_s2": 0.325,
+        "median_s2": 0.167,
+        "pct_positive": 61.1
+      },
+      "spiritual_transcendent": {
+        "n": 15,
+        "mean_s2": -0.541,
+        "median_s2": 0.044,
+        "pct_positive": 53.3
+      }
+    },
+    "haiku": {
+      "unclassified": {
+        "n": 49,
+        "mean_s2": 3.188,
+        "median_s2": 1.468,
+        "pct_positive": 59.2
+      },
+      "nature": {
+        "n": 7,
+        "mean_s2": -0.085,
+        "median_s2": -1.025,
+        "pct_positive": 28.6
+      }
+    },
+    "ancient": {
+      "unclassified": {
+        "n": 129,
+        "mean_s2": 1.554,
+        "median_s2": 1.05,
+        "pct_positive": 62.8
+      },
+      "body": {
+        "n": 15,
+        "mean_s2": -2.215,
+        "median_s2": -2.04,
+        "pct_positive": 13.3
+      },
+      "time_memory": {
+        "n": 7,
+        "mean_s2": 1.168,
+        "median_s2": 2.511,
+        "pct_positive": 57.1
+      },
+      "nature": {
+        "n": 5,
+        "mean_s2": 0.331,
+        "median_s2": 0.571,
+        "pct_positive": 60.0
+      }
+    },
+    "prose_poetry": {
+      "unclassified": {
+        "n": 302,
+        "mean_s2": 2.019,
+        "median_s2": 1.456,
+        "pct_positive": 63.2
+      },
+      "mind_thought": {
+        "n": 7,
+        "mean_s2": 0.059,
+        "median_s2": -2.669,
+        "pct_positive": 28.6
+      },
+      "time_memory": {
+        "n": 9,
+        "mean_s2": 1.434,
+        "median_s2": 1.787,
+        "pct_positive": 55.6
+      },
+      "death_loss": {
+        "n": 11,
+        "mean_s2": -1.25,
+        "median_s2": -1.684,
+        "pct_positive": 27.3
+      },
+      "color_light": {
+        "n": 10,
+        "mean_s2": 2.267,
+        "median_s2": 2.637,
+        "pct_positive": 70.0
+      },
+      "nature": {
+        "n": 23,
+        "mean_s2": 0.636,
+        "median_s2": 0.466,
+        "pct_positive": 65.2
+      },
+      "body": {
+        "n": 8,
+        "mean_s2": -0.268,
+        "median_s2": -0.962,
+        "pct_positive": 25.0
+      },
+      "urban_industrial": {
+        "n": 13,
+        "mean_s2": -0.657,
+        "median_s2": -0.389,
+        "pct_positive": 38.5
+      },
+      "sound_music": {
+        "n": 5,
+        "mean_s2": -2.238,
+        "median_s2": -2.66,
+        "pct_positive": 20.0
+      }
+    },
+    "ballad": {
+      "unclassified": {
+        "n": 105,
+        "mean_s2": 2.924,
+        "median_s2": 2.087,
+        "pct_positive": 69.5
+      },
+      "nature": {
+        "n": 6,
+        "mean_s2": 0.341,
+        "median_s2": -0.383,
+        "pct_positive": 50.0
+      }
+    },
+    "song_lyrics": {
+      "unclassified": {
+        "n": 58,
+        "mean_s2": 0.841,
+        "median_s2": -0.094,
+        "pct_positive": 44.8
+      }
+    },
+    "nursery_rhyme": {
+      "nature": {
+        "n": 7,
+        "mean_s2": -2.563,
+        "median_s2": -4.215,
+        "pct_positive": 28.6
+      },
+      "unclassified": {
+        "n": 41,
+        "mean_s2": 1.726,
+        "median_s2": 1.144,
+        "pct_positive": 56.1
+      }
+    },
+    "metaphysical": {
+      "unclassified": {
+        "n": 273,
+        "mean_s2": 1.573,
+        "median_s2": 1.036,
+        "pct_positive": 63.0
+      },
+      "body": {
+        "n": 10,
+        "mean_s2": -1.968,
+        "median_s2": -1.626,
+        "pct_positive": 10.0
+      },
+      "death_loss": {
+        "n": 12,
+        "mean_s2": 1.301,
+        "median_s2": 0.196,
+        "pct_positive": 50.0
+      },
+      "spiritual_transcendent": {
+        "n": 9,
+        "mean_s2": -1.135,
+        "median_s2": -1.636,
+        "pct_positive": 33.3
+      },
+      "time_memory": {
+        "n": 16,
+        "mean_s2": 3.493,
+        "median_s2": 0.98,
+        "pct_positive": 56.2
+      },
+      "love_desire": {
+        "n": 6,
+        "mean_s2": 0.202,
+        "median_s2": 0.322,
+        "pct_positive": 50.0
+      },
+      "mind_thought": {
+        "n": 6,
+        "mean_s2": 3.071,
+        "median_s2": 3.136,
+        "pct_positive": 100.0
+      },
+      "nature": {
+        "n": 10,
+        "mean_s2": -1.3,
+        "median_s2": -1.031,
+        "pct_positive": 50.0
+      },
+      "urban_industrial": {
+        "n": 5,
+        "mean_s2": 2.274,
+        "median_s2": 0.899,
+        "pct_positive": 60.0
+      },
+      "color_light": {
+        "n": 5,
+        "mean_s2": -1.828,
+        "median_s2": -1.448,
+        "pct_positive": 20.0
+      }
+    },
+    "early_modern": {
+      "unclassified": {
+        "n": 543,
+        "mean_s2": 2.521,
+        "median_s2": 1.654,
+        "pct_positive": 65.9
+      },
+      "body": {
+        "n": 27,
+        "mean_s2": -0.982,
+        "median_s2": -0.865,
+        "pct_positive": 33.3
+      },
+      "love_desire": {
+        "n": 15,
+        "mean_s2": 1.971,
+        "median_s2": 3.071,
+        "pct_positive": 66.7
+      },
+      "time_memory": {
+        "n": 31,
+        "mean_s2": 1.731,
+        "median_s2": 0.964,
+        "pct_positive": 58.1
+      },
+      "mind_thought": {
+        "n": 11,
+        "mean_s2": 0.857,
+        "median_s2": -0.131,
+        "pct_positive": 45.5
+      },
+      "nature": {
+        "n": 22,
+        "mean_s2": 1.051,
+        "median_s2": 0.529,
+        "pct_positive": 59.1
+      },
+      "death_loss": {
+        "n": 17,
+        "mean_s2": 1.941,
+        "median_s2": 1.23,
+        "pct_positive": 64.7
+      },
+      "spiritual_transcendent": {
+        "n": 5,
+        "mean_s2": 3.688,
+        "median_s2": 4.286,
+        "pct_positive": 60.0
+      },
+      "color_light": {
+        "n": 12,
+        "mean_s2": 0.181,
+        "median_s2": -1.201,
+        "pct_positive": 41.7
+      },
+      "urban_industrial": {
+        "n": 5,
+        "mean_s2": -1.185,
+        "median_s2": -5.104,
+        "pct_positive": 40.0
+      },
+      "sound_music": {
+        "n": 6,
+        "mean_s2": 4.466,
+        "median_s2": 4.174,
+        "pct_positive": 83.3
+      }
+    },
+    "spoken_word": {
+      "unclassified": {
+        "n": 66,
+        "mean_s2": 2.126,
+        "median_s2": 1.256,
+        "pct_positive": 63.6
+      }
+    },
+    "found_poetry": {
+      "unclassified": {
+        "n": 357,
+        "mean_s2": 0.791,
+        "median_s2": -0.18,
+        "pct_positive": 42.3
+      },
+      "nature": {
+        "n": 5,
+        "mean_s2": -0.473,
+        "median_s2": -1.903,
+        "pct_positive": 20.0
+      },
+      "mind_thought": {
+        "n": 6,
+        "mean_s2": -1.645,
+        "median_s2": -1.667,
+        "pct_positive": 0.0
+      },
+      "time_memory": {
+        "n": 9,
+        "mean_s2": 4.37,
+        "median_s2": 0.004,
+        "pct_positive": 55.6
+      }
+    },
+    "fixed_form": {
+      "unclassified": {
+        "n": 159,
+        "mean_s2": 2.331,
+        "median_s2": 1.798,
+        "pct_positive": 64.8
+      },
+      "nature": {
+        "n": 10,
+        "mean_s2": 0.39,
+        "median_s2": -1.716,
+        "pct_positive": 40.0
+      },
+      "time_memory": {
+        "n": 5,
+        "mean_s2": 0.246,
+        "median_s2": -0.999,
+        "pct_positive": 40.0
+      }
+    },
+    "cliche_control": {
+      "unclassified": {
+        "n": 116,
+        "mean_s2": 1.135,
+        "median_s2": 0.391,
+        "pct_positive": 55.2
+      },
+      "nature": {
+        "n": 11,
+        "mean_s2": 0.128,
+        "median_s2": -0.528,
+        "pct_positive": 45.5
+      },
+      "time_memory": {
+        "n": 8,
+        "mean_s2": -0.798,
+        "median_s2": -0.94,
+        "pct_positive": 37.5
+      },
+      "color_light": {
+        "n": 5,
+        "mean_s2": -1.102,
+        "median_s2": -0.748,
+        "pct_positive": 20.0
+      }
+    },
+    "18th_century": {
+      "unclassified": {
+        "n": 447,
+        "mean_s2": 2.115,
+        "median_s2": 1.522,
+        "pct_positive": 61.5
+      },
+      "spiritual_transcendent": {
+        "n": 9,
+        "mean_s2": 1.23,
+        "median_s2": 1.61,
+        "pct_positive": 55.6
+      },
+      "body": {
+        "n": 8,
+        "mean_s2": -0.424,
+        "median_s2": -1.647,
+        "pct_positive": 37.5
+      },
+      "time_memory": {
+        "n": 12,
+        "mean_s2": 1.006,
+        "median_s2": 1.298,
+        "pct_positive": 66.7
+      },
+      "nature": {
+        "n": 11,
+        "mean_s2": 2.296,
+        "median_s2": 3.303,
+        "pct_positive": 72.7
+      },
+      "sound_music": {
+        "n": 6,
+        "mean_s2": 0.392,
+        "median_s2": 1.244,
+        "pct_positive": 66.7
+      },
+      "death_loss": {
+        "n": 6,
+        "mean_s2": 0.161,
+        "median_s2": 0.023,
+        "pct_positive": 50.0
+      }
+    },
+    "biblical": {
+      "unclassified": {
+        "n": 220,
+        "mean_s2": 1.573,
+        "median_s2": 0.725,
+        "pct_positive": 58.6
+      },
+      "time_memory": {
+        "n": 10,
+        "mean_s2": 0.33,
+        "median_s2": 1.265,
+        "pct_positive": 60.0
+      },
+      "death_loss": {
+        "n": 6,
+        "mean_s2": -2.331,
+        "median_s2": -2.742,
+        "pct_positive": 16.7
+      },
+      "spiritual_transcendent": {
+        "n": 12,
+        "mean_s2": -1.157,
+        "median_s2": -2.34,
+        "pct_positive": 16.7
+      },
+      "nature": {
+        "n": 22,
+        "mean_s2": -1.144,
+        "median_s2": -1.272,
+        "pct_positive": 13.6
+      },
+      "body": {
+        "n": 8,
+        "mean_s2": -0.749,
+        "median_s2": -1.398,
+        "pct_positive": 37.5
+      },
+      "urban_industrial": {
+        "n": 5,
+        "mean_s2": -0.563,
+        "median_s2": -0.005,
+        "pct_positive": 40.0
+      },
+      "love_desire": {
+        "n": 5,
+        "mean_s2": -0.083,
+        "median_s2": -0.916,
+        "pct_positive": 40.0
+      }
+    },
+    "concrete": {
+      "unclassified": {
+        "n": 19,
+        "mean_s2": 3.428,
+        "median_s2": 2.124,
+        "pct_positive": 73.7
+      },
+      "urban_industrial": {
+        "n": 5,
+        "mean_s2": 2.217,
+        "median_s2": 1.037,
+        "pct_positive": 80.0
+      }
+    },
+    "latin_american": {
+      "unclassified": {
+        "n": 81,
+        "mean_s2": 3.131,
+        "median_s2": 2.301,
+        "pct_positive": 67.9
+      },
+      "nature": {
+        "n": 14,
+        "mean_s2": 2.928,
+        "median_s2": 2.742,
+        "pct_positive": 57.1
+      },
+      "color_light": {
+        "n": 5,
+        "mean_s2": -1.039,
+        "median_s2": -2.009,
+        "pct_positive": 20.0
+      },
+      "body": {
+        "n": 8,
+        "mean_s2": -0.399,
+        "median_s2": -0.059,
+        "pct_positive": 50.0
+      }
+    },
+    "black_arts": {
+      "unclassified": {
+        "n": 53,
+        "mean_s2": 2.89,
+        "median_s2": 0.558,
+        "pct_positive": 60.4
+      },
+      "nature": {
+        "n": 5,
+        "mean_s2": 6.713,
+        "median_s2": 0.278,
+        "pct_positive": 60.0
+      },
+      "body": {
+        "n": 6,
+        "mean_s2": 1.056,
+        "median_s2": 0.071,
+        "pct_positive": 50.0
+      }
+    },
+    "korean_modernist": {
+      "unclassified": {
+        "n": 31,
+        "mean_s2": 2.303,
+        "median_s2": -0.569,
+        "pct_positive": 45.2
+      }
+    },
+    "imagist": {
+      "unclassified": {
+        "n": 137,
+        "mean_s2": 2.444,
+        "median_s2": 1.401,
+        "pct_positive": 64.2
+      },
+      "nature": {
+        "n": 15,
+        "mean_s2": -1.382,
+        "median_s2": -2.211,
+        "pct_positive": 26.7
+      },
+      "time_memory": {
+        "n": 7,
+        "mean_s2": 0.952,
+        "median_s2": 1.774,
+        "pct_positive": 71.4
+      },
+      "body": {
+        "n": 6,
+        "mean_s2": -0.806,
+        "median_s2": -2.304,
+        "pct_positive": 33.3
+      },
+      "color_light": {
+        "n": 7,
+        "mean_s2": -0.785,
+        "median_s2": -1.186,
+        "pct_positive": 28.6
+      }
+    },
+    "parody_original": {
+      "unclassified": {
+        "n": 88,
+        "mean_s2": 2.661,
+        "median_s2": 1.281,
+        "pct_positive": 65.9
+      },
+      "time_memory": {
+        "n": 9,
+        "mean_s2": -1.924,
+        "median_s2": -2.453,
+        "pct_positive": 11.1
+      }
+    },
+    "parody": {
+      "unclassified": {
+        "n": 192,
+        "mean_s2": 2.196,
+        "median_s2": 1.608,
+        "pct_positive": 65.1
+      },
+      "color_light": {
+        "n": 7,
+        "mean_s2": 2.828,
+        "median_s2": 1.684,
+        "pct_positive": 85.7
+      },
+      "time_memory": {
+        "n": 5,
+        "mean_s2": -3.159,
+        "median_s2": -2.861,
+        "pct_positive": 0.0
+      },
+      "body": {
+        "n": 8,
+        "mean_s2": -1.438,
+        "median_s2": -1.922,
+        "pct_positive": 37.5
+      }
+    },
+    "classical_chinese": {
+      "unclassified": {
+        "n": 60,
+        "mean_s2": 1.596,
+        "median_s2": 1.426,
+        "pct_positive": 58.3
+      },
+      "nature": {
+        "n": 17,
+        "mean_s2": 2.25,
+        "median_s2": 0.619,
+        "pct_positive": 64.7
+      },
+      "color_light": {
+        "n": 7,
+        "mean_s2": -0.815,
+        "median_s2": -0.837,
+        "pct_positive": 42.9
+      }
+    },
+    "persian": {
+      "unclassified": {
+        "n": 81,
+        "mean_s2": 2.022,
+        "median_s2": 1.477,
+        "pct_positive": 64.2
+      },
+      "nature": {
+        "n": 7,
+        "mean_s2": 2.113,
+        "median_s2": 2.027,
+        "pct_positive": 85.7
+      }
+    },
+    "japanese_classical": {
+      "unclassified": {
+        "n": 16,
+        "mean_s2": -0.188,
+        "median_s2": -0.575,
+        "pct_positive": 43.8
+      }
+    },
+    "limerick": {
+      "time_memory": {
+        "n": 13,
+        "mean_s2": 0.025,
+        "median_s2": -0.954,
+        "pct_positive": 46.2
+      },
+      "unclassified": {
+        "n": 92,
+        "mean_s2": 1.294,
+        "median_s2": 0.29,
+        "pct_positive": 53.3
+      }
+    },
+    "old_english": {
+      "unclassified": {
+        "n": 196,
+        "mean_s2": 1.89,
+        "median_s2": 1.002,
+        "pct_positive": 60.7
+      },
+      "spiritual_transcendent": {
+        "n": 8,
+        "mean_s2": 3.966,
+        "median_s2": 2.424,
+        "pct_positive": 75.0
+      },
+      "time_memory": {
+        "n": 9,
+        "mean_s2": 1.888,
+        "median_s2": 1.072,
+        "pct_positive": 66.7
+      },
+      "nature": {
+        "n": 6,
+        "mean_s2": 1.649,
+        "median_s2": -0.556,
+        "pct_positive": 50.0
+      },
+      "body": {
+        "n": 9,
+        "mean_s2": -1.022,
+        "median_s2": -1.401,
+        "pct_positive": 44.4
+      }
+    },
+    "protest_political": {
+      "unclassified": {
+        "n": 82,
+        "mean_s2": 1.691,
+        "median_s2": 0.95,
+        "pct_positive": 62.2
+      },
+      "nature": {
+        "n": 6,
+        "mean_s2": 0.007,
+        "median_s2": -1.464,
+        "pct_positive": 33.3
+      }
+    },
+    "ghazal": {
+      "unclassified": {
+        "n": 241,
+        "mean_s2": 2.555,
+        "median_s2": 1.978,
+        "pct_positive": 66.0
+      },
+      "nature": {
+        "n": 13,
+        "mean_s2": 0.781,
+        "median_s2": 0.95,
+        "pct_positive": 61.5
+      },
+      "body": {
+        "n": 11,
+        "mean_s2": 0.734,
+        "median_s2": -0.451,
+        "pct_positive": 45.5
+      },
+      "mind_thought": {
+        "n": 5,
+        "mean_s2": 0.081,
+        "median_s2": 1.436,
+        "pct_positive": 60.0
+      },
+      "time_memory": {
+        "n": 10,
+        "mean_s2": 5.113,
+        "median_s2": 2.256,
+        "pct_positive": 90.0
+      },
+      "urban_industrial": {
+        "n": 9,
+        "mean_s2": -0.723,
+        "median_s2": -1.351,
+        "pct_positive": 44.4
+      },
+      "love_desire": {
+        "n": 6,
+        "mean_s2": 1.448,
+        "median_s2": 1.19,
+        "pct_positive": 66.7
+      }
+    },
+    "war_poetry": {
+      "unclassified": {
+        "n": 427,
+        "mean_s2": 1.86,
+        "median_s2": 1.251,
+        "pct_positive": 62.3
+      },
+      "death_loss": {
+        "n": 15,
+        "mean_s2": 0.053,
+        "median_s2": -2.1,
+        "pct_positive": 40.0
+      },
+      "time_memory": {
+        "n": 12,
+        "mean_s2": 0.432,
+        "median_s2": -0.334,
+        "pct_positive": 50.0
+      },
+      "nature": {
+        "n": 19,
+        "mean_s2": 1.001,
+        "median_s2": 0.352,
+        "pct_positive": 57.9
+      },
+      "urban_industrial": {
+        "n": 13,
+        "mean_s2": -0.026,
+        "median_s2": -0.088,
+        "pct_positive": 46.2
+      },
+      "color_light": {
+        "n": 10,
+        "mean_s2": -0.459,
+        "median_s2": -1.521,
+        "pct_positive": 40.0
+      },
+      "body": {
+        "n": 19,
+        "mean_s2": -0.506,
+        "median_s2": -1.256,
+        "pct_positive": 36.8
+      },
+      "spiritual_transcendent": {
+        "n": 6,
+        "mean_s2": 1.271,
+        "median_s2": -0.132,
+        "pct_positive": 50.0
+      },
+      "sound_music": {
+        "n": 5,
+        "mean_s2": -2.09,
+        "median_s2": -3.17,
+        "pct_positive": 20.0
+      },
+      "mind_thought": {
+        "n": 6,
+        "mean_s2": 1.834,
+        "median_s2": 0.594,
+        "pct_positive": 50.0
+      }
+    },
+    "postcolonial": {
+      "nature": {
+        "n": 29,
+        "mean_s2": 1.123,
+        "median_s2": 0.602,
+        "pct_positive": 51.7
+      },
+      "unclassified": {
+        "n": 186,
+        "mean_s2": 2.736,
+        "median_s2": 1.599,
+        "pct_positive": 60.2
+      },
+      "time_memory": {
+        "n": 6,
+        "mean_s2": 0.056,
+        "median_s2": 0.491,
+        "pct_positive": 50.0
+      },
+      "body": {
+        "n": 7,
+        "mean_s2": 0.144,
+        "median_s2": 0.181,
+        "pct_positive": 57.1
+      },
+      "color_light": {
+        "n": 10,
+        "mean_s2": 0.59,
+        "median_s2": 0.079,
+        "pct_positive": 50.0
+      },
+      "sound_music": {
+        "n": 5,
+        "mean_s2": 8.022,
+        "median_s2": 2.89,
+        "pct_positive": 80.0
+      }
+    },
+    "dramatic_monologue": {
+      "death_loss": {
+        "n": 21,
+        "mean_s2": 0.845,
+        "median_s2": 0.658,
+        "pct_positive": 57.1
+      },
+      "unclassified": {
+        "n": 1258,
+        "mean_s2": 2.059,
+        "median_s2": 1.511,
+        "pct_positive": 64.5
+      },
+      "urban_industrial": {
+        "n": 21,
+        "mean_s2": -0.343,
+        "median_s2": -1.223,
+        "pct_positive": 33.3
+      },
+      "sound_music": {
+        "n": 20,
+        "mean_s2": -0.053,
+        "median_s2": -0.066,
+        "pct_positive": 50.0
+      },
+      "mind_thought": {
+        "n": 20,
+        "mean_s2": 1.544,
+        "median_s2": 0.115,
+        "pct_positive": 55.0
+      },
+      "body": {
+        "n": 36,
+        "mean_s2": -1.133,
+        "median_s2": -1.722,
+        "pct_positive": 33.3
+      },
+      "time_memory": {
+        "n": 45,
+        "mean_s2": 0.145,
+        "median_s2": -0.255,
+        "pct_positive": 42.2
+      },
+      "love_desire": {
+        "n": 12,
+        "mean_s2": 0.975,
+        "median_s2": 1.077,
+        "pct_positive": 66.7
+      },
+      "color_light": {
+        "n": 28,
+        "mean_s2": 0.149,
+        "median_s2": -0.648,
+        "pct_positive": 42.9
+      },
+      "nature": {
+        "n": 50,
+        "mean_s2": 0.862,
+        "median_s2": 0.077,
+        "pct_positive": 52.0
+      },
+      "spiritual_transcendent": {
+        "n": 15,
+        "mean_s2": 0.654,
+        "median_s2": -0.046,
+        "pct_positive": 46.7
+      }
+    },
+    "elegy": {
+      "unclassified": {
+        "n": 339,
+        "mean_s2": 2.058,
+        "median_s2": 1.498,
+        "pct_positive": 61.9
+      },
+      "time_memory": {
+        "n": 24,
+        "mean_s2": 1.02,
+        "median_s2": 0.668,
+        "pct_positive": 62.5
+      },
+      "nature": {
+        "n": 19,
+        "mean_s2": -0.175,
+        "median_s2": -0.986,
+        "pct_positive": 36.8
+      },
+      "color_light": {
+        "n": 6,
+        "mean_s2": 2.956,
+        "median_s2": 1.93,
+        "pct_positive": 66.7
+      },
+      "urban_industrial": {
+        "n": 7,
+        "mean_s2": -1.033,
+        "median_s2": -1.861,
+        "pct_positive": 28.6
+      },
+      "body": {
+        "n": 15,
+        "mean_s2": 0.163,
+        "median_s2": 0.601,
+        "pct_positive": 53.3
+      },
+      "death_loss": {
+        "n": 14,
+        "mean_s2": 0.505,
+        "median_s2": 0.514,
+        "pct_positive": 57.1
+      },
+      "sound_music": {
+        "n": 5,
+        "mean_s2": 0.33,
+        "median_s2": -0.546,
+        "pct_positive": 20.0
+      }
+    },
+    "clerihew": {
+      "unclassified": {
+        "n": 68,
+        "mean_s2": 4.134,
+        "median_s2": 2.789,
+        "pct_positive": 72.1
+      }
+    },
+    "double_dactyl": {
+      "unclassified": {
+        "n": 74,
+        "mean_s2": 5.191,
+        "median_s2": 1.26,
+        "pct_positive": 59.5
+      }
+    },
+    "ekphrastic": {
+      "unclassified": {
+        "n": 488,
+        "mean_s2": 2.012,
+        "median_s2": 1.572,
+        "pct_positive": 65.8
+      },
+      "love_desire": {
+        "n": 11,
+        "mean_s2": 4.104,
+        "median_s2": 4.383,
+        "pct_positive": 63.6
+      },
+      "death_loss": {
+        "n": 15,
+        "mean_s2": -0.122,
+        "median_s2": -0.78,
+        "pct_positive": 40.0
+      },
+      "sound_music": {
+        "n": 10,
+        "mean_s2": 0.069,
+        "median_s2": -0.371,
+        "pct_positive": 50.0
+      },
+      "time_memory": {
+        "n": 27,
+        "mean_s2": 1.77,
+        "median_s2": 0.452,
+        "pct_positive": 59.3
+      },
+      "nature": {
+        "n": 35,
+        "mean_s2": 0.597,
+        "median_s2": 0.177,
+        "pct_positive": 51.4
+      },
+      "spiritual_transcendent": {
+        "n": 6,
+        "mean_s2": -0.824,
+        "median_s2": -0.138,
+        "pct_positive": 50.0
+      },
+      "body": {
+        "n": 19,
+        "mean_s2": -1.513,
+        "median_s2": -2.598,
+        "pct_positive": 26.3
+      },
+      "color_light": {
+        "n": 11,
+        "mean_s2": -0.371,
+        "median_s2": -0.004,
+        "pct_positive": 45.5
+      },
+      "urban_industrial": {
+        "n": 13,
+        "mean_s2": -0.359,
+        "median_s2": -0.694,
+        "pct_positive": 30.8
+      }
+    },
+    "villanelle": {
+      "unclassified": {
+        "n": 64,
+        "mean_s2": 3.216,
+        "median_s2": 2.941,
+        "pct_positive": 73.4
+      },
+      "time_memory": {
+        "n": 5,
+        "mean_s2": 1.263,
+        "median_s2": 3.253,
+        "pct_positive": 60.0
+      }
+    },
+    "pantoum": {
+      "unclassified": {
+        "n": 45,
+        "mean_s2": 2.185,
+        "median_s2": 1.265,
+        "pct_positive": 66.7
+      }
+    },
+    "triolet": {
+      "unclassified": {
+        "n": 37,
+        "mean_s2": 2.577,
+        "median_s2": 2.146,
+        "pct_positive": 64.9
+      }
+    },
+    "rondeau": {
+      "unclassified": {
+        "n": 33,
+        "mean_s2": 2.291,
+        "median_s2": 0.848,
+        "pct_positive": 63.6
+      }
+    },
+    "nonsense": {
+      "unclassified": {
+        "n": 104,
+        "mean_s2": 1.668,
+        "median_s2": 0.342,
+        "pct_positive": 53.8
+      },
+      "nature": {
+        "n": 5,
+        "mean_s2": 2.014,
+        "median_s2": 2.376,
+        "pct_positive": 60.0
+      },
+      "body": {
+        "n": 7,
+        "mean_s2": -0.614,
+        "median_s2": -0.358,
+        "pct_positive": 42.9
+      }
+    },
+    "procedural": {
+      "nature": {
+        "n": 9,
+        "mean_s2": 0.526,
+        "median_s2": 0.402,
+        "pct_positive": 55.6
+      },
+      "unclassified": {
+        "n": 191,
+        "mean_s2": 1.692,
+        "median_s2": 0.61,
+        "pct_positive": 58.1
+      },
+      "time_memory": {
+        "n": 12,
+        "mean_s2": 3.135,
+        "median_s2": 3.079,
+        "pct_positive": 66.7
+      },
+      "urban_industrial": {
+        "n": 5,
+        "mean_s2": 0.312,
+        "median_s2": -1.794,
+        "pct_positive": 20.0
+      }
+    },
+    "objectivist": {
+      "unclassified": {
+        "n": 184,
+        "mean_s2": 3.233,
+        "median_s2": 1.282,
+        "pct_positive": 59.2
+      },
+      "nature": {
+        "n": 23,
+        "mean_s2": 1.974,
+        "median_s2": 1.972,
+        "pct_positive": 60.9
+      },
+      "body": {
+        "n": 9,
+        "mean_s2": -0.182,
+        "median_s2": -1.154,
+        "pct_positive": 33.3
+      },
+      "time_memory": {
+        "n": 7,
+        "mean_s2": 8.576,
+        "median_s2": 5.075,
+        "pct_positive": 85.7
+      }
+    },
+    "mystical": {
+      "unclassified": {
+        "n": 102,
+        "mean_s2": 1.797,
+        "median_s2": 1.402,
+        "pct_positive": 65.7
+      },
+      "time_memory": {
+        "n": 6,
+        "mean_s2": 0.114,
+        "median_s2": -1.517,
+        "pct_positive": 33.3
+      },
+      "sound_music": {
+        "n": 5,
+        "mean_s2": 1.836,
+        "median_s2": 2.574,
+        "pct_positive": 60.0
+      }
+    },
+    "plague_poetry": {
+      "unclassified": {
+        "n": 277,
+        "mean_s2": 2.613,
+        "median_s2": 2.098,
+        "pct_positive": 68.6
+      },
+      "death_loss": {
+        "n": 9,
+        "mean_s2": 0.447,
+        "median_s2": 1.142,
+        "pct_positive": 66.7
+      },
+      "nature": {
+        "n": 6,
+        "mean_s2": -2.892,
+        "median_s2": -3.175,
+        "pct_positive": 16.7
+      },
+      "time_memory": {
+        "n": 5,
+        "mean_s2": 1.932,
+        "median_s2": 2.169,
+        "pct_positive": 80.0
+      },
+      "body": {
+        "n": 5,
+        "mean_s2": -0.178,
+        "median_s2": -0.174,
+        "pct_positive": 40.0
+      },
+      "sound_music": {
+        "n": 5,
+        "mean_s2": -0.625,
+        "median_s2": -1.429,
+        "pct_positive": 40.0
+      },
+      "spiritual_transcendent": {
+        "n": 5,
+        "mean_s2": -0.208,
+        "median_s2": -1.282,
+        "pct_positive": 40.0
+      }
+    },
+    "riddle_poetry": {
+      "unclassified": {
+        "n": 149,
+        "mean_s2": 2.065,
+        "median_s2": 1.362,
+        "pct_positive": 64.4
+      },
+      "sound_music": {
+        "n": 8,
+        "mean_s2": 1.966,
+        "median_s2": 3.434,
+        "pct_positive": 75.0
+      },
+      "nature": {
+        "n": 24,
+        "mean_s2": -0.578,
+        "median_s2": -1.9,
+        "pct_positive": 37.5
+      },
+      "mind_thought": {
+        "n": 5,
+        "mean_s2": 2.891,
+        "median_s2": 5.925,
+        "pct_positive": 60.0
+      }
+    }
+  },
+  "era_signatures": {
+    "romantic": {
+      "spiritual_transcendent": {
+        "count": 21,
+        "era_pct": 1.4,
+        "global_pct": 0.8,
+        "overrepresentation": 1.68,
+        "mean_s2": 1.427
+      },
+      "love_desire": {
+        "count": 21,
+        "era_pct": 1.4,
+        "global_pct": 0.9,
+        "overrepresentation": 1.56,
+        "mean_s2": 1.632
+      },
+      "nature": {
+        "count": 89,
+        "era_pct": 6.0,
+        "global_pct": 4.7,
+        "overrepresentation": 1.28,
+        "mean_s2": 0.094
+      },
+      "death_loss": {
+        "count": 30,
+        "era_pct": 2.0,
+        "global_pct": 1.7,
+        "overrepresentation": 1.18,
+        "mean_s2": 0.592
+      },
+      "color_light": {
+        "count": 31,
+        "era_pct": 2.1,
+        "global_pct": 1.8,
+        "overrepresentation": 1.15,
+        "mean_s2": 0.076
+      },
+      "sound_music": {
+        "count": 20,
+        "era_pct": 1.4,
+        "global_pct": 1.2,
+        "overrepresentation": 1.14,
+        "mean_s2": 1.644
+      },
+      "body": {
+        "count": 42,
+        "era_pct": 2.8,
+        "global_pct": 2.9,
+        "overrepresentation": 1.0,
+        "mean_s2": -0.727
+      },
+      "unclassified": {
+        "count": 1160,
+        "era_pct": 78.6,
+        "global_pct": 80.2,
+        "overrepresentation": 0.98,
+        "mean_s2": 2.082
+      },
+      "time_memory": {
+        "count": 41,
+        "era_pct": 2.8,
+        "global_pct": 3.3,
+        "overrepresentation": 0.85,
+        "mean_s2": 1.268
+      },
+      "urban_industrial": {
+        "count": 14,
+        "era_pct": 0.9,
+        "global_pct": 1.5,
+        "overrepresentation": 0.63,
+        "mean_s2": -1.791
+      },
+      "mind_thought": {
+        "count": 6,
+        "era_pct": 0.4,
+        "global_pct": 1.0,
+        "overrepresentation": 0.4,
+        "mean_s2": 1.783
+      }
+    },
+    "19th_century": {
+      "sound_music": {
+        "count": 18,
+        "era_pct": 1.5,
+        "global_pct": 1.2,
+        "overrepresentation": 1.27,
+        "mean_s2": 0.244
+      },
+      "urban_industrial": {
+        "count": 21,
+        "era_pct": 1.8,
+        "global_pct": 1.5,
+        "overrepresentation": 1.17,
+        "mean_s2": 1.323
+      },
+      "spiritual_transcendent": {
+        "count": 11,
+        "era_pct": 0.9,
+        "global_pct": 0.8,
+        "overrepresentation": 1.09,
+        "mean_s2": 1.479
+      },
+      "unclassified": {
+        "count": 983,
+        "era_pct": 82.5,
+        "global_pct": 80.2,
+        "overrepresentation": 1.03,
+        "mean_s2": 2.083
+      },
+      "nature": {
+        "count": 55,
+        "era_pct": 4.6,
+        "global_pct": 4.7,
+        "overrepresentation": 0.98,
+        "mean_s2": 0.299
+      },
+      "color_light": {
+        "count": 21,
+        "era_pct": 1.8,
+        "global_pct": 1.8,
+        "overrepresentation": 0.97,
+        "mean_s2": 3.796
+      },
+      "death_loss": {
+        "count": 18,
+        "era_pct": 1.5,
+        "global_pct": 1.7,
+        "overrepresentation": 0.87,
+        "mean_s2": 0.971
+      },
+      "love_desire": {
+        "count": 9,
+        "era_pct": 0.8,
+        "global_pct": 0.9,
+        "overrepresentation": 0.83,
+        "mean_s2": 1.843
+      },
+      "body": {
+        "count": 27,
+        "era_pct": 2.3,
+        "global_pct": 2.9,
+        "overrepresentation": 0.79,
+        "mean_s2": -0.034
+      },
+      "mind_thought": {
+        "count": 8,
+        "era_pct": 0.7,
+        "global_pct": 1.0,
+        "overrepresentation": 0.65,
+        "mean_s2": 0.871
+      },
+      "time_memory": {
+        "count": 21,
+        "era_pct": 1.8,
+        "global_pct": 3.3,
+        "overrepresentation": 0.54,
+        "mean_s2": 1.261
+      }
+    },
+    "modernist": {
+      "color_light": {
+        "count": 36,
+        "era_pct": 2.9,
+        "global_pct": 1.8,
+        "overrepresentation": 1.6,
+        "mean_s2": 1.077
+      },
+      "nature": {
+        "count": 85,
+        "era_pct": 6.9,
+        "global_pct": 4.7,
+        "overrepresentation": 1.46,
+        "mean_s2": 1.348
+      },
+      "unclassified": {
+        "count": 989,
+        "era_pct": 79.8,
+        "global_pct": 80.2,
+        "overrepresentation": 1.0,
+        "mean_s2": 3.154
+      },
+      "love_desire": {
+        "count": 11,
+        "era_pct": 0.9,
+        "global_pct": 0.9,
+        "overrepresentation": 0.97,
+        "mean_s2": 0.502
+      },
+      "time_memory": {
+        "count": 38,
+        "era_pct": 3.1,
+        "global_pct": 3.3,
+        "overrepresentation": 0.94,
+        "mean_s2": 1.46
+      },
+      "sound_music": {
+        "count": 12,
+        "era_pct": 1.0,
+        "global_pct": 1.2,
+        "overrepresentation": 0.82,
+        "mean_s2": 1.473
+      },
+      "death_loss": {
+        "count": 17,
+        "era_pct": 1.4,
+        "global_pct": 1.7,
+        "overrepresentation": 0.79,
+        "mean_s2": 1.321
+      },
+      "mind_thought": {
+        "count": 10,
+        "era_pct": 0.8,
+        "global_pct": 1.0,
+        "overrepresentation": 0.79,
+        "mean_s2": 0.29
+      },
+      "urban_industrial": {
+        "count": 14,
+        "era_pct": 1.1,
+        "global_pct": 1.5,
+        "overrepresentation": 0.75,
+        "mean_s2": 1.306
+      },
+      "body": {
+        "count": 23,
+        "era_pct": 1.9,
+        "global_pct": 2.9,
+        "overrepresentation": 0.65,
+        "mean_s2": 1.414
+      },
+      "spiritual_transcendent": {
+        "count": 4,
+        "era_pct": 0.3,
+        "global_pct": 0.8,
+        "overrepresentation": 0.38,
+        "mean_s2": 4.683
+      }
+    },
+    "beat": {
+      "urban_industrial": {
+        "count": 6,
+        "era_pct": 2.2,
+        "global_pct": 1.5,
+        "overrepresentation": 1.47,
+        "mean_s2": 2.393
+      },
+      "mind_thought": {
+        "count": 4,
+        "era_pct": 1.5,
+        "global_pct": 1.0,
+        "overrepresentation": 1.43,
+        "mean_s2": 8.882
+      },
+      "love_desire": {
+        "count": 3,
+        "era_pct": 1.1,
+        "global_pct": 0.9,
+        "overrepresentation": 1.21,
+        "mean_s2": 1.529
+      },
+      "nature": {
+        "count": 15,
+        "era_pct": 5.5,
+        "global_pct": 4.7,
+        "overrepresentation": 1.17,
+        "mean_s2": -0.912
+      },
+      "unclassified": {
+        "count": 224,
+        "era_pct": 82.4,
+        "global_pct": 80.2,
+        "overrepresentation": 1.03,
+        "mean_s2": 4.267
+      },
+      "time_memory": {
+        "count": 8,
+        "era_pct": 2.9,
+        "global_pct": 3.3,
+        "overrepresentation": 0.9,
+        "mean_s2": 2.534
+      },
+      "spiritual_transcendent": {
+        "count": 2,
+        "era_pct": 0.7,
+        "global_pct": 0.8,
+        "overrepresentation": 0.87,
+        "mean_s2": 8.556
+      },
+      "body": {
+        "count": 6,
+        "era_pct": 2.2,
+        "global_pct": 2.9,
+        "overrepresentation": 0.77,
+        "mean_s2": 7.327
+      },
+      "death_loss": {
+        "count": 2,
+        "era_pct": 0.7,
+        "global_pct": 1.7,
+        "overrepresentation": 0.43,
+        "mean_s2": 2.932
+      },
+      "sound_music": {
+        "count": 1,
+        "era_pct": 0.4,
+        "global_pct": 1.2,
+        "overrepresentation": 0.31,
+        "mean_s2": 2.102
+      },
+      "color_light": {
+        "count": 1,
+        "era_pct": 0.4,
+        "global_pct": 1.8,
+        "overrepresentation": 0.2,
+        "mean_s2": 2.46
+      }
+    },
+    "confessional": {
+      "color_light": {
+        "count": 9,
+        "era_pct": 3.7,
+        "global_pct": 1.8,
+        "overrepresentation": 2.01,
+        "mean_s2": 3.338
+      },
+      "body": {
+        "count": 13,
+        "era_pct": 5.3,
+        "global_pct": 2.9,
+        "overrepresentation": 1.85,
+        "mean_s2": 2.203
+      },
+      "time_memory": {
+        "count": 11,
+        "era_pct": 4.5,
+        "global_pct": 3.3,
+        "overrepresentation": 1.37,
+        "mean_s2": -0.089
+      },
+      "nature": {
+        "count": 12,
+        "era_pct": 4.9,
+        "global_pct": 4.7,
+        "overrepresentation": 1.04,
+        "mean_s2": -0.676
+      },
+      "unclassified": {
+        "count": 194,
+        "era_pct": 78.9,
+        "global_pct": 80.2,
+        "overrepresentation": 0.98,
+        "mean_s2": 3.004
+      },
+      "death_loss": {
+        "count": 3,
+        "era_pct": 1.2,
+        "global_pct": 1.7,
+        "overrepresentation": 0.71,
+        "mean_s2": -3.122
+      },
+      "spiritual_transcendent": {
+        "count": 1,
+        "era_pct": 0.4,
+        "global_pct": 0.8,
+        "overrepresentation": 0.48,
+        "mean_s2": 2.48
+      },
+      "love_desire": {
+        "count": 1,
+        "era_pct": 0.4,
+        "global_pct": 0.9,
+        "overrepresentation": 0.44,
+        "mean_s2": -0.195
+      },
+      "mind_thought": {
+        "count": 1,
+        "era_pct": 0.4,
+        "global_pct": 1.0,
+        "overrepresentation": 0.4,
+        "mean_s2": -3.663
+      },
+      "urban_industrial": {
+        "count": 1,
+        "era_pct": 0.4,
+        "global_pct": 1.5,
+        "overrepresentation": 0.27,
+        "mean_s2": -4.08
+      }
+    },
+    "mid_century": {
+      "death_loss": {
+        "count": 6,
+        "era_pct": 2.9,
+        "global_pct": 1.7,
+        "overrepresentation": 1.68,
+        "mean_s2": 11.697
+      },
+      "sound_music": {
+        "count": 4,
+        "era_pct": 1.9,
+        "global_pct": 1.2,
+        "overrepresentation": 1.63,
+        "mean_s2": 0.134
+      },
+      "mind_thought": {
+        "count": 3,
+        "era_pct": 1.4,
+        "global_pct": 1.0,
+        "overrepresentation": 1.41,
+        "mean_s2": -1.361
+      },
+      "urban_industrial": {
+        "count": 4,
+        "era_pct": 1.9,
+        "global_pct": 1.5,
+        "overrepresentation": 1.28,
+        "mean_s2": 2.839
+      },
+      "nature": {
+        "count": 12,
+        "era_pct": 5.8,
+        "global_pct": 4.7,
+        "overrepresentation": 1.23,
+        "mean_s2": 2.104
+      },
+      "time_memory": {
+        "count": 8,
+        "era_pct": 3.9,
+        "global_pct": 3.3,
+        "overrepresentation": 1.19,
+        "mean_s2": 0.511
+      },
+      "body": {
+        "count": 7,
+        "era_pct": 3.4,
+        "global_pct": 2.9,
+        "overrepresentation": 1.18,
+        "mean_s2": -0.506
+      },
+      "unclassified": {
+        "count": 160,
+        "era_pct": 77.3,
+        "global_pct": 80.2,
+        "overrepresentation": 0.96,
+        "mean_s2": 3.441
+      },
+      "color_light": {
+        "count": 3,
+        "era_pct": 1.4,
+        "global_pct": 1.8,
+        "overrepresentation": 0.8,
+        "mean_s2": 2.627
+      }
+    },
+    "new_york_school": {
+      "mind_thought": {
+        "count": 15,
+        "era_pct": 1.9,
+        "global_pct": 1.0,
+        "overrepresentation": 1.85,
+        "mean_s2": 1.951
+      },
+      "urban_industrial": {
+        "count": 20,
+        "era_pct": 2.5,
+        "global_pct": 1.5,
+        "overrepresentation": 1.69,
+        "mean_s2": 0.031
+      },
+      "time_memory": {
+        "count": 35,
+        "era_pct": 4.4,
+        "global_pct": 3.3,
+        "overrepresentation": 1.36,
+        "mean_s2": 2.715
+      },
+      "unclassified": {
+        "count": 655,
+        "era_pct": 83.0,
+        "global_pct": 80.2,
+        "overrepresentation": 1.04,
+        "mean_s2": 1.728
+      },
+      "body": {
+        "count": 18,
+        "era_pct": 2.3,
+        "global_pct": 2.9,
+        "overrepresentation": 0.8,
+        "mean_s2": -1.608
+      },
+      "sound_music": {
+        "count": 6,
+        "era_pct": 0.8,
+        "global_pct": 1.2,
+        "overrepresentation": 0.64,
+        "mean_s2": 3.005
+      },
+      "death_loss": {
+        "count": 8,
+        "era_pct": 1.0,
+        "global_pct": 1.7,
+        "overrepresentation": 0.59,
+        "mean_s2": 1.514
+      },
+      "love_desire": {
+        "count": 4,
+        "era_pct": 0.5,
+        "global_pct": 0.9,
+        "overrepresentation": 0.55,
+        "mean_s2": -0.435
+      },
+      "nature": {
+        "count": 19,
+        "era_pct": 2.4,
+        "global_pct": 4.7,
+        "overrepresentation": 0.51,
+        "mean_s2": 0.838
+      },
+      "spiritual_transcendent": {
+        "count": 3,
+        "era_pct": 0.4,
+        "global_pct": 0.8,
+        "overrepresentation": 0.45,
+        "mean_s2": 4.955
+      },
+      "color_light": {
+        "count": 6,
+        "era_pct": 0.8,
+        "global_pct": 1.8,
+        "overrepresentation": 0.42,
+        "mean_s2": 5.24
+      }
+    },
+    "language": {
+      "urban_industrial": {
+        "count": 6,
+        "era_pct": 4.6,
+        "global_pct": 1.5,
+        "overrepresentation": 3.05,
+        "mean_s2": -0.821
+      },
+      "time_memory": {
+        "count": 5,
+        "era_pct": 3.8,
+        "global_pct": 3.3,
+        "overrepresentation": 1.17,
+        "mean_s2": 4.318
+      },
+      "unclassified": {
+        "count": 112,
+        "era_pct": 85.5,
+        "global_pct": 80.2,
+        "overrepresentation": 1.07,
+        "mean_s2": 2.096
+      },
+      "nature": {
+        "count": 6,
+        "era_pct": 4.6,
+        "global_pct": 4.7,
+        "overrepresentation": 0.97,
+        "mean_s2": 1.198
+      },
+      "mind_thought": {
+        "count": 1,
+        "era_pct": 0.8,
+        "global_pct": 1.0,
+        "overrepresentation": 0.74,
+        "mean_s2": 1.685
+      },
+      "body": {
+        "count": 1,
+        "era_pct": 0.8,
+        "global_pct": 2.9,
+        "overrepresentation": 0.27,
+        "mean_s2": -0.984
+      }
+    },
+    "contemporary": {
+      "mind_thought": {
+        "count": 21,
+        "era_pct": 1.8,
+        "global_pct": 1.0,
+        "overrepresentation": 1.77,
+        "mean_s2": 1.553
+      },
+      "color_light": {
+        "count": 24,
+        "era_pct": 2.1,
+        "global_pct": 1.8,
+        "overrepresentation": 1.14,
+        "mean_s2": 1.021
+      },
+      "body": {
+        "count": 36,
+        "era_pct": 3.1,
+        "global_pct": 2.9,
+        "overrepresentation": 1.09,
+        "mean_s2": -0.86
+      },
+      "sound_music": {
+        "count": 15,
+        "era_pct": 1.3,
+        "global_pct": 1.2,
+        "overrepresentation": 1.09,
+        "mean_s2": 2.31
+      },
+      "spiritual_transcendent": {
+        "count": 10,
+        "era_pct": 0.9,
+        "global_pct": 0.8,
+        "overrepresentation": 1.02,
+        "mean_s2": 5.044
+      },
+      "unclassified": {
+        "count": 920,
+        "era_pct": 79.7,
+        "global_pct": 80.2,
+        "overrepresentation": 0.99,
+        "mean_s2": 2.073
+      },
+      "nature": {
+        "count": 54,
+        "era_pct": 4.7,
+        "global_pct": 4.7,
+        "overrepresentation": 0.99,
+        "mean_s2": 0.67
+      },
+      "urban_industrial": {
+        "count": 17,
+        "era_pct": 1.5,
+        "global_pct": 1.5,
+        "overrepresentation": 0.98,
+        "mean_s2": -0.046
+      },
+      "time_memory": {
+        "count": 34,
+        "era_pct": 2.9,
+        "global_pct": 3.3,
+        "overrepresentation": 0.91,
+        "mean_s2": 0.501
+      },
+      "death_loss": {
+        "count": 17,
+        "era_pct": 1.5,
+        "global_pct": 1.7,
+        "overrepresentation": 0.85,
+        "mean_s2": 0.456
+      },
+      "love_desire": {
+        "count": 7,
+        "era_pct": 0.6,
+        "global_pct": 0.9,
+        "overrepresentation": 0.66,
+        "mean_s2": 2.873
+      }
+    },
+    "harlem_renaissance": {
+      "mind_thought": {
+        "count": 6,
+        "era_pct": 1.7,
+        "global_pct": 1.0,
+        "overrepresentation": 1.69,
+        "mean_s2": -1.228
+      },
+      "color_light": {
+        "count": 9,
+        "era_pct": 2.6,
+        "global_pct": 1.8,
+        "overrepresentation": 1.43,
+        "mean_s2": 6.099
+      },
+      "spiritual_transcendent": {
+        "count": 4,
+        "era_pct": 1.2,
+        "global_pct": 0.8,
+        "overrepresentation": 1.36,
+        "mean_s2": 2.609
+      },
+      "body": {
+        "count": 13,
+        "era_pct": 3.8,
+        "global_pct": 2.9,
+        "overrepresentation": 1.31,
+        "mean_s2": -2.009
+      },
+      "love_desire": {
+        "count": 4,
+        "era_pct": 1.2,
+        "global_pct": 0.9,
+        "overrepresentation": 1.26,
+        "mean_s2": -1.076
+      },
+      "sound_music": {
+        "count": 5,
+        "era_pct": 1.4,
+        "global_pct": 1.2,
+        "overrepresentation": 1.22,
+        "mean_s2": -0.083
+      },
+      "death_loss": {
+        "count": 7,
+        "era_pct": 2.0,
+        "global_pct": 1.7,
+        "overrepresentation": 1.17,
+        "mean_s2": -1.653
+      },
+      "time_memory": {
+        "count": 12,
+        "era_pct": 3.5,
+        "global_pct": 3.3,
+        "overrepresentation": 1.07,
+        "mean_s2": 1.448
+      },
+      "nature": {
+        "count": 16,
+        "era_pct": 4.6,
+        "global_pct": 4.7,
+        "overrepresentation": 0.98,
+        "mean_s2": 0.097
+      },
+      "unclassified": {
+        "count": 268,
+        "era_pct": 77.5,
+        "global_pct": 80.2,
+        "overrepresentation": 0.97,
+        "mean_s2": 1.762
+      },
+      "urban_industrial": {
+        "count": 2,
+        "era_pct": 0.6,
+        "global_pct": 1.5,
+        "overrepresentation": 0.38,
+        "mean_s2": -0.26
+      }
+    },
+    "oulipo": {
+      "mind_thought": {
+        "count": 5,
+        "era_pct": 1.5,
+        "global_pct": 1.0,
+        "overrepresentation": 1.43,
+        "mean_s2": 0.617
+      },
+      "body": {
+        "count": 11,
+        "era_pct": 3.2,
+        "global_pct": 2.9,
+        "overrepresentation": 1.13,
+        "mean_s2": -0.356
+      },
+      "color_light": {
+        "count": 7,
+        "era_pct": 2.1,
+        "global_pct": 1.8,
+        "overrepresentation": 1.13,
+        "mean_s2": -0.653
+      },
+      "unclassified": {
+        "count": 291,
+        "era_pct": 85.3,
+        "global_pct": 80.2,
+        "overrepresentation": 1.06,
+        "mean_s2": 2.445
+      },
+      "spiritual_transcendent": {
+        "count": 2,
+        "era_pct": 0.6,
+        "global_pct": 0.8,
+        "overrepresentation": 0.69,
+        "mean_s2": 5.112
+      },
+      "death_loss": {
+        "count": 4,
+        "era_pct": 1.2,
+        "global_pct": 1.7,
+        "overrepresentation": 0.68,
+        "mean_s2": 0.809
+      },
+      "nature": {
+        "count": 10,
+        "era_pct": 2.9,
+        "global_pct": 4.7,
+        "overrepresentation": 0.62,
+        "mean_s2": 0.05
+      },
+      "urban_industrial": {
+        "count": 3,
+        "era_pct": 0.9,
+        "global_pct": 1.5,
+        "overrepresentation": 0.58,
+        "mean_s2": 0.695
+      },
+      "time_memory": {
+        "count": 6,
+        "era_pct": 1.8,
+        "global_pct": 3.3,
+        "overrepresentation": 0.54,
+        "mean_s2": 1.283
+      },
+      "sound_music": {
+        "count": 2,
+        "era_pct": 0.6,
+        "global_pct": 1.2,
+        "overrepresentation": 0.49,
+        "mean_s2": 3.375
+      }
+    },
+    "surrealist": {
+      "body": {
+        "count": 21,
+        "era_pct": 6.3,
+        "global_pct": 2.9,
+        "overrepresentation": 2.21,
+        "mean_s2": 0.964
+      },
+      "urban_industrial": {
+        "count": 11,
+        "era_pct": 3.3,
+        "global_pct": 1.5,
+        "overrepresentation": 2.2,
+        "mean_s2": 0.324
+      },
+      "nature": {
+        "count": 29,
+        "era_pct": 8.7,
+        "global_pct": 4.7,
+        "overrepresentation": 1.85,
+        "mean_s2": 0.581
+      },
+      "mind_thought": {
+        "count": 6,
+        "era_pct": 1.8,
+        "global_pct": 1.0,
+        "overrepresentation": 1.76,
+        "mean_s2": 2.097
+      },
+      "color_light": {
+        "count": 9,
+        "era_pct": 2.7,
+        "global_pct": 1.8,
+        "overrepresentation": 1.48,
+        "mean_s2": 0.028
+      },
+      "love_desire": {
+        "count": 4,
+        "era_pct": 1.2,
+        "global_pct": 0.9,
+        "overrepresentation": 1.31,
+        "mean_s2": -0.625
+      },
+      "time_memory": {
+        "count": 11,
+        "era_pct": 3.3,
+        "global_pct": 3.3,
+        "overrepresentation": 1.02,
+        "mean_s2": 3.0
+      },
+      "unclassified": {
+        "count": 236,
+        "era_pct": 70.9,
+        "global_pct": 80.2,
+        "overrepresentation": 0.88,
+        "mean_s2": 2.829
+      },
+      "death_loss": {
+        "count": 4,
+        "era_pct": 1.2,
+        "global_pct": 1.7,
+        "overrepresentation": 0.69,
+        "mean_s2": 1.679
+      },
+      "sound_music": {
+        "count": 2,
+        "era_pct": 0.6,
+        "global_pct": 1.2,
+        "overrepresentation": 0.51,
+        "mean_s2": 2.572
+      }
+    },
+    "deep_image": {
+      "urban_industrial": {
+        "count": 2,
+        "era_pct": 6.9,
+        "global_pct": 1.5,
+        "overrepresentation": 4.59,
+        "mean_s2": 1.717
+      },
+      "nature": {
+        "count": 4,
+        "era_pct": 13.8,
+        "global_pct": 4.7,
+        "overrepresentation": 2.93,
+        "mean_s2": 2.683
+      },
+      "time_memory": {
+        "count": 2,
+        "era_pct": 6.9,
+        "global_pct": 3.3,
+        "overrepresentation": 2.12,
+        "mean_s2": 3.578
+      },
+      "death_loss": {
+        "count": 1,
+        "era_pct": 3.4,
+        "global_pct": 1.7,
+        "overrepresentation": 1.99,
+        "mean_s2": 2.685
+      },
+      "body": {
+        "count": 1,
+        "era_pct": 3.4,
+        "global_pct": 2.9,
+        "overrepresentation": 1.21,
+        "mean_s2": 3.454
+      },
+      "unclassified": {
+        "count": 19,
+        "era_pct": 65.5,
+        "global_pct": 80.2,
+        "overrepresentation": 0.82,
+        "mean_s2": 1.635
+      }
+    },
+    "control": {
+      "urban_industrial": {
+        "count": 3,
+        "era_pct": 3.7,
+        "global_pct": 1.5,
+        "overrepresentation": 2.43,
+        "mean_s2": -4.014
+      },
+      "love_desire": {
+        "count": 1,
+        "era_pct": 1.2,
+        "global_pct": 0.9,
+        "overrepresentation": 1.33,
+        "mean_s2": -1.302
+      },
+      "unclassified": {
+        "count": 73,
+        "era_pct": 89.0,
+        "global_pct": 80.2,
+        "overrepresentation": 1.11,
+        "mean_s2": -1.023
+      },
+      "time_memory": {
+        "count": 2,
+        "era_pct": 2.4,
+        "global_pct": 3.3,
+        "overrepresentation": 0.75,
+        "mean_s2": -0.541
+      },
+      "color_light": {
+        "count": 1,
+        "era_pct": 1.2,
+        "global_pct": 1.8,
+        "overrepresentation": 0.67,
+        "mean_s2": -4.214
+      },
+      "nature": {
+        "count": 2,
+        "era_pct": 2.4,
+        "global_pct": 4.7,
+        "overrepresentation": 0.52,
+        "mean_s2": -2.969
+      }
+    },
+    "german_symbolist": {
+      "unclassified": {
+        "count": 155,
+        "era_pct": 98.1,
+        "global_pct": 80.2,
+        "overrepresentation": 1.22,
+        "mean_s2": 1.555
+      },
+      "death_loss": {
+        "count": 1,
+        "era_pct": 0.6,
+        "global_pct": 1.7,
+        "overrepresentation": 0.37,
+        "mean_s2": -0.809
+      },
+      "body": {
+        "count": 1,
+        "era_pct": 0.6,
+        "global_pct": 2.9,
+        "overrepresentation": 0.22,
+        "mean_s2": -0.227
+      },
+      "nature": {
+        "count": 1,
+        "era_pct": 0.6,
+        "global_pct": 4.7,
+        "overrepresentation": 0.13,
+        "mean_s2": -0.318
+      }
+    },
+    "german_expressionist": {
+      "urban_industrial": {
+        "count": 11,
+        "era_pct": 3.3,
+        "global_pct": 1.5,
+        "overrepresentation": 2.22,
+        "mean_s2": 0.993
+      },
+      "body": {
+        "count": 13,
+        "era_pct": 3.9,
+        "global_pct": 2.9,
+        "overrepresentation": 1.38,
+        "mean_s2": 3.747
+      },
+      "color_light": {
+        "count": 7,
+        "era_pct": 2.1,
+        "global_pct": 1.8,
+        "overrepresentation": 1.17,
+        "mean_s2": 1.632
+      },
+      "unclassified": {
+        "count": 285,
+        "era_pct": 86.4,
+        "global_pct": 80.2,
+        "overrepresentation": 1.08,
+        "mean_s2": 2.122
+      },
+      "sound_music": {
+        "count": 3,
+        "era_pct": 0.9,
+        "global_pct": 1.2,
+        "overrepresentation": 0.77,
+        "mean_s2": 3.356
+      },
+      "death_loss": {
+        "count": 3,
+        "era_pct": 0.9,
+        "global_pct": 1.7,
+        "overrepresentation": 0.53,
+        "mean_s2": -0.477
+      },
+      "nature": {
+        "count": 5,
+        "era_pct": 1.5,
+        "global_pct": 4.7,
+        "overrepresentation": 0.32,
+        "mean_s2": 1.159
+      },
+      "time_memory": {
+        "count": 3,
+        "era_pct": 0.9,
+        "global_pct": 3.3,
+        "overrepresentation": 0.28,
+        "mean_s2": 8.168
+      }
+    },
+    "german_modernist": {
+      "unclassified": {
+        "count": 105,
+        "era_pct": 100.0,
+        "global_pct": 80.2,
+        "overrepresentation": 1.25,
+        "mean_s2": 2.467
+      }
+    },
+    "victorian": {
+      "body": {
+        "count": 82,
+        "era_pct": 3.9,
+        "global_pct": 2.9,
+        "overrepresentation": 1.37,
+        "mean_s2": -0.264
+      },
+      "death_loss": {
+        "count": 46,
+        "era_pct": 2.2,
+        "global_pct": 1.7,
+        "overrepresentation": 1.27,
+        "mean_s2": 0.473
+      },
+      "time_memory": {
+        "count": 82,
+        "era_pct": 3.9,
+        "global_pct": 3.3,
+        "overrepresentation": 1.2,
+        "mean_s2": 2.043
+      },
+      "color_light": {
+        "count": 43,
+        "era_pct": 2.1,
+        "global_pct": 1.8,
+        "overrepresentation": 1.13,
+        "mean_s2": 1.652
+      },
+      "mind_thought": {
+        "count": 23,
+        "era_pct": 1.1,
+        "global_pct": 1.0,
+        "overrepresentation": 1.07,
+        "mean_s2": -0.678
+      },
+      "sound_music": {
+        "count": 26,
+        "era_pct": 1.2,
+        "global_pct": 1.2,
+        "overrepresentation": 1.04,
+        "mean_s2": -0.114
+      },
+      "nature": {
+        "count": 102,
+        "era_pct": 4.9,
+        "global_pct": 4.7,
+        "overrepresentation": 1.03,
+        "mean_s2": 0.783
+      },
+      "unclassified": {
+        "count": 1647,
+        "era_pct": 78.6,
+        "global_pct": 80.2,
+        "overrepresentation": 0.98,
+        "mean_s2": 2.643
+      },
+      "love_desire": {
+        "count": 18,
+        "era_pct": 0.9,
+        "global_pct": 0.9,
+        "overrepresentation": 0.94,
+        "mean_s2": 0.325
+      },
+      "spiritual_transcendent": {
+        "count": 15,
+        "era_pct": 0.7,
+        "global_pct": 0.8,
+        "overrepresentation": 0.84,
+        "mean_s2": -0.541
+      },
+      "urban_industrial": {
+        "count": 12,
+        "era_pct": 0.6,
+        "global_pct": 1.5,
+        "overrepresentation": 0.38,
+        "mean_s2": 0.65
+      }
+    },
+    "haiku": {
+      "sound_music": {
+        "count": 4,
+        "era_pct": 5.8,
+        "global_pct": 1.2,
+        "overrepresentation": 4.88,
+        "mean_s2": 6.409
+      },
+      "death_loss": {
+        "count": 3,
+        "era_pct": 4.3,
+        "global_pct": 1.7,
+        "overrepresentation": 2.51,
+        "mean_s2": 7.086
+      },
+      "nature": {
+        "count": 7,
+        "era_pct": 10.1,
+        "global_pct": 4.7,
+        "overrepresentation": 2.16,
+        "mean_s2": -0.085
+      },
+      "urban_industrial": {
+        "count": 2,
+        "era_pct": 2.9,
+        "global_pct": 1.5,
+        "overrepresentation": 1.93,
+        "mean_s2": 1.609
+      },
+      "time_memory": {
+        "count": 2,
+        "era_pct": 2.9,
+        "global_pct": 3.3,
+        "overrepresentation": 0.89,
+        "mean_s2": -1.88
+      },
+      "unclassified": {
+        "count": 49,
+        "era_pct": 71.0,
+        "global_pct": 80.2,
+        "overrepresentation": 0.89,
+        "mean_s2": 3.188
+      },
+      "color_light": {
+        "count": 1,
+        "era_pct": 1.4,
+        "global_pct": 1.8,
+        "overrepresentation": 0.8,
+        "mean_s2": -4.01
+      },
+      "body": {
+        "count": 1,
+        "era_pct": 1.4,
+        "global_pct": 2.9,
+        "overrepresentation": 0.51,
+        "mean_s2": 1.031
+      }
+    },
+    "ancient": {
+      "body": {
+        "count": 15,
+        "era_pct": 8.8,
+        "global_pct": 2.9,
+        "overrepresentation": 3.07,
+        "mean_s2": -2.215
+      },
+      "love_desire": {
+        "count": 4,
+        "era_pct": 2.3,
+        "global_pct": 0.9,
+        "overrepresentation": 2.56,
+        "mean_s2": 5.084
+      },
+      "spiritual_transcendent": {
+        "count": 3,
+        "era_pct": 1.8,
+        "global_pct": 0.8,
+        "overrepresentation": 2.07,
+        "mean_s2": -0.972
+      },
+      "sound_music": {
+        "count": 4,
+        "era_pct": 2.3,
+        "global_pct": 1.2,
+        "overrepresentation": 1.97,
+        "mean_s2": 1.849
+      },
+      "time_memory": {
+        "count": 7,
+        "era_pct": 4.1,
+        "global_pct": 3.3,
+        "overrepresentation": 1.26,
+        "mean_s2": 1.168
+      },
+      "unclassified": {
+        "count": 129,
+        "era_pct": 75.4,
+        "global_pct": 80.2,
+        "overrepresentation": 0.94,
+        "mean_s2": 1.554
+      },
+      "urban_industrial": {
+        "count": 2,
+        "era_pct": 1.2,
+        "global_pct": 1.5,
+        "overrepresentation": 0.78,
+        "mean_s2": 2.999
+      },
+      "nature": {
+        "count": 5,
+        "era_pct": 2.9,
+        "global_pct": 4.7,
+        "overrepresentation": 0.62,
+        "mean_s2": 0.331
+      },
+      "death_loss": {
+        "count": 1,
+        "era_pct": 0.6,
+        "global_pct": 1.7,
+        "overrepresentation": 0.34,
+        "mean_s2": 2.123
+      },
+      "color_light": {
+        "count": 1,
+        "era_pct": 0.6,
+        "global_pct": 1.8,
+        "overrepresentation": 0.32,
+        "mean_s2": 2.822
+      }
+    },
+    "prose_poetry": {
+      "urban_industrial": {
+        "count": 13,
+        "era_pct": 3.3,
+        "global_pct": 1.5,
+        "overrepresentation": 2.2,
+        "mean_s2": -0.657
+      },
+      "mind_thought": {
+        "count": 7,
+        "era_pct": 1.8,
+        "global_pct": 1.0,
+        "overrepresentation": 1.74,
+        "mean_s2": 0.059
+      },
+      "death_loss": {
+        "count": 11,
+        "era_pct": 2.8,
+        "global_pct": 1.7,
+        "overrepresentation": 1.62,
+        "mean_s2": -1.25
+      },
+      "color_light": {
+        "count": 10,
+        "era_pct": 2.5,
+        "global_pct": 1.8,
+        "overrepresentation": 1.4,
+        "mean_s2": 2.267
+      },
+      "nature": {
+        "count": 23,
+        "era_pct": 5.9,
+        "global_pct": 4.7,
+        "overrepresentation": 1.24,
+        "mean_s2": 0.636
+      },
+      "sound_music": {
+        "count": 5,
+        "era_pct": 1.3,
+        "global_pct": 1.2,
+        "overrepresentation": 1.07,
+        "mean_s2": -2.238
+      },
+      "unclassified": {
+        "count": 302,
+        "era_pct": 76.8,
+        "global_pct": 80.2,
+        "overrepresentation": 0.96,
+        "mean_s2": 2.019
+      },
+      "spiritual_transcendent": {
+        "count": 3,
+        "era_pct": 0.8,
+        "global_pct": 0.8,
+        "overrepresentation": 0.9,
+        "mean_s2": 4.688
+      },
+      "body": {
+        "count": 8,
+        "era_pct": 2.0,
+        "global_pct": 2.9,
+        "overrepresentation": 0.71,
+        "mean_s2": -0.268
+      },
+      "time_memory": {
+        "count": 9,
+        "era_pct": 2.3,
+        "global_pct": 3.3,
+        "overrepresentation": 0.7,
+        "mean_s2": 1.434
+      },
+      "love_desire": {
+        "count": 2,
+        "era_pct": 0.5,
+        "global_pct": 0.9,
+        "overrepresentation": 0.56,
+        "mean_s2": -1.714
+      }
+    },
+    "ballad": {
+      "love_desire": {
+        "count": 4,
+        "era_pct": 3.1,
+        "global_pct": 0.9,
+        "overrepresentation": 3.42,
+        "mean_s2": 2.77
+      },
+      "death_loss": {
+        "count": 3,
+        "era_pct": 2.3,
+        "global_pct": 1.7,
+        "overrepresentation": 1.36,
+        "mean_s2": 7.524
+      },
+      "body": {
+        "count": 4,
+        "era_pct": 3.1,
+        "global_pct": 2.9,
+        "overrepresentation": 1.09,
+        "mean_s2": -2.851
+      },
+      "unclassified": {
+        "count": 105,
+        "era_pct": 82.0,
+        "global_pct": 80.2,
+        "overrepresentation": 1.02,
+        "mean_s2": 2.924
+      },
+      "nature": {
+        "count": 6,
+        "era_pct": 4.7,
+        "global_pct": 4.7,
+        "overrepresentation": 1.0,
+        "mean_s2": 0.341
+      },
+      "color_light": {
+        "count": 2,
+        "era_pct": 1.6,
+        "global_pct": 1.8,
+        "overrepresentation": 0.86,
+        "mean_s2": 5.91
+      },
+      "time_memory": {
+        "count": 3,
+        "era_pct": 2.3,
+        "global_pct": 3.3,
+        "overrepresentation": 0.72,
+        "mean_s2": -1.19
+      },
+      "sound_music": {
+        "count": 1,
+        "era_pct": 0.8,
+        "global_pct": 1.2,
+        "overrepresentation": 0.66,
+        "mean_s2": -2.804
+      }
+    },
+    "song_lyrics": {
+      "urban_industrial": {
+        "count": 4,
+        "era_pct": 5.6,
+        "global_pct": 1.5,
+        "overrepresentation": 3.69,
+        "mean_s2": -0.049
+      },
+      "love_desire": {
+        "count": 2,
+        "era_pct": 2.8,
+        "global_pct": 0.9,
+        "overrepresentation": 3.04,
+        "mean_s2": 7.04
+      },
+      "color_light": {
+        "count": 2,
+        "era_pct": 2.8,
+        "global_pct": 1.8,
+        "overrepresentation": 1.53,
+        "mean_s2": -1.297
+      },
+      "nature": {
+        "count": 4,
+        "era_pct": 5.6,
+        "global_pct": 4.7,
+        "overrepresentation": 1.18,
+        "mean_s2": 1.157
+      },
+      "unclassified": {
+        "count": 58,
+        "era_pct": 80.6,
+        "global_pct": 80.2,
+        "overrepresentation": 1.0,
+        "mean_s2": 0.841
+      },
+      "time_memory": {
+        "count": 2,
+        "era_pct": 2.8,
+        "global_pct": 3.3,
+        "overrepresentation": 0.85,
+        "mean_s2": -3.018
+      }
+    },
+    "nursery_rhyme": {
+      "nature": {
+        "count": 7,
+        "era_pct": 12.5,
+        "global_pct": 4.7,
+        "overrepresentation": 2.66,
+        "mean_s2": -2.563
+      },
+      "urban_industrial": {
+        "count": 2,
+        "era_pct": 3.6,
+        "global_pct": 1.5,
+        "overrepresentation": 2.37,
+        "mean_s2": 0.942
+      },
+      "color_light": {
+        "count": 2,
+        "era_pct": 3.6,
+        "global_pct": 1.8,
+        "overrepresentation": 1.96,
+        "mean_s2": -1.705
+      },
+      "mind_thought": {
+        "count": 1,
+        "era_pct": 1.8,
+        "global_pct": 1.0,
+        "overrepresentation": 1.74,
+        "mean_s2": -0.627
+      },
+      "time_memory": {
+        "count": 2,
+        "era_pct": 3.6,
+        "global_pct": 3.3,
+        "overrepresentation": 1.1,
+        "mean_s2": 1.782
+      },
+      "death_loss": {
+        "count": 1,
+        "era_pct": 1.8,
+        "global_pct": 1.7,
+        "overrepresentation": 1.03,
+        "mean_s2": -4.216
+      },
+      "unclassified": {
+        "count": 41,
+        "era_pct": 73.2,
+        "global_pct": 80.2,
+        "overrepresentation": 0.91,
+        "mean_s2": 1.726
+      }
+    },
+    "metaphysical": {
+      "spiritual_transcendent": {
+        "count": 9,
+        "era_pct": 2.5,
+        "global_pct": 0.8,
+        "overrepresentation": 3.01,
+        "mean_s2": -1.135
+      },
+      "death_loss": {
+        "count": 12,
+        "era_pct": 3.4,
+        "global_pct": 1.7,
+        "overrepresentation": 1.97,
+        "mean_s2": 1.301
+      },
+      "love_desire": {
+        "count": 6,
+        "era_pct": 1.7,
+        "global_pct": 0.9,
+        "overrepresentation": 1.86,
+        "mean_s2": 0.202
+      },
+      "mind_thought": {
+        "count": 6,
+        "era_pct": 1.7,
+        "global_pct": 1.0,
+        "overrepresentation": 1.66,
+        "mean_s2": 3.071
+      },
+      "time_memory": {
+        "count": 16,
+        "era_pct": 4.5,
+        "global_pct": 3.3,
+        "overrepresentation": 1.39,
+        "mean_s2": 3.493
+      },
+      "body": {
+        "count": 10,
+        "era_pct": 2.8,
+        "global_pct": 2.9,
+        "overrepresentation": 0.99,
+        "mean_s2": -1.968
+      },
+      "unclassified": {
+        "count": 273,
+        "era_pct": 77.3,
+        "global_pct": 80.2,
+        "overrepresentation": 0.96,
+        "mean_s2": 1.573
+      },
+      "urban_industrial": {
+        "count": 5,
+        "era_pct": 1.4,
+        "global_pct": 1.5,
+        "overrepresentation": 0.94,
+        "mean_s2": 2.274
+      },
+      "color_light": {
+        "count": 5,
+        "era_pct": 1.4,
+        "global_pct": 1.8,
+        "overrepresentation": 0.78,
+        "mean_s2": -1.828
+      },
+      "nature": {
+        "count": 10,
+        "era_pct": 2.8,
+        "global_pct": 4.7,
+        "overrepresentation": 0.6,
+        "mean_s2": -1.3
+      },
+      "sound_music": {
+        "count": 1,
+        "era_pct": 0.3,
+        "global_pct": 1.2,
+        "overrepresentation": 0.24,
+        "mean_s2": 0.909
+      }
+    },
+    "early_modern": {
+      "love_desire": {
+        "count": 15,
+        "era_pct": 2.2,
+        "global_pct": 0.9,
+        "overrepresentation": 2.36,
+        "mean_s2": 1.971
+      },
+      "mind_thought": {
+        "count": 11,
+        "era_pct": 1.6,
+        "global_pct": 1.0,
+        "overrepresentation": 1.55,
+        "mean_s2": 0.857
+      },
+      "death_loss": {
+        "count": 17,
+        "era_pct": 2.4,
+        "global_pct": 1.7,
+        "overrepresentation": 1.42,
+        "mean_s2": 1.941
+      },
+      "time_memory": {
+        "count": 31,
+        "era_pct": 4.5,
+        "global_pct": 3.3,
+        "overrepresentation": 1.37,
+        "mean_s2": 1.731
+      },
+      "body": {
+        "count": 27,
+        "era_pct": 3.9,
+        "global_pct": 2.9,
+        "overrepresentation": 1.36,
+        "mean_s2": -0.982
+      },
+      "unclassified": {
+        "count": 543,
+        "era_pct": 78.2,
+        "global_pct": 80.2,
+        "overrepresentation": 0.98,
+        "mean_s2": 2.521
+      },
+      "color_light": {
+        "count": 12,
+        "era_pct": 1.7,
+        "global_pct": 1.8,
+        "overrepresentation": 0.95,
+        "mean_s2": 0.181
+      },
+      "spiritual_transcendent": {
+        "count": 5,
+        "era_pct": 0.7,
+        "global_pct": 0.8,
+        "overrepresentation": 0.85,
+        "mean_s2": 3.688
+      },
+      "sound_music": {
+        "count": 6,
+        "era_pct": 0.9,
+        "global_pct": 1.2,
+        "overrepresentation": 0.73,
+        "mean_s2": 4.466
+      },
+      "nature": {
+        "count": 22,
+        "era_pct": 3.2,
+        "global_pct": 4.7,
+        "overrepresentation": 0.67,
+        "mean_s2": 1.051
+      },
+      "urban_industrial": {
+        "count": 5,
+        "era_pct": 0.7,
+        "global_pct": 1.5,
+        "overrepresentation": 0.48,
+        "mean_s2": -1.185
+      }
+    },
+    "spoken_word": {
+      "urban_industrial": {
+        "count": 2,
+        "era_pct": 2.7,
+        "global_pct": 1.5,
+        "overrepresentation": 1.82,
+        "mean_s2": -0.302
+      },
+      "mind_thought": {
+        "count": 1,
+        "era_pct": 1.4,
+        "global_pct": 1.0,
+        "overrepresentation": 1.34,
+        "mean_s2": -1.867
+      },
+      "unclassified": {
+        "count": 66,
+        "era_pct": 90.4,
+        "global_pct": 80.2,
+        "overrepresentation": 1.13,
+        "mean_s2": 2.126
+      },
+      "time_memory": {
+        "count": 2,
+        "era_pct": 2.7,
+        "global_pct": 3.3,
+        "overrepresentation": 0.84,
+        "mean_s2": 5.712
+      },
+      "color_light": {
+        "count": 1,
+        "era_pct": 1.4,
+        "global_pct": 1.8,
+        "overrepresentation": 0.75,
+        "mean_s2": 1.902
+      },
+      "body": {
+        "count": 1,
+        "era_pct": 1.4,
+        "global_pct": 2.9,
+        "overrepresentation": 0.48,
+        "mean_s2": -0.197
+      }
+    },
+    "found_poetry": {
+      "mind_thought": {
+        "count": 6,
+        "era_pct": 1.6,
+        "global_pct": 1.0,
+        "overrepresentation": 1.52,
+        "mean_s2": -1.645
+      },
+      "unclassified": {
+        "count": 357,
+        "era_pct": 92.7,
+        "global_pct": 80.2,
+        "overrepresentation": 1.16,
+        "mean_s2": 0.791
+      },
+      "time_memory": {
+        "count": 9,
+        "era_pct": 2.3,
+        "global_pct": 3.3,
+        "overrepresentation": 0.72,
+        "mean_s2": 4.37
+      },
+      "urban_industrial": {
+        "count": 2,
+        "era_pct": 0.5,
+        "global_pct": 1.5,
+        "overrepresentation": 0.35,
+        "mean_s2": -0.492
+      },
+      "spiritual_transcendent": {
+        "count": 1,
+        "era_pct": 0.3,
+        "global_pct": 0.8,
+        "overrepresentation": 0.31,
+        "mean_s2": -0.187
+      },
+      "nature": {
+        "count": 5,
+        "era_pct": 1.3,
+        "global_pct": 4.7,
+        "overrepresentation": 0.28,
+        "mean_s2": -0.473
+      },
+      "love_desire": {
+        "count": 1,
+        "era_pct": 0.3,
+        "global_pct": 0.9,
+        "overrepresentation": 0.28,
+        "mean_s2": 0.616
+      },
+      "body": {
+        "count": 3,
+        "era_pct": 0.8,
+        "global_pct": 2.9,
+        "overrepresentation": 0.27,
+        "mean_s2": -2.511
+      },
+      "sound_music": {
+        "count": 1,
+        "era_pct": 0.3,
+        "global_pct": 1.2,
+        "overrepresentation": 0.22,
+        "mean_s2": 1.247
+      }
+    },
+    "fixed_form": {
+      "spiritual_transcendent": {
+        "count": 3,
+        "era_pct": 1.5,
+        "global_pct": 0.8,
+        "overrepresentation": 1.81,
+        "mean_s2": -1.736
+      },
+      "mind_thought": {
+        "count": 3,
+        "era_pct": 1.5,
+        "global_pct": 1.0,
+        "overrepresentation": 1.5,
+        "mean_s2": 1.308
+      },
+      "urban_industrial": {
+        "count": 4,
+        "era_pct": 2.1,
+        "global_pct": 1.5,
+        "overrepresentation": 1.36,
+        "mean_s2": 0.2
+      },
+      "sound_music": {
+        "count": 3,
+        "era_pct": 1.5,
+        "global_pct": 1.2,
+        "overrepresentation": 1.3,
+        "mean_s2": 5.657
+      },
+      "love_desire": {
+        "count": 2,
+        "era_pct": 1.0,
+        "global_pct": 0.9,
+        "overrepresentation": 1.12,
+        "mean_s2": 1.87
+      },
+      "nature": {
+        "count": 10,
+        "era_pct": 5.1,
+        "global_pct": 4.7,
+        "overrepresentation": 1.09,
+        "mean_s2": 0.39
+      },
+      "unclassified": {
+        "count": 159,
+        "era_pct": 81.5,
+        "global_pct": 80.2,
+        "overrepresentation": 1.02,
+        "mean_s2": 2.331
+      },
+      "color_light": {
+        "count": 3,
+        "era_pct": 1.5,
+        "global_pct": 1.8,
+        "overrepresentation": 0.85,
+        "mean_s2": 0.506
+      },
+      "time_memory": {
+        "count": 5,
+        "era_pct": 2.6,
+        "global_pct": 3.3,
+        "overrepresentation": 0.79,
+        "mean_s2": 0.246
+      },
+      "death_loss": {
+        "count": 2,
+        "era_pct": 1.0,
+        "global_pct": 1.7,
+        "overrepresentation": 0.59,
+        "mean_s2": 15.292
+      },
+      "body": {
+        "count": 1,
+        "era_pct": 0.5,
+        "global_pct": 2.9,
+        "overrepresentation": 0.18,
+        "mean_s2": -3.081
+      }
+    },
+    "cliche_control": {
+      "love_desire": {
+        "count": 4,
+        "era_pct": 2.5,
+        "global_pct": 0.9,
+        "overrepresentation": 2.79,
+        "mean_s2": 1.547
+      },
+      "color_light": {
+        "count": 5,
+        "era_pct": 3.2,
+        "global_pct": 1.8,
+        "overrepresentation": 1.75,
+        "mean_s2": -1.102
+      },
+      "time_memory": {
+        "count": 8,
+        "era_pct": 5.1,
+        "global_pct": 3.3,
+        "overrepresentation": 1.57,
+        "mean_s2": -0.798
+      },
+      "nature": {
+        "count": 11,
+        "era_pct": 7.0,
+        "global_pct": 4.7,
+        "overrepresentation": 1.49,
+        "mean_s2": 0.128
+      },
+      "death_loss": {
+        "count": 4,
+        "era_pct": 2.5,
+        "global_pct": 1.7,
+        "overrepresentation": 1.47,
+        "mean_s2": -1.808
+      },
+      "urban_industrial": {
+        "count": 3,
+        "era_pct": 1.9,
+        "global_pct": 1.5,
+        "overrepresentation": 1.27,
+        "mean_s2": -1.563
+      },
+      "sound_music": {
+        "count": 2,
+        "era_pct": 1.3,
+        "global_pct": 1.2,
+        "overrepresentation": 1.07,
+        "mean_s2": -1.193
+      },
+      "unclassified": {
+        "count": 116,
+        "era_pct": 73.9,
+        "global_pct": 80.2,
+        "overrepresentation": 0.92,
+        "mean_s2": 1.135
+      },
+      "body": {
+        "count": 4,
+        "era_pct": 2.5,
+        "global_pct": 2.9,
+        "overrepresentation": 0.89,
+        "mean_s2": -2.29
+      }
+    },
+    "18th_century": {
+      "spiritual_transcendent": {
+        "count": 9,
+        "era_pct": 1.8,
+        "global_pct": 0.8,
+        "overrepresentation": 2.08,
+        "mean_s2": 1.23
+      },
+      "unclassified": {
+        "count": 447,
+        "era_pct": 87.5,
+        "global_pct": 80.2,
+        "overrepresentation": 1.09,
+        "mean_s2": 2.115
+      },
+      "sound_music": {
+        "count": 6,
+        "era_pct": 1.2,
+        "global_pct": 1.2,
+        "overrepresentation": 0.99,
+        "mean_s2": 0.392
+      },
+      "time_memory": {
+        "count": 12,
+        "era_pct": 2.3,
+        "global_pct": 3.3,
+        "overrepresentation": 0.72,
+        "mean_s2": 1.006
+      },
+      "death_loss": {
+        "count": 6,
+        "era_pct": 1.2,
+        "global_pct": 1.7,
+        "overrepresentation": 0.68,
+        "mean_s2": 0.161
+      },
+      "love_desire": {
+        "count": 3,
+        "era_pct": 0.6,
+        "global_pct": 0.9,
+        "overrepresentation": 0.64,
+        "mean_s2": 4.824
+      },
+      "mind_thought": {
+        "count": 3,
+        "era_pct": 0.6,
+        "global_pct": 1.0,
+        "overrepresentation": 0.57,
+        "mean_s2": 0.727
+      },
+      "body": {
+        "count": 8,
+        "era_pct": 1.6,
+        "global_pct": 2.9,
+        "overrepresentation": 0.55,
+        "mean_s2": -0.424
+      },
+      "urban_industrial": {
+        "count": 4,
+        "era_pct": 0.8,
+        "global_pct": 1.5,
+        "overrepresentation": 0.52,
+        "mean_s2": 0.537
+      },
+      "nature": {
+        "count": 11,
+        "era_pct": 2.2,
+        "global_pct": 4.7,
+        "overrepresentation": 0.46,
+        "mean_s2": 2.296
+      },
+      "color_light": {
+        "count": 2,
+        "era_pct": 0.4,
+        "global_pct": 1.8,
+        "overrepresentation": 0.22,
+        "mean_s2": -1.397
+      }
+    },
+    "biblical": {
+      "spiritual_transcendent": {
+        "count": 12,
+        "era_pct": 4.0,
+        "global_pct": 0.8,
+        "overrepresentation": 4.77,
+        "mean_s2": -1.157
+      },
+      "love_desire": {
+        "count": 5,
+        "era_pct": 1.7,
+        "global_pct": 0.9,
+        "overrepresentation": 1.84,
+        "mean_s2": -0.083
+      },
+      "nature": {
+        "count": 22,
+        "era_pct": 7.4,
+        "global_pct": 4.7,
+        "overrepresentation": 1.57,
+        "mean_s2": -1.144
+      },
+      "death_loss": {
+        "count": 6,
+        "era_pct": 2.0,
+        "global_pct": 1.7,
+        "overrepresentation": 1.17,
+        "mean_s2": -2.331
+      },
+      "urban_industrial": {
+        "count": 5,
+        "era_pct": 1.7,
+        "global_pct": 1.5,
+        "overrepresentation": 1.12,
+        "mean_s2": -0.563
+      },
+      "time_memory": {
+        "count": 10,
+        "era_pct": 3.4,
+        "global_pct": 3.3,
+        "overrepresentation": 1.04,
+        "mean_s2": 0.33
+      },
+      "mind_thought": {
+        "count": 3,
+        "era_pct": 1.0,
+        "global_pct": 1.0,
+        "overrepresentation": 0.99,
+        "mean_s2": 3.48
+      },
+      "body": {
+        "count": 8,
+        "era_pct": 2.7,
+        "global_pct": 2.9,
+        "overrepresentation": 0.94,
+        "mean_s2": -0.749
+      },
+      "unclassified": {
+        "count": 220,
+        "era_pct": 74.1,
+        "global_pct": 80.2,
+        "overrepresentation": 0.92,
+        "mean_s2": 1.573
+      },
+      "sound_music": {
+        "count": 3,
+        "era_pct": 1.0,
+        "global_pct": 1.2,
+        "overrepresentation": 0.85,
+        "mean_s2": -1.137
+      },
+      "color_light": {
+        "count": 3,
+        "era_pct": 1.0,
+        "global_pct": 1.8,
+        "overrepresentation": 0.55,
+        "mean_s2": 1.71
+      }
+    },
+    "concrete": {
+      "urban_industrial": {
+        "count": 5,
+        "era_pct": 15.2,
+        "global_pct": 1.5,
+        "overrepresentation": 10.07,
+        "mean_s2": 2.217
+      },
+      "time_memory": {
+        "count": 4,
+        "era_pct": 12.1,
+        "global_pct": 3.3,
+        "overrepresentation": 3.73,
+        "mean_s2": 4.417
+      },
+      "sound_music": {
+        "count": 1,
+        "era_pct": 3.0,
+        "global_pct": 1.2,
+        "overrepresentation": 2.55,
+        "mean_s2": 1.043
+      },
+      "color_light": {
+        "count": 1,
+        "era_pct": 3.0,
+        "global_pct": 1.8,
+        "overrepresentation": 1.66,
+        "mean_s2": 13.752
+      },
+      "nature": {
+        "count": 2,
+        "era_pct": 6.1,
+        "global_pct": 4.7,
+        "overrepresentation": 1.29,
+        "mean_s2": 4.081
+      },
+      "body": {
+        "count": 1,
+        "era_pct": 3.0,
+        "global_pct": 2.9,
+        "overrepresentation": 1.06,
+        "mean_s2": -1.877
+      },
+      "unclassified": {
+        "count": 19,
+        "era_pct": 57.6,
+        "global_pct": 80.2,
+        "overrepresentation": 0.72,
+        "mean_s2": 3.428
+      }
+    },
+    "latin_american": {
+      "nature": {
+        "count": 14,
+        "era_pct": 12.2,
+        "global_pct": 4.7,
+        "overrepresentation": 2.59,
+        "mean_s2": 2.928
+      },
+      "body": {
+        "count": 8,
+        "era_pct": 7.0,
+        "global_pct": 2.9,
+        "overrepresentation": 2.43,
+        "mean_s2": -0.399
+      },
+      "color_light": {
+        "count": 5,
+        "era_pct": 4.3,
+        "global_pct": 1.8,
+        "overrepresentation": 2.39,
+        "mean_s2": -1.039
+      },
+      "urban_industrial": {
+        "count": 2,
+        "era_pct": 1.7,
+        "global_pct": 1.5,
+        "overrepresentation": 1.16,
+        "mean_s2": 1.318
+      },
+      "unclassified": {
+        "count": 81,
+        "era_pct": 70.4,
+        "global_pct": 80.2,
+        "overrepresentation": 0.88,
+        "mean_s2": 3.131
+      },
+      "mind_thought": {
+        "count": 1,
+        "era_pct": 0.9,
+        "global_pct": 1.0,
+        "overrepresentation": 0.85,
+        "mean_s2": 3.751
+      },
+      "time_memory": {
+        "count": 3,
+        "era_pct": 2.6,
+        "global_pct": 3.3,
+        "overrepresentation": 0.8,
+        "mean_s2": -1.588
+      },
+      "death_loss": {
+        "count": 1,
+        "era_pct": 0.9,
+        "global_pct": 1.7,
+        "overrepresentation": 0.5,
+        "mean_s2": 2.639
+      }
+    },
+    "black_arts": {
+      "urban_industrial": {
+        "count": 4,
+        "era_pct": 5.2,
+        "global_pct": 1.5,
+        "overrepresentation": 3.45,
+        "mean_s2": -2.313
+      },
+      "sound_music": {
+        "count": 3,
+        "era_pct": 3.9,
+        "global_pct": 1.2,
+        "overrepresentation": 3.28,
+        "mean_s2": 9.915
+      },
+      "body": {
+        "count": 6,
+        "era_pct": 7.8,
+        "global_pct": 2.9,
+        "overrepresentation": 2.73,
+        "mean_s2": 1.056
+      },
+      "death_loss": {
+        "count": 2,
+        "era_pct": 2.6,
+        "global_pct": 1.7,
+        "overrepresentation": 1.5,
+        "mean_s2": 7.413
+      },
+      "love_desire": {
+        "count": 1,
+        "era_pct": 1.3,
+        "global_pct": 0.9,
+        "overrepresentation": 1.42,
+        "mean_s2": -0.402
+      },
+      "nature": {
+        "count": 5,
+        "era_pct": 6.5,
+        "global_pct": 4.7,
+        "overrepresentation": 1.38,
+        "mean_s2": 6.713
+      },
+      "mind_thought": {
+        "count": 1,
+        "era_pct": 1.3,
+        "global_pct": 1.0,
+        "overrepresentation": 1.27,
+        "mean_s2": -0.236
+      },
+      "unclassified": {
+        "count": 53,
+        "era_pct": 68.8,
+        "global_pct": 80.2,
+        "overrepresentation": 0.86,
+        "mean_s2": 2.89
+      },
+      "color_light": {
+        "count": 1,
+        "era_pct": 1.3,
+        "global_pct": 1.8,
+        "overrepresentation": 0.71,
+        "mean_s2": -4.477
+      },
+      "time_memory": {
+        "count": 1,
+        "era_pct": 1.3,
+        "global_pct": 3.3,
+        "overrepresentation": 0.4,
+        "mean_s2": -6.169
+      }
+    },
+    "korean_modernist": {
+      "time_memory": {
+        "count": 2,
+        "era_pct": 5.6,
+        "global_pct": 3.3,
+        "overrepresentation": 1.71,
+        "mean_s2": 7.543
+      },
+      "death_loss": {
+        "count": 1,
+        "era_pct": 2.8,
+        "global_pct": 1.7,
+        "overrepresentation": 1.61,
+        "mean_s2": -4.644
+      },
+      "nature": {
+        "count": 2,
+        "era_pct": 5.6,
+        "global_pct": 4.7,
+        "overrepresentation": 1.18,
+        "mean_s2": -0.513
+      },
+      "unclassified": {
+        "count": 31,
+        "era_pct": 86.1,
+        "global_pct": 80.2,
+        "overrepresentation": 1.07,
+        "mean_s2": 2.303
+      }
+    },
+    "imagist": {
+      "color_light": {
+        "count": 7,
+        "era_pct": 3.8,
+        "global_pct": 1.8,
+        "overrepresentation": 2.08,
+        "mean_s2": -0.785
+      },
+      "sound_music": {
+        "count": 4,
+        "era_pct": 2.2,
+        "global_pct": 1.2,
+        "overrepresentation": 1.82,
+        "mean_s2": 2.912
+      },
+      "nature": {
+        "count": 15,
+        "era_pct": 8.1,
+        "global_pct": 4.7,
+        "overrepresentation": 1.72,
+        "mean_s2": -1.382
+      },
+      "urban_industrial": {
+        "count": 4,
+        "era_pct": 2.2,
+        "global_pct": 1.5,
+        "overrepresentation": 1.44,
+        "mean_s2": 0.981
+      },
+      "love_desire": {
+        "count": 2,
+        "era_pct": 1.1,
+        "global_pct": 0.9,
+        "overrepresentation": 1.18,
+        "mean_s2": 4.467
+      },
+      "time_memory": {
+        "count": 7,
+        "era_pct": 3.8,
+        "global_pct": 3.3,
+        "overrepresentation": 1.16,
+        "mean_s2": 0.952
+      },
+      "body": {
+        "count": 6,
+        "era_pct": 3.2,
+        "global_pct": 2.9,
+        "overrepresentation": 1.13,
+        "mean_s2": -0.806
+      },
+      "unclassified": {
+        "count": 137,
+        "era_pct": 74.1,
+        "global_pct": 80.2,
+        "overrepresentation": 0.92,
+        "mean_s2": 2.444
+      },
+      "spiritual_transcendent": {
+        "count": 1,
+        "era_pct": 0.5,
+        "global_pct": 0.8,
+        "overrepresentation": 0.64,
+        "mean_s2": -0.242
+      },
+      "death_loss": {
+        "count": 2,
+        "era_pct": 1.1,
+        "global_pct": 1.7,
+        "overrepresentation": 0.63,
+        "mean_s2": 4.151
+      }
+    },
+    "parody_original": {
+      "time_memory": {
+        "count": 9,
+        "era_pct": 7.7,
+        "global_pct": 3.3,
+        "overrepresentation": 2.37,
+        "mean_s2": -1.924
+      },
+      "death_loss": {
+        "count": 4,
+        "era_pct": 3.4,
+        "global_pct": 1.7,
+        "overrepresentation": 1.98,
+        "mean_s2": 1.554
+      },
+      "love_desire": {
+        "count": 2,
+        "era_pct": 1.7,
+        "global_pct": 0.9,
+        "overrepresentation": 1.87,
+        "mean_s2": -2.861
+      },
+      "sound_music": {
+        "count": 2,
+        "era_pct": 1.7,
+        "global_pct": 1.2,
+        "overrepresentation": 1.44,
+        "mean_s2": 0.875
+      },
+      "body": {
+        "count": 4,
+        "era_pct": 3.4,
+        "global_pct": 2.9,
+        "overrepresentation": 1.2,
+        "mean_s2": -2.727
+      },
+      "urban_industrial": {
+        "count": 2,
+        "era_pct": 1.7,
+        "global_pct": 1.5,
+        "overrepresentation": 1.14,
+        "mean_s2": 0.256
+      },
+      "spiritual_transcendent": {
+        "count": 1,
+        "era_pct": 0.9,
+        "global_pct": 0.8,
+        "overrepresentation": 1.01,
+        "mean_s2": 3.061
+      },
+      "unclassified": {
+        "count": 88,
+        "era_pct": 75.2,
+        "global_pct": 80.2,
+        "overrepresentation": 0.94,
+        "mean_s2": 2.661
+      },
+      "color_light": {
+        "count": 2,
+        "era_pct": 1.7,
+        "global_pct": 1.8,
+        "overrepresentation": 0.94,
+        "mean_s2": 6.315
+      },
+      "mind_thought": {
+        "count": 1,
+        "era_pct": 0.9,
+        "global_pct": 1.0,
+        "overrepresentation": 0.83,
+        "mean_s2": 0.432
+      },
+      "nature": {
+        "count": 2,
+        "era_pct": 1.7,
+        "global_pct": 4.7,
+        "overrepresentation": 0.36,
+        "mean_s2": 1.037
+      }
+    },
+    "parody": {
+      "color_light": {
+        "count": 7,
+        "era_pct": 3.1,
+        "global_pct": 1.8,
+        "overrepresentation": 1.72,
+        "mean_s2": 2.828
+      },
+      "sound_music": {
+        "count": 4,
+        "era_pct": 1.8,
+        "global_pct": 1.2,
+        "overrepresentation": 1.5,
+        "mean_s2": -2.202
+      },
+      "body": {
+        "count": 8,
+        "era_pct": 3.6,
+        "global_pct": 2.9,
+        "overrepresentation": 1.25,
+        "mean_s2": -1.438
+      },
+      "unclassified": {
+        "count": 192,
+        "era_pct": 85.7,
+        "global_pct": 80.2,
+        "overrepresentation": 1.07,
+        "mean_s2": 2.196
+      },
+      "time_memory": {
+        "count": 5,
+        "era_pct": 2.2,
+        "global_pct": 3.3,
+        "overrepresentation": 0.69,
+        "mean_s2": -3.159
+      },
+      "urban_industrial": {
+        "count": 2,
+        "era_pct": 0.9,
+        "global_pct": 1.5,
+        "overrepresentation": 0.59,
+        "mean_s2": -0.445
+      },
+      "spiritual_transcendent": {
+        "count": 1,
+        "era_pct": 0.4,
+        "global_pct": 0.8,
+        "overrepresentation": 0.53,
+        "mean_s2": 8.675
+      },
+      "death_loss": {
+        "count": 2,
+        "era_pct": 0.9,
+        "global_pct": 1.7,
+        "overrepresentation": 0.52,
+        "mean_s2": -1.741
+      },
+      "love_desire": {
+        "count": 1,
+        "era_pct": 0.4,
+        "global_pct": 0.9,
+        "overrepresentation": 0.49,
+        "mean_s2": -2.46
+      },
+      "mind_thought": {
+        "count": 1,
+        "era_pct": 0.4,
+        "global_pct": 1.0,
+        "overrepresentation": 0.44,
+        "mean_s2": 2.915
+      },
+      "nature": {
+        "count": 1,
+        "era_pct": 0.4,
+        "global_pct": 4.7,
+        "overrepresentation": 0.09,
+        "mean_s2": -3.58
+      }
+    },
+    "classical_chinese": {
+      "color_light": {
+        "count": 7,
+        "era_pct": 7.0,
+        "global_pct": 1.8,
+        "overrepresentation": 3.85,
+        "mean_s2": -0.815
+      },
+      "nature": {
+        "count": 17,
+        "era_pct": 17.0,
+        "global_pct": 4.7,
+        "overrepresentation": 3.61,
+        "mean_s2": 2.25
+      },
+      "urban_industrial": {
+        "count": 4,
+        "era_pct": 4.0,
+        "global_pct": 1.5,
+        "overrepresentation": 2.66,
+        "mean_s2": 0.214
+      },
+      "love_desire": {
+        "count": 2,
+        "era_pct": 2.0,
+        "global_pct": 0.9,
+        "overrepresentation": 2.19,
+        "mean_s2": 0.099
+      },
+      "death_loss": {
+        "count": 3,
+        "era_pct": 3.0,
+        "global_pct": 1.7,
+        "overrepresentation": 1.74,
+        "mean_s2": 2.987
+      },
+      "sound_music": {
+        "count": 2,
+        "era_pct": 2.0,
+        "global_pct": 1.2,
+        "overrepresentation": 1.68,
+        "mean_s2": -3.499
+      },
+      "time_memory": {
+        "count": 3,
+        "era_pct": 3.0,
+        "global_pct": 3.3,
+        "overrepresentation": 0.92,
+        "mean_s2": -1.5
+      },
+      "unclassified": {
+        "count": 60,
+        "era_pct": 60.0,
+        "global_pct": 80.2,
+        "overrepresentation": 0.75,
+        "mean_s2": 1.596
+      },
+      "body": {
+        "count": 2,
+        "era_pct": 2.0,
+        "global_pct": 2.9,
+        "overrepresentation": 0.7,
+        "mean_s2": 3.142
+      }
+    },
+    "persian": {
+      "sound_music": {
+        "count": 3,
+        "era_pct": 3.1,
+        "global_pct": 1.2,
+        "overrepresentation": 2.58,
+        "mean_s2": 1.401
+      },
+      "nature": {
+        "count": 7,
+        "era_pct": 7.1,
+        "global_pct": 4.7,
+        "overrepresentation": 1.52,
+        "mean_s2": 2.113
+      },
+      "spiritual_transcendent": {
+        "count": 1,
+        "era_pct": 1.0,
+        "global_pct": 0.8,
+        "overrepresentation": 1.2,
+        "mean_s2": 4.262
+      },
+      "love_desire": {
+        "count": 1,
+        "era_pct": 1.0,
+        "global_pct": 0.9,
+        "overrepresentation": 1.12,
+        "mean_s2": 3.066
+      },
+      "unclassified": {
+        "count": 81,
+        "era_pct": 82.7,
+        "global_pct": 80.2,
+        "overrepresentation": 1.03,
+        "mean_s2": 2.022
+      },
+      "time_memory": {
+        "count": 3,
+        "era_pct": 3.1,
+        "global_pct": 3.3,
+        "overrepresentation": 0.94,
+        "mean_s2": 2.144
+      },
+      "color_light": {
+        "count": 1,
+        "era_pct": 1.0,
+        "global_pct": 1.8,
+        "overrepresentation": 0.56,
+        "mean_s2": -1.181
+      },
+      "body": {
+        "count": 1,
+        "era_pct": 1.0,
+        "global_pct": 2.9,
+        "overrepresentation": 0.36,
+        "mean_s2": 0.354
+      }
+    },
+    "japanese_classical": {
+      "death_loss": {
+        "count": 1,
+        "era_pct": 5.0,
+        "global_pct": 1.7,
+        "overrepresentation": 2.89,
+        "mean_s2": -1.811
+      },
+      "nature": {
+        "count": 2,
+        "era_pct": 10.0,
+        "global_pct": 4.7,
+        "overrepresentation": 2.13,
+        "mean_s2": 3.088
+      },
+      "time_memory": {
+        "count": 1,
+        "era_pct": 5.0,
+        "global_pct": 3.3,
+        "overrepresentation": 1.54,
+        "mean_s2": -5.202
+      },
+      "unclassified": {
+        "count": 16,
+        "era_pct": 80.0,
+        "global_pct": 80.2,
+        "overrepresentation": 1.0,
+        "mean_s2": -0.188
+      }
+    },
+    "limerick": {
+      "time_memory": {
+        "count": 13,
+        "era_pct": 11.1,
+        "global_pct": 3.3,
+        "overrepresentation": 3.42,
+        "mean_s2": 0.025
+      },
+      "death_loss": {
+        "count": 2,
+        "era_pct": 1.7,
+        "global_pct": 1.7,
+        "overrepresentation": 0.99,
+        "mean_s2": -0.213
+      },
+      "unclassified": {
+        "count": 92,
+        "era_pct": 78.6,
+        "global_pct": 80.2,
+        "overrepresentation": 0.98,
+        "mean_s2": 1.294
+      },
+      "color_light": {
+        "count": 2,
+        "era_pct": 1.7,
+        "global_pct": 1.8,
+        "overrepresentation": 0.94,
+        "mean_s2": 3.417
+      },
+      "love_desire": {
+        "count": 1,
+        "era_pct": 0.9,
+        "global_pct": 0.9,
+        "overrepresentation": 0.93,
+        "mean_s2": -3.25
+      },
+      "mind_thought": {
+        "count": 1,
+        "era_pct": 0.9,
+        "global_pct": 1.0,
+        "overrepresentation": 0.83,
+        "mean_s2": -1.36
+      },
+      "body": {
+        "count": 2,
+        "era_pct": 1.7,
+        "global_pct": 2.9,
+        "overrepresentation": 0.6,
+        "mean_s2": -3.22
+      },
+      "urban_industrial": {
+        "count": 1,
+        "era_pct": 0.9,
+        "global_pct": 1.5,
+        "overrepresentation": 0.57,
+        "mean_s2": 2.456
+      },
+      "nature": {
+        "count": 3,
+        "era_pct": 2.6,
+        "global_pct": 4.7,
+        "overrepresentation": 0.55,
+        "mean_s2": -0.514
+      }
+    },
+    "old_english": {
+      "spiritual_transcendent": {
+        "count": 8,
+        "era_pct": 3.4,
+        "global_pct": 0.8,
+        "overrepresentation": 4.0,
+        "mean_s2": 3.966
+      },
+      "body": {
+        "count": 9,
+        "era_pct": 3.8,
+        "global_pct": 2.9,
+        "overrepresentation": 1.33,
+        "mean_s2": -1.022
+      },
+      "mind_thought": {
+        "count": 3,
+        "era_pct": 1.3,
+        "global_pct": 1.0,
+        "overrepresentation": 1.24,
+        "mean_s2": 6.405
+      },
+      "time_memory": {
+        "count": 9,
+        "era_pct": 3.8,
+        "global_pct": 3.3,
+        "overrepresentation": 1.17,
+        "mean_s2": 1.888
+      },
+      "unclassified": {
+        "count": 196,
+        "era_pct": 83.1,
+        "global_pct": 80.2,
+        "overrepresentation": 1.04,
+        "mean_s2": 1.89
+      },
+      "nature": {
+        "count": 6,
+        "era_pct": 2.5,
+        "global_pct": 4.7,
+        "overrepresentation": 0.54,
+        "mean_s2": 1.649
+      },
+      "death_loss": {
+        "count": 2,
+        "era_pct": 0.8,
+        "global_pct": 1.7,
+        "overrepresentation": 0.49,
+        "mean_s2": 3.988
+      },
+      "love_desire": {
+        "count": 1,
+        "era_pct": 0.4,
+        "global_pct": 0.9,
+        "overrepresentation": 0.46,
+        "mean_s2": 6.1
+      },
+      "urban_industrial": {
+        "count": 1,
+        "era_pct": 0.4,
+        "global_pct": 1.5,
+        "overrepresentation": 0.28,
+        "mean_s2": 5.106
+      },
+      "color_light": {
+        "count": 1,
+        "era_pct": 0.4,
+        "global_pct": 1.8,
+        "overrepresentation": 0.23,
+        "mean_s2": 3.151
+      }
+    },
+    "protest_political": {
+      "urban_industrial": {
+        "count": 3,
+        "era_pct": 2.9,
+        "global_pct": 1.5,
+        "overrepresentation": 1.94,
+        "mean_s2": -1.659
+      },
+      "sound_music": {
+        "count": 2,
+        "era_pct": 1.9,
+        "global_pct": 1.2,
+        "overrepresentation": 1.63,
+        "mean_s2": 0.8
+      },
+      "color_light": {
+        "count": 3,
+        "era_pct": 2.9,
+        "global_pct": 1.8,
+        "overrepresentation": 1.6,
+        "mean_s2": -0.754
+      },
+      "nature": {
+        "count": 6,
+        "era_pct": 5.8,
+        "global_pct": 4.7,
+        "overrepresentation": 1.24,
+        "mean_s2": 0.007
+      },
+      "body": {
+        "count": 3,
+        "era_pct": 2.9,
+        "global_pct": 2.9,
+        "overrepresentation": 1.02,
+        "mean_s2": -1.379
+      },
+      "unclassified": {
+        "count": 82,
+        "era_pct": 79.6,
+        "global_pct": 80.2,
+        "overrepresentation": 0.99,
+        "mean_s2": 1.691
+      },
+      "time_memory": {
+        "count": 3,
+        "era_pct": 2.9,
+        "global_pct": 3.3,
+        "overrepresentation": 0.9,
+        "mean_s2": 5.148
+      },
+      "death_loss": {
+        "count": 1,
+        "era_pct": 1.0,
+        "global_pct": 1.7,
+        "overrepresentation": 0.56,
+        "mean_s2": 3.121
+      }
+    },
+    "ghazal": {
+      "love_desire": {
+        "count": 6,
+        "era_pct": 2.0,
+        "global_pct": 0.9,
+        "overrepresentation": 2.14,
+        "mean_s2": 1.448
+      },
+      "urban_industrial": {
+        "count": 9,
+        "era_pct": 2.9,
+        "global_pct": 1.5,
+        "overrepresentation": 1.96,
+        "mean_s2": -0.723
+      },
+      "mind_thought": {
+        "count": 5,
+        "era_pct": 1.6,
+        "global_pct": 1.0,
+        "overrepresentation": 1.59,
+        "mean_s2": 0.081
+      },
+      "body": {
+        "count": 11,
+        "era_pct": 3.6,
+        "global_pct": 2.9,
+        "overrepresentation": 1.26,
+        "mean_s2": 0.734
+      },
+      "time_memory": {
+        "count": 10,
+        "era_pct": 3.3,
+        "global_pct": 3.3,
+        "overrepresentation": 1.0,
+        "mean_s2": 5.113
+      },
+      "unclassified": {
+        "count": 241,
+        "era_pct": 78.8,
+        "global_pct": 80.2,
+        "overrepresentation": 0.98,
+        "mean_s2": 2.555
+      },
+      "nature": {
+        "count": 13,
+        "era_pct": 4.2,
+        "global_pct": 4.7,
+        "overrepresentation": 0.9,
+        "mean_s2": 0.781
+      },
+      "sound_music": {
+        "count": 3,
+        "era_pct": 1.0,
+        "global_pct": 1.2,
+        "overrepresentation": 0.83,
+        "mean_s2": 1.029
+      },
+      "spiritual_transcendent": {
+        "count": 2,
+        "era_pct": 0.7,
+        "global_pct": 0.8,
+        "overrepresentation": 0.77,
+        "mean_s2": -1.264
+      },
+      "death_loss": {
+        "count": 4,
+        "era_pct": 1.3,
+        "global_pct": 1.7,
+        "overrepresentation": 0.76,
+        "mean_s2": 0.217
+      },
+      "color_light": {
+        "count": 2,
+        "era_pct": 0.7,
+        "global_pct": 1.8,
+        "overrepresentation": 0.36,
+        "mean_s2": 5.109
+      }
+    },
+    "war_poetry": {
+      "death_loss": {
+        "count": 15,
+        "era_pct": 2.8,
+        "global_pct": 1.7,
+        "overrepresentation": 1.62,
+        "mean_s2": 0.053
+      },
+      "urban_industrial": {
+        "count": 13,
+        "era_pct": 2.4,
+        "global_pct": 1.5,
+        "overrepresentation": 1.62,
+        "mean_s2": -0.026
+      },
+      "spiritual_transcendent": {
+        "count": 6,
+        "era_pct": 1.1,
+        "global_pct": 0.8,
+        "overrepresentation": 1.32,
+        "mean_s2": 1.271
+      },
+      "body": {
+        "count": 19,
+        "era_pct": 3.6,
+        "global_pct": 2.9,
+        "overrepresentation": 1.24,
+        "mean_s2": -0.506
+      },
+      "mind_thought": {
+        "count": 6,
+        "era_pct": 1.1,
+        "global_pct": 1.0,
+        "overrepresentation": 1.09,
+        "mean_s2": 1.834
+      },
+      "color_light": {
+        "count": 10,
+        "era_pct": 1.9,
+        "global_pct": 1.8,
+        "overrepresentation": 1.03,
+        "mean_s2": -0.459
+      },
+      "unclassified": {
+        "count": 427,
+        "era_pct": 79.8,
+        "global_pct": 80.2,
+        "overrepresentation": 1.0,
+        "mean_s2": 1.86
+      },
+      "sound_music": {
+        "count": 5,
+        "era_pct": 0.9,
+        "global_pct": 1.2,
+        "overrepresentation": 0.79,
+        "mean_s2": -2.09
+      },
+      "nature": {
+        "count": 19,
+        "era_pct": 3.6,
+        "global_pct": 4.7,
+        "overrepresentation": 0.76,
+        "mean_s2": 1.001
+      },
+      "time_memory": {
+        "count": 12,
+        "era_pct": 2.2,
+        "global_pct": 3.3,
+        "overrepresentation": 0.69,
+        "mean_s2": 0.432
+      },
+      "love_desire": {
+        "count": 3,
+        "era_pct": 0.6,
+        "global_pct": 0.9,
+        "overrepresentation": 0.61,
+        "mean_s2": -0.705
+      }
+    },
+    "postcolonial": {
+      "nature": {
+        "count": 29,
+        "era_pct": 11.4,
+        "global_pct": 4.7,
+        "overrepresentation": 2.42,
+        "mean_s2": 1.123
+      },
+      "color_light": {
+        "count": 10,
+        "era_pct": 3.9,
+        "global_pct": 1.8,
+        "overrepresentation": 2.15,
+        "mean_s2": 0.59
+      },
+      "sound_music": {
+        "count": 5,
+        "era_pct": 2.0,
+        "global_pct": 1.2,
+        "overrepresentation": 1.65,
+        "mean_s2": 8.022
+      },
+      "body": {
+        "count": 7,
+        "era_pct": 2.7,
+        "global_pct": 2.9,
+        "overrepresentation": 0.96,
+        "mean_s2": 0.144
+      },
+      "unclassified": {
+        "count": 186,
+        "era_pct": 72.9,
+        "global_pct": 80.2,
+        "overrepresentation": 0.91,
+        "mean_s2": 2.736
+      },
+      "death_loss": {
+        "count": 4,
+        "era_pct": 1.6,
+        "global_pct": 1.7,
+        "overrepresentation": 0.91,
+        "mean_s2": 2.643
+      },
+      "love_desire": {
+        "count": 2,
+        "era_pct": 0.8,
+        "global_pct": 0.9,
+        "overrepresentation": 0.86,
+        "mean_s2": 0.395
+      },
+      "urban_industrial": {
+        "count": 3,
+        "era_pct": 1.2,
+        "global_pct": 1.5,
+        "overrepresentation": 0.78,
+        "mean_s2": 1.659
+      },
+      "mind_thought": {
+        "count": 2,
+        "era_pct": 0.8,
+        "global_pct": 1.0,
+        "overrepresentation": 0.77,
+        "mean_s2": -0.478
+      },
+      "time_memory": {
+        "count": 6,
+        "era_pct": 2.4,
+        "global_pct": 3.3,
+        "overrepresentation": 0.72,
+        "mean_s2": 0.056
+      },
+      "spiritual_transcendent": {
+        "count": 1,
+        "era_pct": 0.4,
+        "global_pct": 0.8,
+        "overrepresentation": 0.46,
+        "mean_s2": -0.941
+      }
+    },
+    "dramatic_monologue": {
+      "mind_thought": {
+        "count": 20,
+        "era_pct": 1.3,
+        "global_pct": 1.0,
+        "overrepresentation": 1.28,
+        "mean_s2": 1.544
+      },
+      "spiritual_transcendent": {
+        "count": 15,
+        "era_pct": 1.0,
+        "global_pct": 0.8,
+        "overrepresentation": 1.16,
+        "mean_s2": 0.654
+      },
+      "sound_music": {
+        "count": 20,
+        "era_pct": 1.3,
+        "global_pct": 1.2,
+        "overrepresentation": 1.1,
+        "mean_s2": -0.053
+      },
+      "unclassified": {
+        "count": 1258,
+        "era_pct": 82.4,
+        "global_pct": 80.2,
+        "overrepresentation": 1.03,
+        "mean_s2": 2.059
+      },
+      "color_light": {
+        "count": 28,
+        "era_pct": 1.8,
+        "global_pct": 1.8,
+        "overrepresentation": 1.01,
+        "mean_s2": 0.149
+      },
+      "urban_industrial": {
+        "count": 21,
+        "era_pct": 1.4,
+        "global_pct": 1.5,
+        "overrepresentation": 0.92,
+        "mean_s2": -0.343
+      },
+      "time_memory": {
+        "count": 45,
+        "era_pct": 2.9,
+        "global_pct": 3.3,
+        "overrepresentation": 0.91,
+        "mean_s2": 0.145
+      },
+      "love_desire": {
+        "count": 12,
+        "era_pct": 0.8,
+        "global_pct": 0.9,
+        "overrepresentation": 0.86,
+        "mean_s2": 0.975
+      },
+      "body": {
+        "count": 36,
+        "era_pct": 2.4,
+        "global_pct": 2.9,
+        "overrepresentation": 0.83,
+        "mean_s2": -1.133
+      },
+      "death_loss": {
+        "count": 21,
+        "era_pct": 1.4,
+        "global_pct": 1.7,
+        "overrepresentation": 0.8,
+        "mean_s2": 0.845
+      },
+      "nature": {
+        "count": 50,
+        "era_pct": 3.3,
+        "global_pct": 4.7,
+        "overrepresentation": 0.7,
+        "mean_s2": 0.862
+      }
+    },
+    "elegy": {
+      "death_loss": {
+        "count": 14,
+        "era_pct": 3.2,
+        "global_pct": 1.7,
+        "overrepresentation": 1.85,
+        "mean_s2": 0.505
+      },
+      "time_memory": {
+        "count": 24,
+        "era_pct": 5.5,
+        "global_pct": 3.3,
+        "overrepresentation": 1.68,
+        "mean_s2": 1.02
+      },
+      "body": {
+        "count": 15,
+        "era_pct": 3.4,
+        "global_pct": 2.9,
+        "overrepresentation": 1.2,
+        "mean_s2": 0.163
+      },
+      "urban_industrial": {
+        "count": 7,
+        "era_pct": 1.6,
+        "global_pct": 1.5,
+        "overrepresentation": 1.06,
+        "mean_s2": -1.033
+      },
+      "unclassified": {
+        "count": 339,
+        "era_pct": 77.4,
+        "global_pct": 80.2,
+        "overrepresentation": 0.97,
+        "mean_s2": 2.058
+      },
+      "sound_music": {
+        "count": 5,
+        "era_pct": 1.1,
+        "global_pct": 1.2,
+        "overrepresentation": 0.96,
+        "mean_s2": 0.33
+      },
+      "nature": {
+        "count": 19,
+        "era_pct": 4.3,
+        "global_pct": 4.7,
+        "overrepresentation": 0.92,
+        "mean_s2": -0.175
+      },
+      "mind_thought": {
+        "count": 4,
+        "era_pct": 0.9,
+        "global_pct": 1.0,
+        "overrepresentation": 0.89,
+        "mean_s2": -0.392
+      },
+      "color_light": {
+        "count": 6,
+        "era_pct": 1.4,
+        "global_pct": 1.8,
+        "overrepresentation": 0.75,
+        "mean_s2": 2.956
+      },
+      "love_desire": {
+        "count": 3,
+        "era_pct": 0.7,
+        "global_pct": 0.9,
+        "overrepresentation": 0.75,
+        "mean_s2": 2.478
+      },
+      "spiritual_transcendent": {
+        "count": 2,
+        "era_pct": 0.5,
+        "global_pct": 0.8,
+        "overrepresentation": 0.54,
+        "mean_s2": 2.778
+      }
+    },
+    "clerihew": {
+      "love_desire": {
+        "count": 1,
+        "era_pct": 1.4,
+        "global_pct": 0.9,
+        "overrepresentation": 1.5,
+        "mean_s2": 7.234
+      },
+      "unclassified": {
+        "count": 68,
+        "era_pct": 93.2,
+        "global_pct": 80.2,
+        "overrepresentation": 1.16,
+        "mean_s2": 4.134
+      },
+      "urban_industrial": {
+        "count": 1,
+        "era_pct": 1.4,
+        "global_pct": 1.5,
+        "overrepresentation": 0.91,
+        "mean_s2": 8.513
+      },
+      "time_memory": {
+        "count": 2,
+        "era_pct": 2.7,
+        "global_pct": 3.3,
+        "overrepresentation": 0.84,
+        "mean_s2": -1.581
+      },
+      "nature": {
+        "count": 1,
+        "era_pct": 1.4,
+        "global_pct": 4.7,
+        "overrepresentation": 0.29,
+        "mean_s2": 0.936
+      }
+    },
+    "double_dactyl": {
+      "sound_music": {
+        "count": 3,
+        "era_pct": 3.2,
+        "global_pct": 1.2,
+        "overrepresentation": 2.69,
+        "mean_s2": 2.665
+      },
+      "love_desire": {
+        "count": 2,
+        "era_pct": 2.1,
+        "global_pct": 0.9,
+        "overrepresentation": 2.33,
+        "mean_s2": 2.816
+      },
+      "death_loss": {
+        "count": 3,
+        "era_pct": 3.2,
+        "global_pct": 1.7,
+        "overrepresentation": 1.85,
+        "mean_s2": 10.159
+      },
+      "color_light": {
+        "count": 3,
+        "era_pct": 3.2,
+        "global_pct": 1.8,
+        "overrepresentation": 1.75,
+        "mean_s2": -3.354
+      },
+      "urban_industrial": {
+        "count": 2,
+        "era_pct": 2.1,
+        "global_pct": 1.5,
+        "overrepresentation": 1.41,
+        "mean_s2": 0.265
+      },
+      "spiritual_transcendent": {
+        "count": 1,
+        "era_pct": 1.1,
+        "global_pct": 0.8,
+        "overrepresentation": 1.25,
+        "mean_s2": 1.982
+      },
+      "mind_thought": {
+        "count": 1,
+        "era_pct": 1.1,
+        "global_pct": 1.0,
+        "overrepresentation": 1.04,
+        "mean_s2": 5.651
+      },
+      "unclassified": {
+        "count": 74,
+        "era_pct": 78.7,
+        "global_pct": 80.2,
+        "overrepresentation": 0.98,
+        "mean_s2": 5.191
+      },
+      "time_memory": {
+        "count": 3,
+        "era_pct": 3.2,
+        "global_pct": 3.3,
+        "overrepresentation": 0.98,
+        "mean_s2": 0.006
+      },
+      "body": {
+        "count": 1,
+        "era_pct": 1.1,
+        "global_pct": 2.9,
+        "overrepresentation": 0.37,
+        "mean_s2": -0.951
+      },
+      "nature": {
+        "count": 1,
+        "era_pct": 1.1,
+        "global_pct": 4.7,
+        "overrepresentation": 0.23,
+        "mean_s2": -0.792
+      }
+    },
+    "ekphrastic": {
+      "love_desire": {
+        "count": 11,
+        "era_pct": 1.7,
+        "global_pct": 0.9,
+        "overrepresentation": 1.89,
+        "mean_s2": 4.104
+      },
+      "death_loss": {
+        "count": 15,
+        "era_pct": 2.4,
+        "global_pct": 1.7,
+        "overrepresentation": 1.36,
+        "mean_s2": -0.122
+      },
+      "urban_industrial": {
+        "count": 13,
+        "era_pct": 2.0,
+        "global_pct": 1.5,
+        "overrepresentation": 1.36,
+        "mean_s2": -0.359
+      },
+      "sound_music": {
+        "count": 10,
+        "era_pct": 1.6,
+        "global_pct": 1.2,
+        "overrepresentation": 1.32,
+        "mean_s2": 0.069
+      },
+      "time_memory": {
+        "count": 27,
+        "era_pct": 4.2,
+        "global_pct": 3.3,
+        "overrepresentation": 1.3,
+        "mean_s2": 1.77
+      },
+      "nature": {
+        "count": 35,
+        "era_pct": 5.5,
+        "global_pct": 4.7,
+        "overrepresentation": 1.17,
+        "mean_s2": 0.597
+      },
+      "spiritual_transcendent": {
+        "count": 6,
+        "era_pct": 0.9,
+        "global_pct": 0.8,
+        "overrepresentation": 1.11,
+        "mean_s2": -0.824
+      },
+      "body": {
+        "count": 19,
+        "era_pct": 3.0,
+        "global_pct": 2.9,
+        "overrepresentation": 1.04,
+        "mean_s2": -1.513
+      },
+      "unclassified": {
+        "count": 488,
+        "era_pct": 76.6,
+        "global_pct": 80.2,
+        "overrepresentation": 0.96,
+        "mean_s2": 2.012
+      },
+      "color_light": {
+        "count": 11,
+        "era_pct": 1.7,
+        "global_pct": 1.8,
+        "overrepresentation": 0.95,
+        "mean_s2": -0.371
+      },
+      "mind_thought": {
+        "count": 2,
+        "era_pct": 0.3,
+        "global_pct": 1.0,
+        "overrepresentation": 0.31,
+        "mean_s2": 1.86
+      }
+    },
+    "villanelle": {
+      "love_desire": {
+        "count": 2,
+        "era_pct": 2.5,
+        "global_pct": 0.9,
+        "overrepresentation": 2.73,
+        "mean_s2": 2.13
+      },
+      "death_loss": {
+        "count": 3,
+        "era_pct": 3.8,
+        "global_pct": 1.7,
+        "overrepresentation": 2.17,
+        "mean_s2": 4.128
+      },
+      "time_memory": {
+        "count": 5,
+        "era_pct": 6.2,
+        "global_pct": 3.3,
+        "overrepresentation": 1.92,
+        "mean_s2": 1.263
+      },
+      "mind_thought": {
+        "count": 1,
+        "era_pct": 1.2,
+        "global_pct": 1.0,
+        "overrepresentation": 1.22,
+        "mean_s2": 3.385
+      },
+      "unclassified": {
+        "count": 64,
+        "era_pct": 80.0,
+        "global_pct": 80.2,
+        "overrepresentation": 1.0,
+        "mean_s2": 3.216
+      },
+      "urban_industrial": {
+        "count": 1,
+        "era_pct": 1.2,
+        "global_pct": 1.5,
+        "overrepresentation": 0.83,
+        "mean_s2": 0.469
+      },
+      "nature": {
+        "count": 3,
+        "era_pct": 3.8,
+        "global_pct": 4.7,
+        "overrepresentation": 0.8,
+        "mean_s2": 0.076
+      },
+      "color_light": {
+        "count": 1,
+        "era_pct": 1.2,
+        "global_pct": 1.8,
+        "overrepresentation": 0.69,
+        "mean_s2": 4.509
+      }
+    },
+    "pantoum": {
+      "urban_industrial": {
+        "count": 2,
+        "era_pct": 3.8,
+        "global_pct": 1.5,
+        "overrepresentation": 2.56,
+        "mean_s2": -1.57
+      },
+      "love_desire": {
+        "count": 1,
+        "era_pct": 1.9,
+        "global_pct": 0.9,
+        "overrepresentation": 2.1,
+        "mean_s2": 0.828
+      },
+      "time_memory": {
+        "count": 2,
+        "era_pct": 3.8,
+        "global_pct": 3.3,
+        "overrepresentation": 1.18,
+        "mean_s2": 1.947
+      },
+      "death_loss": {
+        "count": 1,
+        "era_pct": 1.9,
+        "global_pct": 1.7,
+        "overrepresentation": 1.11,
+        "mean_s2": -3.564
+      },
+      "unclassified": {
+        "count": 45,
+        "era_pct": 86.5,
+        "global_pct": 80.2,
+        "overrepresentation": 1.08,
+        "mean_s2": 2.185
+      },
+      "color_light": {
+        "count": 1,
+        "era_pct": 1.9,
+        "global_pct": 1.8,
+        "overrepresentation": 1.06,
+        "mean_s2": 4.714
+      }
+    },
+    "triolet": {
+      "death_loss": {
+        "count": 3,
+        "era_pct": 6.8,
+        "global_pct": 1.7,
+        "overrepresentation": 3.94,
+        "mean_s2": -1.23
+      },
+      "time_memory": {
+        "count": 4,
+        "era_pct": 9.1,
+        "global_pct": 3.3,
+        "overrepresentation": 2.8,
+        "mean_s2": 1.045
+      },
+      "unclassified": {
+        "count": 37,
+        "era_pct": 84.1,
+        "global_pct": 80.2,
+        "overrepresentation": 1.05,
+        "mean_s2": 2.577
+      }
+    },
+    "rondeau": {
+      "spiritual_transcendent": {
+        "count": 1,
+        "era_pct": 2.3,
+        "global_pct": 0.8,
+        "overrepresentation": 2.68,
+        "mean_s2": 5.662
+      },
+      "death_loss": {
+        "count": 2,
+        "era_pct": 4.5,
+        "global_pct": 1.7,
+        "overrepresentation": 2.63,
+        "mean_s2": 0.592
+      },
+      "love_desire": {
+        "count": 1,
+        "era_pct": 2.3,
+        "global_pct": 0.9,
+        "overrepresentation": 2.48,
+        "mean_s2": -1.207
+      },
+      "sound_music": {
+        "count": 1,
+        "era_pct": 2.3,
+        "global_pct": 1.2,
+        "overrepresentation": 1.91,
+        "mean_s2": -2.241
+      },
+      "time_memory": {
+        "count": 2,
+        "era_pct": 4.5,
+        "global_pct": 3.3,
+        "overrepresentation": 1.4,
+        "mean_s2": 0.365
+      },
+      "color_light": {
+        "count": 1,
+        "era_pct": 2.3,
+        "global_pct": 1.8,
+        "overrepresentation": 1.25,
+        "mean_s2": 12.287
+      },
+      "nature": {
+        "count": 2,
+        "era_pct": 4.5,
+        "global_pct": 4.7,
+        "overrepresentation": 0.97,
+        "mean_s2": 4.57
+      },
+      "unclassified": {
+        "count": 33,
+        "era_pct": 75.0,
+        "global_pct": 80.2,
+        "overrepresentation": 0.94,
+        "mean_s2": 2.291
+      },
+      "body": {
+        "count": 1,
+        "era_pct": 2.3,
+        "global_pct": 2.9,
+        "overrepresentation": 0.79,
+        "mean_s2": -0.456
+      }
+    },
+    "nonsense": {
+      "body": {
+        "count": 7,
+        "era_pct": 5.7,
+        "global_pct": 2.9,
+        "overrepresentation": 2.01,
+        "mean_s2": -0.614
+      },
+      "unclassified": {
+        "count": 104,
+        "era_pct": 85.2,
+        "global_pct": 80.2,
+        "overrepresentation": 1.06,
+        "mean_s2": 1.668
+      },
+      "time_memory": {
+        "count": 4,
+        "era_pct": 3.3,
+        "global_pct": 3.3,
+        "overrepresentation": 1.01,
+        "mean_s2": 4.592
+      },
+      "nature": {
+        "count": 5,
+        "era_pct": 4.1,
+        "global_pct": 4.7,
+        "overrepresentation": 0.87,
+        "mean_s2": 2.014
+      },
+      "death_loss": {
+        "count": 1,
+        "era_pct": 0.8,
+        "global_pct": 1.7,
+        "overrepresentation": 0.47,
+        "mean_s2": 1.355
+      },
+      "color_light": {
+        "count": 1,
+        "era_pct": 0.8,
+        "global_pct": 1.8,
+        "overrepresentation": 0.45,
+        "mean_s2": -2.232
+      }
+    },
+    "procedural": {
+      "time_memory": {
+        "count": 12,
+        "era_pct": 5.1,
+        "global_pct": 3.3,
+        "overrepresentation": 1.57,
+        "mean_s2": 3.135
+      },
+      "urban_industrial": {
+        "count": 5,
+        "era_pct": 2.1,
+        "global_pct": 1.5,
+        "overrepresentation": 1.41,
+        "mean_s2": 0.312
+      },
+      "mind_thought": {
+        "count": 3,
+        "era_pct": 1.3,
+        "global_pct": 1.0,
+        "overrepresentation": 1.25,
+        "mean_s2": -2.106
+      },
+      "sound_music": {
+        "count": 3,
+        "era_pct": 1.3,
+        "global_pct": 1.2,
+        "overrepresentation": 1.07,
+        "mean_s2": -0.817
+      },
+      "unclassified": {
+        "count": 191,
+        "era_pct": 81.3,
+        "global_pct": 80.2,
+        "overrepresentation": 1.01,
+        "mean_s2": 1.692
+      },
+      "death_loss": {
+        "count": 4,
+        "era_pct": 1.7,
+        "global_pct": 1.7,
+        "overrepresentation": 0.98,
+        "mean_s2": 2.728
+      },
+      "color_light": {
+        "count": 4,
+        "era_pct": 1.7,
+        "global_pct": 1.8,
+        "overrepresentation": 0.94,
+        "mean_s2": 0.994
+      },
+      "nature": {
+        "count": 9,
+        "era_pct": 3.8,
+        "global_pct": 4.7,
+        "overrepresentation": 0.81,
+        "mean_s2": 0.526
+      },
+      "body": {
+        "count": 4,
+        "era_pct": 1.7,
+        "global_pct": 2.9,
+        "overrepresentation": 0.6,
+        "mean_s2": -1.299
+      }
+    },
+    "objectivist": {
+      "nature": {
+        "count": 23,
+        "era_pct": 9.7,
+        "global_pct": 4.7,
+        "overrepresentation": 2.05,
+        "mean_s2": 1.974
+      },
+      "mind_thought": {
+        "count": 4,
+        "era_pct": 1.7,
+        "global_pct": 1.0,
+        "overrepresentation": 1.64,
+        "mean_s2": 0.463
+      },
+      "sound_music": {
+        "count": 4,
+        "era_pct": 1.7,
+        "global_pct": 1.2,
+        "overrepresentation": 1.41,
+        "mean_s2": 3.612
+      },
+      "body": {
+        "count": 9,
+        "era_pct": 3.8,
+        "global_pct": 2.9,
+        "overrepresentation": 1.32,
+        "mean_s2": -0.182
+      },
+      "spiritual_transcendent": {
+        "count": 2,
+        "era_pct": 0.8,
+        "global_pct": 0.8,
+        "overrepresentation": 0.99,
+        "mean_s2": 2.418
+      },
+      "unclassified": {
+        "count": 184,
+        "era_pct": 77.3,
+        "global_pct": 80.2,
+        "overrepresentation": 0.96,
+        "mean_s2": 3.233
+      },
+      "time_memory": {
+        "count": 7,
+        "era_pct": 2.9,
+        "global_pct": 3.3,
+        "overrepresentation": 0.9,
+        "mean_s2": 8.576
+      },
+      "urban_industrial": {
+        "count": 3,
+        "era_pct": 1.3,
+        "global_pct": 1.5,
+        "overrepresentation": 0.84,
+        "mean_s2": 0.246
+      },
+      "love_desire": {
+        "count": 1,
+        "era_pct": 0.4,
+        "global_pct": 0.9,
+        "overrepresentation": 0.46,
+        "mean_s2": 25.465
+      },
+      "death_loss": {
+        "count": 1,
+        "era_pct": 0.4,
+        "global_pct": 1.7,
+        "overrepresentation": 0.24,
+        "mean_s2": 11.16
+      }
+    },
+    "mystical": {
+      "spiritual_transcendent": {
+        "count": 4,
+        "era_pct": 3.0,
+        "global_pct": 0.8,
+        "overrepresentation": 3.52,
+        "mean_s2": 4.102
+      },
+      "sound_music": {
+        "count": 5,
+        "era_pct": 3.7,
+        "global_pct": 1.2,
+        "overrepresentation": 3.14,
+        "mean_s2": 1.836
+      },
+      "love_desire": {
+        "count": 2,
+        "era_pct": 1.5,
+        "global_pct": 0.9,
+        "overrepresentation": 1.63,
+        "mean_s2": 2.072
+      },
+      "mind_thought": {
+        "count": 2,
+        "era_pct": 1.5,
+        "global_pct": 1.0,
+        "overrepresentation": 1.46,
+        "mean_s2": 0.39
+      },
+      "time_memory": {
+        "count": 6,
+        "era_pct": 4.5,
+        "global_pct": 3.3,
+        "overrepresentation": 1.38,
+        "mean_s2": 0.114
+      },
+      "death_loss": {
+        "count": 3,
+        "era_pct": 2.2,
+        "global_pct": 1.7,
+        "overrepresentation": 1.29,
+        "mean_s2": 0.221
+      },
+      "color_light": {
+        "count": 3,
+        "era_pct": 2.2,
+        "global_pct": 1.8,
+        "overrepresentation": 1.23,
+        "mean_s2": 0.793
+      },
+      "body": {
+        "count": 4,
+        "era_pct": 3.0,
+        "global_pct": 2.9,
+        "overrepresentation": 1.04,
+        "mean_s2": 2.596
+      },
+      "unclassified": {
+        "count": 102,
+        "era_pct": 76.1,
+        "global_pct": 80.2,
+        "overrepresentation": 0.95,
+        "mean_s2": 1.797
+      },
+      "urban_industrial": {
+        "count": 1,
+        "era_pct": 0.7,
+        "global_pct": 1.5,
+        "overrepresentation": 0.5,
+        "mean_s2": -1.22
+      },
+      "nature": {
+        "count": 2,
+        "era_pct": 1.5,
+        "global_pct": 4.7,
+        "overrepresentation": 0.32,
+        "mean_s2": -1.619
+      }
+    },
+    "plague_poetry": {
+      "spiritual_transcendent": {
+        "count": 5,
+        "era_pct": 1.6,
+        "global_pct": 0.8,
+        "overrepresentation": 1.84,
+        "mean_s2": -0.208
+      },
+      "death_loss": {
+        "count": 9,
+        "era_pct": 2.8,
+        "global_pct": 1.7,
+        "overrepresentation": 1.63,
+        "mean_s2": 0.447
+      },
+      "sound_music": {
+        "count": 5,
+        "era_pct": 1.6,
+        "global_pct": 1.2,
+        "overrepresentation": 1.32,
+        "mean_s2": -0.625
+      },
+      "unclassified": {
+        "count": 277,
+        "era_pct": 86.6,
+        "global_pct": 80.2,
+        "overrepresentation": 1.08,
+        "mean_s2": 2.613
+      },
+      "urban_industrial": {
+        "count": 3,
+        "era_pct": 0.9,
+        "global_pct": 1.5,
+        "overrepresentation": 0.62,
+        "mean_s2": -0.657
+      },
+      "body": {
+        "count": 5,
+        "era_pct": 1.6,
+        "global_pct": 2.9,
+        "overrepresentation": 0.55,
+        "mean_s2": -0.178
+      },
+      "color_light": {
+        "count": 3,
+        "era_pct": 0.9,
+        "global_pct": 1.8,
+        "overrepresentation": 0.52,
+        "mean_s2": 15.054
+      },
+      "time_memory": {
+        "count": 5,
+        "era_pct": 1.6,
+        "global_pct": 3.3,
+        "overrepresentation": 0.48,
+        "mean_s2": 1.932
+      },
+      "nature": {
+        "count": 6,
+        "era_pct": 1.9,
+        "global_pct": 4.7,
+        "overrepresentation": 0.4,
+        "mean_s2": -2.892
+      },
+      "love_desire": {
+        "count": 1,
+        "era_pct": 0.3,
+        "global_pct": 0.9,
+        "overrepresentation": 0.34,
+        "mean_s2": 0.49
+      },
+      "mind_thought": {
+        "count": 1,
+        "era_pct": 0.3,
+        "global_pct": 1.0,
+        "overrepresentation": 0.3,
+        "mean_s2": -0.171
+      }
+    },
+    "riddle_poetry": {
+      "sound_music": {
+        "count": 8,
+        "era_pct": 3.9,
+        "global_pct": 1.2,
+        "overrepresentation": 3.29,
+        "mean_s2": 1.966
+      },
+      "nature": {
+        "count": 24,
+        "era_pct": 11.7,
+        "global_pct": 4.7,
+        "overrepresentation": 2.49,
+        "mean_s2": -0.578
+      },
+      "mind_thought": {
+        "count": 5,
+        "era_pct": 2.4,
+        "global_pct": 1.0,
+        "overrepresentation": 2.38,
+        "mean_s2": 2.891
+      },
+      "spiritual_transcendent": {
+        "count": 2,
+        "era_pct": 1.0,
+        "global_pct": 0.8,
+        "overrepresentation": 1.15,
+        "mean_s2": 3.354
+      },
+      "death_loss": {
+        "count": 4,
+        "era_pct": 2.0,
+        "global_pct": 1.7,
+        "overrepresentation": 1.13,
+        "mean_s2": 1.191
+      },
+      "unclassified": {
+        "count": 149,
+        "era_pct": 72.7,
+        "global_pct": 80.2,
+        "overrepresentation": 0.91,
+        "mean_s2": 2.065
+      },
+      "color_light": {
+        "count": 3,
+        "era_pct": 1.5,
+        "global_pct": 1.8,
+        "overrepresentation": 0.8,
+        "mean_s2": -2.247
+      },
+      "body": {
+        "count": 4,
+        "era_pct": 2.0,
+        "global_pct": 2.9,
+        "overrepresentation": 0.68,
+        "mean_s2": 1.6
+      },
+      "urban_industrial": {
+        "count": 2,
+        "era_pct": 1.0,
+        "global_pct": 1.5,
+        "overrepresentation": 0.65,
+        "mean_s2": 0.451
+      },
+      "love_desire": {
+        "count": 1,
+        "era_pct": 0.5,
+        "global_pct": 0.9,
+        "overrepresentation": 0.53,
+        "mean_s2": -1.59
+      },
+      "time_memory": {
+        "count": 3,
+        "era_pct": 1.5,
+        "global_pct": 3.3,
+        "overrepresentation": 0.45,
+        "mean_s2": 4.791
+      }
+    }
+  },
+  "field_examples": {
+    "unclassified": [
+      {
+        "token": "fun",
+        "s2": 18.9,
+        "title": "I felt a Funeral, in my Brain",
+        "era": "19th_century"
+      },
+      {
+        "token": "let",
+        "s2": 11.43,
+        "title": "Ode to a Nightingale (stanza 1)",
+        "era": "romantic"
+      },
+      {
+        "token": "lonely",
+        "s2": 11.37,
+        "title": "I Wandered Lonely as a Cloud",
+        "era": "romantic"
+      },
+      {
+        "token": "val",
+        "s2": 10.7,
+        "title": "I Wandered Lonely as a Cloud",
+        "era": "romantic"
+      },
+      {
+        "token": "civ",
+        "s2": 8.67,
+        "title": "Because I could not stop for Death",
+        "era": "19th_century"
+      },
+      {
+        "token": "brain",
+        "s2": 7.92,
+        "title": "I felt a Funeral, in my Brain",
+        "era": "19th_century"
+      },
+      {
+        "token": "kindly",
+        "s2": 7.58,
+        "title": "Because I could not stop for Death",
+        "era": "19th_century"
+      },
+      {
+        "token": "number",
+        "s2": 7.0,
+        "title": "Ode to a Nightingale (stanza 1)",
+        "era": "romantic"
+      },
+      {
+        "token": "wandered",
+        "s2": 6.11,
+        "title": "I Wandered Lonely as a Cloud",
+        "era": "romantic"
+      },
+      {
+        "token": "dry",
+        "s2": 5.63,
+        "title": "Ode to a Nightingale (stanza 1)",
+        "era": "romantic"
+      }
+    ],
+    "nature": [
+      {
+        "token": "water",
+        "s2": 31.17,
+        "title": "The Red Wheelbarrow",
+        "era": "modernist"
+      },
+      {
+        "token": "stones",
+        "s2": 11.98,
+        "title": "Walking Around",
+        "era": "surrealist"
+      },
+      {
+        "token": "gardens",
+        "s2": 8.99,
+        "title": "Walking Around",
+        "era": "surrealist"
+      },
+      {
+        "token": "air",
+        "s2": 8.14,
+        "title": "Anecdote of the Jar",
+        "era": "modernist"
+      },
+      {
+        "token": "cloud",
+        "s2": 8.1,
+        "title": "I Wandered Lonely as a Cloud",
+        "era": "romantic"
+      },
+      {
+        "token": "dawn",
+        "s2": 8.07,
+        "title": "The Negro Speaks of Rivers",
+        "era": "harlem_renaissance"
+      },
+      {
+        "token": "water",
+        "s2": 6.31,
+        "title": "Sunday Morning (stanza 1)",
+        "era": "modernist"
+      },
+      {
+        "token": "field",
+        "s2": 5.92,
+        "title": "Driving Toward the Lac Qui Parle River",
+        "era": "deep_image"
+      },
+      {
+        "token": "thunder",
+        "s2": 5.85,
+        "title": "Soonest Mended",
+        "era": "new_york_school"
+      },
+      {
+        "token": "autumn",
+        "s2": 5.84,
+        "title": "Black Stone Lying on a White Stone",
+        "era": "surrealist"
+      }
+    ],
+    "mind_thought": [
+      {
+        "token": "absurdity",
+        "s2": 13.85,
+        "title": "Constantly Risking Absurdity",
+        "era": "beat"
+      },
+      {
+        "token": "self",
+        "s2": 12.78,
+        "title": "A Supermarket in California",
+        "era": "beat"
+      },
+      {
+        "token": "dream",
+        "s2": 9.41,
+        "title": "Somnambule Ballad",
+        "era": "surrealist"
+      },
+      {
+        "token": "sense",
+        "s2": 8.95,
+        "title": "I felt a Funeral, in my Brain",
+        "era": "19th_century"
+      },
+      {
+        "token": "being",
+        "s2": 8.5,
+        "title": "God's Grandeur",
+        "era": "victorian"
+      },
+      {
+        "token": "secret",
+        "s2": 8.21,
+        "title": "Rivers and Mountains",
+        "era": "new_york_school"
+      },
+      {
+        "token": "feeling",
+        "s2": 7.59,
+        "title": "A Wave (opening)",
+        "era": "new_york_school"
+      },
+      {
+        "token": "dreams",
+        "s2": 7.37,
+        "title": "The Raven (opening stanzas)",
+        "era": "19th_century"
+      },
+      {
+        "token": "nightmare",
+        "s2": 6.83,
+        "title": "The Second Coming",
+        "era": "modernist"
+      },
+      {
+        "token": "thought",
+        "s2": 5.46,
+        "title": "Annabel Lee (opening stanzas)",
+        "era": "fixed_form"
+      }
+    ],
+    "urban_industrial": [
+      {
+        "token": "store",
+        "s2": 14.44,
+        "title": "The Collar (opening)",
+        "era": "metaphysical"
+      },
+      {
+        "token": "factory",
+        "s2": 12.4,
+        "title": "Der Gott der Stadt (The God of the City, trans.)",
+        "era": "german_expressionist"
+      },
+      {
+        "token": "door",
+        "s2": 12.33,
+        "title": "One Art",
+        "era": "mid_century"
+      },
+      {
+        "token": "road",
+        "s2": 11.12,
+        "title": "Black Stone Lying on a White Stone",
+        "era": "surrealist"
+      },
+      {
+        "token": "building",
+        "s2": 10.44,
+        "title": "Wet Casements",
+        "era": "new_york_school"
+      },
+      {
+        "token": "town",
+        "s2": 10.22,
+        "title": "anyone lived in a pretty how town",
+        "era": "modernist"
+      },
+      {
+        "token": "cement",
+        "s2": 8.16,
+        "title": "In Goya's greatest scenes",
+        "era": "beat"
+      },
+      {
+        "token": "house",
+        "s2": 7.23,
+        "title": "Three Haiku (Issa, translated)",
+        "era": "haiku"
+      },
+      {
+        "token": "steel",
+        "s2": 6.49,
+        "title": "The Convergence of the Twain (excerpt)",
+        "era": "victorian"
+      },
+      {
+        "token": "buildings",
+        "s2": 6.4,
+        "title": "The Painter",
+        "era": "new_york_school"
+      }
+    ],
+    "color_light": [
+      {
+        "token": "dark",
+        "s2": 35.14,
+        "title": "The Raven (opening stanzas)",
+        "era": "19th_century"
+      },
+      {
+        "token": "bright",
+        "s2": 12.14,
+        "title": "Lady Lazarus (opening)",
+        "era": "confessional"
+      },
+      {
+        "token": "black",
+        "s2": 11.55,
+        "title": "The Road Not Taken",
+        "era": "modernist"
+      },
+      {
+        "token": "dark",
+        "s2": 8.4,
+        "title": "Aubade (opening)",
+        "era": "contemporary"
+      },
+      {
+        "token": "silver",
+        "s2": 7.56,
+        "title": "The Sleeper in the Valley",
+        "era": "surrealist"
+      },
+      {
+        "token": "dark",
+        "s2": 7.45,
+        "title": "The Jewel",
+        "era": "prose_poetry"
+      },
+      {
+        "token": "gold",
+        "s2": 7.36,
+        "title": "Verkl\u00e4rter Herbst",
+        "era": "german_expressionist"
+      },
+      {
+        "token": "gold",
+        "s2": 6.82,
+        "title": "The Stranger (prose poem, translated)",
+        "era": "prose_poetry"
+      },
+      {
+        "token": "gold",
+        "s2": 6.7,
+        "title": "Grodek",
+        "era": "german_expressionist"
+      },
+      {
+        "token": "scarlet",
+        "s2": 6.42,
+        "title": "Barbara Allen",
+        "era": "ballad"
+      }
+    ],
+    "death_loss": [
+      {
+        "token": "die",
+        "s2": 36.38,
+        "title": "We Real Cool",
+        "era": "mid_century"
+      },
+      {
+        "token": "ashes",
+        "s2": 18.51,
+        "title": "The Wife of Usher's Well",
+        "era": "ballad"
+      },
+      {
+        "token": "death",
+        "s2": 12.86,
+        "title": "Because I could not stop for Death",
+        "era": "19th_century"
+      },
+      {
+        "token": "grave",
+        "s2": 11.78,
+        "title": "Digging",
+        "era": "contemporary"
+      },
+      {
+        "token": "silence",
+        "s2": 10.01,
+        "title": "The Painter",
+        "era": "new_york_school"
+      },
+      {
+        "token": "spirit",
+        "s2": 10.01,
+        "title": "The Second Coming",
+        "era": "modernist"
+      },
+      {
+        "token": "silence",
+        "s2": 7.8,
+        "title": "Three Haiku (Basho, translated)",
+        "era": "haiku"
+      },
+      {
+        "token": "silence",
+        "s2": 7.75,
+        "title": "Old Pond (Bash\u014d, translated)",
+        "era": "haiku"
+      },
+      {
+        "token": "dust",
+        "s2": 6.6,
+        "title": "Love (III)",
+        "era": "metaphysical"
+      },
+      {
+        "token": "death",
+        "s2": 6.56,
+        "title": "Sonnet 18 (Shall I compare thee)",
+        "era": "victorian"
+      }
+    ],
+    "sound_music": [
+      {
+        "token": "silence",
+        "s2": 10.01,
+        "title": "The Painter",
+        "era": "new_york_school"
+      },
+      {
+        "token": "sound",
+        "s2": 9.38,
+        "title": "Aubade (opening)",
+        "era": "contemporary"
+      },
+      {
+        "token": "sing",
+        "s2": 8.73,
+        "title": "To a Skylark (opening stanzas)",
+        "era": "romantic"
+      },
+      {
+        "token": "silence",
+        "s2": 7.8,
+        "title": "Three Haiku (Basho, translated)",
+        "era": "haiku"
+      },
+      {
+        "token": "silence",
+        "s2": 7.75,
+        "title": "Old Pond (Bash\u014d, translated)",
+        "era": "haiku"
+      },
+      {
+        "token": "echo",
+        "s2": 7.75,
+        "title": "The Ballad of Dead Ladies (after Villon)",
+        "era": "fixed_form"
+      },
+      {
+        "token": "musical",
+        "s2": 7.48,
+        "title": "Villanelle (A dainty thing's the Villanelle)",
+        "era": "fixed_form"
+      },
+      {
+        "token": "thunder",
+        "s2": 5.85,
+        "title": "Soonest Mended",
+        "era": "new_york_school"
+      },
+      {
+        "token": "singing",
+        "s2": 5.81,
+        "title": "To a Skylark (opening stanzas)",
+        "era": "romantic"
+      },
+      {
+        "token": "beat",
+        "s2": 5.7,
+        "title": "Black Stone Lying on a White Stone",
+        "era": "surrealist"
+      }
+    ],
+    "time_memory": [
+      {
+        "token": "times",
+        "s2": 27.33,
+        "title": "The Windhover",
+        "era": "victorian"
+      },
+      {
+        "token": "always",
+        "s2": 25.91,
+        "title": "Departure",
+        "era": "surrealist"
+      },
+      {
+        "token": "remember",
+        "s2": 23.54,
+        "title": "The Hollow Men (opening)",
+        "era": "modernist"
+      },
+      {
+        "token": "while",
+        "s2": 20.67,
+        "title": "A Red, Red Rose",
+        "era": "romantic"
+      },
+      {
+        "token": "ancient",
+        "s2": 14.31,
+        "title": "The Negro Speaks of Rivers",
+        "era": "harlem_renaissance"
+      },
+      {
+        "token": "after",
+        "s2": 9.37,
+        "title": "Poetry (opening)",
+        "era": "modernist"
+      },
+      {
+        "token": "days",
+        "s2": 9.23,
+        "title": "Why I Am Not a Painter",
+        "era": "new_york_school"
+      },
+      {
+        "token": "always",
+        "s2": 8.18,
+        "title": "Aubade (opening)",
+        "era": "contemporary"
+      },
+      {
+        "token": "never",
+        "s2": 6.35,
+        "title": "Black Stone Lying on a White Stone",
+        "era": "surrealist"
+      },
+      {
+        "token": "day",
+        "s2": 5.84,
+        "title": "The Day Lady Died",
+        "era": "new_york_school"
+      }
+    ],
+    "spiritual_transcendent": [
+      {
+        "token": "almighty",
+        "s2": 13.58,
+        "title": "Caedmon's Hymn (modern prose translation)",
+        "era": "old_english"
+      },
+      {
+        "token": "spiritual",
+        "s2": 12.7,
+        "title": "S+7: Genesis (N+7 variant)",
+        "era": "oulipo"
+      },
+      {
+        "token": "mercy",
+        "s2": 12.26,
+        "title": "On Being Brought from Africa to America",
+        "era": "18th_century"
+      },
+      {
+        "token": "angel",
+        "s2": 12.13,
+        "title": "Howl (opening)",
+        "era": "beat"
+      },
+      {
+        "token": "divine",
+        "s2": 10.76,
+        "title": "Song: To Celia",
+        "era": "early_modern"
+      },
+      {
+        "token": "spirit",
+        "s2": 10.01,
+        "title": "The Second Coming",
+        "era": "modernist"
+      },
+      {
+        "token": "god",
+        "s2": 8.86,
+        "title": "The Stranger (prose poem, translated)",
+        "era": "prose_poetry"
+      },
+      {
+        "token": "goddess",
+        "s2": 8.68,
+        "title": "The Rape of the Lock (Canto I, opening)",
+        "era": "parody"
+      },
+      {
+        "token": "eternal",
+        "s2": 8.48,
+        "title": "Caedmon's Hymn (modern prose translation)",
+        "era": "old_english"
+      },
+      {
+        "token": "goddess",
+        "s2": 7.37,
+        "title": "The Stranger (prose poem, translated)",
+        "era": "prose_poetry"
+      }
+    ],
+    "body": [
+      {
+        "token": "arm",
+        "s2": 14.34,
+        "title": "Black Stone Lying on a White Stone",
+        "era": "surrealist"
+      },
+      {
+        "token": "hip",
+        "s2": 8.18,
+        "title": "Howl (opening)",
+        "era": "beat"
+      },
+      {
+        "token": "eyes",
+        "s2": 7.19,
+        "title": "O Captain! My Captain! (stanza 1)",
+        "era": "19th_century"
+      },
+      {
+        "token": "breathing",
+        "s2": 7.08,
+        "title": "I Have Dreamed of You So Much",
+        "era": "surrealist"
+      },
+      {
+        "token": "mouth",
+        "s2": 6.71,
+        "title": "The Sleeper in the Valley",
+        "era": "surrealist"
+      },
+      {
+        "token": "mouth",
+        "s2": 6.29,
+        "title": "Neutral Tones",
+        "era": "victorian"
+      },
+      {
+        "token": "body",
+        "s2": 5.6,
+        "title": "The Second Coming",
+        "era": "modernist"
+      },
+      {
+        "token": "foot",
+        "s2": 5.49,
+        "title": "God's Grandeur",
+        "era": "victorian"
+      },
+      {
+        "token": "knee",
+        "s2": 5.16,
+        "title": "Digging",
+        "era": "contemporary"
+      },
+      {
+        "token": "head",
+        "s2": 4.84,
+        "title": "Self-Portrait in a Convex Mirror (opening)",
+        "era": "new_york_school"
+      }
+    ],
+    "love_desire": [
+      {
+        "token": "love",
+        "s2": 10.39,
+        "title": "Oh Shenandoah",
+        "era": "song_lyrics"
+      },
+      {
+        "token": "dear",
+        "s2": 9.54,
+        "title": "Barbara Allen",
+        "era": "ballad"
+      },
+      {
+        "token": "sweet",
+        "s2": 9.49,
+        "title": "Fragment 31 (translated)",
+        "era": "ancient"
+      },
+      {
+        "token": "desire",
+        "s2": 8.74,
+        "title": "Marriage",
+        "era": "beat"
+      },
+      {
+        "token": "gentle",
+        "s2": 7.64,
+        "title": "They Flee from Me",
+        "era": "early_modern"
+      },
+      {
+        "token": "warm",
+        "s2": 7.12,
+        "title": "To Autumn (stanza 1)",
+        "era": "romantic"
+      },
+      {
+        "token": "hold",
+        "s2": 6.39,
+        "title": "On First Looking into Chapman's Homer",
+        "era": "romantic"
+      },
+      {
+        "token": "fond",
+        "s2": 6.15,
+        "title": "On His Blindness",
+        "era": "victorian"
+      },
+      {
+        "token": "dear",
+        "s2": 6.1,
+        "title": "The Wanderer (excerpt, modern translation)",
+        "era": "old_english"
+      },
+      {
+        "token": "beloved",
+        "s2": 5.96,
+        "title": "Song of Solomon 2:1-7 (KJV)",
+        "era": "biblical"
+      }
+    ]
+  },
+  "total_hapaxes_analyzed": 20879
+}
