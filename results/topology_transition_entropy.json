@@ -1,0 +1,3870 @@
+{
+  "poems_analyzed": 478,
+  "poets_with_data": 165,
+  "global_cond_entropy": 1.4797,
+  "entropy_mean": 1.2877,
+  "entropy_std": 0.2531,
+  "entropy_ambush_corr": 0.5608,
+  "max_possible_entropy": 2.0,
+  "poet_results": [
+    {
+      "author": "William Dunbar",
+      "era": "plague_poetry",
+      "total_events": 61,
+      "cond_entropy": 0.5232,
+      "ambush_pct": 1.64,
+      "fog_pct": 91.8,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": null,
+        "semantic_fog": 0.57,
+        "mixed": null
+      },
+      "stationary": {
+        "ambush": 0.0164,
+        "binary_fork": 0.0328,
+        "semantic_fog": 0.918,
+        "mixed": 0.0328
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Ernest Dowson",
+      "era": "villanelle",
+      "total_events": 28,
+      "cond_entropy": 0.5815,
+      "ambush_pct": 10.71,
+      "fog_pct": 85.71,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": null,
+        "semantic_fog": 0.6784,
+        "mixed": null
+      },
+      "stationary": {
+        "ambush": 0.0833,
+        "binary_fork": 0.0,
+        "semantic_fog": 0.6389,
+        "mixed": 0.0278
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Henry Vaughan",
+      "era": "metaphysical",
+      "total_events": 30,
+      "cond_entropy": 0.645,
+      "ambush_pct": 0.0,
+      "fog_pct": 86.67,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": null,
+        "semantic_fog": 0.7442,
+        "mixed": null
+      },
+      "stationary": {
+        "ambush": 0.0,
+        "binary_fork": 0.075,
+        "semantic_fog": 0.65,
+        "mixed": 0.025
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Phillis Wheatley",
+      "era": "18th_century",
+      "total_events": 28,
+      "cond_entropy": 0.6799,
+      "ambush_pct": 3.57,
+      "fog_pct": 85.71,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": null,
+        "semantic_fog": 0.6784,
+        "mixed": null
+      },
+      "stationary": {
+        "ambush": 0.0278,
+        "binary_fork": 0.0833,
+        "semantic_fog": 0.6389,
+        "mixed": 0.0
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Anonymous (trans. Francis B. Gummere)",
+      "era": "ancient",
+      "total_events": 38,
+      "cond_entropy": 0.723,
+      "ambush_pct": 2.63,
+      "fog_pct": 84.21,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": null,
+        "semantic_fog": 0.8585,
+        "mixed": null
+      },
+      "stationary": {
+        "ambush": 0.027,
+        "binary_fork": 0.0541,
+        "semantic_fog": 0.8378,
+        "mixed": 0.0811
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Walter Raleigh",
+      "era": "plague_poetry",
+      "total_events": 31,
+      "cond_entropy": 0.7456,
+      "ambush_pct": 0.0,
+      "fog_pct": 83.87,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": null,
+        "semantic_fog": 0.7641,
+        "mixed": null
+      },
+      "stationary": {
+        "ambush": 0.0,
+        "binary_fork": 0.025,
+        "semantic_fog": 0.625,
+        "mixed": 0.1
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Jal\u0101l ad-D\u012bn R\u016bm\u012b",
+      "era": "mystical",
+      "total_events": 39,
+      "cond_entropy": 0.7802,
+      "ambush_pct": 0.0,
+      "fog_pct": 79.49,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": null,
+        "semantic_fog": 0.9816,
+        "mixed": 0.0
+      },
+      "stationary": {
+        "ambush": 0.0,
+        "binary_fork": 0.0197,
+        "semantic_fog": 0.5921,
+        "mixed": 0.1382
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "A.E. Housman",
+      "era": "elegy",
+      "total_events": 28,
+      "cond_entropy": 0.795,
+      "ambush_pct": 3.57,
+      "fog_pct": 85.71,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": null,
+        "semantic_fog": 0.9274,
+        "mixed": null
+      },
+      "stationary": {
+        "ambush": 0.037,
+        "binary_fork": 0.0741,
+        "semantic_fog": 0.8519,
+        "mixed": 0.037
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Giacomo Leopardi",
+      "era": "romantic",
+      "total_events": 26,
+      "cond_entropy": 0.801,
+      "ambush_pct": 0.0,
+      "fog_pct": 80.77,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": null,
+        "semantic_fog": 0.9918,
+        "mixed": null
+      },
+      "stationary": {
+        "ambush": 0.0,
+        "binary_fork": 0.03,
+        "semantic_fog": 0.6,
+        "mixed": 0.12
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "John Dryden",
+      "era": "18th_century",
+      "total_events": 39,
+      "cond_entropy": 0.8852,
+      "ambush_pct": 5.13,
+      "fog_pct": 76.92,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": null,
+        "semantic_fog": 0.9256,
+        "mixed": null
+      },
+      "stationary": {
+        "ambush": 0.0541,
+        "binary_fork": 0.0811,
+        "semantic_fog": 0.7838,
+        "mixed": 0.0811
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "George Herbert",
+      "era": "metaphysical",
+      "total_events": 97,
+      "cond_entropy": 0.8864,
+      "ambush_pct": 2.06,
+      "fog_pct": 80.41,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 0.7642,
+        "semantic_fog": 0.9512,
+        "mixed": 0.5917
+      },
+      "stationary": {
+        "ambush": 0.0212,
+        "binary_fork": 0.1134,
+        "semantic_fog": 0.789,
+        "mixed": 0.0764
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Michael Drayton",
+      "era": "early_modern",
+      "total_events": 35,
+      "cond_entropy": 0.9295,
+      "ambush_pct": 8.57,
+      "fog_pct": 74.29,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": null,
+        "semantic_fog": 1.1452,
+        "mixed": null
+      },
+      "stationary": {
+        "ambush": 0.0882,
+        "binary_fork": 0.0588,
+        "semantic_fog": 0.7353,
+        "mixed": 0.1176
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Alexander Pope",
+      "era": "18th_century",
+      "total_events": 180,
+      "cond_entropy": 0.9364,
+      "ambush_pct": 2.22,
+      "fog_pct": 80.56,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 0.5033,
+        "semantic_fog": 0.9604,
+        "mixed": 1.1255
+      },
+      "stationary": {
+        "ambush": 0.0227,
+        "binary_fork": 0.0511,
+        "semantic_fog": 0.8068,
+        "mixed": 0.1193
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Agha Shahid Ali",
+      "era": "postcolonial",
+      "total_events": 68,
+      "cond_entropy": 0.9567,
+      "ambush_pct": 1.47,
+      "fog_pct": 77.94,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 0.0,
+        "semantic_fog": 1.0069,
+        "mixed": 1.2988
+      },
+      "stationary": {
+        "ambush": 0.0148,
+        "binary_fork": 0.0784,
+        "semantic_fog": 0.7712,
+        "mixed": 0.1356
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "John Donne",
+      "era": "early_modern",
+      "total_events": 110,
+      "cond_entropy": 0.9611,
+      "ambush_pct": 5.45,
+      "fog_pct": 80.0,
+      "per_source_h": {
+        "ambush": 0.65,
+        "binary_fork": null,
+        "semantic_fog": 0.9573,
+        "mixed": 1.1401
+      },
+      "stationary": {
+        "ambush": 0.0556,
+        "binary_fork": 0.0278,
+        "semantic_fog": 0.7963,
+        "mixed": 0.1204
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Kabir",
+      "era": "mystical",
+      "total_events": 36,
+      "cond_entropy": 0.967,
+      "ambush_pct": 5.56,
+      "fog_pct": 80.56,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": null,
+        "semantic_fog": 1.2004,
+        "mixed": null
+      },
+      "stationary": {
+        "ambush": 0.0571,
+        "binary_fork": 0.0571,
+        "semantic_fog": 0.8,
+        "mixed": 0.0857
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Thomas Campion",
+      "era": "early_modern",
+      "total_events": 33,
+      "cond_entropy": 0.9721,
+      "ambush_pct": 0.0,
+      "fog_pct": 69.7,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": null,
+        "semantic_fog": 0.8865,
+        "mixed": 1.2988
+      },
+      "stationary": {
+        "ambush": 0.0,
+        "binary_fork": 0.0261,
+        "semantic_fog": 0.5149,
+        "mixed": 0.209
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "John Milton",
+      "era": "elegy",
+      "total_events": 90,
+      "cond_entropy": 0.9761,
+      "ambush_pct": 3.33,
+      "fog_pct": 78.89,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 0.0,
+        "semantic_fog": 1.1357,
+        "mixed": 0.7219
+      },
+      "stationary": {
+        "ambush": 0.0337,
+        "binary_fork": 0.0674,
+        "semantic_fog": 0.7865,
+        "mixed": 0.1124
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Sharon Olds",
+      "era": "confessional",
+      "total_events": 39,
+      "cond_entropy": 0.9825,
+      "ambush_pct": 2.56,
+      "fog_pct": 71.79,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 1.5219,
+        "semantic_fog": 0.825,
+        "mixed": 1.5219
+      },
+      "stationary": {
+        "ambush": 0.0263,
+        "binary_fork": 0.1316,
+        "semantic_fog": 0.7105,
+        "mixed": 0.1316
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "James Schuyler",
+      "era": "new_york_school",
+      "total_events": 25,
+      "cond_entropy": 0.9907,
+      "ambush_pct": 16.0,
+      "fog_pct": 60.0,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": null,
+        "semantic_fog": 0.9056,
+        "mixed": null
+      },
+      "stationary": {
+        "ambush": 0.2105,
+        "binary_fork": 0.1053,
+        "semantic_fog": 0.5263,
+        "mixed": 0.1579
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Anne Waldman",
+      "era": "new_york_school",
+      "total_events": 27,
+      "cond_entropy": 0.9983,
+      "ambush_pct": 11.11,
+      "fog_pct": 66.67,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": null,
+        "semantic_fog": 1.1221,
+        "mixed": null
+      },
+      "stationary": {
+        "ambush": 0.1469,
+        "binary_fork": 0.1538,
+        "semantic_fog": 0.6294,
+        "mixed": 0.0699
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Edward Lear",
+      "era": "limerick",
+      "total_events": 26,
+      "cond_entropy": 1.0135,
+      "ambush_pct": 0.0,
+      "fog_pct": 69.23,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": null,
+        "semantic_fog": 1.0863,
+        "mixed": 0.971
+      },
+      "stationary": {
+        "ambush": 0.0,
+        "binary_fork": 0.0268,
+        "semantic_fog": 0.4554,
+        "mixed": 0.2679
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Countee Cullen",
+      "era": "harlem_renaissance",
+      "total_events": 75,
+      "cond_entropy": 1.0244,
+      "ambush_pct": 5.33,
+      "fog_pct": 78.67,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 0.7219,
+        "semantic_fog": 1.0497,
+        "mixed": 1.1488
+      },
+      "stationary": {
+        "ambush": 0.0548,
+        "binary_fork": 0.0685,
+        "semantic_fog": 0.7808,
+        "mixed": 0.0959
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Isaac Rosenberg",
+      "era": "war_poetry",
+      "total_events": 48,
+      "cond_entropy": 1.0253,
+      "ambush_pct": 2.08,
+      "fog_pct": 75.0,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": null,
+        "semantic_fog": 1.252,
+        "mixed": 0.5917
+      },
+      "stationary": {
+        "ambush": 0.0213,
+        "binary_fork": 0.0851,
+        "semantic_fog": 0.7447,
+        "mixed": 0.1489
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Samuel Daniel",
+      "era": "early_modern",
+      "total_events": 37,
+      "cond_entropy": 1.0262,
+      "ambush_pct": 5.41,
+      "fog_pct": 70.27,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": null,
+        "semantic_fog": 1.3835,
+        "mixed": 0.0
+      },
+      "stationary": {
+        "ambush": 0.0556,
+        "binary_fork": 0.0556,
+        "semantic_fog": 0.6944,
+        "mixed": 0.1944
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Claudia Rankine",
+      "era": "prose_poetry",
+      "total_events": 34,
+      "cond_entropy": 1.0412,
+      "ambush_pct": 5.88,
+      "fog_pct": 67.65,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 0.971,
+        "semantic_fog": 1.1542,
+        "mixed": null
+      },
+      "stationary": {
+        "ambush": 0.0625,
+        "binary_fork": 0.1562,
+        "semantic_fog": 0.6562,
+        "mixed": 0.125
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Thomas Gray",
+      "era": "elegy",
+      "total_events": 40,
+      "cond_entropy": 1.0432,
+      "ambush_pct": 7.5,
+      "fog_pct": 72.5,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 0.5917,
+        "semantic_fog": 1.2011,
+        "mixed": null
+      },
+      "stationary": {
+        "ambush": 0.0769,
+        "binary_fork": 0.1795,
+        "semantic_fog": 0.7179,
+        "mixed": 0.0256
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Synthetic (double dactyl test case)",
+      "era": "double_dactyl",
+      "total_events": 53,
+      "cond_entropy": 1.0498,
+      "ambush_pct": 7.55,
+      "fog_pct": 77.36,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": null,
+        "semantic_fog": 1.0908,
+        "mixed": null
+      },
+      "stationary": {
+        "ambush": 0.0809,
+        "binary_fork": 0.0827,
+        "semantic_fog": 0.7482,
+        "mixed": 0.0882
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Robert Creeley",
+      "era": "beat",
+      "total_events": 27,
+      "cond_entropy": 1.0534,
+      "ambush_pct": 0.0,
+      "fog_pct": 74.07,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": null,
+        "semantic_fog": 1.1221,
+        "mixed": null
+      },
+      "stationary": {
+        "ambush": 0.0,
+        "binary_fork": 0.12,
+        "semantic_fog": 0.54,
+        "mixed": 0.09
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Thomas Nashe",
+      "era": "plague_poetry",
+      "total_events": 60,
+      "cond_entropy": 1.0675,
+      "ambush_pct": 8.33,
+      "fog_pct": 76.67,
+      "per_source_h": {
+        "ambush": 1.371,
+        "binary_fork": null,
+        "semantic_fog": 1.0943,
+        "mixed": 0.7219
+      },
+      "stationary": {
+        "ambush": 0.0847,
+        "binary_fork": 0.0678,
+        "semantic_fog": 0.7627,
+        "mixed": 0.0847
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Algernon Charles Swinburne",
+      "era": "victorian",
+      "total_events": 158,
+      "cond_entropy": 1.0683,
+      "ambush_pct": 1.27,
+      "fog_pct": 75.32,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 0.469,
+        "semantic_fog": 1.1417,
+        "mixed": 1.0682
+      },
+      "stationary": {
+        "ambush": 0.0128,
+        "binary_fork": 0.0705,
+        "semantic_fog": 0.7494,
+        "mixed": 0.1673
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Isaac Newton (found text)",
+      "era": "found_poetry",
+      "total_events": 28,
+      "cond_entropy": 1.0715,
+      "ambush_pct": 3.57,
+      "fog_pct": 75.0,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": null,
+        "semantic_fog": 1.2568,
+        "mixed": 0.7219
+      },
+      "stationary": {
+        "ambush": 0.037,
+        "binary_fork": 0.037,
+        "semantic_fog": 0.7407,
+        "mixed": 0.1852
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Anonymous (trans. Hall)",
+      "era": "old_english",
+      "total_events": 66,
+      "cond_entropy": 1.0807,
+      "ambush_pct": 4.55,
+      "fog_pct": 71.21,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": null,
+        "semantic_fog": 1.0556,
+        "mixed": 1.3093
+      },
+      "stationary": {
+        "ambush": 0.0467,
+        "binary_fork": 0.0648,
+        "semantic_fog": 0.7013,
+        "mixed": 0.1871
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Carl Sandburg",
+      "era": "modernist",
+      "total_events": 25,
+      "cond_entropy": 1.0825,
+      "ambush_pct": 4.0,
+      "fog_pct": 68.0,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": null,
+        "semantic_fog": 1.5919,
+        "mixed": 0.0
+      },
+      "stationary": {
+        "ambush": 0.0,
+        "binary_fork": 0.0,
+        "semantic_fog": 0.0,
+        "mixed": 0.0
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Alfred Lord Tennyson",
+      "era": "elegy",
+      "total_events": 410,
+      "cond_entropy": 1.0869,
+      "ambush_pct": 2.93,
+      "fog_pct": 76.83,
+      "per_source_h": {
+        "ambush": 0.8167,
+        "binary_fork": 0.8932,
+        "semantic_fog": 1.1033,
+        "mixed": 1.1946
+      },
+      "stationary": {
+        "ambush": 0.027,
+        "binary_fork": 0.0895,
+        "semantic_fog": 0.77,
+        "mixed": 0.1135
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "W.B. Yeats",
+      "era": "modernist",
+      "total_events": 141,
+      "cond_entropy": 1.089,
+      "ambush_pct": 3.55,
+      "fog_pct": 76.6,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 0.7642,
+        "semantic_fog": 1.2068,
+        "mixed": 0.6402
+      },
+      "stationary": {
+        "ambush": 0.0353,
+        "binary_fork": 0.0712,
+        "semantic_fog": 0.7623,
+        "mixed": 0.1312
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Ben Jonson",
+      "era": "elegy",
+      "total_events": 52,
+      "cond_entropy": 1.0959,
+      "ambush_pct": 5.77,
+      "fog_pct": 75.0,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": null,
+        "semantic_fog": 1.2022,
+        "mixed": 0.9183
+      },
+      "stationary": {
+        "ambush": 0.0566,
+        "binary_fork": 0.0377,
+        "semantic_fog": 0.7358,
+        "mixed": 0.1698
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Jean Lescure",
+      "era": "oulipo",
+      "total_events": 28,
+      "cond_entropy": 1.0998,
+      "ambush_pct": 3.57,
+      "fog_pct": 64.29,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 0.0,
+        "semantic_fog": 1.7108,
+        "mixed": null
+      },
+      "stationary": {
+        "ambush": 0.0357,
+        "binary_fork": 0.2143,
+        "semantic_fog": 0.6429,
+        "mixed": 0.1071
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Seamus Heaney",
+      "era": "contemporary",
+      "total_events": 36,
+      "cond_entropy": 1.1077,
+      "ambush_pct": 0.0,
+      "fog_pct": 72.22,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 1.371,
+        "semantic_fog": 1.1313,
+        "mixed": 0.7219
+      },
+      "stationary": {
+        "ambush": 0.0,
+        "binary_fork": 0.1071,
+        "semantic_fog": 0.5357,
+        "mixed": 0.1071
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Horace (trans. Howes, 1849)",
+      "era": "procedural",
+      "total_events": 36,
+      "cond_entropy": 1.1108,
+      "ambush_pct": 0.0,
+      "fog_pct": 66.67,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 0.8631,
+        "semantic_fog": 1.2641,
+        "mixed": 0.7219
+      },
+      "stationary": {
+        "ambush": 0.0,
+        "binary_fork": 0.125,
+        "semantic_fog": 0.5134,
+        "mixed": 0.1116
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Jack Gilbert",
+      "era": "contemporary",
+      "total_events": 32,
+      "cond_entropy": 1.1112,
+      "ambush_pct": 0.0,
+      "fog_pct": 68.75,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": null,
+        "semantic_fog": 1.1255,
+        "mixed": 0.8631
+      },
+      "stationary": {
+        "ambush": 0.0,
+        "binary_fork": 0.0726,
+        "semantic_fog": 0.5081,
+        "mixed": 0.1694
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Ted Hughes",
+      "era": "contemporary",
+      "total_events": 95,
+      "cond_entropy": 1.1143,
+      "ambush_pct": 4.21,
+      "fog_pct": 75.79,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 1.2244,
+        "semantic_fog": 1.2473,
+        "mixed": 0.5033
+      },
+      "stationary": {
+        "ambush": 0.0425,
+        "binary_fork": 0.0956,
+        "semantic_fog": 0.7543,
+        "mixed": 0.1076
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Synthetic (clerihew test case)",
+      "era": "clerihew",
+      "total_events": 52,
+      "cond_entropy": 1.117,
+      "ambush_pct": 0.0,
+      "fog_pct": 71.15,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": null,
+        "semantic_fog": 1.1037,
+        "mixed": 1.2244
+      },
+      "stationary": {
+        "ambush": 0.0,
+        "binary_fork": 0.0951,
+        "semantic_fog": 0.4993,
+        "mixed": 0.1556
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Synthetic (OuLiPo N+7 test case)",
+      "era": "oulipo",
+      "total_events": 35,
+      "cond_entropy": 1.1239,
+      "ambush_pct": 2.86,
+      "fog_pct": 68.57,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": null,
+        "semantic_fog": 1.3516,
+        "mixed": 0.5917
+      },
+      "stationary": {
+        "ambush": 0.0294,
+        "binary_fork": 0.0882,
+        "semantic_fog": 0.6765,
+        "mixed": 0.2059
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Lorine Niedecker",
+      "era": "objectivist",
+      "total_events": 60,
+      "cond_entropy": 1.1243,
+      "ambush_pct": 6.67,
+      "fog_pct": 73.33,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 1.9183,
+        "semantic_fog": 1.1542,
+        "mixed": 0.0
+      },
+      "stationary": {
+        "ambush": 0.0702,
+        "binary_fork": 0.1053,
+        "semantic_fog": 0.7368,
+        "mixed": 0.0877
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "St. John of the Cross",
+      "era": "mystical",
+      "total_events": 30,
+      "cond_entropy": 1.129,
+      "ambush_pct": 6.67,
+      "fog_pct": 53.33,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": null,
+        "semantic_fog": 1.6774,
+        "mixed": 0.5033
+      },
+      "stationary": {
+        "ambush": 0.0664,
+        "binary_fork": 0.0664,
+        "semantic_fog": 0.5311,
+        "mixed": 0.3361
+      },
+      "dominant_trans": "mixed->semantic_fog"
+    },
+    {
+      "author": "Emma Lazarus",
+      "era": "protest_political",
+      "total_events": 30,
+      "cond_entropy": 1.1512,
+      "ambush_pct": 0.0,
+      "fog_pct": 63.33,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": null,
+        "semantic_fog": 1.2516,
+        "mixed": 1.0
+      },
+      "stationary": {
+        "ambush": 0.0,
+        "binary_fork": 0.0776,
+        "semantic_fog": 0.4655,
+        "mixed": 0.2069
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "John Berryman",
+      "era": "confessional",
+      "total_events": 25,
+      "cond_entropy": 1.1554,
+      "ambush_pct": 4.0,
+      "fog_pct": 72.0,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": null,
+        "semantic_fog": 1.4517,
+        "mixed": null
+      },
+      "stationary": {
+        "ambush": 0.0417,
+        "binary_fork": 0.125,
+        "semantic_fog": 0.7083,
+        "mixed": 0.125
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "T.E. Hulme",
+      "era": "imagist",
+      "total_events": 35,
+      "cond_entropy": 1.1557,
+      "ambush_pct": 2.86,
+      "fog_pct": 68.57,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": null,
+        "semantic_fog": 1.3316,
+        "mixed": 1.0613
+      },
+      "stationary": {
+        "ambush": 0.029,
+        "binary_fork": 0.0628,
+        "semantic_fog": 0.6377,
+        "mixed": 0.2705
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Sylvia Plath",
+      "era": "confessional",
+      "total_events": 66,
+      "cond_entropy": 1.1616,
+      "ambush_pct": 7.58,
+      "fog_pct": 71.21,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": null,
+        "semantic_fog": 1.1256,
+        "mixed": 1.571
+      },
+      "stationary": {
+        "ambush": 0.0794,
+        "binary_fork": 0.0469,
+        "semantic_fog": 0.7191,
+        "mixed": 0.1546
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Emily Dickinson",
+      "era": "19th_century",
+      "total_events": 249,
+      "cond_entropy": 1.1662,
+      "ambush_pct": 4.02,
+      "fog_pct": 75.1,
+      "per_source_h": {
+        "ambush": 1.371,
+        "binary_fork": 1.2799,
+        "semantic_fog": 1.2138,
+        "mixed": 0.6988
+      },
+      "stationary": {
+        "ambush": 0.0421,
+        "binary_fork": 0.0966,
+        "semantic_fog": 0.7438,
+        "mixed": 0.1175
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Gottfried Benn",
+      "era": "german_expressionist",
+      "total_events": 49,
+      "cond_entropy": 1.1709,
+      "ambush_pct": 8.16,
+      "fog_pct": 67.35,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": null,
+        "semantic_fog": 1.3251,
+        "mixed": 0.9457
+      },
+      "stationary": {
+        "ambush": 0.0851,
+        "binary_fork": 0.0213,
+        "semantic_fog": 0.6596,
+        "mixed": 0.234
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Lucille Clifton",
+      "era": "contemporary",
+      "total_events": 64,
+      "cond_entropy": 1.1747,
+      "ambush_pct": 3.12,
+      "fog_pct": 67.19,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 1.0,
+        "semantic_fog": 1.3986,
+        "mixed": 0.5033
+      },
+      "stationary": {
+        "ambush": 0.0306,
+        "binary_fork": 0.1224,
+        "semantic_fog": 0.6577,
+        "mixed": 0.1893
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Wis\u0142awa Szymborska",
+      "era": "contemporary",
+      "total_events": 66,
+      "cond_entropy": 1.1762,
+      "ambush_pct": 6.06,
+      "fog_pct": 71.21,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": null,
+        "semantic_fog": 1.4539,
+        "mixed": 0.8454
+      },
+      "stationary": {
+        "ambush": 0.0615,
+        "binary_fork": 0.0615,
+        "semantic_fog": 0.7077,
+        "mixed": 0.1692
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Anne Bradstreet",
+      "era": "early_modern",
+      "total_events": 34,
+      "cond_entropy": 1.177,
+      "ambush_pct": 17.65,
+      "fog_pct": 52.94,
+      "per_source_h": {
+        "ambush": 1.4591,
+        "binary_fork": 1.371,
+        "semantic_fog": 1.0863,
+        "mixed": 0.971
+      },
+      "stationary": {
+        "ambush": 0.1818,
+        "binary_fork": 0.1515,
+        "semantic_fog": 0.5152,
+        "mixed": 0.1515
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "E.E. Cummings",
+      "era": "concrete",
+      "total_events": 51,
+      "cond_entropy": 1.1792,
+      "ambush_pct": 3.92,
+      "fog_pct": 70.59,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 1.2244,
+        "semantic_fog": 1.2743,
+        "mixed": null
+      },
+      "stationary": {
+        "ambush": 0.039,
+        "binary_fork": 0.1622,
+        "semantic_fog": 0.7147,
+        "mixed": 0.0841
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Yusef Komunyakaa",
+      "era": "war_poetry",
+      "total_events": 51,
+      "cond_entropy": 1.1817,
+      "ambush_pct": 1.96,
+      "fog_pct": 68.63,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 1.371,
+        "semantic_fog": 1.2627,
+        "mixed": 0.9219
+      },
+      "stationary": {
+        "ambush": 0.02,
+        "binary_fork": 0.1,
+        "semantic_fog": 0.68,
+        "mixed": 0.2
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Thomas Wyatt",
+      "era": "early_modern",
+      "total_events": 98,
+      "cond_entropy": 1.1884,
+      "ambush_pct": 2.04,
+      "fog_pct": 68.37,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 0.9183,
+        "semantic_fog": 1.3044,
+        "mixed": 0.9373
+      },
+      "stationary": {
+        "ambush": 0.0211,
+        "binary_fork": 0.0617,
+        "semantic_fog": 0.6782,
+        "mixed": 0.239
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Wallace Stevens",
+      "era": "modernist",
+      "total_events": 53,
+      "cond_entropy": 1.1974,
+      "ambush_pct": 3.77,
+      "fog_pct": 67.92,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 0.0,
+        "semantic_fog": 1.4602,
+        "mixed": 1.5567
+      },
+      "stationary": {
+        "ambush": 0.04,
+        "binary_fork": 0.14,
+        "semantic_fog": 0.68,
+        "mixed": 0.14
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "D.H. Lawrence",
+      "era": "modernist",
+      "total_events": 36,
+      "cond_entropy": 1.2051,
+      "ambush_pct": 0.0,
+      "fog_pct": 66.67,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 1.3788,
+        "semantic_fog": 1.2364,
+        "mixed": null
+      },
+      "stationary": {
+        "ambush": 0.0,
+        "binary_fork": 0.1445,
+        "semantic_fog": 0.4954,
+        "mixed": 0.1101
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Matthew Arnold",
+      "era": "dramatic_monologue",
+      "total_events": 115,
+      "cond_entropy": 1.2159,
+      "ambush_pct": 5.22,
+      "fog_pct": 68.7,
+      "per_source_h": {
+        "ambush": 0.0,
+        "binary_fork": 1.1897,
+        "semantic_fog": 1.4186,
+        "mixed": 0.469
+      },
+      "stationary": {
+        "ambush": 0.0541,
+        "binary_fork": 0.1704,
+        "semantic_fog": 0.6946,
+        "mixed": 0.081
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Omar Khayyam (trans. FitzGerald, 1859)",
+      "era": "persian",
+      "total_events": 94,
+      "cond_entropy": 1.2312,
+      "ambush_pct": 6.38,
+      "fog_pct": 69.15,
+      "per_source_h": {
+        "ambush": 0.0,
+        "binary_fork": 1.3788,
+        "semantic_fog": 1.3368,
+        "mixed": 1.1995
+      },
+      "stationary": {
+        "ambush": 0.0656,
+        "binary_fork": 0.0749,
+        "semantic_fog": 0.6958,
+        "mixed": 0.1637
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Synthetic (shadow-poem meta-poem)",
+      "era": "villanelle",
+      "total_events": 42,
+      "cond_entropy": 1.2379,
+      "ambush_pct": 4.76,
+      "fog_pct": 69.05,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 1.2516,
+        "semantic_fog": 1.3404,
+        "mixed": 0.7219
+      },
+      "stationary": {
+        "ambush": 0.0488,
+        "binary_fork": 0.1463,
+        "semantic_fog": 0.6829,
+        "mixed": 0.122
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Anonymous (trans. from Old English)",
+      "era": "riddle_poetry",
+      "total_events": 79,
+      "cond_entropy": 1.2386,
+      "ambush_pct": 1.27,
+      "fog_pct": 67.09,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 1.0,
+        "semantic_fog": 1.2704,
+        "mixed": 1.3245
+      },
+      "stationary": {
+        "ambush": 0.0143,
+        "binary_fork": 0.1071,
+        "semantic_fog": 0.6495,
+        "mixed": 0.2291
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "William Shakespeare",
+      "era": "victorian",
+      "total_events": 94,
+      "cond_entropy": 1.2518,
+      "ambush_pct": 4.26,
+      "fog_pct": 70.21,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 1.1568,
+        "semantic_fog": 1.2134,
+        "mixed": 1.4299
+      },
+      "stationary": {
+        "ambush": 0.0435,
+        "binary_fork": 0.1087,
+        "semantic_fog": 0.7043,
+        "mixed": 0.1435
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Samuel Johnson",
+      "era": "18th_century",
+      "total_events": 39,
+      "cond_entropy": 1.2556,
+      "ambush_pct": 7.69,
+      "fog_pct": 66.67,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 0.971,
+        "semantic_fog": 1.404,
+        "mixed": 1.5219
+      },
+      "stationary": {
+        "ambush": 0.0789,
+        "binary_fork": 0.1316,
+        "semantic_fog": 0.6579,
+        "mixed": 0.1316
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Gerard Manley Hopkins",
+      "era": "victorian",
+      "total_events": 336,
+      "cond_entropy": 1.257,
+      "ambush_pct": 4.46,
+      "fog_pct": 72.32,
+      "per_source_h": {
+        "ambush": 0.9913,
+        "binary_fork": 1.352,
+        "semantic_fog": 1.2205,
+        "mixed": 1.4957
+      },
+      "stationary": {
+        "ambush": 0.0453,
+        "binary_fork": 0.1215,
+        "semantic_fog": 0.7168,
+        "mixed": 0.1164
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Dante Gabriel Rossetti",
+      "era": "ekphrastic",
+      "total_events": 79,
+      "cond_entropy": 1.2628,
+      "ambush_pct": 5.06,
+      "fog_pct": 68.35,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 1.1568,
+        "semantic_fog": 1.3968,
+        "mixed": 0.8659
+      },
+      "stationary": {
+        "ambush": 0.0538,
+        "binary_fork": 0.1158,
+        "semantic_fog": 0.6994,
+        "mixed": 0.1311
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Wilfred Owen",
+      "era": "war_poetry",
+      "total_events": 113,
+      "cond_entropy": 1.2686,
+      "ambush_pct": 3.54,
+      "fog_pct": 66.37,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 0.9911,
+        "semantic_fog": 1.2713,
+        "mixed": 1.4337
+      },
+      "stationary": {
+        "ambush": 0.0361,
+        "binary_fork": 0.073,
+        "semantic_fog": 0.6681,
+        "mixed": 0.2228
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Siegfried Sassoon",
+      "era": "war_poetry",
+      "total_events": 36,
+      "cond_entropy": 1.2715,
+      "ambush_pct": 0.0,
+      "fog_pct": 66.67,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 1.2516,
+        "semantic_fog": 1.2516,
+        "mixed": 1.371
+      },
+      "stationary": {
+        "ambush": 0.0,
+        "binary_fork": 0.1293,
+        "semantic_fog": 0.4914,
+        "mixed": 0.1293
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Arthur Rimbaud",
+      "era": "surrealist",
+      "total_events": 32,
+      "cond_entropy": 1.2754,
+      "ambush_pct": 6.25,
+      "fog_pct": 59.38,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": null,
+        "semantic_fog": 1.4628,
+        "mixed": 1.4466
+      },
+      "stationary": {
+        "ambush": 0.0645,
+        "binary_fork": 0.0645,
+        "semantic_fog": 0.5806,
+        "mixed": 0.2903
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Traditional (English/Scottish ballad)",
+      "era": "ballad",
+      "total_events": 39,
+      "cond_entropy": 1.2755,
+      "ambush_pct": 7.69,
+      "fog_pct": 61.54,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 1.5219,
+        "semantic_fog": 1.3534,
+        "mixed": 1.3788
+      },
+      "stationary": {
+        "ambush": 0.0789,
+        "binary_fork": 0.1316,
+        "semantic_fog": 0.6053,
+        "mixed": 0.1842
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Anonymous (trans. E.V. Gordon)",
+      "era": "old_english",
+      "total_events": 48,
+      "cond_entropy": 1.2773,
+      "ambush_pct": 2.08,
+      "fog_pct": 62.5,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 0.7219,
+        "semantic_fog": 1.5731,
+        "mixed": 0.9852
+      },
+      "stationary": {
+        "ambush": 0.0213,
+        "binary_fork": 0.2128,
+        "semantic_fog": 0.617,
+        "mixed": 0.1489
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Thomas Traherne",
+      "era": "metaphysical",
+      "total_events": 30,
+      "cond_entropy": 1.28,
+      "ambush_pct": 0.0,
+      "fog_pct": 56.67,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": null,
+        "semantic_fog": 1.4197,
+        "mixed": 0.9183
+      },
+      "stationary": {
+        "ambush": 0.0,
+        "binary_fork": 0.1091,
+        "semantic_fog": 0.4364,
+        "mixed": 0.2045
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Wislawa Szymborska",
+      "era": "contemporary",
+      "total_events": 27,
+      "cond_entropy": 1.2861,
+      "ambush_pct": 7.41,
+      "fog_pct": 59.26,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": null,
+        "semantic_fog": 1.2419,
+        "mixed": 1.371
+      },
+      "stationary": {
+        "ambush": 0.0769,
+        "binary_fork": 0.1538,
+        "semantic_fog": 0.5769,
+        "mixed": 0.1923
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Allen Ginsberg",
+      "era": "beat",
+      "total_events": 52,
+      "cond_entropy": 1.2878,
+      "ambush_pct": 11.54,
+      "fog_pct": 69.23,
+      "per_source_h": {
+        "ambush": 1.371,
+        "binary_fork": null,
+        "semantic_fog": 1.312,
+        "mixed": 1.2516
+      },
+      "stationary": {
+        "ambush": 0.1193,
+        "binary_fork": 0.0819,
+        "semantic_fog": 0.6773,
+        "mixed": 0.1215
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Robert Browning",
+      "era": "ekphrastic",
+      "total_events": 774,
+      "cond_entropy": 1.2999,
+      "ambush_pct": 3.36,
+      "fog_pct": 69.12,
+      "per_source_h": {
+        "ambush": 1.2595,
+        "binary_fork": 1.2227,
+        "semantic_fog": 1.2853,
+        "mixed": 1.4006
+      },
+      "stationary": {
+        "ambush": 0.034,
+        "binary_fork": 0.0916,
+        "semantic_fog": 0.6885,
+        "mixed": 0.1859
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "John Keats",
+      "era": "romantic",
+      "total_events": 580,
+      "cond_entropy": 1.3033,
+      "ambush_pct": 6.38,
+      "fog_pct": 70.52,
+      "per_source_h": {
+        "ambush": 1.288,
+        "binary_fork": 1.4266,
+        "semantic_fog": 1.2537,
+        "mixed": 1.4803
+      },
+      "stationary": {
+        "ambush": 0.0648,
+        "binary_fork": 0.0893,
+        "semantic_fog": 0.7075,
+        "mixed": 0.1384
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Carolyn Forche",
+      "era": "prose_poetry",
+      "total_events": 49,
+      "cond_entropy": 1.3072,
+      "ambush_pct": 8.16,
+      "fog_pct": 55.1,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 1.3921,
+        "semantic_fog": 1.3516,
+        "mixed": 1.2988
+      },
+      "stationary": {
+        "ambush": 0.091,
+        "binary_fork": 0.2048,
+        "semantic_fog": 0.5605,
+        "mixed": 0.1437
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "George Oppen",
+      "era": "objectivist",
+      "total_events": 64,
+      "cond_entropy": 1.3091,
+      "ambush_pct": 12.5,
+      "fog_pct": 65.62,
+      "per_source_h": {
+        "ambush": 1.9056,
+        "binary_fork": 0.9183,
+        "semantic_fog": 1.5006,
+        "mixed": 0.0
+      },
+      "stationary": {
+        "ambush": 0.1158,
+        "binary_fork": 0.0965,
+        "semantic_fog": 0.6589,
+        "mixed": 0.1287
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Robert Burns",
+      "era": "romantic",
+      "total_events": 55,
+      "cond_entropy": 1.3162,
+      "ambush_pct": 7.27,
+      "fog_pct": 63.64,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 1.75,
+        "semantic_fog": 1.1545,
+        "mixed": 1.8424
+      },
+      "stationary": {
+        "ambush": 0.0776,
+        "binary_fork": 0.1566,
+        "semantic_fog": 0.6115,
+        "mixed": 0.1543
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Percy Bysshe Shelley",
+      "era": "riddle_poetry",
+      "total_events": 175,
+      "cond_entropy": 1.3174,
+      "ambush_pct": 5.14,
+      "fog_pct": 68.0,
+      "per_source_h": {
+        "ambush": 0.5436,
+        "binary_fork": 1.4942,
+        "semantic_fog": 1.4817,
+        "mixed": 0.6584
+      },
+      "stationary": {
+        "ambush": 0.0526,
+        "binary_fork": 0.1235,
+        "semantic_fog": 0.6835,
+        "mixed": 0.1404
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Anonymous (KJV, found text)",
+      "era": "found_poetry",
+      "total_events": 28,
+      "cond_entropy": 1.3199,
+      "ambush_pct": 7.14,
+      "fog_pct": 64.29,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": null,
+        "semantic_fog": 1.4047,
+        "mixed": null
+      },
+      "stationary": {
+        "ambush": 0.0735,
+        "binary_fork": 0.1544,
+        "semantic_fog": 0.6287,
+        "mixed": 0.1434
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Federico Garc\u00eda Lorca",
+      "era": "surrealist",
+      "total_events": 37,
+      "cond_entropy": 1.321,
+      "ambush_pct": 13.51,
+      "fog_pct": 62.16,
+      "per_source_h": {
+        "ambush": 1.9219,
+        "binary_fork": null,
+        "semantic_fog": 1.4179,
+        "mixed": 0.65
+      },
+      "stationary": {
+        "ambush": 0.1086,
+        "binary_fork": 0.0766,
+        "semantic_fog": 0.6462,
+        "mixed": 0.1686
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Derek Walcott",
+      "era": "postcolonial",
+      "total_events": 31,
+      "cond_entropy": 1.3223,
+      "ambush_pct": 9.68,
+      "fog_pct": 54.84,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 0.8631,
+        "semantic_fog": 1.7028,
+        "mixed": null
+      },
+      "stationary": {
+        "ambush": 0.1049,
+        "binary_fork": 0.1958,
+        "semantic_fog": 0.5594,
+        "mixed": 0.1399
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Robert Desnos",
+      "era": "surrealist",
+      "total_events": 35,
+      "cond_entropy": 1.3243,
+      "ambush_pct": 14.29,
+      "fog_pct": 60.0,
+      "per_source_h": {
+        "ambush": 0.7219,
+        "binary_fork": null,
+        "semantic_fog": 1.7427,
+        "mixed": 0.5917
+      },
+      "stationary": {
+        "ambush": 0.1471,
+        "binary_fork": 0.0588,
+        "semantic_fog": 0.5882,
+        "mixed": 0.2059
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "C.K. Williams",
+      "era": "contemporary",
+      "total_events": 59,
+      "cond_entropy": 1.3244,
+      "ambush_pct": 3.39,
+      "fog_pct": 62.71,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 1.5511,
+        "semantic_fog": 1.2305,
+        "mixed": 1.5
+      },
+      "stationary": {
+        "ambush": 0.0345,
+        "binary_fork": 0.2069,
+        "semantic_fog": 0.6207,
+        "mixed": 0.1379
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Pablo Neruda",
+      "era": "latin_american",
+      "total_events": 71,
+      "cond_entropy": 1.3318,
+      "ambush_pct": 7.04,
+      "fog_pct": 59.15,
+      "per_source_h": {
+        "ambush": 0.7219,
+        "binary_fork": 1.778,
+        "semantic_fog": 1.3374,
+        "mixed": 0.65
+      },
+      "stationary": {
+        "ambush": 0.0579,
+        "binary_fork": 0.2459,
+        "semantic_fog": 0.5948,
+        "mixed": 0.1015
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "T.S. Eliot",
+      "era": "dramatic_monologue",
+      "total_events": 179,
+      "cond_entropy": 1.3355,
+      "ambush_pct": 6.15,
+      "fog_pct": 67.6,
+      "per_source_h": {
+        "ambush": 1.2407,
+        "binary_fork": 1.1216,
+        "semantic_fog": 1.3548,
+        "mixed": 1.4135
+      },
+      "stationary": {
+        "ambush": 0.0634,
+        "binary_fork": 0.0972,
+        "semantic_fog": 0.6668,
+        "mixed": 0.1726
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "William Stafford",
+      "era": "mid_century",
+      "total_events": 84,
+      "cond_entropy": 1.3387,
+      "ambush_pct": 3.57,
+      "fog_pct": 65.48,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 1.2807,
+        "semantic_fog": 1.4375,
+        "mixed": 1.2871
+      },
+      "stationary": {
+        "ambush": 0.0366,
+        "binary_fork": 0.1463,
+        "semantic_fog": 0.6463,
+        "mixed": 0.1707
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "C\u00e9sar Vallejo",
+      "era": "surrealist",
+      "total_events": 39,
+      "cond_entropy": 1.353,
+      "ambush_pct": 5.13,
+      "fog_pct": 58.97,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": null,
+        "semantic_fog": 1.5633,
+        "mixed": 0.8813
+      },
+      "stationary": {
+        "ambush": 0.0526,
+        "binary_fork": 0.1053,
+        "semantic_fog": 0.5789,
+        "mixed": 0.2632
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Georg Heym",
+      "era": "german_expressionist",
+      "total_events": 66,
+      "cond_entropy": 1.3552,
+      "ambush_pct": 1.52,
+      "fog_pct": 57.58,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 0.8113,
+        "semantic_fog": 1.5263,
+        "mixed": 1.4926
+      },
+      "stationary": {
+        "ambush": 0.0157,
+        "binary_fork": 0.2005,
+        "semantic_fog": 0.5816,
+        "mixed": 0.2022
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Felicia Hemans",
+      "era": "victorian",
+      "total_events": 39,
+      "cond_entropy": 1.3555,
+      "ambush_pct": 7.69,
+      "fog_pct": 58.97,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": null,
+        "semantic_fog": 1.6546,
+        "mixed": 1.0958
+      },
+      "stationary": {
+        "ambush": 0.0789,
+        "binary_fork": 0.0526,
+        "semantic_fog": 0.5789,
+        "mixed": 0.2895
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Amy Lowell",
+      "era": "imagist",
+      "total_events": 49,
+      "cond_entropy": 1.358,
+      "ambush_pct": 6.12,
+      "fog_pct": 65.31,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": null,
+        "semantic_fog": 1.2609,
+        "mixed": 1.5488
+      },
+      "stationary": {
+        "ambush": 0.0624,
+        "binary_fork": 0.111,
+        "semantic_fog": 0.6543,
+        "mixed": 0.1723
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Hart Crane",
+      "era": "modernist",
+      "total_events": 119,
+      "cond_entropy": 1.3631,
+      "ambush_pct": 9.24,
+      "fog_pct": 67.23,
+      "per_source_h": {
+        "ambush": 1.0958,
+        "binary_fork": 1.6894,
+        "semantic_fog": 1.2995,
+        "mixed": 1.6106
+      },
+      "stationary": {
+        "ambush": 0.0935,
+        "binary_fork": 0.1201,
+        "semantic_fog": 0.6766,
+        "mixed": 0.1099
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "John Ashbery",
+      "era": "new_york_school",
+      "total_events": 307,
+      "cond_entropy": 1.3655,
+      "ambush_pct": 5.21,
+      "fog_pct": 67.1,
+      "per_source_h": {
+        "ambush": 1.7232,
+        "binary_fork": 1.3347,
+        "semantic_fog": 1.415,
+        "mixed": 1.0975
+      },
+      "stationary": {
+        "ambush": 0.055,
+        "binary_fork": 0.0974,
+        "semantic_fog": 0.6675,
+        "mixed": 0.1801
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Synthetic (shadow-divergence test case)",
+      "era": "concrete",
+      "total_events": 30,
+      "cond_entropy": 1.3674,
+      "ambush_pct": 23.33,
+      "fog_pct": 20.0,
+      "per_source_h": {
+        "ambush": 0.8631,
+        "binary_fork": 1.7232,
+        "semantic_fog": 1.5219,
+        "mixed": null
+      },
+      "stationary": {
+        "ambush": 0.2414,
+        "binary_fork": 0.5172,
+        "semantic_fog": 0.1724,
+        "mixed": 0.069
+      },
+      "dominant_trans": "binary_fork->binary_fork"
+    },
+    {
+      "author": "Alfred, Lord Tennyson",
+      "era": "ekphrastic",
+      "total_events": 259,
+      "cond_entropy": 1.369,
+      "ambush_pct": 7.34,
+      "fog_pct": 67.95,
+      "per_source_h": {
+        "ambush": 1.232,
+        "binary_fork": 1.2449,
+        "semantic_fog": 1.3718,
+        "mixed": 1.6474
+      },
+      "stationary": {
+        "ambush": 0.0671,
+        "binary_fork": 0.1537,
+        "semantic_fog": 0.6809,
+        "mixed": 0.0984
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "William Wordsworth",
+      "era": "romantic",
+      "total_events": 49,
+      "cond_entropy": 1.3725,
+      "ambush_pct": 8.16,
+      "fog_pct": 63.27,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 1.371,
+        "semantic_fog": 1.6217,
+        "mixed": 0.7642
+      },
+      "stationary": {
+        "ambush": 0.0875,
+        "binary_fork": 0.1094,
+        "semantic_fog": 0.6344,
+        "mixed": 0.1687
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Robinson Jeffers",
+      "era": "contemporary",
+      "total_events": 36,
+      "cond_entropy": 1.3756,
+      "ambush_pct": 2.78,
+      "fog_pct": 61.11,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 1.3788,
+        "semantic_fog": 1.529,
+        "mixed": 0.971
+      },
+      "stationary": {
+        "ambush": 0.0272,
+        "binary_fork": 0.2272,
+        "semantic_fog": 0.599,
+        "mixed": 0.1466
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Isaac Watts",
+      "era": "parody_original",
+      "total_events": 44,
+      "cond_entropy": 1.3767,
+      "ambush_pct": 11.36,
+      "fog_pct": 61.36,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 1.5219,
+        "semantic_fog": 1.4308,
+        "mixed": 1.4591
+      },
+      "stationary": {
+        "ambush": 0.1256,
+        "binary_fork": 0.1491,
+        "semantic_fog": 0.5934,
+        "mixed": 0.1319
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "C\u00e9sar Vallejo (trans. Thomas Merton)",
+      "era": "latin_american",
+      "total_events": 37,
+      "cond_entropy": 1.3781,
+      "ambush_pct": 5.41,
+      "fog_pct": 56.76,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": null,
+        "semantic_fog": 1.571,
+        "mixed": 1.0
+      },
+      "stationary": {
+        "ambush": 0.0556,
+        "binary_fork": 0.1111,
+        "semantic_fog": 0.5556,
+        "mixed": 0.2778
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Harryette Mullen",
+      "era": "contemporary",
+      "total_events": 56,
+      "cond_entropy": 1.3789,
+      "ambush_pct": 5.36,
+      "fog_pct": 64.29,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 1.1568,
+        "semantic_fog": 1.479,
+        "mixed": 1.3788
+      },
+      "stationary": {
+        "ambush": 0.0545,
+        "binary_fork": 0.1818,
+        "semantic_fog": 0.6364,
+        "mixed": 0.1273
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Louise Gluck",
+      "era": "prose_poetry",
+      "total_events": 42,
+      "cond_entropy": 1.3798,
+      "ambush_pct": 7.14,
+      "fog_pct": 59.52,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": null,
+        "semantic_fog": 1.4717,
+        "mixed": 1.4911
+      },
+      "stationary": {
+        "ambush": 0.0714,
+        "binary_fork": 0.0714,
+        "semantic_fog": 0.5952,
+        "mixed": 0.2619
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Paul \u00c9luard",
+      "era": "surrealist",
+      "total_events": 28,
+      "cond_entropy": 1.3804,
+      "ambush_pct": 7.14,
+      "fog_pct": 60.71,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 1.2516,
+        "semantic_fog": 1.6697,
+        "mixed": null
+      },
+      "stationary": {
+        "ambush": 0.0741,
+        "binary_fork": 0.2222,
+        "semantic_fog": 0.5926,
+        "mixed": 0.1111
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Rupert Brooke",
+      "era": "war_poetry",
+      "total_events": 44,
+      "cond_entropy": 1.383,
+      "ambush_pct": 2.27,
+      "fog_pct": 59.09,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 1.8113,
+        "semantic_fog": 1.3593,
+        "mixed": 1.2244
+      },
+      "stationary": {
+        "ambush": 0.0233,
+        "binary_fork": 0.186,
+        "semantic_fog": 0.5814,
+        "mixed": 0.2093
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "John Masefield",
+      "era": "victorian",
+      "total_events": 29,
+      "cond_entropy": 1.3846,
+      "ambush_pct": 6.9,
+      "fog_pct": 55.17,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": null,
+        "semantic_fog": 1.6729,
+        "mixed": 1.4488
+      },
+      "stationary": {
+        "ambush": 0.037,
+        "binary_fork": 0.1481,
+        "semantic_fog": 0.5556,
+        "mixed": 0.2593
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Robert Frost",
+      "era": "modernist",
+      "total_events": 126,
+      "cond_entropy": 1.3854,
+      "ambush_pct": 4.76,
+      "fog_pct": 65.87,
+      "per_source_h": {
+        "ambush": 0.65,
+        "binary_fork": 1.2917,
+        "semantic_fog": 1.5593,
+        "mixed": 0.9939
+      },
+      "stationary": {
+        "ambush": 0.0489,
+        "binary_fork": 0.1215,
+        "semantic_fog": 0.6513,
+        "mixed": 0.1784
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Ted Berrigan",
+      "era": "new_york_school",
+      "total_events": 37,
+      "cond_entropy": 1.3889,
+      "ambush_pct": 0.0,
+      "fog_pct": 45.95,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 1.0613,
+        "semantic_fog": 1.5462,
+        "mixed": 1.3844
+      },
+      "stationary": {
+        "ambush": 0.0,
+        "binary_fork": 0.1667,
+        "semantic_fog": 0.3333,
+        "mixed": 0.25
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Rudyard Kipling",
+      "era": "victorian",
+      "total_events": 64,
+      "cond_entropy": 1.3892,
+      "ambush_pct": 3.12,
+      "fog_pct": 64.06,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 0.9219,
+        "semantic_fog": 1.5586,
+        "mixed": 1.4354
+      },
+      "stationary": {
+        "ambush": 0.0323,
+        "binary_fork": 0.1613,
+        "semantic_fog": 0.629,
+        "mixed": 0.1774
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Gregory Corso",
+      "era": "beat",
+      "total_events": 63,
+      "cond_entropy": 1.3918,
+      "ambush_pct": 11.11,
+      "fog_pct": 61.9,
+      "per_source_h": {
+        "ambush": 1.3788,
+        "binary_fork": 0.9911,
+        "semantic_fog": 1.4132,
+        "mixed": 1.75
+      },
+      "stationary": {
+        "ambush": 0.1148,
+        "binary_fork": 0.1475,
+        "semantic_fog": 0.6066,
+        "mixed": 0.1311
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Edgar Allan Poe",
+      "era": "plague_poetry",
+      "total_events": 261,
+      "cond_entropy": 1.3927,
+      "ambush_pct": 5.75,
+      "fog_pct": 66.28,
+      "per_source_h": {
+        "ambush": 1.4885,
+        "binary_fork": 1.1247,
+        "semantic_fog": 1.4225,
+        "mixed": 1.413
+      },
+      "stationary": {
+        "ambush": 0.0583,
+        "binary_fork": 0.1085,
+        "semantic_fog": 0.6571,
+        "mixed": 0.1762
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Thomas Hardy",
+      "era": "triolet",
+      "total_events": 308,
+      "cond_entropy": 1.4011,
+      "ambush_pct": 7.47,
+      "fog_pct": 67.21,
+      "per_source_h": {
+        "ambush": 1.2207,
+        "binary_fork": 1.291,
+        "semantic_fog": 1.433,
+        "mixed": 1.4214
+      },
+      "stationary": {
+        "ambush": 0.0767,
+        "binary_fork": 0.1032,
+        "semantic_fog": 0.6692,
+        "mixed": 0.1509
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Paul Laurence Dunbar",
+      "era": "19th_century",
+      "total_events": 65,
+      "cond_entropy": 1.4038,
+      "ambush_pct": 9.23,
+      "fog_pct": 61.54,
+      "per_source_h": {
+        "ambush": 1.371,
+        "binary_fork": 1.3347,
+        "semantic_fog": 1.4041,
+        "mixed": 1.585
+      },
+      "stationary": {
+        "ambush": 0.093,
+        "binary_fork": 0.2041,
+        "semantic_fog": 0.6235,
+        "mixed": 0.0794
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Trumbull Stickney",
+      "era": "early_modern",
+      "total_events": 105,
+      "cond_entropy": 1.4077,
+      "ambush_pct": 5.71,
+      "fog_pct": 64.76,
+      "per_source_h": {
+        "ambush": 1.0,
+        "binary_fork": 1.2407,
+        "semantic_fog": 1.4968,
+        "mixed": 1.319
+      },
+      "stationary": {
+        "ambush": 0.0583,
+        "binary_fork": 0.1068,
+        "semantic_fog": 0.6408,
+        "mixed": 0.1942
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Synthetic (scientific register test case)",
+      "era": "elegy",
+      "total_events": 89,
+      "cond_entropy": 1.4109,
+      "ambush_pct": 5.62,
+      "fog_pct": 59.55,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 1.8474,
+        "semantic_fog": 1.3482,
+        "mixed": 1.585
+      },
+      "stationary": {
+        "ambush": 0.0575,
+        "binary_fork": 0.2184,
+        "semantic_fog": 0.5862,
+        "mixed": 0.1379
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Charles Reznikoff",
+      "era": "objectivist",
+      "total_events": 34,
+      "cond_entropy": 1.4124,
+      "ambush_pct": 11.76,
+      "fog_pct": 38.24,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 1.7527,
+        "semantic_fog": 1.2957,
+        "mixed": 1.9502
+      },
+      "stationary": {
+        "ambush": 0.1207,
+        "binary_fork": 0.321,
+        "semantic_fog": 0.3567,
+        "mixed": 0.2016
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Hesiod (trans. Mair, 1908)",
+      "era": "procedural",
+      "total_events": 33,
+      "cond_entropy": 1.4233,
+      "ambush_pct": 12.12,
+      "fog_pct": 57.58,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": null,
+        "semantic_fog": 1.9251,
+        "mixed": 0.65
+      },
+      "stationary": {
+        "ambush": 0.125,
+        "binary_fork": 0.125,
+        "semantic_fog": 0.5625,
+        "mixed": 0.1875
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Barbara Guest",
+      "era": "new_york_school",
+      "total_events": 53,
+      "cond_entropy": 1.4255,
+      "ambush_pct": 5.66,
+      "fog_pct": 58.49,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 0.7219,
+        "semantic_fog": 1.5974,
+        "mixed": 1.4573
+      },
+      "stationary": {
+        "ambush": 0.0612,
+        "binary_fork": 0.1151,
+        "semantic_fog": 0.5735,
+        "mixed": 0.2502
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Charles Bernstein",
+      "era": "language",
+      "total_events": 40,
+      "cond_entropy": 1.4307,
+      "ambush_pct": 7.5,
+      "fog_pct": 50.0,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 1.585,
+        "semantic_fog": 1.4388,
+        "mixed": 1.2244
+      },
+      "stationary": {
+        "ambush": 0.0797,
+        "binary_fork": 0.1879,
+        "semantic_fog": 0.4934,
+        "mixed": 0.2391
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Galway Kinnell",
+      "era": "contemporary",
+      "total_events": 49,
+      "cond_entropy": 1.4366,
+      "ambush_pct": 6.12,
+      "fog_pct": 57.14,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 1.5219,
+        "semantic_fog": 1.5714,
+        "mixed": 0.9852
+      },
+      "stationary": {
+        "ambush": 0.0596,
+        "binary_fork": 0.2373,
+        "semantic_fog": 0.5563,
+        "mixed": 0.1468
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Charles Baudelaire",
+      "era": "prose_poetry",
+      "total_events": 36,
+      "cond_entropy": 1.4371,
+      "ambush_pct": 16.67,
+      "fog_pct": 47.22,
+      "per_source_h": {
+        "ambush": 1.2516,
+        "binary_fork": 1.2955,
+        "semantic_fog": 1.6774,
+        "mixed": null
+      },
+      "stationary": {
+        "ambush": 0.1714,
+        "binary_fork": 0.2857,
+        "semantic_fog": 0.4571,
+        "mixed": 0.0857
+      },
+      "dominant_trans": "semantic_fog->binary_fork"
+    },
+    {
+      "author": "Samuel Taylor Coleridge",
+      "era": "romantic",
+      "total_events": 65,
+      "cond_entropy": 1.4395,
+      "ambush_pct": 4.62,
+      "fog_pct": 63.08,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 1.3568,
+        "semantic_fog": 1.4318,
+        "mixed": 1.6858
+      },
+      "stationary": {
+        "ambush": 0.0469,
+        "binary_fork": 0.1562,
+        "semantic_fog": 0.625,
+        "mixed": 0.1719
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Sappho",
+      "era": "ancient",
+      "total_events": 42,
+      "cond_entropy": 1.448,
+      "ambush_pct": 4.76,
+      "fog_pct": 57.14,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 0.9183,
+        "semantic_fog": 1.6021,
+        "mixed": 1.4855
+      },
+      "stationary": {
+        "ambush": 0.0521,
+        "binary_fork": 0.1276,
+        "semantic_fog": 0.5734,
+        "mixed": 0.2469
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Christian B\u00f6k",
+      "era": "oulipo",
+      "total_events": 84,
+      "cond_entropy": 1.4549,
+      "ambush_pct": 13.1,
+      "fog_pct": 63.1,
+      "per_source_h": {
+        "ambush": 1.3568,
+        "binary_fork": 0.5436,
+        "semantic_fog": 1.5444,
+        "mixed": 1.8676
+      },
+      "stationary": {
+        "ambush": 0.1322,
+        "binary_fork": 0.1086,
+        "semantic_fog": 0.6257,
+        "mixed": 0.1334
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "William Blake",
+      "era": "romantic",
+      "total_events": 223,
+      "cond_entropy": 1.4721,
+      "ambush_pct": 10.76,
+      "fog_pct": 65.02,
+      "per_source_h": {
+        "ambush": 1.6127,
+        "binary_fork": 1.5534,
+        "semantic_fog": 1.3895,
+        "mixed": 1.7158
+      },
+      "stationary": {
+        "ambush": 0.1082,
+        "binary_fork": 0.1302,
+        "semantic_fog": 0.6384,
+        "mixed": 0.1233
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Robert Southey",
+      "era": "parody_original",
+      "total_events": 44,
+      "cond_entropy": 1.4797,
+      "ambush_pct": 13.64,
+      "fog_pct": 56.82,
+      "per_source_h": {
+        "ambush": 1.7925,
+        "binary_fork": 1.0,
+        "semantic_fog": 1.5284,
+        "mixed": 1.4488
+      },
+      "stationary": {
+        "ambush": 0.1395,
+        "binary_fork": 0.1395,
+        "semantic_fog": 0.5581,
+        "mixed": 0.1628
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "William Ernest Henley",
+      "era": "victorian",
+      "total_events": 51,
+      "cond_entropy": 1.4833,
+      "ambush_pct": 11.76,
+      "fog_pct": 60.78,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 1.4591,
+        "semantic_fog": 1.6306,
+        "mixed": 0.5436
+      },
+      "stationary": {
+        "ambush": 0.1302,
+        "binary_fork": 0.1256,
+        "semantic_fog": 0.5767,
+        "mixed": 0.1674
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Edwin Arlington Robinson",
+      "era": "villanelle",
+      "total_events": 48,
+      "cond_entropy": 1.4928,
+      "ambush_pct": 10.42,
+      "fog_pct": 50.0,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 1.585,
+        "semantic_fog": 1.2516,
+        "mixed": 1.9183
+      },
+      "stationary": {
+        "ambush": 0.1132,
+        "binary_fork": 0.1509,
+        "semantic_fog": 0.5283,
+        "mixed": 0.2075
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Traditional (American folk)",
+      "era": "song_lyrics",
+      "total_events": 26,
+      "cond_entropy": 1.4954,
+      "ambush_pct": 11.54,
+      "fog_pct": 46.15,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": null,
+        "semantic_fog": 1.5395,
+        "mixed": 1.3788
+      },
+      "stationary": {
+        "ambush": 0.12,
+        "binary_fork": 0.16,
+        "semantic_fog": 0.44,
+        "mixed": 0.28
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Christina Rossetti",
+      "era": "riddle_poetry",
+      "total_events": 238,
+      "cond_entropy": 1.4982,
+      "ambush_pct": 7.98,
+      "fog_pct": 61.34,
+      "per_source_h": {
+        "ambush": 0.9133,
+        "binary_fork": 1.5074,
+        "semantic_fog": 1.5625,
+        "mixed": 1.5374
+      },
+      "stationary": {
+        "ambush": 0.0819,
+        "binary_fork": 0.1574,
+        "semantic_fog": 0.6092,
+        "mixed": 0.1515
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Traditional (Scottish ballad)",
+      "era": "ballad",
+      "total_events": 148,
+      "cond_entropy": 1.5011,
+      "ambush_pct": 8.78,
+      "fog_pct": 61.49,
+      "per_source_h": {
+        "ambush": 1.8843,
+        "binary_fork": 1.241,
+        "semantic_fog": 1.5281,
+        "mixed": 1.4517
+      },
+      "stationary": {
+        "ambush": 0.0923,
+        "binary_fork": 0.1669,
+        "semantic_fog": 0.6083,
+        "mixed": 0.1325
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Louis Zukofsky",
+      "era": "objectivist",
+      "total_events": 45,
+      "cond_entropy": 1.5027,
+      "ambush_pct": 15.56,
+      "fog_pct": 53.33,
+      "per_source_h": {
+        "ambush": 1.3788,
+        "binary_fork": null,
+        "semantic_fog": 1.7812,
+        "mixed": 0.9219
+      },
+      "stationary": {
+        "ambush": 0.1601,
+        "binary_fork": 0.0932,
+        "semantic_fog": 0.5388,
+        "mixed": 0.2079
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Francis Thompson",
+      "era": "victorian",
+      "total_events": 133,
+      "cond_entropy": 1.509,
+      "ambush_pct": 12.03,
+      "fog_pct": 60.15,
+      "per_source_h": {
+        "ambush": 1.1982,
+        "binary_fork": 1.2772,
+        "semantic_fog": 1.6533,
+        "mixed": 1.3831
+      },
+      "stationary": {
+        "ambush": 0.1196,
+        "binary_fork": 0.1399,
+        "semantic_fog": 0.5938,
+        "mixed": 0.1467
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Lawrence Ferlinghetti",
+      "era": "beat",
+      "total_events": 52,
+      "cond_entropy": 1.5099,
+      "ambush_pct": 30.77,
+      "fog_pct": 51.92,
+      "per_source_h": {
+        "ambush": 1.5016,
+        "binary_fork": null,
+        "semantic_fog": 1.6398,
+        "mixed": 1.4591
+      },
+      "stationary": {
+        "ambush": 0.3128,
+        "binary_fork": 0.0385,
+        "semantic_fog": 0.511,
+        "mixed": 0.1378
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Kamau Brathwaite",
+      "era": "postcolonial",
+      "total_events": 36,
+      "cond_entropy": 1.5132,
+      "ambush_pct": 16.67,
+      "fog_pct": 52.78,
+      "per_source_h": {
+        "ambush": 1.5219,
+        "binary_fork": null,
+        "semantic_fog": 1.4574,
+        "mixed": 1.6645
+      },
+      "stationary": {
+        "ambush": 0.1767,
+        "binary_fork": 0.1226,
+        "semantic_fog": 0.5338,
+        "mixed": 0.1669
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Langston Hughes",
+      "era": "harlem_renaissance",
+      "total_events": 40,
+      "cond_entropy": 1.5139,
+      "ambush_pct": 7.5,
+      "fog_pct": 47.5,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 1.4591,
+        "semantic_fog": 1.4153,
+        "mixed": 1.8464
+      },
+      "stationary": {
+        "ambush": 0.1028,
+        "binary_fork": 0.152,
+        "semantic_fog": 0.4024,
+        "mixed": 0.3428
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Walt Whitman",
+      "era": "war_poetry",
+      "total_events": 570,
+      "cond_entropy": 1.5318,
+      "ambush_pct": 6.49,
+      "fog_pct": 61.23,
+      "per_source_h": {
+        "ambush": 1.6963,
+        "binary_fork": 1.6131,
+        "semantic_fog": 1.5407,
+        "mixed": 1.3689
+      },
+      "stationary": {
+        "ambush": 0.0664,
+        "binary_fork": 0.1524,
+        "semantic_fog": 0.6047,
+        "mixed": 0.1766
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Philip Larkin",
+      "era": "contemporary",
+      "total_events": 27,
+      "cond_entropy": 1.5337,
+      "ambush_pct": 7.41,
+      "fog_pct": 48.15,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": null,
+        "semantic_fog": 1.5511,
+        "mixed": 1.9056
+      },
+      "stationary": {
+        "ambush": 0.0769,
+        "binary_fork": 0.1538,
+        "semantic_fog": 0.4615,
+        "mixed": 0.3077
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Heather McHugh",
+      "era": "ghazal",
+      "total_events": 57,
+      "cond_entropy": 1.5436,
+      "ambush_pct": 15.79,
+      "fog_pct": 57.89,
+      "per_source_h": {
+        "ambush": 1.2988,
+        "binary_fork": 1.4056,
+        "semantic_fog": 1.6788,
+        "mixed": 1.3788
+      },
+      "stationary": {
+        "ambush": 0.1641,
+        "binary_fork": 0.1477,
+        "semantic_fog": 0.5646,
+        "mixed": 0.1235
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Synthetic (stanza-break \u03b1 inheritance test)",
+      "era": "ghazal",
+      "total_events": 51,
+      "cond_entropy": 1.5461,
+      "ambush_pct": 5.88,
+      "fog_pct": 43.14,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 1.8262,
+        "semantic_fog": 1.5829,
+        "mixed": 1.3486
+      },
+      "stationary": {
+        "ambush": 0.0631,
+        "binary_fork": 0.2787,
+        "semantic_fog": 0.3998,
+        "mixed": 0.2583
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Christopher Smart",
+      "era": "18th_century",
+      "total_events": 107,
+      "cond_entropy": 1.555,
+      "ambush_pct": 7.48,
+      "fog_pct": 52.34,
+      "per_source_h": {
+        "ambush": 0.9544,
+        "binary_fork": 1.2244,
+        "semantic_fog": 1.779,
+        "mixed": 1.4834
+      },
+      "stationary": {
+        "ambush": 0.075,
+        "binary_fork": 0.1715,
+        "semantic_fog": 0.5133,
+        "mixed": 0.2402
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Synthetic (procedural test case)",
+      "era": "procedural",
+      "total_events": 54,
+      "cond_entropy": 1.5565,
+      "ambush_pct": 11.11,
+      "fog_pct": 55.56,
+      "per_source_h": {
+        "ambush": 0.971,
+        "binary_fork": 1.1488,
+        "semantic_fog": 1.7783,
+        "mixed": 1.5305
+      },
+      "stationary": {
+        "ambush": 0.1269,
+        "binary_fork": 0.1244,
+        "semantic_fog": 0.4975,
+        "mixed": 0.2513
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Research Composition (S2 Lab)",
+      "era": "ghazal",
+      "total_events": 172,
+      "cond_entropy": 1.5666,
+      "ambush_pct": 6.98,
+      "fog_pct": 54.65,
+      "per_source_h": {
+        "ambush": 1.0409,
+        "binary_fork": 1.7095,
+        "semantic_fog": 1.5733,
+        "mixed": 1.6157
+      },
+      "stationary": {
+        "ambush": 0.0667,
+        "binary_fork": 0.1568,
+        "semantic_fog": 0.543,
+        "mixed": 0.2334
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Mary Oliver",
+      "era": "contemporary",
+      "total_events": 73,
+      "cond_entropy": 1.5717,
+      "ambush_pct": 10.96,
+      "fog_pct": 47.95,
+      "per_source_h": {
+        "ambush": 0.8113,
+        "binary_fork": 1.6767,
+        "semantic_fog": 1.6075,
+        "mixed": 1.7652
+      },
+      "stationary": {
+        "ambush": 0.1135,
+        "binary_fork": 0.1353,
+        "semantic_fog": 0.4946,
+        "mixed": 0.2566
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Joy Harjo",
+      "era": "contemporary",
+      "total_events": 105,
+      "cond_entropy": 1.5829,
+      "ambush_pct": 12.38,
+      "fog_pct": 48.57,
+      "per_source_h": {
+        "ambush": 1.7899,
+        "binary_fork": 1.7499,
+        "semantic_fog": 1.4865,
+        "mixed": 1.4932
+      },
+      "stationary": {
+        "ambush": 0.1323,
+        "binary_fork": 0.2289,
+        "semantic_fog": 0.467,
+        "mixed": 0.1718
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Brewster Higley",
+      "era": "song_lyrics",
+      "total_events": 29,
+      "cond_entropy": 1.5972,
+      "ambush_pct": 10.34,
+      "fog_pct": 44.83,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 1.7527,
+        "semantic_fog": 1.8879,
+        "mixed": null
+      },
+      "stationary": {
+        "ambush": 0.1071,
+        "binary_fork": 0.3214,
+        "semantic_fog": 0.4286,
+        "mixed": 0.1429
+      },
+      "dominant_trans": "semantic_fog->binary_fork"
+    },
+    {
+      "author": "Synthetic (research test case)",
+      "era": "cliche_control",
+      "total_events": 52,
+      "cond_entropy": 1.6016,
+      "ambush_pct": 13.46,
+      "fog_pct": 57.69,
+      "per_source_h": {
+        "ambush": 1.7925,
+        "binary_fork": 1.2988,
+        "semantic_fog": 1.6764,
+        "mixed": 1.4591
+      },
+      "stationary": {
+        "ambush": 0.1409,
+        "binary_fork": 0.1834,
+        "semantic_fog": 0.5515,
+        "mixed": 0.1242
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Claude McKay",
+      "era": "harlem_renaissance",
+      "total_events": 71,
+      "cond_entropy": 1.607,
+      "ambush_pct": 9.86,
+      "fog_pct": 56.34,
+      "per_source_h": {
+        "ambush": 1.8424,
+        "binary_fork": 1.6172,
+        "semantic_fog": 1.5427,
+        "mixed": 1.6692
+      },
+      "stationary": {
+        "ambush": 0.1014,
+        "binary_fork": 0.1594,
+        "semantic_fog": 0.5507,
+        "mixed": 0.1884
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Amiri Baraka (LeRoi Jones)",
+      "era": "black_arts",
+      "total_events": 32,
+      "cond_entropy": 1.6122,
+      "ambush_pct": 6.25,
+      "fog_pct": 50.0,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 1.7925,
+        "semantic_fog": 1.7028,
+        "mixed": 1.4488
+      },
+      "stationary": {
+        "ambush": 0.0617,
+        "binary_fork": 0.1901,
+        "semantic_fog": 0.4809,
+        "mixed": 0.2673
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Lewis Carroll",
+      "era": "nonsense",
+      "total_events": 195,
+      "cond_entropy": 1.6135,
+      "ambush_pct": 9.23,
+      "fog_pct": 55.9,
+      "per_source_h": {
+        "ambush": 1.2327,
+        "binary_fork": 1.6764,
+        "semantic_fog": 1.5816,
+        "mixed": 1.8316
+      },
+      "stationary": {
+        "ambush": 0.0949,
+        "binary_fork": 0.1545,
+        "semantic_fog": 0.5445,
+        "mixed": 0.2062
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Anonymous",
+      "era": "plague_poetry",
+      "total_events": 77,
+      "cond_entropy": 1.6178,
+      "ambush_pct": 12.99,
+      "fog_pct": 51.95,
+      "per_source_h": {
+        "ambush": 1.7527,
+        "binary_fork": 1.8829,
+        "semantic_fog": 1.4345,
+        "mixed": 1.7527
+      },
+      "stationary": {
+        "ambush": 0.142,
+        "binary_fork": 0.2599,
+        "semantic_fog": 0.4753,
+        "mixed": 0.1228
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Georges Perec",
+      "era": "oulipo",
+      "total_events": 38,
+      "cond_entropy": 1.6317,
+      "ambush_pct": 10.53,
+      "fog_pct": 50.0,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 1.9219,
+        "semantic_fog": 1.6158,
+        "mixed": 1.8366
+      },
+      "stationary": {
+        "ambush": 0.1116,
+        "binary_fork": 0.1664,
+        "semantic_fog": 0.4926,
+        "mixed": 0.2294
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Kenneth Koch",
+      "era": "new_york_school",
+      "total_events": 30,
+      "cond_entropy": 1.6475,
+      "ambush_pct": 16.67,
+      "fog_pct": 46.67,
+      "per_source_h": {
+        "ambush": 1.9219,
+        "binary_fork": 1.5567,
+        "semantic_fog": 1.8339,
+        "mixed": null
+      },
+      "stationary": {
+        "ambush": 0.1724,
+        "binary_fork": 0.2414,
+        "semantic_fog": 0.4483,
+        "mixed": 0.1379
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Frank O'Hara",
+      "era": "new_york_school",
+      "total_events": 72,
+      "cond_entropy": 1.648,
+      "ambush_pct": 11.11,
+      "fog_pct": 52.78,
+      "per_source_h": {
+        "ambush": 1.2988,
+        "binary_fork": 1.3516,
+        "semantic_fog": 1.8571,
+        "mixed": 1.5016
+      },
+      "stationary": {
+        "ambush": 0.1159,
+        "binary_fork": 0.1304,
+        "semantic_fog": 0.5217,
+        "mixed": 0.2319
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Traditional (English)",
+      "era": "nursery_rhyme",
+      "total_events": 44,
+      "cond_entropy": 1.6557,
+      "ambush_pct": 9.09,
+      "fog_pct": 52.27,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 1.761,
+        "semantic_fog": 1.7599,
+        "mixed": 1.2516
+      },
+      "stationary": {
+        "ambush": 0.0945,
+        "binary_fork": 0.2308,
+        "semantic_fog": 0.5154,
+        "mixed": 0.1594
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Killarney Clary",
+      "era": "prose_poetry",
+      "total_events": 29,
+      "cond_entropy": 1.6788,
+      "ambush_pct": 10.34,
+      "fog_pct": 37.93,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 1.8424,
+        "semantic_fog": 1.8676,
+        "mixed": 1.9056
+      },
+      "stationary": {
+        "ambush": 0.1034,
+        "binary_fork": 0.2414,
+        "semantic_fog": 0.3793,
+        "mixed": 0.2759
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Walter de la Mare",
+      "era": "19th_century",
+      "total_events": 25,
+      "cond_entropy": 1.6846,
+      "ambush_pct": 12.0,
+      "fog_pct": 36.0,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": 1.75,
+        "semantic_fog": 1.75,
+        "mixed": 1.9219
+      },
+      "stationary": {
+        "ambush": 0.1223,
+        "binary_fork": 0.3433,
+        "semantic_fog": 0.3662,
+        "mixed": 0.1681
+      },
+      "dominant_trans": "semantic_fog->binary_fork"
+    },
+    {
+      "author": "Gertrude Stein",
+      "era": "oulipo",
+      "total_events": 127,
+      "cond_entropy": 1.7393,
+      "ambush_pct": 14.96,
+      "fog_pct": 49.61,
+      "per_source_h": {
+        "ambush": 1.9505,
+        "binary_fork": 1.9363,
+        "semantic_fog": 1.5266,
+        "mixed": 1.9589
+      },
+      "stationary": {
+        "ambush": 0.1474,
+        "binary_fork": 0.1807,
+        "semantic_fog": 0.4926,
+        "mixed": 0.1792
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Russell Edson",
+      "era": "prose_poetry",
+      "total_events": 56,
+      "cond_entropy": 1.7502,
+      "ambush_pct": 8.93,
+      "fog_pct": 41.07,
+      "per_source_h": {
+        "ambush": 1.9219,
+        "binary_fork": 1.5734,
+        "semantic_fog": 1.7763,
+        "mixed": 1.8062
+      },
+      "stationary": {
+        "ambush": 0.0926,
+        "binary_fork": 0.2407,
+        "semantic_fog": 0.3889,
+        "mixed": 0.2778
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Marianne Moore",
+      "era": "modernist",
+      "total_events": 196,
+      "cond_entropy": 1.7513,
+      "ambush_pct": 13.78,
+      "fog_pct": 46.43,
+      "per_source_h": {
+        "ambush": 1.3213,
+        "binary_fork": 1.7736,
+        "semantic_fog": 1.8824,
+        "mixed": 1.7049
+      },
+      "stationary": {
+        "ambush": 0.1404,
+        "binary_fork": 0.2501,
+        "semantic_fog": 0.4685,
+        "mixed": 0.1409
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Anonymous (Hebrew Bible)",
+      "era": "biblical",
+      "total_events": 187,
+      "cond_entropy": 1.7672,
+      "ambush_pct": 9.63,
+      "fog_pct": 41.71,
+      "per_source_h": {
+        "ambush": 1.8512,
+        "binary_fork": 1.9094,
+        "semantic_fog": 1.8902,
+        "mixed": 1.5085
+      },
+      "stationary": {
+        "ambush": 0.101,
+        "binary_fork": 0.1711,
+        "semantic_fog": 0.4032,
+        "mixed": 0.3246
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Terrance Hayes",
+      "era": "contemporary",
+      "total_events": 27,
+      "cond_entropy": 1.7691,
+      "ambush_pct": 18.52,
+      "fog_pct": 44.44,
+      "per_source_h": {
+        "ambush": null,
+        "binary_fork": null,
+        "semantic_fog": 1.7925,
+        "mixed": 1.7925
+      },
+      "stationary": {
+        "ambush": 0.1951,
+        "binary_fork": 0.1463,
+        "semantic_fog": 0.4146,
+        "mixed": 0.2439
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Anonymous (found text)",
+      "era": "found_poetry",
+      "total_events": 79,
+      "cond_entropy": 1.7764,
+      "ambush_pct": 13.92,
+      "fog_pct": 46.84,
+      "per_source_h": {
+        "ambush": 1.7899,
+        "binary_fork": 1.5546,
+        "semantic_fog": 1.7668,
+        "mixed": 1.9713
+      },
+      "stationary": {
+        "ambush": 0.1423,
+        "binary_fork": 0.1894,
+        "semantic_fog": 0.4362,
+        "mixed": 0.232
+      },
+      "dominant_trans": "semantic_fog->semantic_fog"
+    },
+    {
+      "author": "Anonymous (KJV translation)",
+      "era": "biblical",
+      "total_events": 58,
+      "cond_entropy": 1.8261,
+      "ambush_pct": 18.97,
+      "fog_pct": 32.76,
+      "per_source_h": {
+        "ambush": 1.9363,
+        "binary_fork": 2.0,
+        "semantic_fog": 1.7196,
+        "mixed": 1.7465
+      },
+      "stationary": {
+        "ambush": 0.1954,
+        "binary_fork": 0.2126,
+        "semantic_fog": 0.3171,
+        "mixed": 0.275
+      },
+      "dominant_trans": "semantic_fog->mixed"
+    }
+  ],
+  "era_results": [
+    {
+      "era": "double_dactyl",
+      "total_events": 53,
+      "cond_entropy": 1.0498,
+      "ambush_pct": 7.55,
+      "fog_pct": 77.36
+    },
+    {
+      "era": "metaphysical",
+      "total_events": 231,
+      "cond_entropy": 1.0742,
+      "ambush_pct": 2.16,
+      "fog_pct": 76.19
+    },
+    {
+      "era": "haiku",
+      "total_events": 30,
+      "cond_entropy": 1.0809,
+      "ambush_pct": 10.0,
+      "fog_pct": 70.0
+    },
+    {
+      "era": "clerihew",
+      "total_events": 65,
+      "cond_entropy": 1.0834,
+      "ambush_pct": 1.54,
+      "fog_pct": 75.38
+    },
+    {
+      "era": "classical_chinese",
+      "total_events": 56,
+      "cond_entropy": 1.0961,
+      "ambush_pct": 5.36,
+      "fog_pct": 71.43
+    },
+    {
+      "era": "mystical",
+      "total_events": 105,
+      "cond_entropy": 1.0971,
+      "ambush_pct": 3.81,
+      "fog_pct": 72.38
+    },
+    {
+      "era": "protest_political",
+      "total_events": 50,
+      "cond_entropy": 1.1389,
+      "ambush_pct": 0.0,
+      "fog_pct": 64.0
+    },
+    {
+      "era": "elegy",
+      "total_events": 298,
+      "cond_entropy": 1.2011,
+      "ambush_pct": 4.36,
+      "fog_pct": 73.83
+    },
+    {
+      "era": "ancient",
+      "total_events": 103,
+      "cond_entropy": 1.2025,
+      "ambush_pct": 2.91,
+      "fog_pct": 70.87
+    },
+    {
+      "era": "plague_poetry",
+      "total_events": 279,
+      "cond_entropy": 1.2049,
+      "ambush_pct": 6.09,
+      "fog_pct": 74.55
+    },
+    {
+      "era": "persian",
+      "total_events": 94,
+      "cond_entropy": 1.2312,
+      "ambush_pct": 6.38,
+      "fog_pct": 69.15
+    },
+    {
+      "era": "confessional",
+      "total_events": 174,
+      "cond_entropy": 1.2535,
+      "ambush_pct": 4.6,
+      "fog_pct": 70.69
+    },
+    {
+      "era": "dramatic_monologue",
+      "total_events": 1184,
+      "cond_entropy": 1.2612,
+      "ambush_pct": 3.89,
+      "fog_pct": 71.2
+    },
+    {
+      "era": "ekphrastic",
+      "total_events": 431,
+      "cond_entropy": 1.2774,
+      "ambush_pct": 4.64,
+      "fog_pct": 70.77
+    },
+    {
+      "era": "spoken_word",
+      "total_events": 48,
+      "cond_entropy": 1.2874,
+      "ambush_pct": 2.08,
+      "fog_pct": 62.5
+    },
+    {
+      "era": "18th_century",
+      "total_events": 344,
+      "cond_entropy": 1.2878,
+      "ambush_pct": 4.65,
+      "fog_pct": 69.48
+    },
+    {
+      "era": "imagist",
+      "total_events": 109,
+      "cond_entropy": 1.3445,
+      "ambush_pct": 3.67,
+      "fog_pct": 66.97
+    },
+    {
+      "era": "early_modern",
+      "total_events": 520,
+      "cond_entropy": 1.3501,
+      "ambush_pct": 5.77,
+      "fog_pct": 68.27
+    },
+    {
+      "era": "old_english",
+      "total_events": 153,
+      "cond_entropy": 1.3785,
+      "ambush_pct": 3.92,
+      "fog_pct": 66.67
+    },
+    {
+      "era": "victorian",
+      "total_events": 1608,
+      "cond_entropy": 1.3911,
+      "ambush_pct": 5.97,
+      "fog_pct": 68.03
+    },
+    {
+      "era": "war_poetry",
+      "total_events": 370,
+      "cond_entropy": 1.4003,
+      "ambush_pct": 3.78,
+      "fog_pct": 64.86
+    },
+    {
+      "era": "german_expressionist",
+      "total_events": 115,
+      "cond_entropy": 1.4013,
+      "ambush_pct": 4.35,
+      "fog_pct": 61.74
+    },
+    {
+      "era": "limerick",
+      "total_events": 79,
+      "cond_entropy": 1.4082,
+      "ambush_pct": 5.06,
+      "fog_pct": 65.82
+    },
+    {
+      "era": "19th_century",
+      "total_events": 898,
+      "cond_entropy": 1.4191,
+      "ambush_pct": 5.46,
+      "fog_pct": 66.15
+    },
+    {
+      "era": "mid_century",
+      "total_events": 135,
+      "cond_entropy": 1.4337,
+      "ambush_pct": 4.44,
+      "fog_pct": 63.7
+    },
+    {
+      "era": "pantoum",
+      "total_events": 50,
+      "cond_entropy": 1.4345,
+      "ambush_pct": 6.0,
+      "fog_pct": 56.0
+    },
+    {
+      "era": "villanelle",
+      "total_events": 82,
+      "cond_entropy": 1.435,
+      "ambush_pct": 8.54,
+      "fog_pct": 64.63
+    },
+    {
+      "era": "romantic",
+      "total_events": 1006,
+      "cond_entropy": 1.4491,
+      "ambush_pct": 7.75,
+      "fog_pct": 66.1
+    },
+    {
+      "era": "riddle_poetry",
+      "total_events": 133,
+      "cond_entropy": 1.4511,
+      "ambush_pct": 3.76,
+      "fog_pct": 62.41
+    },
+    {
+      "era": "modernist",
+      "total_events": 876,
+      "cond_entropy": 1.4538,
+      "ambush_pct": 6.62,
+      "fog_pct": 65.53
+    },
+    {
+      "era": "nonsense",
+      "total_events": 96,
+      "cond_entropy": 1.4544,
+      "ambush_pct": 8.33,
+      "fog_pct": 63.54
+    },
+    {
+      "era": "fixed_form",
+      "total_events": 176,
+      "cond_entropy": 1.4658,
+      "ambush_pct": 10.8,
+      "fog_pct": 64.2
+    },
+    {
+      "era": "concrete",
+      "total_events": 36,
+      "cond_entropy": 1.4726,
+      "ambush_pct": 25.0,
+      "fog_pct": 27.78
+    },
+    {
+      "era": "parody",
+      "total_events": 148,
+      "cond_entropy": 1.478,
+      "ambush_pct": 8.11,
+      "fog_pct": 60.81
+    },
+    {
+      "era": "procedural",
+      "total_events": 143,
+      "cond_entropy": 1.4781,
+      "ambush_pct": 6.99,
+      "fog_pct": 63.64
+    },
+    {
+      "era": "harlem_renaissance",
+      "total_events": 202,
+      "cond_entropy": 1.501,
+      "ambush_pct": 7.43,
+      "fog_pct": 62.38
+    },
+    {
+      "era": "latin_american",
+      "total_events": 103,
+      "cond_entropy": 1.5036,
+      "ambush_pct": 6.8,
+      "fog_pct": 59.22
+    },
+    {
+      "era": "postcolonial",
+      "total_events": 189,
+      "cond_entropy": 1.5206,
+      "ambush_pct": 8.99,
+      "fog_pct": 59.79
+    },
+    {
+      "era": "ballad",
+      "total_events": 187,
+      "cond_entropy": 1.5303,
+      "ambush_pct": 8.56,
+      "fog_pct": 61.5
+    },
+    {
+      "era": "new_york_school",
+      "total_events": 551,
+      "cond_entropy": 1.5377,
+      "ambush_pct": 7.08,
+      "fog_pct": 61.52
+    },
+    {
+      "era": "beat",
+      "total_events": 194,
+      "cond_entropy": 1.5418,
+      "ambush_pct": 14.95,
+      "fog_pct": 62.89
+    },
+    {
+      "era": "oulipo",
+      "total_events": 319,
+      "cond_entropy": 1.5603,
+      "ambush_pct": 10.97,
+      "fog_pct": 62.07
+    },
+    {
+      "era": "parody_original",
+      "total_events": 88,
+      "cond_entropy": 1.561,
+      "ambush_pct": 12.5,
+      "fog_pct": 59.09
+    },
+    {
+      "era": "language",
+      "total_events": 92,
+      "cond_entropy": 1.5618,
+      "ambush_pct": 4.35,
+      "fog_pct": 53.26
+    },
+    {
+      "era": "objectivist",
+      "total_events": 173,
+      "cond_entropy": 1.5631,
+      "ambush_pct": 13.29,
+      "fog_pct": 58.38
+    },
+    {
+      "era": "contemporary",
+      "total_events": 814,
+      "cond_entropy": 1.5693,
+      "ambush_pct": 6.76,
+      "fog_pct": 59.95
+    },
+    {
+      "era": "surrealist",
+      "total_events": 233,
+      "cond_entropy": 1.5723,
+      "ambush_pct": 8.58,
+      "fog_pct": 59.23
+    },
+    {
+      "era": "cliche_control",
+      "total_events": 74,
+      "cond_entropy": 1.5852,
+      "ambush_pct": 12.16,
+      "fog_pct": 60.81
+    },
+    {
+      "era": "triolet",
+      "total_events": 74,
+      "cond_entropy": 1.6059,
+      "ambush_pct": 13.51,
+      "fog_pct": 55.41
+    },
+    {
+      "era": "ghazal",
+      "total_events": 258,
+      "cond_entropy": 1.6409,
+      "ambush_pct": 8.91,
+      "fog_pct": 55.04
+    },
+    {
+      "era": "nursery_rhyme",
+      "total_events": 44,
+      "cond_entropy": 1.6557,
+      "ambush_pct": 9.09,
+      "fog_pct": 52.27
+    },
+    {
+      "era": "found_poetry",
+      "total_events": 177,
+      "cond_entropy": 1.724,
+      "ambush_pct": 11.86,
+      "fog_pct": 53.11
+    },
+    {
+      "era": "prose_poetry",
+      "total_events": 301,
+      "cond_entropy": 1.7627,
+      "ambush_pct": 8.97,
+      "fog_pct": 47.84
+    },
+    {
+      "era": "black_arts",
+      "total_events": 50,
+      "cond_entropy": 1.7726,
+      "ambush_pct": 12.0,
+      "fog_pct": 42.0
+    },
+    {
+      "era": "biblical",
+      "total_events": 245,
+      "cond_entropy": 1.8491,
+      "ambush_pct": 11.84,
+      "fog_pct": 39.59
+    },
+    {
+      "era": "song_lyrics",
+      "total_events": 78,
+      "cond_entropy": 1.8533,
+      "ambush_pct": 17.95,
+      "fog_pct": 41.03
+    }
+  ]
+}
