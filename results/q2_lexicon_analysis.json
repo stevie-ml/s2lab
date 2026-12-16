@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-16",
+  "experiment": "q2_lexicon_analysis",
+  "corpus_size": 498,
+  "artifact_free_tokens": 69418,
+  "thresholds": {
+    "med_surprisal": 4.979,
+    "med_entropy": 6.235,
+    "note": "Q2 = surprisal >= median AND entropy < median (confident mismatch)"
+  },
+  "quadrant_counts": {
+    "Q1_ambiguous_surprise": 25503,
+    "Q2_confident_mismatch": 9206,
+    "Q3_confident_match": 25503,
+    "Q4_lucky_guess": 9206
+  },
+  "token_type_distribution": {
+    "Q1": {
+      "content_word": 0.685,
+      "function_word": 0.189,
+      "capitalized_word": 0.066,
+      "punctuation": 0.029,
+      "empty": 0.027
+    },
+    "Q2": {
+      "content_word": 0.447,
+      "function_word": 0.334,
+      "punctuation": 0.110,
+      "empty": 0.052,
+      "capitalized_word": 0.048
+    }
+  },
+  "q2_vs_q1_enrichment": {
+    "punctuation": 3.80,
+    "function_word": 1.77,
+    "content_word": 0.65,
+    "capitalized_word": 0.73,
+    "note": "ratio > 1 = enriched in Q2 vs Q1"
+  },
+  "top_swap_patterns": [
+    {"expected": "function_word", "actual": "content_word", "pct": 17.0, "count": 1564},
+    {"expected": "content_word", "actual": "content_word", "pct": 16.7, "count": 1535},
+    {"expected": "function_word", "actual": "function_word", "pct": 15.8, "count": 1451},
+    {"expected": "punctuation", "actual": "function_word", "pct": 7.5, "count": 693},
+    {"expected": "punctuation", "actual": "content_word", "pct": 7.1, "count": 654}
+  ],
+  "function_to_content_swaps": {
+    "count": 1770,
+    "pct_of_q2": 19.2,
+    "top_examples": [
+      {"token": "riot", "s2": 22.73, "expected": "may"},
+      {"token": "prank", "s2": 22.13, "expected": "the"},
+      {"token": "shook", "s2": 22.04, "expected": "the"},
+      {"token": "Shut", "s2": 21.28, "expected": "And"},
+      {"token": "pi", "s2": 19.39, "expected": "of"},
+      {"token": "consequences", "s2": 18.88, "expected": "a"},
+      {"token": "Despair", "s2": 18.25, "expected": "of"},
+      {"token": "Music", "s2": 17.25, "expected": "he"},
+      {"token": "cliff", "s2": 16.15, "expected": "and"},
+      {"token": "Napoleon", "s2": 15.69, "expected": "he"}
+    ]
+  },
+  "top_q2_words_by_frequency": [
+    {"word": "you", "q2_count": 41, "total": 355, "avg_s2": 2.32},
+    {"word": "one", "q2_count": 35, "total": 142, "avg_s2": 2.97},
+    {"word": "like", "q2_count": 34, "total": 131, "avg_s2": 2.50},
+    {"word": "upon", "q2_count": 32, "total": 82, "avg_s2": 3.49},
+    {"word": "me", "q2_count": 32, "total": 301, "avg_s2": 2.48},
+    {"word": "again", "q2_count": 28, "total": 51, "avg_s2": 2.88},
+    {"word": "away", "q2_count": 23, "total": 60, "avg_s2": 3.67},
+    {"word": "down", "q2_count": 22, "total": 120, "avg_s2": 2.48},
+    {"word": "without", "q2_count": 19, "total": 34, "avg_s2": 3.65},
+    {"word": "among", "q2_count": 14, "total": 28, "avg_s2": 5.82}
+  ],
+  "era_q2_q1_ratios": [
+    {"era": "concrete", "q2": 41, "q1": 11, "ratio": 3.73},
+    {"era": "biblical", "q2": 133, "q1": 82, "ratio": 1.62},
+    {"era": "prose_poetry", "q2": 164, "q1": 102, "ratio": 1.61},
+    {"era": "nursery_rhyme", "q2": 24, "q1": 15, "ratio": 1.60},
+    {"era": "black_arts", "q2": 30, "q1": 20, "ratio": 1.50},
+    {"era": "found_poetry", "q2": 103, "q1": 73, "ratio": 1.41},
+    {"era": "song_lyrics", "q2": 45, "q1": 33, "ratio": 1.36},
+    {"era": "dramatic_monologue", "q2": 378, "q1": 711, "ratio": 0.53},
+    {"era": "victorian", "q2": 548, "q1": 983, "ratio": 0.56},
+    {"era": "romantic", "q2": 329, "q1": 583, "ratio": 0.56},
+    {"era": "metaphysical", "q2": 68, "q1": 150, "ratio": 0.45},
+    {"era": "18th_century", "q2": 90, "q1": 222, "ratio": 0.41}
+  ],
+  "top_q2_poets": [
+    {"poet": "Killarney Clary", "q2_q1_ratio": 3.00},
+    {"poet": "Charles Reznikoff", "q2_q1_ratio": 2.88},
+    {"poet": "Anonymous (KJV)", "q2_q1_ratio": 2.53},
+    {"poet": "Ada Limon", "q2_q1_ratio": 2.33},
+    {"poet": "Charles Baudelaire", "q2_q1_ratio": 2.22},
+    {"poet": "Russell Edson", "q2_q1_ratio": 2.20}
+  ],
+  "top_q1_poets": [
+    {"poet": "William Dunbar", "q2_q1_ratio": 0.12},
+    {"poet": "Alexander Pope", "q2_q1_ratio": 0.18},
+    {"poet": "John Donne", "q2_q1_ratio": 0.29},
+    {"poet": "John Keats", "q2_q1_ratio": 0.41},
+    {"poet": "Gerard Manley Hopkins", "q2_q1_ratio": 0.39}
+  ],
+  "key_finding": "Q2 (confident mismatch) positions are dominated by function words and punctuation in a way Q1 (ambiguous surprise) is not. The function-to-content swap — where GPT-2 predicted a grammatical word and the poet placed a content word — is the single most distinctive Q2 move, accounting for 19.2% of all Q2 tokens. Concrete poetry leads all eras with Q2/Q1=3.73; Victorian and Romantic poetry sit at the Q1 end (0.56). These two populations represent fundamentally different modes of poetic surprise."
+}
