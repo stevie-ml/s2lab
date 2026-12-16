@@ -1,0 +1,890 @@
+{
+  "global_stats": {
+    "n_question_tokens": 5037,
+    "n_declarative_tokens": 63473,
+    "mean_s2_questions": -0.441,
+    "mean_s2_declarative": -0.4358,
+    "std_s2_questions": 3.5388,
+    "std_s2_declarative": 3.6375,
+    "s2_lift_questions": -0.0052,
+    "q_opener_mean_s2": -1.4252,
+    "non_opener_start_mean_s2": -1.322,
+    "apostrophic_mean_s2": 0.9963,
+    "n_q_openers": 146,
+    "n_apostrophic": 175
+  },
+  "pre_qmark_gradient": {
+    "offset_minus_1": {
+      "mean_s2": -0.1427,
+      "n": 295
+    },
+    "offset_minus_2": {
+      "mean_s2": -0.4195,
+      "n": 294
+    },
+    "offset_minus_3": {
+      "mean_s2": -0.2955,
+      "n": 290
+    },
+    "offset_minus_4": {
+      "mean_s2": -0.4857,
+      "n": 281
+    },
+    "offset_minus_5": {
+      "mean_s2": -0.3376,
+      "n": 271
+    }
+  },
+  "post_qmark_gradient": {
+    "offset_plus_1": {
+      "mean_s2": -1.6971,
+      "n": 244
+    },
+    "offset_plus_2": {
+      "mean_s2": 0.1356,
+      "n": 160
+    },
+    "offset_plus_3": {
+      "mean_s2": -0.737,
+      "n": 278
+    },
+    "offset_plus_4": {
+      "mean_s2": -0.5757,
+      "n": 278
+    },
+    "offset_plus_5": {
+      "mean_s2": -0.4162,
+      "n": 273
+    }
+  },
+  "poet_question_stats": [
+    {
+      "author": "Kenneth Koch",
+      "q_tokens": 16,
+      "d_tokens": 154,
+      "q_ratio": 0.094,
+      "mean_s2_q": 2.0209,
+      "mean_s2_d": -0.6602,
+      "s2_lift_in_questions": 2.6811
+    },
+    {
+      "author": "Synthetic (scientific register test case)",
+      "q_tokens": 37,
+      "d_tokens": 317,
+      "q_ratio": 0.105,
+      "mean_s2_q": 1.1186,
+      "mean_s2_d": -0.336,
+      "s2_lift_in_questions": 1.4546
+    },
+    {
+      "author": "Edwin Arlington Robinson",
+      "q_tokens": 24,
+      "d_tokens": 195,
+      "q_ratio": 0.11,
+      "mean_s2_q": 0.8151,
+      "mean_s2_d": -0.3394,
+      "s2_lift_in_questions": 1.1545
+    },
+    {
+      "author": "Agha Shahid Ali",
+      "q_tokens": 76,
+      "d_tokens": 248,
+      "q_ratio": 0.235,
+      "mean_s2_q": 0.3773,
+      "mean_s2_d": -0.6673,
+      "s2_lift_in_questions": 1.0446
+    },
+    {
+      "author": "Wilfred Owen",
+      "q_tokens": 23,
+      "d_tokens": 460,
+      "q_ratio": 0.048,
+      "mean_s2_q": 0.4405,
+      "mean_s2_d": -0.479,
+      "s2_lift_in_questions": 0.9195
+    },
+    {
+      "author": "Anonymous (English, c. 1500)",
+      "q_tokens": 15,
+      "d_tokens": 18,
+      "q_ratio": 0.455,
+      "mean_s2_q": -0.1138,
+      "mean_s2_d": -0.9709,
+      "s2_lift_in_questions": 0.8571
+    },
+    {
+      "author": "Kabir",
+      "q_tokens": 9,
+      "d_tokens": 172,
+      "q_ratio": 0.05,
+      "mean_s2_q": -0.0665,
+      "mean_s2_d": -0.8776,
+      "s2_lift_in_questions": 0.8111
+    },
+    {
+      "author": "Gregory Corso",
+      "q_tokens": 25,
+      "d_tokens": 205,
+      "q_ratio": 0.109,
+      "mean_s2_q": 0.9609,
+      "mean_s2_d": 0.1663,
+      "s2_lift_in_questions": 0.7946
+    },
+    {
+      "author": "Robert Frost",
+      "q_tokens": 57,
+      "d_tokens": 565,
+      "q_ratio": 0.092,
+      "mean_s2_q": 0.236,
+      "mean_s2_d": -0.5105,
+      "s2_lift_in_questions": 0.7465
+    },
+    {
+      "author": "Ben Jonson",
+      "q_tokens": 37,
+      "d_tokens": 183,
+      "q_ratio": 0.168,
+      "mean_s2_q": 0.1219,
+      "mean_s2_d": -0.5388,
+      "s2_lift_in_questions": 0.6607
+    },
+    {
+      "author": "Isaac Rosenberg",
+      "q_tokens": 34,
+      "d_tokens": 199,
+      "q_ratio": 0.146,
+      "mean_s2_q": 0.0087,
+      "mean_s2_d": -0.6096,
+      "s2_lift_in_questions": 0.6183
+    },
+    {
+      "author": "Robert Desnos",
+      "q_tokens": 33,
+      "d_tokens": 121,
+      "q_ratio": 0.214,
+      "mean_s2_q": 0.0328,
+      "mean_s2_d": -0.5558,
+      "s2_lift_in_questions": 0.5886
+    },
+    {
+      "author": "Charles Reznikoff",
+      "q_tokens": 10,
+      "d_tokens": 186,
+      "q_ratio": 0.051,
+      "mean_s2_q": -0.059,
+      "mean_s2_d": -0.591,
+      "s2_lift_in_questions": 0.532
+    },
+    {
+      "author": "Thomas Wyatt",
+      "q_tokens": 67,
+      "d_tokens": 300,
+      "q_ratio": 0.183,
+      "mean_s2_q": 0.4361,
+      "mean_s2_d": -0.0748,
+      "s2_lift_in_questions": 0.5109
+    },
+    {
+      "author": "Lucille Clifton",
+      "q_tokens": 74,
+      "d_tokens": 265,
+      "q_ratio": 0.218,
+      "mean_s2_q": -0.3054,
+      "mean_s2_d": -0.6997,
+      "s2_lift_in_questions": 0.3943
+    },
+    {
+      "author": "Anonymous (trans. E.V. Gordon)",
+      "q_tokens": 56,
+      "d_tokens": 155,
+      "q_ratio": 0.265,
+      "mean_s2_q": -0.0455,
+      "mean_s2_d": -0.4363,
+      "s2_lift_in_questions": 0.3908
+    },
+    {
+      "author": "Alfred, Lord Tennyson",
+      "q_tokens": 86,
+      "d_tokens": 1122,
+      "q_ratio": 0.071,
+      "mean_s2_q": -0.203,
+      "mean_s2_d": -0.5692,
+      "s2_lift_in_questions": 0.3662
+    },
+    {
+      "author": "Alfred Lord Tennyson",
+      "q_tokens": 76,
+      "d_tokens": 1684,
+      "q_ratio": 0.043,
+      "mean_s2_q": -0.2731,
+      "mean_s2_d": -0.6326,
+      "s2_lift_in_questions": 0.3595
+    },
+    {
+      "author": "Traditional (Scottish ballad)",
+      "q_tokens": 168,
+      "d_tokens": 607,
+      "q_ratio": 0.217,
+      "mean_s2_q": -0.1786,
+      "mean_s2_d": -0.5349,
+      "s2_lift_in_questions": 0.3563
+    },
+    {
+      "author": "Maya Angelou",
+      "q_tokens": 18,
+      "d_tokens": 77,
+      "q_ratio": 0.189,
+      "mean_s2_q": -0.3423,
+      "mean_s2_d": -0.6966,
+      "s2_lift_in_questions": 0.3543
+    }
+  ],
+  "era_question_stats": [
+    {
+      "era": "postcolonial",
+      "q_ratio": 0.077,
+      "mean_s2_q": 0.3773,
+      "mean_s2_d": -0.556,
+      "s2_lift_in_questions": 0.9333
+    },
+    {
+      "era": "beat",
+      "q_ratio": 0.021,
+      "mean_s2_q": 0.9609,
+      "mean_s2_d": 0.0299,
+      "s2_lift_in_questions": 0.931
+    },
+    {
+      "era": "new_york_school",
+      "q_ratio": 0.028,
+      "mean_s2_q": 0.1434,
+      "mean_s2_d": -0.6064,
+      "s2_lift_in_questions": 0.7498
+    },
+    {
+      "era": "early_modern",
+      "q_ratio": 0.063,
+      "mean_s2_q": 0.2947,
+      "mean_s2_d": -0.3952,
+      "s2_lift_in_questions": 0.6899
+    },
+    {
+      "era": "mystical",
+      "q_ratio": 0.019,
+      "mean_s2_q": -0.0665,
+      "mean_s2_d": -0.6842,
+      "s2_lift_in_questions": 0.6177
+    },
+    {
+      "era": "objectivist",
+      "q_ratio": 0.009,
+      "mean_s2_q": -0.059,
+      "mean_s2_d": -0.6447,
+      "s2_lift_in_questions": 0.5857
+    },
+    {
+      "era": "protest_political",
+      "q_ratio": 0.072,
+      "mean_s2_q": -0.3423,
+      "mean_s2_d": -0.7862,
+      "s2_lift_in_questions": 0.4439
+    },
+    {
+      "era": "surrealist",
+      "q_ratio": 0.038,
+      "mean_s2_q": -0.1293,
+      "mean_s2_d": -0.5195,
+      "s2_lift_in_questions": 0.3902
+    },
+    {
+      "era": "spoken_word",
+      "q_ratio": 0.129,
+      "mean_s2_q": -0.3054,
+      "mean_s2_d": -0.6357,
+      "s2_lift_in_questions": 0.3303
+    },
+    {
+      "era": "ballad",
+      "q_ratio": 0.184,
+      "mean_s2_q": -0.1786,
+      "mean_s2_d": -0.4756,
+      "s2_lift_in_questions": 0.297
+    },
+    {
+      "era": "old_english",
+      "q_ratio": 0.089,
+      "mean_s2_q": -0.0455,
+      "mean_s2_d": -0.3352,
+      "s2_lift_in_questions": 0.2897
+    },
+    {
+      "era": "victorian",
+      "q_ratio": 0.086,
+      "mean_s2_q": -0.099,
+      "mean_s2_d": -0.2996,
+      "s2_lift_in_questions": 0.2006
+    },
+    {
+      "era": "modernist",
+      "q_ratio": 0.061,
+      "mean_s2_q": -0.1793,
+      "mean_s2_d": -0.3626,
+      "s2_lift_in_questions": 0.1833
+    },
+    {
+      "era": "fixed_form",
+      "q_ratio": 0.231,
+      "mean_s2_q": -0.4351,
+      "mean_s2_d": -0.5974,
+      "s2_lift_in_questions": 0.1623
+    },
+    {
+      "era": "war_poetry",
+      "q_ratio": 0.09,
+      "mean_s2_q": -0.2924,
+      "mean_s2_d": -0.4316,
+      "s2_lift_in_questions": 0.1392
+    },
+    {
+      "era": "elegy",
+      "q_ratio": 0.11,
+      "mean_s2_q": -0.346,
+      "mean_s2_d": -0.4683,
+      "s2_lift_in_questions": 0.1223
+    },
+    {
+      "era": "ghazal",
+      "q_ratio": 0.102,
+      "mean_s2_q": -0.2952,
+      "mean_s2_d": -0.3699,
+      "s2_lift_in_questions": 0.0747
+    },
+    {
+      "era": "persian",
+      "q_ratio": 0.107,
+      "mean_s2_q": -0.1775,
+      "mean_s2_d": -0.2418,
+      "s2_lift_in_questions": 0.0643
+    },
+    {
+      "era": "contemporary",
+      "q_ratio": 0.042,
+      "mean_s2_q": -0.4317,
+      "mean_s2_d": -0.4425,
+      "s2_lift_in_questions": 0.0108
+    },
+    {
+      "era": "song_lyrics",
+      "q_ratio": 0.022,
+      "mean_s2_q": -0.7037,
+      "mean_s2_d": -0.6774,
+      "s2_lift_in_questions": -0.0263
+    },
+    {
+      "era": "dramatic_monologue",
+      "q_ratio": 0.12,
+      "mean_s2_q": -0.5163,
+      "mean_s2_d": -0.4613,
+      "s2_lift_in_questions": -0.055
+    },
+    {
+      "era": "parody",
+      "q_ratio": 0.425,
+      "mean_s2_q": -0.3229,
+      "mean_s2_d": -0.2624,
+      "s2_lift_in_questions": -0.0605
+    },
+    {
+      "era": "metaphysical",
+      "q_ratio": 0.16,
+      "mean_s2_q": -0.7087,
+      "mean_s2_d": -0.5941,
+      "s2_lift_in_questions": -0.1146
+    },
+    {
+      "era": "ekphrastic",
+      "q_ratio": 0.183,
+      "mean_s2_q": -0.636,
+      "mean_s2_d": -0.4799,
+      "s2_lift_in_questions": -0.1561
+    },
+    {
+      "era": "19th_century",
+      "q_ratio": 0.04,
+      "mean_s2_q": -0.6773,
+      "mean_s2_d": -0.4715,
+      "s2_lift_in_questions": -0.2058
+    },
+    {
+      "era": "limerick",
+      "q_ratio": 0.169,
+      "mean_s2_q": -0.833,
+      "mean_s2_d": -0.6263,
+      "s2_lift_in_questions": -0.2067
+    },
+    {
+      "era": "prose_poetry",
+      "q_ratio": 0.037,
+      "mean_s2_q": -0.6813,
+      "mean_s2_d": -0.4633,
+      "s2_lift_in_questions": -0.218
+    },
+    {
+      "era": "harlem_renaissance",
+      "q_ratio": 0.208,
+      "mean_s2_q": -0.6434,
+      "mean_s2_d": -0.376,
+      "s2_lift_in_questions": -0.2674
+    },
+    {
+      "era": "biblical",
+      "q_ratio": 0.037,
+      "mean_s2_q": -0.7363,
+      "mean_s2_d": -0.4424,
+      "s2_lift_in_questions": -0.2939
+    },
+    {
+      "era": "triolet",
+      "q_ratio": 0.218,
+      "mean_s2_q": -0.7131,
+      "mean_s2_d": -0.3954,
+      "s2_lift_in_questions": -0.3177
+    },
+    {
+      "era": "procedural",
+      "q_ratio": 0.098,
+      "mean_s2_q": -0.8194,
+      "mean_s2_d": -0.4154,
+      "s2_lift_in_questions": -0.404
+    },
+    {
+      "era": "villanelle",
+      "q_ratio": 0.06,
+      "mean_s2_q": -0.8893,
+      "mean_s2_d": -0.4636,
+      "s2_lift_in_questions": -0.4257
+    },
+    {
+      "era": "romantic",
+      "q_ratio": 0.112,
+      "mean_s2_q": -0.8756,
+      "mean_s2_d": -0.4087,
+      "s2_lift_in_questions": -0.4669
+    },
+    {
+      "era": "classical_chinese",
+      "q_ratio": 0.042,
+      "mean_s2_q": -1.0284,
+      "mean_s2_d": -0.5374,
+      "s2_lift_in_questions": -0.491
+    },
+    {
+      "era": "imagist",
+      "q_ratio": 0.039,
+      "mean_s2_q": -1.1385,
+      "mean_s2_d": -0.4813,
+      "s2_lift_in_questions": -0.6572
+    },
+    {
+      "era": "found_poetry",
+      "q_ratio": 0.017,
+      "mean_s2_q": -1.4515,
+      "mean_s2_d": -0.6002,
+      "s2_lift_in_questions": -0.8513
+    },
+    {
+      "era": "18th_century",
+      "q_ratio": 0.009,
+      "mean_s2_q": -1.1742,
+      "mean_s2_d": -0.2773,
+      "s2_lift_in_questions": -0.8969
+    },
+    {
+      "era": "nonsense",
+      "q_ratio": 0.024,
+      "mean_s2_q": -1.61,
+      "mean_s2_d": -0.6708,
+      "s2_lift_in_questions": -0.9392
+    },
+    {
+      "era": "korean_modernist",
+      "q_ratio": 0.059,
+      "mean_s2_q": -1.8819,
+      "mean_s2_d": -0.6178,
+      "s2_lift_in_questions": -1.2641
+    },
+    {
+      "era": "plague_poetry",
+      "q_ratio": 0.003,
+      "mean_s2_q": -2.3925,
+      "mean_s2_d": -0.4695,
+      "s2_lift_in_questions": -1.923
+    },
+    {
+      "era": "confessional",
+      "q_ratio": 0.03,
+      "mean_s2_q": -2.3831,
+      "mean_s2_d": -0.4259,
+      "s2_lift_in_questions": -1.9572
+    },
+    {
+      "era": "mid_century",
+      "q_ratio": 0.0,
+      "mean_s2_q": null,
+      "mean_s2_d": -0.2495,
+      "s2_lift_in_questions": null
+    },
+    {
+      "era": "language",
+      "q_ratio": 0.0,
+      "mean_s2_q": null,
+      "mean_s2_d": -0.6617,
+      "s2_lift_in_questions": null
+    },
+    {
+      "era": "oulipo",
+      "q_ratio": 0.0,
+      "mean_s2_q": null,
+      "mean_s2_d": -0.1824,
+      "s2_lift_in_questions": null
+    },
+    {
+      "era": "deep_image",
+      "q_ratio": 0.0,
+      "mean_s2_q": null,
+      "mean_s2_d": 0.0658,
+      "s2_lift_in_questions": null
+    },
+    {
+      "era": "control",
+      "q_ratio": 0.0,
+      "mean_s2_q": null,
+      "mean_s2_d": -1.9246,
+      "s2_lift_in_questions": null
+    },
+    {
+      "era": "haiku",
+      "q_ratio": 0.0,
+      "mean_s2_q": null,
+      "mean_s2_d": -0.1103,
+      "s2_lift_in_questions": null
+    },
+    {
+      "era": "ancient",
+      "q_ratio": 0.0,
+      "mean_s2_q": null,
+      "mean_s2_d": -0.3305,
+      "s2_lift_in_questions": null
+    },
+    {
+      "era": "nursery_rhyme",
+      "q_ratio": 0.0,
+      "mean_s2_q": null,
+      "mean_s2_d": -0.8185,
+      "s2_lift_in_questions": null
+    },
+    {
+      "era": "cliche_control",
+      "q_ratio": 0.0,
+      "mean_s2_q": null,
+      "mean_s2_d": -0.9345,
+      "s2_lift_in_questions": null
+    },
+    {
+      "era": "concrete",
+      "q_ratio": 0.0,
+      "mean_s2_q": null,
+      "mean_s2_d": -0.5842,
+      "s2_lift_in_questions": null
+    },
+    {
+      "era": "latin_american",
+      "q_ratio": 0.0,
+      "mean_s2_q": null,
+      "mean_s2_d": -0.4808,
+      "s2_lift_in_questions": null
+    },
+    {
+      "era": "black_arts",
+      "q_ratio": 0.0,
+      "mean_s2_q": null,
+      "mean_s2_d": -0.4159,
+      "s2_lift_in_questions": null
+    },
+    {
+      "era": "german_expressionist",
+      "q_ratio": 0.0,
+      "mean_s2_q": null,
+      "mean_s2_d": -0.1631,
+      "s2_lift_in_questions": null
+    },
+    {
+      "era": "parody_original",
+      "q_ratio": 0.0,
+      "mean_s2_q": null,
+      "mean_s2_d": -0.4542,
+      "s2_lift_in_questions": null
+    },
+    {
+      "era": "japanese_classical",
+      "q_ratio": 0.0,
+      "mean_s2_q": null,
+      "mean_s2_d": -0.7058,
+      "s2_lift_in_questions": null
+    },
+    {
+      "era": "clerihew",
+      "q_ratio": 0.0,
+      "mean_s2_q": null,
+      "mean_s2_d": 0.5075,
+      "s2_lift_in_questions": null
+    },
+    {
+      "era": "double_dactyl",
+      "q_ratio": 0.0,
+      "mean_s2_q": null,
+      "mean_s2_d": -0.9549,
+      "s2_lift_in_questions": null
+    },
+    {
+      "era": "pantoum",
+      "q_ratio": 0.0,
+      "mean_s2_q": null,
+      "mean_s2_d": -0.4335,
+      "s2_lift_in_questions": null
+    },
+    {
+      "era": "rondeau",
+      "q_ratio": 0.0,
+      "mean_s2_q": null,
+      "mean_s2_d": -0.3995,
+      "s2_lift_in_questions": null
+    },
+    {
+      "era": "social_media_poetry",
+      "q_ratio": 0.0,
+      "mean_s2_q": null,
+      "mean_s2_d": -0.9696,
+      "s2_lift_in_questions": null
+    },
+    {
+      "era": "riddle_poetry",
+      "q_ratio": 0.0,
+      "mean_s2_q": null,
+      "mean_s2_d": -0.4901,
+      "s2_lift_in_questions": null
+    }
+  ],
+  "high_s2_question_examples": [
+    {
+      "poem": "Theocritus: A Villanelle (opening quatrains)",
+      "author": "Oscar Wilde",
+      "context": "Dost thou remember Sicily?",
+      "pre_s2": 13.0,
+      "token": "Sicily"
+    },
+    {
+      "poem": "Even the Rain",
+      "author": "Agha Shahid Ali",
+      "context": "\u2014with earth? air?",
+      "pre_s2": 11.01,
+      "token": "air"
+    },
+    {
+      "poem": "Rubaiyat of Omar Khayyam (stanzas 7\u201310)",
+      "author": "Omar Khayyam (trans. FitzGerald, 1859)",
+      "context": "or Kaikob\u00e1s?",
+      "pre_s2": 10.94,
+      "token": "\u00e1s"
+    },
+    {
+      "poem": "On My First Son",
+      "author": "Ben Jonson",
+      "context": "the state he should envy?",
+      "pre_s2": 10.94,
+      "token": "envy"
+    },
+    {
+      "poem": "The Lamb",
+      "author": "William Blake",
+      "context": "Lamb, who made thee?",
+      "pre_s2": 10.33,
+      "token": "thee"
+    },
+    {
+      "poem": "After a Journey",
+      "author": "Thomas Hardy",
+      "context": ", but autumn wrought division?",
+      "pre_s2": 10.14,
+      "token": "division"
+    },
+    {
+      "poem": "Andrea del Sarto",
+      "author": "Robert Browning",
+      "context": "Is, does he paint?",
+      "pre_s2": 9.93,
+      "token": "paint"
+    },
+    {
+      "poem": "The Collar (opening)",
+      "author": "George Herbert",
+      "context": "I be still in suit?",
+      "pre_s2": 9.17,
+      "token": "suit"
+    },
+    {
+      "poem": "On His Blindness",
+      "author": "John Milton",
+      "context": "labour, light denied?",
+      "pre_s2": 8.85,
+      "token": "denied"
+    },
+    {
+      "poem": "Ode on a Grecian Urn",
+      "author": "John Keats",
+      "context": "dales of Arcady?",
+      "pre_s2": 8.54,
+      "token": "ady"
+    },
+    {
+      "poem": "My Last Duchess (complete)",
+      "author": "Robert Browning",
+      "context": "Will't please you rise?",
+      "pre_s2": 8.03,
+      "token": "rise"
+    },
+    {
+      "poem": "Andrea del Sarto",
+      "author": "Robert Browning",
+      "context": "in everything.\nEh?",
+      "pre_s2": 8.01,
+      "token": "Eh"
+    },
+    {
+      "poem": "Paradoxes and Oxymorons",
+      "author": "John Ashbery",
+      "context": "them into play. Play?",
+      "pre_s2": 7.88,
+      "token": "Play"
+    },
+    {
+      "poem": "The Tyger",
+      "author": "William Blake",
+      "context": "Could frame thy fearful symmetry?",
+      "pre_s2": 7.18,
+      "token": "symmetry"
+    },
+    {
+      "poem": "The Tyger (complete)",
+      "author": "William Blake",
+      "context": "Could frame thy fearful symmetry?",
+      "pre_s2": 7.18,
+      "token": "symmetry"
+    },
+    {
+      "poem": "Rubaiyat of Omar Khayyam (stanzas 7\u201310)",
+      "author": "Omar Khayyam (trans. FitzGerald, 1859)",
+      "context": "leaves the Rose of Yesterday?",
+      "pre_s2": 6.85,
+      "token": "Yesterday"
+    },
+    {
+      "poem": "The Stranger (prose poem, translated)",
+      "author": "Charles Baudelaire",
+      "context": "immortal.\n\u2014Gold?",
+      "pre_s2": 6.82,
+      "token": "Gold"
+    },
+    {
+      "poem": "The House on the Hill",
+      "author": "Edwin Arlington Robinson",
+      "context": "Around the sunken sill?",
+      "pre_s2": 6.37,
+      "token": "sill"
+    },
+    {
+      "poem": "The House on the Hill",
+      "author": "Edwin Arlington Robinson",
+      "context": "Around the sunken sill?",
+      "pre_s2": 6.37,
+      "token": "sill"
+    },
+    {
+      "poem": "Ghazal of Return",
+      "author": "Research Composition (S2 Lab)",
+      "context": "know of its own ending?",
+      "pre_s2": 6.33,
+      "token": "ending"
+    },
+    {
+      "poem": "Even the Rain",
+      "author": "Agha Shahid Ali",
+      "context": "love you\u2014with earth?",
+      "pre_s2": 6.06,
+      "token": "earth"
+    },
+    {
+      "poem": "Harlem",
+      "author": "Langston Hughes",
+      "context": "happens to a dream deferred?",
+      "pre_s2": 5.95,
+      "token": "deferred"
+    },
+    {
+      "poem": "A Dream Deferred",
+      "author": "Langston Hughes",
+      "context": "happens to a dream deferred?",
+      "pre_s2": 5.95,
+      "token": "deferred"
+    },
+    {
+      "poem": "Even the Rain",
+      "author": "Agha Shahid Ali",
+      "context": "knot? Even the rain?",
+      "pre_s2": 5.88,
+      "token": "rain"
+    },
+    {
+      "poem": "Andrea del Sarto",
+      "author": "Robert Browning",
+      "context": "?\nWhat's lost?",
+      "pre_s2": 5.86,
+      "token": "lost"
+    },
+    {
+      "poem": "A Dialogue of Self and Soul (Part I)",
+      "author": "W.B. Yeats",
+      "context": "beat down frigid Rome?",
+      "pre_s2": 5.75,
+      "token": "Rome"
+    },
+    {
+      "poem": "Edward, Edward",
+      "author": "Traditional (Scottish ballad)",
+      "context": "gang yee, O?\"",
+      "pre_s2": 5.58,
+      "token": "O"
+    },
+    {
+      "poem": "Ode on a Grecian Urn",
+      "author": "John Keats",
+      "context": "?\nWhat mad pursuit?",
+      "pre_s2": 5.44,
+      "token": "pursuit"
+    },
+    {
+      "poem": "Ars Poetica (opening, trans. Howes 1849)",
+      "author": "Horace (trans. Howes, 1849)",
+      "context": ", restrain your laughter there?",
+      "pre_s2": 5.39,
+      "token": "there"
+    },
+    {
+      "poem": "Up-Hill",
+      "author": "Christina Rossetti",
+      "context": "call when just in sight?",
+      "pre_s2": 5.37,
+      "token": "sight"
+    }
+  ]
+}
