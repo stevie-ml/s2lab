@@ -1,0 +1,297 @@
+{
+  "experiment": "villanelle_refrain_decay",
+  "date": "2026-12-17",
+  "hypothesis": "S2 decreases across repeated refrain occurrences as GPT-2 builds within-poem structural expectation",
+  "poems_analyzed": 3,
+  "results": [
+    {
+      "title": "The House on the Hill",
+      "author": "Edwin Arlington Robinson",
+      "year": 1894,
+      "poem_avg_s2": 1.428,
+      "refrains": {
+        "A1": {
+          "text": "They are all gone away",
+          "n_occurrences": 3,
+          "s2_per_occurrence": [
+            4.0783,
+            3.1827,
+            4.2336
+          ],
+          "surprisal_per_occurrence": [
+            5.6809,
+            5.4479,
+            4.9544
+          ],
+          "entropy_per_occurrence": [
+            1.6027,
+            2.2652,
+            0.7209
+          ],
+          "first_s2": 4.0783,
+          "last_s2": 4.2336,
+          "delta_s2_first_to_last": 0.1553,
+          "monotone_decrease": false,
+          "occurrences": [
+            {
+              "num": 1,
+              "pos": 37,
+              "avg_s2": 4.0783,
+              "avg_surprisal": 5.6809,
+              "avg_entropy": 1.6027
+            },
+            {
+              "num": 2,
+              "pos": 84,
+              "avg_s2": 3.1827,
+              "avg_surprisal": 5.4479,
+              "avg_entropy": 2.2652
+            },
+            {
+              "num": 3,
+              "pos": 129,
+              "avg_s2": 4.2336,
+              "avg_surprisal": 4.9544,
+              "avg_entropy": 0.7209
+            }
+          ]
+        },
+        "A2": {
+          "text": "There is nothing more to say",
+          "n_occurrences": 4,
+          "s2_per_occurrence": [
+            -1.6259,
+            2.5147,
+            3.2019,
+            3.5368
+          ],
+          "surprisal_per_occurrence": [
+            3.2305,
+            4.8724,
+            4.1248,
+            4.159
+          ],
+          "entropy_per_occurrence": [
+            4.8564,
+            2.3577,
+            0.9229,
+            0.6222
+          ],
+          "first_s2": -1.6259,
+          "last_s2": 3.5368,
+          "delta_s2_first_to_last": 5.1628,
+          "monotone_decrease": false,
+          "occurrences": [
+            {
+              "num": 1,
+              "pos": 13,
+              "avg_s2": -1.6259,
+              "avg_surprisal": 3.2305,
+              "avg_entropy": 4.8564
+            },
+            {
+              "num": 2,
+              "pos": 61,
+              "avg_s2": 2.5147,
+              "avg_surprisal": 4.8724,
+              "avg_entropy": 2.3577
+            },
+            {
+              "num": 3,
+              "pos": 106,
+              "avg_s2": 3.2019,
+              "avg_surprisal": 4.1248,
+              "avg_entropy": 0.9229
+            },
+            {
+              "num": 4,
+              "pos": 136,
+              "avg_s2": 3.5368,
+              "avg_surprisal": 4.159,
+              "avg_entropy": 0.6222
+            }
+          ]
+        }
+      }
+    },
+    {
+      "title": "Villanelle of the Poet's Road",
+      "author": "Ernest Dowson",
+      "year": 1896,
+      "poem_avg_s2": 0.7873,
+      "refrains": {
+        "A1": {
+          "text": "Wine and woman and song",
+          "n_occurrences": 0,
+          "note": "insufficient occurrences to compute decay"
+        },
+        "A2": {
+          "text": "Yet is day over long",
+          "n_occurrences": 4,
+          "s2_per_occurrence": [
+            2.1031,
+            3.2929,
+            4.2006,
+            5.0683
+          ],
+          "surprisal_per_occurrence": [
+            9.7673,
+            6.101,
+            6.0738,
+            5.4611
+          ],
+          "entropy_per_occurrence": [
+            7.6643,
+            2.8081,
+            1.8731,
+            0.3928
+          ],
+          "first_s2": 2.1031,
+          "last_s2": 5.0683,
+          "delta_s2_first_to_last": 2.9653,
+          "monotone_decrease": false,
+          "occurrences": [
+            {
+              "num": 1,
+              "pos": 14,
+              "avg_s2": 2.1031,
+              "avg_surprisal": 9.7673,
+              "avg_entropy": 7.6643
+            },
+            {
+              "num": 2,
+              "pos": 64,
+              "avg_s2": 3.2929,
+              "avg_surprisal": 6.101,
+              "avg_entropy": 2.8081
+            },
+            {
+              "num": 3,
+              "pos": 111,
+              "avg_s2": 4.2006,
+              "avg_surprisal": 6.0738,
+              "avg_entropy": 1.8731
+            },
+            {
+              "num": 4,
+              "pos": 135,
+              "avg_s2": 5.0683,
+              "avg_surprisal": 5.4611,
+              "avg_entropy": 0.3928
+            }
+          ]
+        }
+      }
+    },
+    {
+      "title": "Villanelle of the Unsaid",
+      "author": "Synthetic (shadow-poem meta-poem)",
+      "year": 2024,
+      "poem_avg_s2": 0.158,
+      "refrains": {
+        "A1": {
+          "text": "The model wanted 'the', I wrote 'this moon'",
+          "n_occurrences": 3,
+          "s2_per_occurrence": [
+            -2.2029,
+            -0.4163,
+            -0.9459
+          ],
+          "surprisal_per_occurrence": [
+            2.2484,
+            1.1603,
+            0.6134
+          ],
+          "entropy_per_occurrence": [
+            4.4513,
+            1.5767,
+            1.5594
+          ],
+          "first_s2": -2.2029,
+          "last_s2": -0.9459,
+          "delta_s2_first_to_last": 1.257,
+          "monotone_decrease": false,
+          "occurrences": [
+            {
+              "num": 1,
+              "pos": 57,
+              "avg_s2": -2.2029,
+              "avg_surprisal": 2.2484,
+              "avg_entropy": 4.4513
+            },
+            {
+              "num": 2,
+              "pos": 125,
+              "avg_s2": -0.4163,
+              "avg_surprisal": 1.1603,
+              "avg_entropy": 1.5767
+            },
+            {
+              "num": 3,
+              "pos": 187,
+              "avg_s2": -0.9459,
+              "avg_surprisal": 0.6134,
+              "avg_entropy": 1.5594
+            }
+          ]
+        },
+        "A2": {
+          "text": "I write against the grain of late and soon",
+          "n_occurrences": 4,
+          "s2_per_occurrence": [
+            0.0069,
+            -0.5272,
+            -0.2677,
+            1.4747
+          ],
+          "surprisal_per_occurrence": [
+            7.6613,
+            0.994,
+            0.6406,
+            2.6456
+          ],
+          "entropy_per_occurrence": [
+            7.6544,
+            1.5212,
+            0.9084,
+            1.1709
+          ],
+          "first_s2": 0.0069,
+          "last_s2": 1.4747,
+          "delta_s2_first_to_last": 1.4678,
+          "monotone_decrease": false,
+          "occurrences": [
+            {
+              "num": 1,
+              "pos": 24,
+              "avg_s2": 0.0069,
+              "avg_surprisal": 7.6613,
+              "avg_entropy": 7.6544
+            },
+            {
+              "num": 2,
+              "pos": 92,
+              "avg_s2": -0.5272,
+              "avg_surprisal": 0.994,
+              "avg_entropy": 1.5212
+            },
+            {
+              "num": 3,
+              "pos": 157,
+              "avg_s2": -0.2677,
+              "avg_surprisal": 0.6406,
+              "avg_entropy": 0.9084
+            },
+            {
+              "num": 4,
+              "pos": 200,
+              "avg_s2": 1.4747,
+              "avg_surprisal": 2.6456,
+              "avg_entropy": 1.1709
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
