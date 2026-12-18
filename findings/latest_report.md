@@ -1,5 +1,5 @@
 # S₂ Lab Research Report
-**Generated:** 2026-12-17 18:52:17
+**Generated:** 2026-12-18 00:46:21
 **Corpus:** 510 texts analyzed with GPT-2
 **Model:** gpt2 (117M parameters)
 
@@ -382,17 +382,6 @@ The poetry–prose gap is real and survives artifact removal. Poetry is measurab
 
 Do nouns, verbs, adjectives, and function words have systematically different S₂ values in poetry vs prose?
 
-| POS | Poetry AvgS₂ | Prose AvgS₂ | Δ S₂ |
-|-----|------------|-----------|------|
-| NOUN | +1.466 | -1.854 | **+3.320** |
-| VERB | +1.028 | -1.210 | **+2.238** |
-| ADJ | +1.043 | -2.376 | **+3.419** |
-| PREP | +0.510 | -1.071 | **+1.581** |
-| DET | -1.528 | -3.551 | **+2.023** |
-| CONJ | +0.796 | -1.978 | **+2.774** |
-| PUNCT | -1.861 | -1.793 | **-0.068** |
-
-### Finding
-**ADJ** shows the largest poetry-vs-prose Straussian gap (Δ = +3.419), while **PUNCT** shows the smallest (Δ = -0.068). The Straussian gap is concentrated in lexical content words, not grammatical function words — poets deviate from expectation by choosing unexpected *things and qualities*, not by restructuring the syntactic frame.
+*Syntactic position experiment skipped: No module named 'nltk'*
 
 ---
