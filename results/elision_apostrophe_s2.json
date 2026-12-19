@@ -1,0 +1,351 @@
+{
+ "control_plain_words": {
+  "n": 44752,
+  "s2": -0.046,
+  "surprisal": 7.42,
+  "pieces": 1.111
+ },
+ "poetic_elision": {
+  "n": 26,
+  "s2": 2.238,
+  "ci95": [
+   0.221,
+   4.166
+  ],
+  "surprisal": 16.007,
+  "pieces": 3.231,
+  "top": [
+   [
+    "o'er",
+    14
+   ],
+   [
+    "e'er",
+    4
+   ],
+   [
+    "whate'er",
+    2
+   ],
+   [
+    "ne'er",
+    2
+   ],
+   [
+    "heav'n",
+    1
+   ],
+   [
+    "o'erspread",
+    1
+   ]
+  ],
+  "by_era": {}
+ },
+ "leading_elision": {
+  "n": 27,
+  "s2": 0.915,
+  "ci95": [
+   -0.967,
+   2.794
+  ],
+  "surprisal": 13.439,
+  "pieces": 2.556,
+  "top": [
+   [
+    "'tis",
+    18
+   ],
+   [
+    "'twas",
+    5
+   ],
+   [
+    "'neath",
+    2
+   ],
+   [
+    "'cause",
+    1
+   ],
+   [
+    "'twill",
+    1
+   ]
+  ],
+  "by_era": {}
+ },
+ "possessive_or_is": {
+  "n": 282,
+  "s2": -1.118,
+  "ci95": [
+   -1.669,
+   -0.477
+  ],
+  "surprisal": 13.82,
+  "pieces": 2.17,
+  "top": [
+   [
+    "it's",
+    16
+   ],
+   [
+    "that's",
+    14
+   ],
+   [
+    "there's",
+    12
+   ],
+   [
+    "what's",
+    8
+   ],
+   [
+    "man's",
+    7
+   ],
+   [
+    "mother's",
+    6
+   ]
+  ],
+  "by_era": {
+   "19th_century": [
+    -2.033,
+    11
+   ],
+   "contemporary": [
+    -0.676,
+    18
+   ],
+   "dramatic_monologue": [
+    -1.218,
+    33
+   ],
+   "early_modern": [
+    -1.987,
+    15
+   ],
+   "modernist": [
+    -1.032,
+    14
+   ],
+   "new_york_school": [
+    -1.155,
+    13
+   ],
+   "plague_poetry": [
+    0.449,
+    8
+   ],
+   "postcolonial": [
+    0.904,
+    10
+   ],
+   "romantic": [
+    0.725,
+    14
+   ],
+   "victorian": [
+    -0.383,
+    32
+   ],
+   "war_poetry": [
+    -3.031,
+    19
+   ]
+  }
+ },
+ "std_contraction": {
+  "n": 136,
+  "s2": -2.281,
+  "ci95": [
+   -2.917,
+   -1.628
+  ],
+  "surprisal": 7.914,
+  "pieces": 2.029,
+  "top": [
+   [
+    "i'm",
+    33
+   ],
+   [
+    "don't",
+    21
+   ],
+   [
+    "i'll",
+    11
+   ],
+   [
+    "i've",
+    9
+   ],
+   [
+    "you're",
+    8
+   ],
+   [
+    "we'll",
+    6
+   ]
+  ],
+  "by_era": {
+   "contemporary": [
+    -2.326,
+    12
+   ],
+   "dramatic_monologue": [
+    -4.801,
+    11
+   ],
+   "ghazal": [
+    -3.728,
+    9
+   ],
+   "new_york_school": [
+    -4.154,
+    18
+   ],
+   "song_lyrics": [
+    -0.915,
+    8
+   ]
+  }
+ },
+ "ed_apostrophe": {
+  "n": 73,
+  "s2": 7.508,
+  "ci95": [
+   6.236,
+   8.672
+  ],
+  "surprisal": 21.966,
+  "pieces": 2.37,
+  "top": [
+   [
+    "look'd",
+    3
+   ],
+   [
+    "weather'd",
+    3
+   ],
+   [
+    "enjoy'd",
+    2
+   ],
+   [
+    "mark'd",
+    2
+   ],
+   [
+    "water'd",
+    2
+   ],
+   [
+    "charter'd",
+    2
+   ]
+  ],
+  "by_era": {
+   "19th_century": [
+    6.318,
+    14
+   ],
+   "ekphrastic": [
+    7.787,
+    8
+   ],
+   "romantic": [
+    6.694,
+    20
+   ],
+   "victorian": [
+    8.375,
+    17
+   ]
+  }
+ },
+ "plural_possessive": {
+  "n": 33,
+  "s2": 2.288,
+  "ci95": [
+   0.065,
+   4.375
+  ],
+  "surprisal": 18.871,
+  "pieces": 2.364,
+  "top": [
+   [
+    "agnes'",
+    3
+   ],
+   [
+    "finches'",
+    2
+   ],
+   [
+    "winds'",
+    2
+   ],
+   [
+    "waves'",
+    2
+   ],
+   [
+    "rats'",
+    1
+   ],
+   [
+    "mistress'",
+    1
+   ]
+  ],
+  "by_era": {
+   "victorian": [
+    2.658,
+    9
+   ]
+  }
+ },
+ "dropped_g": {
+  "n": 9,
+  "s2": 4.701,
+  "ci95": [
+   0.984,
+   8.58
+  ],
+  "surprisal": 17.256,
+  "pieces": 2.889,
+  "top": [
+   [
+    "lovin'",
+    3
+   ],
+   [
+    "dwellin'",
+    2
+   ],
+   [
+    "swellin'",
+    1
+   ],
+   [
+    "akin'",
+    1
+   ],
+   [
+    "speakin'",
+    1
+   ],
+   [
+    "observin'",
+    1
+   ]
+  ],
+  "by_era": {}
+ }
+}
