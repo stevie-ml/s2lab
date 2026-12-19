@@ -1,0 +1,955 @@
+{
+ "n": {
+  "single": 43029,
+  "first": 4443,
+  "cont": 6580
+ },
+ "mean_s2": {
+  "single": 0.598,
+  "first": 4.217,
+  "cont": -0.249
+ },
+ "mean_surprisal": {
+  "single": 7.221,
+  "first": 11.757,
+  "cont": 4.226
+ },
+ "frac_cont_negative_s2": 0.72,
+ "frac_single_negative_s2": 0.592,
+ "frac_first_negative_s2": 0.272,
+ "frac_multi_pieces_all_words": 0.0936,
+ "boot_first_minus_single_95ci": [
+  3.192,
+  3.997
+ ],
+ "boot_cont_minus_single_95ci": [
+  -1.157,
+  -0.566
+ ],
+ "era": {
+  "18th_century": {
+   "single": [
+    0.017,
+    929
+   ],
+   "first": [
+    3.05,
+    97
+   ],
+   "cont": [
+    -0.072,
+    139
+   ]
+  },
+  "19th_century": {
+   "single": [
+    0.592,
+    2405
+   ],
+   "first": [
+    4.401,
+    289
+   ],
+   "cont": [
+    -0.522,
+    439
+   ]
+  },
+  "ancient": {
+   "single": [
+    0.554,
+    264
+   ],
+   "first": [
+    3.39,
+    37
+   ],
+   "cont": [
+    -0.456,
+    48
+   ]
+  },
+  "ballad": {
+   "single": [
+    1.541,
+    472
+   ],
+   "first": [
+    2.057,
+    119
+   ],
+   "cont": [
+    0.329,
+    157
+   ]
+  },
+  "beat": {
+   "single": [
+    2.474,
+    433
+   ],
+   "first": [
+    6.746,
+    54
+   ],
+   "cont": [
+    -0.853,
+    76
+   ]
+  },
+  "biblical": {
+   "single": [
+    -0.326,
+    967
+   ],
+   "first": [
+    2.367,
+    79
+   ],
+   "cont": [
+    -0.623,
+    94
+   ]
+  },
+  "black_arts": {
+   "single": [
+    1.806,
+    186
+   ],
+   "first": [
+    12.552,
+    10
+   ],
+   "cont": [
+    -0.764,
+    12
+   ]
+  },
+  "classical_chinese": {
+   "single": [
+    0.198,
+    160
+   ],
+   "first": [
+    3.462,
+    13
+   ],
+   "cont": [
+    -0.236,
+    14
+   ]
+  },
+  "clerihew": {
+   "single": [
+    2.064,
+    121
+   ],
+   "first": [
+    8.615,
+    27
+   ],
+   "cont": [
+    -0.833,
+    35
+   ]
+  },
+  "cliche_control": {
+   "single": [
+    -0.018,
+    369
+   ],
+   "first": [
+    3.684,
+    11
+   ],
+   "cont": [
+    -0.712,
+    12
+   ]
+  },
+  "concrete": {
+   "single": [
+    1.396,
+    150
+   ],
+   "first": [
+    0.787,
+    38
+   ],
+   "cont": [
+    -0.628,
+    56
+   ]
+  },
+  "confessional": {
+   "single": [
+    0.288,
+    467
+   ],
+   "first": [
+    5.518,
+    45
+   ],
+   "cont": [
+    0.052,
+    62
+   ]
+  },
+  "contemporary": {
+   "single": [
+    0.447,
+    2591
+   ],
+   "first": [
+    4.681,
+    173
+   ],
+   "cont": [
+    -0.123,
+    249
+   ]
+  },
+  "deep_image": {
+   "single": [
+    0.396,
+    42
+   ],
+   "first": [
+    3.928,
+    3
+   ],
+   "cont": [
+    0.029,
+    4
+   ]
+  },
+  "double_dactyl": {
+   "single": [
+    2.765,
+    77
+   ],
+   "first": [
+    11.18,
+    36
+   ],
+   "cont": [
+    -0.778,
+    77
+   ]
+  },
+  "dramatic_monologue": {
+   "single": [
+    0.013,
+    3251
+   ],
+   "first": [
+    4.029,
+    346
+   ],
+   "cont": [
+    -0.462,
+    537
+   ]
+  },
+  "early_modern": {
+   "single": [
+    0.5,
+    1485
+   ],
+   "first": [
+    4.26,
+    110
+   ],
+   "cont": [
+    -0.114,
+    175
+   ]
+  },
+  "ekphrastic": {
+   "single": [
+    0.397,
+    1140
+   ],
+   "first": [
+    3.313,
+    155
+   ],
+   "cont": [
+    -0.478,
+    226
+   ]
+  },
+  "elegy": {
+   "single": [
+    0.766,
+    778
+   ],
+   "first": [
+    3.894,
+    96
+   ],
+   "cont": [
+    -0.677,
+    150
+   ]
+  },
+  "fixed_form": {
+   "single": [
+    0.961,
+    535
+   ],
+   "first": [
+    4.842,
+    62
+   ],
+   "cont": [
+    0.121,
+    102
+   ]
+  },
+  "found_poetry": {
+   "single": [
+    0.027,
+    832
+   ],
+   "first": [
+    3.98,
+    53
+   ],
+   "cont": [
+    -0.462,
+    72
+   ]
+  },
+  "german_expressionist": {
+   "single": [
+    0.994,
+    339
+   ],
+   "first": [
+    3.903,
+    21
+   ],
+   "cont": [
+    -1.131,
+    25
+   ]
+  },
+  "ghazal": {
+   "single": [
+    1.043,
+    834
+   ],
+   "first": [
+    7.412,
+    15
+   ],
+   "cont": [
+    1.279,
+    23
+   ]
+  },
+  "haiku": {
+   "single": [
+    3.003,
+    169
+   ],
+   "first": [
+    7.164,
+    26
+   ],
+   "cont": [
+    0.139,
+    32
+   ]
+  },
+  "harlem_renaissance": {
+   "single": [
+    0.755,
+    616
+   ],
+   "first": [
+    4.452,
+    65
+   ],
+   "cont": [
+    0.009,
+    90
+   ]
+  },
+  "imagist": {
+   "single": [
+    0.505,
+    313
+   ],
+   "first": [
+    5.72,
+    30
+   ],
+   "cont": [
+    -0.017,
+    46
+   ]
+  },
+  "japanese_classical": {
+   "single": [
+    0.015,
+    44
+   ],
+   "first": [
+    1.16,
+    2
+   ],
+   "cont": [
+    -0.575,
+    2
+   ]
+  },
+  "korean_modernist": {
+   "single": [
+    1.908,
+    64
+   ],
+   "first": [
+    4.322,
+    6
+   ],
+   "cont": [
+    -0.603,
+    11
+   ]
+  },
+  "language": {
+   "single": [
+    -0.211,
+    368
+   ],
+   "first": [
+    4.351,
+    12
+   ],
+   "cont": [
+    0.427,
+    15
+   ]
+  },
+  "latin_american": {
+   "single": [
+    0.814,
+    330
+   ],
+   "first": [
+    4.195,
+    13
+   ],
+   "cont": [
+    -1.078,
+    18
+   ]
+  },
+  "limerick": {
+   "single": [
+    -0.085,
+    285
+   ],
+   "first": [
+    4.188,
+    25
+   ],
+   "cont": [
+    0.334,
+    39
+   ]
+  },
+  "metaphysical": {
+   "single": [
+    0.491,
+    736
+   ],
+   "first": [
+    3.735,
+    50
+   ],
+   "cont": [
+    -0.714,
+    66
+   ]
+  },
+  "mid_century": {
+   "single": [
+    1.372,
+    421
+   ],
+   "first": [
+    7.542,
+    24
+   ],
+   "cont": [
+    -0.054,
+    31
+   ]
+  },
+  "modernist": {
+   "single": [
+    1.162,
+    2228
+   ],
+   "first": [
+    5.845,
+    288
+   ],
+   "cont": [
+    -0.261,
+    436
+   ]
+  },
+  "mystical": {
+   "single": [
+    -0.414,
+    310
+   ],
+   "first": [
+    3.148,
+    31
+   ],
+   "cont": [
+    -0.403,
+    36
+   ]
+  },
+  "new_york_school": {
+   "single": [
+    -0.037,
+    1944
+   ],
+   "first": [
+    5.454,
+    114
+   ],
+   "cont": [
+    -0.207,
+    176
+   ]
+  },
+  "nonsense": {
+   "single": [
+    1.526,
+    261
+   ],
+   "first": [
+    2.142,
+    61
+   ],
+   "cont": [
+    -0.465,
+    102
+   ]
+  },
+  "nursery_rhyme": {
+   "single": [
+    0.406,
+    148
+   ],
+   "first": [
+    3.03,
+    19
+   ],
+   "cont": [
+    -0.643,
+    22
+   ]
+  },
+  "objectivist": {
+   "single": [
+    2.31,
+    539
+   ],
+   "first": [
+    9.421,
+    54
+   ],
+   "cont": [
+    -0.264,
+    76
+   ]
+  },
+  "old_english": {
+   "single": [
+    0.246,
+    384
+   ],
+   "first": [
+    4.189,
+    38
+   ],
+   "cont": [
+    -0.003,
+    68
+   ]
+  },
+  "oulipo": {
+   "single": [
+    0.4,
+    754
+   ],
+   "first": [
+    3.224,
+    127
+   ],
+   "cont": [
+    0.049,
+    172
+   ]
+  },
+  "pantoum": {
+   "single": [
+    0.12,
+    215
+   ],
+   "first": [
+    5.278,
+    11
+   ],
+   "cont": [
+    -1.457,
+    12
+   ]
+  },
+  "parody": {
+   "single": [
+    1.604,
+    480
+   ],
+   "first": [
+    4.81,
+    34
+   ],
+   "cont": [
+    -0.244,
+    42
+   ]
+  },
+  "parody_original": {
+   "single": [
+    1.355,
+    347
+   ],
+   "first": [
+    2.886,
+    17
+   ],
+   "cont": [
+    0.261,
+    20
+   ]
+  },
+  "persian": {
+   "single": [
+    0.579,
+    213
+   ],
+   "first": [
+    5.399,
+    32
+   ],
+   "cont": [
+    1.02,
+    53
+   ]
+  },
+  "plague_poetry": {
+   "single": [
+    1.646,
+    705
+   ],
+   "first": [
+    2.665,
+    174
+   ],
+   "cont": [
+    -0.101,
+    231
+   ]
+  },
+  "postcolonial": {
+   "single": [
+    1.18,
+    595
+   ],
+   "first": [
+    6.196,
+    48
+   ],
+   "cont": [
+    -0.418,
+    83
+   ]
+  },
+  "procedural": {
+   "single": [
+    0.262,
+    406
+   ],
+   "first": [
+    3.575,
+    32
+   ],
+   "cont": [
+    -0.76,
+    42
+   ]
+  },
+  "prose_poetry": {
+   "single": [
+    0.033,
+    1088
+   ],
+   "first": [
+    4.259,
+    27
+   ],
+   "cont": [
+    -0.05,
+    56
+   ]
+  },
+  "protest_political": {
+   "single": [
+    1.055,
+    155
+   ],
+   "first": [
+    3.648,
+    14
+   ],
+   "cont": [
+    -0.513,
+    26
+   ]
+  },
+  "riddle_poetry": {
+   "single": [
+    -0.05,
+    418
+   ],
+   "first": [
+    4.449,
+    19
+   ],
+   "cont": [
+    0.393,
+    36
+   ]
+  },
+  "romantic": {
+   "single": [
+    0.773,
+    2764
+   ],
+   "first": [
+    3.992,
+    379
+   ],
+   "cont": [
+    -0.413,
+    554
+   ]
+  },
+  "rondeau": {
+   "single": [
+    1.268,
+    87
+   ],
+   "first": [
+    2.827,
+    9
+   ],
+   "cont": [
+    -1.207,
+    11
+   ]
+  },
+  "social_media_poetry": {
+   "single": [
+    4.138,
+    45
+   ],
+   "first": [
+    18.788,
+    1
+   ],
+   "cont": [
+    -0.109,
+    2
+   ]
+  },
+  "song_lyrics": {
+   "single": [
+    0.26,
+    349
+   ],
+   "first": [
+    3.904,
+    31
+   ],
+   "cont": [
+    -0.592,
+    52
+   ]
+  },
+  "spoken_word": {
+   "single": [
+    0.094,
+    201
+   ],
+   "first": [
+    4.87,
+    11
+   ],
+   "cont": [
+    -0.755,
+    12
+   ]
+  },
+  "surrealist": {
+   "single": [
+    0.389,
+    795
+   ],
+   "first": [
+    5.561,
+    56
+   ],
+   "cont": [
+    -0.023,
+    69
+   ]
+  },
+  "triolet": {
+   "single": [
+    -0.333,
+    254
+   ],
+   "first": [
+    2.471,
+    12
+   ],
+   "cont": [
+    0.751,
+    23
+   ]
+  },
+  "victorian": {
+   "single": [
+    0.706,
+    3905
+   ],
+   "first": [
+    3.417,
+    532
+   ],
+   "cont": [
+    0.139,
+    832
+   ]
+  },
+  "villanelle": {
+   "single": [
+    1.442,
+    303
+   ],
+   "first": [
+    7.921,
+    16
+   ],
+   "cont": [
+    -1.146,
+    34
+   ]
+  },
+  "war_poetry": {
+   "single": [
+    0.435,
+    963
+   ],
+   "first": [
+    2.967,
+    114
+   ],
+   "cont": [
+    -0.582,
+    168
+   ]
+  }
+ },
+ "top_multipiece_poems": [
+  [
+   0.507,
+   "Raymond Queneau",
+   "Cent Mille Milliards de Po\u00e8mes (Sonnet 1, excerpt)"
+  ],
+  [
+   0.453,
+   "Traditional (Scottish ballad)",
+   "Edward, Edward"
+  ],
+  [
+   0.348,
+   "William Dunbar",
+   "Lament for the Makaris"
+  ],
+  [
+   0.292,
+   "Christina Rossetti",
+   "Goblin Market (excerpt)"
+  ],
+  [
+   0.282,
+   "Lewis Carroll",
+   "Jabberwocky"
+  ],
+  [
+   0.281,
+   "Traditional (Scottish ballad)",
+   "Bonnie George Campbell"
+  ],
+  [
+   0.257,
+   "Anonymous",
+   "A Lyke-Wake Dirge"
+  ],
+  [
+   0.246,
+   "Christina Rossetti",
+   "Goblin Market (opening stanzas)"
+  ]
+ ],
+ "bottom_multipiece_poems": [
+  [
+   0.0,
+   "John Ashbery",
+   "A Wave (opening)"
+  ],
+  [
+   0.0,
+   "John Ashbery",
+   "A Blessing in Disguise"
+  ],
+  [
+   0.0,
+   "Charles Bernstein",
+   "The Sheds of Our Webs"
+  ],
+  [
+   0.0,
+   "Carolyn Forch\u00e9",
+   "The Colonel (excerpt)"
+  ],
+  [
+   0.0,
+   "Ada Lim\u00f3n",
+   "Bright Dead Things"
+  ]
+ ],
+ "corr_multipiece_frac_vs_poem_mean_s2": 0.072
+}
