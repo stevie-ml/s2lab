@@ -13,7 +13,7 @@ Corpus: English, non-control poems (alphabetic tokens only). Word-initial = lead
 | Continuation pieces | 6,580 | **−0.25** | 4.23 | 72.0% |
 
 - Bootstrap 95% CI, first − single: [+3.19, +4.00]; continuation − single: [−1.16, −0.57].
-- Multi-piece words are only 9.4% of words but supply ~42% of the net positive S2 mass (18.7k of ~44.4k units, continuation pieces net −1.6k).
+- Multi-piece words are only 9.4% of words but supply ~44% of the net S2 mass (18.7k of ~42.8k units, continuation pieces net −1.6k).
 - Poem-level correlation between multi-piece word fraction and poem mean S2 is weak (r = 0.07, poems with ≥40 words): rare-word rate is *not* what makes a poem high-S2 overall.
 
 ## Extremes
