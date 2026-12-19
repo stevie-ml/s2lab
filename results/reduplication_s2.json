@@ -1,0 +1,112 @@
+{
+ "first_X_s2": 3.13,
+ "n_total": 37,
+ "by_frame": {
+  "to": {
+   "n": 9,
+   "echo_s2": -1.29,
+   "echo_surprisal": 1.062,
+   "echo_entropy": 2.352,
+   "first_s2": 2.953,
+   "ctrl_n": 500,
+   "ctrl_s2": -0.594,
+   "ctrl_surprisal": 6.197
+  },
+  "by": {
+   "n": 10,
+   "echo_s2": 0.495,
+   "echo_surprisal": 2.114,
+   "echo_entropy": 1.619,
+   "first_s2": 5.324,
+   "ctrl_n": 74,
+   "ctrl_s2": -0.193,
+   "ctrl_surprisal": 6.096
+  },
+  "and": {
+   "n": 14,
+   "echo_s2": -1.323,
+   "echo_surprisal": 2.895,
+   "echo_entropy": 4.218,
+   "first_s2": 1.497,
+   "ctrl_n": 566,
+   "ctrl_s2": -0.291,
+   "ctrl_surprisal": 7.428
+  }
+ },
+ "all": {
+  "echo_s2": -0.725,
+  "echo_surprisal": 2.135,
+  "ctrl_s2": -0.428,
+  "ctrl_surprisal": 6.239,
+  "echo_share_s2_gt2": 0.054,
+  "ctrl_share_s2_gt2": 0.236,
+  "echo_n": 37,
+  "ctrl_n": 2253
+ },
+ "diff_ci95": [
+  -0.93,
+  0.41
+ ],
+ "top": [
+  [
+   "one by one",
+   3
+  ],
+  [
+   "shut and shut",
+   3
+  ],
+  [
+   "face to face",
+   3
+  ],
+  [
+   "day by day",
+   2
+  ],
+  [
+   "again and again",
+   2
+  ],
+  [
+   "two and two",
+   2
+  ],
+  [
+   "time to time",
+   1
+  ],
+  [
+   "see to see",
+   1
+  ],
+  [
+   "more by more",
+   1
+  ],
+  [
+   "ages and ages",
+   1
+  ],
+  [
+   "fair from fair",
+   1
+  ],
+  [
+   "looks and looks",
+   1
+  ],
+  [
+   "many and many",
+   1
+  ],
+  [
+   "pole to pole",
+   1
+  ],
+  [
+   "drop by drop",
+   1
+  ]
+ ]
+}
