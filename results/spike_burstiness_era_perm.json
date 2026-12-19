@@ -1,0 +1,308 @@
+{
+ "3": {
+  "n": 457,
+  "mean_excess": 0.001612412054882483,
+  "mean_z": -0.020221032008750008,
+  "era": {
+   "romantic": {
+    "n": 24,
+    "excess": -0.036,
+    "p": 0.0864
+   },
+   "19th_century": {
+    "n": 25,
+    "excess": -0.008,
+    "p": 0.654
+   },
+   "modernist": {
+    "n": 29,
+    "excess": 0.019,
+    "p": 0.3764
+   },
+   "beat": {
+    "n": 8,
+    "excess": -0.022,
+    "p": 0.5288
+   },
+   "confessional": {
+    "n": 8,
+    "excess": -0.003,
+    "p": 0.898
+   },
+   "new_york_school": {
+    "n": 26,
+    "excess": 0.04,
+    "p": 0.0616
+   },
+   "contemporary": {
+    "n": 25,
+    "excess": -0.009,
+    "p": 0.6176
+   },
+   "harlem_renaissance": {
+    "n": 8,
+    "excess": -0.004,
+    "p": 0.8688
+   },
+   "oulipo": {
+    "n": 13,
+    "excess": 0.015,
+    "p": 0.6446
+   },
+   "surrealist": {
+    "n": 8,
+    "excess": 0.008,
+    "p": 0.8576
+   },
+   "victorian": {
+    "n": 37,
+    "excess": -0.02,
+    "p": 0.2144
+   },
+   "prose_poetry": {
+    "n": 12,
+    "excess": 0.079,
+    "p": 0.0158
+   },
+   "metaphysical": {
+    "n": 8,
+    "excess": -0.054,
+    "p": 0.1416
+   },
+   "early_modern": {
+    "n": 12,
+    "excess": 0.036,
+    "p": 0.2766
+   },
+   "found_poetry": {
+    "n": 9,
+    "excess": 0.05,
+    "p": 0.1856
+   },
+   "fixed_form": {
+    "n": 8,
+    "excess": -0.02,
+    "p": 0.5656
+   },
+   "18th_century": {
+    "n": 8,
+    "excess": 0.015,
+    "p": 0.7278
+   },
+   "biblical": {
+    "n": 8,
+    "excess": -0.011,
+    "p": 0.7384
+   },
+   "ghazal": {
+    "n": 8,
+    "excess": 0.074,
+    "p": 0.0598
+   },
+   "dramatic_monologue": {
+    "n": 12,
+    "excess": 0.006,
+    "p": 0.886
+   },
+   "elegy": {
+    "n": 8,
+    "excess": 0.001,
+    "p": 0.998
+   },
+   "ekphrastic": {
+    "n": 8,
+    "excess": -0.037,
+    "p": 0.31
+   },
+   "riddle_poetry": {
+    "n": 8,
+    "excess": 0.039,
+    "p": 0.3234
+   }
+  }
+ },
+ "5": {
+  "n": 441,
+  "mean_excess": 0.007050870046873102,
+  "mean_z": 0.01770729863268233,
+  "era": {
+   "romantic": {
+    "n": 24,
+    "excess": -0.022,
+    "p": 0.2448
+   },
+   "19th_century": {
+    "n": 25,
+    "excess": 0.023,
+    "p": 0.5108
+   },
+   "modernist": {
+    "n": 28,
+    "excess": 0.001,
+    "p": 0.7964
+   },
+   "beat": {
+    "n": 8,
+    "excess": 0.007,
+    "p": 0.9962
+   },
+   "new_york_school": {
+    "n": 24,
+    "excess": 0.05,
+    "p": 0.085
+   },
+   "contemporary": {
+    "n": 24,
+    "excess": 0.021,
+    "p": 0.5764
+   },
+   "harlem_renaissance": {
+    "n": 8,
+    "excess": -0.022,
+    "p": 0.4898
+   },
+   "surrealist": {
+    "n": 8,
+    "excess": 0.058,
+    "p": 0.237
+   },
+   "victorian": {
+    "n": 37,
+    "excess": 0.009,
+    "p": 0.9132
+   },
+   "prose_poetry": {
+    "n": 10,
+    "excess": 0.067,
+    "p": 0.1116
+   },
+   "metaphysical": {
+    "n": 8,
+    "excess": -0.056,
+    "p": 0.1384
+   },
+   "early_modern": {
+    "n": 11,
+    "excess": 0.016,
+    "p": 0.8078
+   },
+   "found_poetry": {
+    "n": 8,
+    "excess": 0.09,
+    "p": 0.058
+   },
+   "fixed_form": {
+    "n": 8,
+    "excess": -0.062,
+    "p": 0.1086
+   },
+   "18th_century": {
+    "n": 8,
+    "excess": 0.041,
+    "p": 0.4196
+   },
+   "biblical": {
+    "n": 8,
+    "excess": 0.039,
+    "p": 0.4454
+   },
+   "oulipo": {
+    "n": 11,
+    "excess": 0.056,
+    "p": 0.1844
+   },
+   "ghazal": {
+    "n": 8,
+    "excess": 0.008,
+    "p": 0.98
+   },
+   "dramatic_monologue": {
+    "n": 12,
+    "excess": 0.003,
+    "p": 0.9142
+   },
+   "elegy": {
+    "n": 8,
+    "excess": -0.008,
+    "p": 0.7178
+   },
+   "ekphrastic": {
+    "n": 8,
+    "excess": -0.048,
+    "p": 0.191
+   }
+  }
+ },
+ "8": {
+  "n": 340,
+  "mean_excess": -0.004318981279948755,
+  "mean_z": -0.10866033386673186,
+  "era": {
+   "19th_century": {
+    "n": 19,
+    "excess": -0.003,
+    "p": 0.9664
+   },
+   "romantic": {
+    "n": 20,
+    "excess": -0.055,
+    "p": 0.1328
+   },
+   "modernist": {
+    "n": 21,
+    "excess": -0.018,
+    "p": 0.6688
+   },
+   "beat": {
+    "n": 8,
+    "excess": -0.027,
+    "p": 0.6668
+   },
+   "new_york_school": {
+    "n": 12,
+    "excess": 0.102,
+    "p": 0.0138
+   },
+   "victorian": {
+    "n": 35,
+    "excess": 0.025,
+    "p": 0.2286
+   },
+   "contemporary": {
+    "n": 18,
+    "excess": -0.025,
+    "p": 0.546
+   },
+   "early_modern": {
+    "n": 10,
+    "excess": 0.068,
+    "p": 0.1318
+   },
+   "fixed_form": {
+    "n": 8,
+    "excess": -0.044,
+    "p": 0.456
+   },
+   "ghazal": {
+    "n": 8,
+    "excess": -0.142,
+    "p": 0.0114
+   },
+   "dramatic_monologue": {
+    "n": 12,
+    "excess": 0.018,
+    "p": 0.6
+   },
+   "elegy": {
+    "n": 8,
+    "excess": 0.029,
+    "p": 0.5368
+   },
+   "ekphrastic": {
+    "n": 8,
+    "excess": 0.028,
+    "p": 0.5704
+   }
+  }
+ }
+}
