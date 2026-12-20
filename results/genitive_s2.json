@@ -1,0 +1,221 @@
+{
+ "other_prep": {
+  "n": 2775,
+  "tok_s2": -0.944,
+  "next_s2": -0.566,
+  "next_ent": 6.32,
+  "next_gt2": 0.23
+ },
+ "of": {
+  "n": 1018,
+  "tok_s2": -2.219,
+  "next_s2": -0.484,
+  "next_ent": 7.336,
+  "next_gt2": 0.25
+ },
+ "saxon_s": {
+  "n": 289,
+  "tok_s2": -2.197,
+  "next_s2": 0.026,
+  "next_ent": 8.801,
+  "next_gt2": 0.266
+ },
+ "contrast_of_minus_other_prep": [
+  0.082,
+  -0.195,
+  0.355
+ ],
+ "contrast_s_minus_of": [
+  0.51,
+  0.043,
+  1.019
+ ],
+ "by_era": {
+  "other_prep": {
+   "romantic": [
+    187,
+    -0.779
+   ],
+   "19th_century": [
+    160,
+    -1.273
+   ],
+   "modernist": [
+    141,
+    0.034
+   ],
+   "beat": [
+    32,
+    -1.255
+   ],
+   "mid_century": [
+    29,
+    -0.402
+   ],
+   "new_york_school": [
+    127,
+    -0.141
+   ],
+   "contemporary": [
+    175,
+    -0.9
+   ],
+   "harlem_renaissance": [
+    36,
+    -0.864
+   ],
+   "surrealist": [
+    50,
+    -1.814
+   ],
+   "victorian": [
+    252,
+    0.012
+   ],
+   "prose_poetry": [
+    67,
+    0.078
+   ],
+   "ballad": [
+    26,
+    -1.352
+   ],
+   "early_modern": [
+    107,
+    -0.911
+   ],
+   "found_poetry": [
+    49,
+    -0.675
+   ],
+   "fixed_form": [
+    26,
+    0.177
+   ],
+   "18th_century": [
+    89,
+    1.217
+   ],
+   "biblical": [
+    113,
+    -0.608
+   ],
+   "parody": [
+    26,
+    0.707
+   ],
+   "oulipo": [
+    32,
+    -0.132
+   ],
+   "ghazal": [
+    46,
+    -1.035
+   ],
+   "war_poetry": [
+    67,
+    -1.215
+   ],
+   "postcolonial": [
+    26,
+    -0.455
+   ],
+   "dramatic_monologue": [
+    215,
+    -0.667
+   ],
+   "elegy": [
+    46,
+    -1.068
+   ],
+   "ekphrastic": [
+    75,
+    -0.67
+   ],
+   "nonsense": [
+    25,
+    -0.022
+   ],
+   "procedural": [
+    33,
+    -0.684
+   ],
+   "objectivist": [
+    33,
+    -0.654
+   ],
+   "mystical": [
+    30,
+    0.359
+   ],
+   "plague_poetry": [
+    48,
+    -0.794
+   ],
+   "riddle_poetry": [
+    30,
+    -0.659
+   ]
+  },
+  "of": {
+   "romantic": [
+    65,
+    -0.572
+   ],
+   "19th_century": [
+    57,
+    -0.082
+   ],
+   "modernist": [
+    66,
+    -0.91
+   ],
+   "new_york_school": [
+    48,
+    -2.197
+   ],
+   "contemporary": [
+    61,
+    -0.194
+   ],
+   "surrealist": [
+    36,
+    -0.271
+   ],
+   "victorian": [
+    110,
+    -0.138
+   ],
+   "early_modern": [
+    27,
+    -1.43
+   ],
+   "found_poetry": [
+    30,
+    -0.483
+   ],
+   "biblical": [
+    34,
+    -0.712
+   ],
+   "dramatic_monologue": [
+    63,
+    -0.858
+   ],
+   "ekphrastic": [
+    30,
+    -0.63
+   ]
+  },
+  "saxon_s": {
+   "victorian": [
+    34,
+    0.27
+   ],
+   "dramatic_monologue": [
+    35,
+    0.253
+   ]
+  }
+ }
+}
