@@ -1,0 +1,390 @@
+{
+ "classes": {
+  "definite": {
+   "n": 2682,
+   "det_s2": -3.445,
+   "next_s2": -0.213,
+   "next_entropy": 9.566,
+   "next_s2_gt2": 0.247
+  },
+  "indefinite": {
+   "n": 860,
+   "det_s2": -2.529,
+   "next_s2": 0.118,
+   "next_entropy": 9.403,
+   "next_s2_gt2": 0.262
+  },
+  "possessive": {
+   "n": 1324,
+   "det_s2": -1.357,
+   "next_s2": -0.215,
+   "next_entropy": 8.343,
+   "next_s2_gt2": 0.252
+  },
+  "demonstrative": {
+   "n": 486,
+   "det_s2": -0.565,
+   "next_s2": -0.126,
+   "next_entropy": 8.137,
+   "next_s2_gt2": 0.245
+  },
+  "quantifier": {
+   "n": 614,
+   "det_s2": -0.175,
+   "next_s2": -0.172,
+   "next_entropy": 7.073,
+   "next_s2_gt2": 0.27
+  }
+ },
+ "contrasts_next_s2": {
+  "definite-indefinite": [
+   -0.331,
+   -0.611,
+   -0.071
+  ],
+  "possessive-definite": [
+   -0.002,
+   -0.234,
+   0.243
+  ],
+  "demonstrative-definite": [
+   0.087,
+   -0.273,
+   0.425
+  ]
+ },
+ "by_era_next_s2": {
+  "indefinite": {
+   "romantic": [
+    52,
+    -0.295
+   ],
+   "19th_century": [
+    44,
+    1.275
+   ],
+   "modernist": [
+    62,
+    0.332
+   ],
+   "new_york_school": [
+    57,
+    0.376
+   ],
+   "contemporary": [
+    44,
+    -0.601
+   ],
+   "victorian": [
+    75,
+    0.814
+   ],
+   "dramatic_monologue": [
+    74,
+    0.175
+   ]
+  },
+  "quantifier": {
+   "romantic": [
+    44,
+    0.09
+   ],
+   "19th_century": [
+    40,
+    0.066
+   ],
+   "modernist": [
+    35,
+    0.825
+   ],
+   "contemporary": [
+    38,
+    0.429
+   ],
+   "victorian": [
+    50,
+    -0.605
+   ],
+   "dramatic_monologue": [
+    53,
+    -0.731
+   ]
+  },
+  "definite": {
+   "romantic": [
+    159,
+    -0.506
+   ],
+   "19th_century": [
+    216,
+    0.204
+   ],
+   "modernist": [
+    155,
+    -0.488
+   ],
+   "beat": [
+    30,
+    1.302
+   ],
+   "new_york_school": [
+    110,
+    0.361
+   ],
+   "language": [
+    39,
+    -0.508
+   ],
+   "contemporary": [
+    180,
+    -0.196
+   ],
+   "harlem_renaissance": [
+    32,
+    -1.187
+   ],
+   "surrealist": [
+    43,
+    -0.121
+   ],
+   "victorian": [
+    246,
+    0.194
+   ],
+   "prose_poetry": [
+    67,
+    -0.427
+   ],
+   "early_modern": [
+    63,
+    -0.191
+   ],
+   "found_poetry": [
+    53,
+    -1.059
+   ],
+   "fixed_form": [
+    30,
+    -0.88
+   ],
+   "18th_century": [
+    45,
+    -0.142
+   ],
+   "biblical": [
+    72,
+    -0.661
+   ],
+   "oulipo": [
+    41,
+    0.969
+   ],
+   "ghazal": [
+    51,
+    -1.834
+   ],
+   "war_poetry": [
+    69,
+    -0.73
+   ],
+   "postcolonial": [
+    54,
+    -0.904
+   ],
+   "dramatic_monologue": [
+    178,
+    -0.342
+   ],
+   "elegy": [
+    59,
+    0.377
+   ],
+   "ekphrastic": [
+    57,
+    -0.32
+   ],
+   "procedural": [
+    30,
+    0.833
+   ],
+   "objectivist": [
+    42,
+    -0.566
+   ],
+   "plague_poetry": [
+    33,
+    -0.159
+   ],
+   "riddle_poetry": [
+    42,
+    -1.019
+   ]
+  },
+  "possessive": {
+   "romantic": [
+    89,
+    -0.237
+   ],
+   "19th_century": [
+    93,
+    -0.036
+   ],
+   "new_york_school": [
+    36,
+    -0.649
+   ],
+   "contemporary": [
+    70,
+    -0.136
+   ],
+   "surrealist": [
+    35,
+    0.154
+   ],
+   "victorian": [
+    93,
+    -0.46
+   ],
+   "modernist": [
+    36,
+    1.249
+   ],
+   "prose_poetry": [
+    41,
+    -1.581
+   ],
+   "ballad": [
+    34,
+    -0.051
+   ],
+   "metaphysical": [
+    35,
+    -0.77
+   ],
+   "early_modern": [
+    60,
+    -0.747
+   ],
+   "18th_century": [
+    31,
+    0.979
+   ],
+   "biblical": [
+    68,
+    -0.322
+   ],
+   "dramatic_monologue": [
+    115,
+    0.159
+   ],
+   "elegy": [
+    31,
+    0.338
+   ],
+   "ekphrastic": [
+    35,
+    0.349
+   ]
+  },
+  "demonstrative": {
+   "romantic": [
+    36,
+    -0.539
+   ],
+   "modernist": [
+    31,
+    -1.1
+   ],
+   "victorian": [
+    70,
+    -0.458
+   ],
+   "dramatic_monologue": [
+    43,
+    0.45
+   ]
+  }
+ },
+ "by_word_next_s2": {
+  "the": [
+   2682,
+   -0.213
+  ],
+  "a": [
+   792,
+   0.135
+  ],
+  "my": [
+   371,
+   -0.439
+  ],
+  "his": [
+   323,
+   -0.142
+  ],
+  "that": [
+   309,
+   0.143
+  ],
+  "all": [
+   204,
+   -0.641
+  ],
+  "her": [
+   147,
+   0.065
+  ],
+  "no": [
+   130,
+   0.108
+  ],
+  "your": [
+   123,
+   -0.186
+  ],
+  "this": [
+   120,
+   -0.321
+  ],
+  "their": [
+   113,
+   -0.246
+  ],
+  "one": [
+   97,
+   -0.032
+  ],
+  "our": [
+   92,
+   -0.104
+  ],
+  "its": [
+   87,
+   -0.146
+  ],
+  "an": [
+   68,
+   -0.079
+  ],
+  "thy": [
+   61,
+   -0.132
+  ],
+  "some": [
+   48,
+   -0.2
+  ],
+  "each": [
+   47,
+   1.588
+  ],
+  "every": [
+   35,
+   -0.006
+  ],
+  "many": [
+   30,
+   -2.035
+  ]
+ }
+}
