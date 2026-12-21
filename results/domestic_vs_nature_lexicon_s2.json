@@ -1,0 +1,359 @@
+{
+ "n_all": 48348,
+ "base_s2": 0.496,
+ "base_sur": 6.852,
+ "domains": {
+  "sky_celestial": {
+   "n": 274,
+   "s2": -0.433,
+   "sur": 7.951,
+   "ent": 8.384,
+   "pct_pos": 0.394,
+   "pct_gt4": 0.106,
+   "p_vs_all": 0.17
+  },
+  "pastoral": {
+   "n": 288,
+   "s2": -0.421,
+   "sur": 8.316,
+   "ent": 8.738,
+   "pct_pos": 0.382,
+   "pct_gt4": 0.094,
+   "p_vs_all": 0.12
+  },
+  "urban_industrial": {
+   "n": 90,
+   "s2": 0.006,
+   "sur": 8.78,
+   "ent": 8.775,
+   "pct_pos": 0.433,
+   "pct_gt4": 0.144,
+   "p_vs_all": 0.95
+  },
+  "sea_water": {
+   "n": 237,
+   "s2": -0.501,
+   "sur": 7.98,
+   "ent": 8.481,
+   "pct_pos": 0.367,
+   "pct_gt4": 0.16,
+   "p_vs_all": 0.019
+  },
+  "body": {
+   "n": 509,
+   "s2": -1.439,
+   "sur": 6.873,
+   "ent": 8.312,
+   "pct_pos": 0.273,
+   "pct_gt4": 0.077,
+   "p_vs_all": 2e-18
+  },
+  "household": {
+   "n": 201,
+   "s2": -0.443,
+   "sur": 7.686,
+   "ent": 8.128,
+   "pct_pos": 0.368,
+   "pct_gt4": 0.09,
+   "p_vs_all": 0.055
+  },
+  "food_drink": {
+   "n": 88,
+   "s2": 0.948,
+   "sur": 8.542,
+   "ent": 7.594,
+   "pct_pos": 0.523,
+   "pct_gt4": 0.193,
+   "p_vs_all": 0.0087
+  }
+ },
+ "pairs": {
+  "food_drink>pastoral": {
+   "diff": 1.37,
+   "p": 0.0016
+  },
+  "household>pastoral": {
+   "diff": -0.021,
+   "p": 0.63
+  },
+  "urban_industrial>pastoral": {
+   "diff": 0.427,
+   "p": 0.49
+  },
+  "urban_industrial>sea_water": {
+   "diff": 0.507,
+   "p": 0.26
+  },
+  "food_drink>household": {
+   "diff": 1.391,
+   "p": 0.0009
+  }
+ },
+ "era": {
+  "food_drink": {
+   "new_york_school": [
+    8,
+    1.57
+   ],
+   "prose_poetry": [
+    9,
+    -1.18
+   ]
+  },
+  "household": {
+   "19th_century": [
+    24,
+    -1.36
+   ],
+   "contemporary": [
+    12,
+    -1.66
+   ],
+   "dramatic_monologue": [
+    20,
+    -1.13
+   ],
+   "ghazal": [
+    8,
+    -0.99
+   ],
+   "modernist": [
+    15,
+    3.99
+   ],
+   "new_york_school": [
+    11,
+    -0.86
+   ],
+   "prose_poetry": [
+    11,
+    -2.3
+   ],
+   "romantic": [
+    9,
+    -0.54
+   ]
+  },
+  "urban_industrial": {
+   "modernist": [
+    11,
+    -1.68
+   ],
+   "new_york_school": [
+    10,
+    -2.24
+   ]
+  },
+  "pastoral": {
+   "19th_century": [
+    8,
+    -0.94
+   ],
+   "classical_chinese": [
+    8,
+    -1.65
+   ],
+   "cliche_control": [
+    9,
+    0.01
+   ],
+   "contemporary": [
+    16,
+    0.86
+   ],
+   "dramatic_monologue": [
+    13,
+    -0.43
+   ],
+   "ekphrastic": [
+    19,
+    -0.52
+   ],
+   "modernist": [
+    24,
+    -1.28
+   ],
+   "new_york_school": [
+    9,
+    -0.18
+   ],
+   "prose_poetry": [
+    13,
+    1.68
+   ],
+   "romantic": [
+    31,
+    -1.14
+   ],
+   "surrealist": [
+    15,
+    -0.79
+   ],
+   "victorian": [
+    34,
+    -0.8
+   ],
+   "war_poetry": [
+    8,
+    -0.36
+   ]
+  }
+ },
+ "top_words": [
+  [
+   "household",
+   "glass",
+   13,
+   6.08
+  ],
+  [
+   "body",
+   "bones",
+   8,
+   3.68
+  ],
+  [
+   "sea_water",
+   "ocean",
+   11,
+   2.32
+  ],
+  [
+   "sea_water",
+   "wave",
+   13,
+   2.27
+  ],
+  [
+   "body",
+   "arm",
+   9,
+   1.92
+  ],
+  [
+   "body",
+   "foot",
+   13,
+   1.47
+  ],
+  [
+   "food_drink",
+   "grain",
+   8,
+   1.4
+  ],
+  [
+   "sky_celestial",
+   "star",
+   12,
+   1.29
+  ],
+  [
+   "sky_celestial",
+   "heaven",
+   19,
+   1.17
+  ],
+  [
+   "sky_celestial",
+   "dawn",
+   8,
+   1.14
+  ],
+  [
+   "pastoral",
+   "green",
+   39,
+   1.0
+  ],
+  [
+   "pastoral",
+   "leaf",
+   10,
+   0.81
+  ]
+ ],
+ "bottom_words": [
+  [
+   "urban_industrial",
+   "streets",
+   9,
+   -3.31
+  ],
+  [
+   "body",
+   "heart",
+   66,
+   -2.7
+  ],
+  [
+   "household",
+   "table",
+   9,
+   -2.67
+  ],
+  [
+   "body",
+   "hair",
+   30,
+   -2.52
+  ],
+  [
+   "pastoral",
+   "tree",
+   10,
+   -2.48
+  ],
+  [
+   "household",
+   "wall",
+   8,
+   -2.42
+  ],
+  [
+   "body",
+   "hand",
+   64,
+   -2.34
+  ],
+  [
+   "household",
+   "door",
+   32,
+   -2.31
+  ],
+  [
+   "body",
+   "eyes",
+   72,
+   -2.3
+  ],
+  [
+   "body",
+   "head",
+   39,
+   -2.28
+  ],
+  [
+   "pastoral",
+   "trees",
+   24,
+   -2.03
+  ],
+  [
+   "sky_celestial",
+   "sun",
+   38,
+   -1.95
+  ]
+ ],
+ "resid": {
+  "sky_celestial": 0.404,
+  "pastoral": 0.647,
+  "urban_industrial": 1.099,
+  "sea_water": 0.399,
+  "body": -0.65,
+  "household": 0.226,
+  "food_drink": 1.266
+ }
+}
