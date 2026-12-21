@@ -1,0 +1,222 @@
+{
+ "baseline": {
+  "n": 41242,
+  "s2": -0.0
+ },
+ "kinship": {
+  "n": 159,
+  "s2": -1.181,
+  "ent": 7.75,
+  "sur": 6.569,
+  "next_s2": 1.431,
+  "diff_vs_base": [
+   -1.181,
+   -1.738,
+   -0.556
+  ],
+  "freq_matched_ctrl_n": 35083,
+  "freq_matched_s2": 1.057,
+  "diff_vs_freq_matched": [
+   -2.238,
+   -2.795,
+   -1.611
+  ]
+ },
+ "mortality": {
+  "n": 204,
+  "s2": 0.434,
+  "ent": 7.962,
+  "sur": 8.396,
+  "next_s2": 0.302,
+  "diff_vs_base": [
+   0.435,
+   -0.081,
+   0.948
+  ],
+  "freq_matched_ctrl_n": 41910,
+  "freq_matched_s2": 1.18,
+  "diff_vs_freq_matched": [
+   -0.746,
+   -1.282,
+   -0.234
+  ]
+ },
+ "time": {
+  "n": 641,
+  "s2": 0.313,
+  "ent": 6.815,
+  "sur": 7.128,
+  "next_s2": 0.45,
+  "diff_vs_base": [
+   0.314,
+   0.051,
+   0.587
+  ],
+  "freq_matched_ctrl_n": 63305,
+  "freq_matched_s2": 0.244,
+  "diff_vs_freq_matched": [
+   0.069,
+   -0.179,
+   0.339
+  ]
+ },
+ "per_word": {
+  "child": [
+   18,
+   -2.022,
+   "kinship"
+  ],
+  "father": [
+   35,
+   -1.775,
+   "kinship"
+  ],
+  "mother": [
+   27,
+   -1.673,
+   "kinship"
+  ],
+  "die": [
+   37,
+   -1.383,
+   "mortality"
+  ],
+  "dead": [
+   39,
+   -1.04,
+   "mortality"
+  ],
+  "time": [
+   58,
+   -0.894,
+   "time"
+  ],
+  "ever": [
+   81,
+   -0.599,
+   "time"
+  ],
+  "long": [
+   58,
+   -0.396,
+   "time"
+  ],
+  "years": [
+   29,
+   -0.375,
+   "time"
+  ],
+  "wife": [
+   15,
+   -0.23,
+   "kinship"
+  ],
+  "then": [
+   58,
+   0.308,
+   "time"
+  ],
+  "year": [
+   21,
+   0.418,
+   "time"
+  ],
+  "never": [
+   51,
+   0.459,
+   "time"
+  ],
+  "soon": [
+   23,
+   0.84,
+   "time"
+  ],
+  "always": [
+   17,
+   0.879,
+   "time"
+  ],
+  "now": [
+   57,
+   0.953,
+   "time"
+  ],
+  "death": [
+   42,
+   1.098,
+   "mortality"
+  ],
+  "still": [
+   66,
+   1.293,
+   "time"
+  ],
+  "once": [
+   35,
+   1.345,
+   "time"
+  ],
+  "past": [
+   24,
+   1.458,
+   "time"
+  ],
+  "hours": [
+   15,
+   2.462,
+   "time"
+  ]
+ },
+ "by_era": {
+  "time": {
+   "romantic": [
+    42,
+    0.334
+   ],
+   "modernist": [
+    27,
+    -0.009
+   ],
+   "contemporary": [
+    31,
+    -0.052
+   ],
+   "victorian": [
+    55,
+    0.976
+   ],
+   "19th_century": [
+    28,
+    -0.481
+   ],
+   "early_modern": [
+    35,
+    0.357
+   ],
+   "biblical": [
+    31,
+    -0.019
+   ],
+   "dramatic_monologue": [
+    59,
+    0.318
+   ],
+   "ekphrastic": [
+    31,
+    -0.039
+   ]
+  },
+  "mortality": {
+   "victorian": [
+    27,
+    0.443
+   ]
+  },
+  "kinship": {
+   "prose_poetry": [
+    26,
+    -2.871
+   ]
+  }
+ }
+}
