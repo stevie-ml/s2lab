@@ -1,0 +1,274 @@
+{
+ "n_poems": 379,
+ "s2": {
+  "spearman": 0.066,
+  "p": 0.2,
+  "partial_r_ctrl_len": 0.089,
+  "partial_p": 0.084
+ },
+ "sd": {
+  "spearman": -0.043,
+  "p": 0.4,
+  "partial_r_ctrl_len": -0.019,
+  "partial_p": 0.71
+ },
+ "pos": {
+  "spearman": 0.534,
+  "p": 2.5e-29,
+  "partial_r_ctrl_len": 0.525,
+  "partial_p": 3.3e-28
+ },
+ "ent": {
+  "spearman": 0.567,
+  "p": 1.3e-33,
+  "partial_r_ctrl_len": 0.576,
+  "partial_p": 6.5e-35
+ },
+ "sur": {
+  "spearman": 0.549,
+  "p": 3.7e-31,
+  "partial_r_ctrl_len": 0.57,
+  "partial_p": 4.8e-34
+ },
+ "hi": {
+  "spearman": 0.325,
+  "p": 9.5e-11,
+  "partial_r_ctrl_len": 0.322,
+  "partial_p": 1.4e-10
+ },
+ "by_era": {
+  "18th_century": {
+   "n": 8,
+   "mattr": 0.824,
+   "s2": -0.171,
+   "rho": 0.714
+  },
+  "19th_century": {
+   "n": 15,
+   "mattr": 0.75,
+   "s2": 0.197,
+   "rho": 0.375
+  },
+  "biblical": {
+   "n": 8,
+   "mattr": 0.678,
+   "s2": -0.391,
+   "rho": -0.595
+  },
+  "contemporary": {
+   "n": 21,
+   "mattr": 0.768,
+   "s2": 0.317,
+   "rho": -0.135
+  },
+  "dramatic_monologue": {
+   "n": 12,
+   "mattr": 0.817,
+   "s2": -0.152,
+   "rho": -0.133
+  },
+  "early_modern": {
+   "n": 12,
+   "mattr": 0.83,
+   "s2": 0.152,
+   "rho": 0.615
+  },
+  "ekphrastic": {
+   "n": 8,
+   "mattr": 0.845,
+   "s2": -0.044,
+   "rho": -0.214
+  },
+  "elegy": {
+   "n": 8,
+   "mattr": 0.813,
+   "s2": 0.294,
+   "rho": -0.143
+  },
+  "fixed_form": {
+   "n": 8,
+   "mattr": 0.756,
+   "s2": 0.599,
+   "rho": -0.214
+  },
+  "found_poetry": {
+   "n": 9,
+   "mattr": 0.782,
+   "s2": -0.077,
+   "rho": 0.15
+  },
+  "ghazal": {
+   "n": 8,
+   "mattr": 0.739,
+   "s2": 0.564,
+   "rho": 0.357
+  },
+  "harlem_renaissance": {
+   "n": 8,
+   "mattr": 0.791,
+   "s2": 0.546,
+   "rho": -0.928
+  },
+  "metaphysical": {
+   "n": 8,
+   "mattr": 0.799,
+   "s2": -0.062,
+   "rho": -0.659
+  },
+  "modernist": {
+   "n": 21,
+   "mattr": 0.763,
+   "s2": 0.427,
+   "rho": 0.566
+  },
+  "new_york_school": {
+   "n": 21,
+   "mattr": 0.767,
+   "s2": -0.158,
+   "rho": -0.039
+  },
+  "oulipo": {
+   "n": 8,
+   "mattr": 0.679,
+   "s2": 0.228,
+   "rho": -0.071
+  },
+  "prose_poetry": {
+   "n": 11,
+   "mattr": 0.727,
+   "s2": -0.189,
+   "rho": 0.327
+  },
+  "romantic": {
+   "n": 23,
+   "mattr": 0.781,
+   "s2": 0.246,
+   "rho": -0.264
+  },
+  "victorian": {
+   "n": 37,
+   "mattr": 0.809,
+   "s2": 0.37,
+   "rho": 0.048
+  }
+ },
+ "poets_n": 20,
+ "poet_rho_s2": [
+  -0.035,
+  0.885
+ ],
+ "poet_rho_surprisal": [
+  0.606,
+  0.005
+ ],
+ "lowest_mattr": [
+  [
+   "Gertrude Stein",
+   4,
+   0.543,
+   -0.29
+  ],
+  [
+   "Traditional (Scottish ballad)",
+   5,
+   0.647,
+   0.76
+  ],
+  [
+   "Anonymous (Hebrew Bible)",
+   7,
+   0.701,
+   -0.42
+  ],
+  [
+   "William Blake",
+   7,
+   0.707,
+   0.4
+  ],
+  [
+   "Research Composition (S2 Lab)",
+   5,
+   0.726,
+   0.51
+  ],
+  [
+   "Edgar Allan Poe",
+   4,
+   0.733,
+   -0.02
+  ]
+ ],
+ "highest_mattr": [
+  [
+   "Percy Bysshe Shelley",
+   5,
+   0.82,
+   -0.1
+  ],
+  [
+   "John Keats",
+   9,
+   0.829,
+   0.13
+  ],
+  [
+   "Gerard Manley Hopkins",
+   7,
+   0.83,
+   0.48
+  ],
+  [
+   "Alfred Lord Tennyson",
+   5,
+   0.835,
+   0.13
+  ],
+  [
+   "Alexander Pope",
+   4,
+   0.837,
+   0.09
+  ],
+  [
+   "Robert Browning",
+   9,
+   0.847,
+   -0.14
+  ]
+ ],
+ "quartiles": [
+  {
+   "q": 1,
+   "n": 95,
+   "mattr": 0.649,
+   "s2": 0.121,
+   "surprisal": 5.364,
+   "entropy": 5.242
+  },
+  {
+   "q": 2,
+   "n": 94,
+   "mattr": 0.758,
+   "s2": 0.218,
+   "surprisal": 6.002,
+   "entropy": 5.783
+  },
+  {
+   "q": 3,
+   "n": 95,
+   "mattr": 0.811,
+   "s2": 0.274,
+   "surprisal": 6.458,
+   "entropy": 6.184
+  },
+  {
+   "q": 4,
+   "n": 95,
+   "mattr": 0.868,
+   "s2": 0.262,
+   "surprisal": 6.751,
+   "entropy": 6.489
+  }
+ ]
+}
