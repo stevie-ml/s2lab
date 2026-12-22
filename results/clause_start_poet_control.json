@@ -1,0 +1,146 @@
+{
+ "n": 41308,
+ "hard_stop_all": {
+  "poets": 52,
+  "n_first": 431,
+  "pooled_first": 0.94,
+  "within_poet_diff": 0.808,
+  "ci95": [
+   0.266,
+   1.264
+  ],
+  "poets_positive": "36/52"
+ },
+ "hard_stop_content": {
+  "poets": 22,
+  "n_first": 128,
+  "pooled_first": 3.682,
+  "within_poet_diff": 1.922,
+  "ci95": [
+   0.835,
+   3.108
+  ],
+  "poets_positive": "16/22"
+ },
+ "hyphen_all": {
+  "poets": 26,
+  "n_first": 186,
+  "pooled_first": 1.159,
+  "within_poet_diff": 1.122,
+  "ci95": [
+   0.677,
+   1.684
+  ],
+  "poets_positive": "21/26"
+ },
+ "hyphen_content": {
+  "poets": 18,
+  "n_first": 119,
+  "pooled_first": 1.969,
+  "within_poet_diff": 0.757,
+  "ci95": [
+   0.211,
+   1.512
+  ],
+  "poets_positive": "13/18"
+ },
+ "dash_all": {
+  "poets": 13,
+  "n_first": 119,
+  "pooled_first": 0.553,
+  "within_poet_diff": 0.676,
+  "ci95": [
+   -0.618,
+   1.803
+  ],
+  "poets_positive": "5/13"
+ },
+ "dash_content": {
+  "poets": 6,
+  "n_first": 48,
+  "pooled_first": 2.454,
+  "within_poet_diff": 1.57,
+  "ci95": [
+   -0.229,
+   3.377
+  ],
+  "poets_positive": "5/6"
+ },
+ "semicolon_all": {
+  "poets": 16,
+  "n_first": 87,
+  "pooled_first": 0.418,
+  "within_poet_diff": 0.093,
+  "ci95": [
+   -1.02,
+   0.996
+  ],
+  "poets_positive": "6/16"
+ },
+ "comma_all": {
+  "poets": 156,
+  "n_first": 2188,
+  "pooled_first": -0.122,
+  "within_poet_diff": -0.153,
+  "ci95": [
+   -0.378,
+   0.107
+  ],
+  "poets_positive": "64/156"
+ },
+ "comma_content": {
+  "poets": 94,
+  "n_first": 942,
+  "pooled_first": 2.27,
+  "within_poet_diff": 1.058,
+  "ci95": [
+   0.73,
+   1.454
+  ],
+  "poets_positive": "71/94"
+ },
+ "newline_all": {
+  "poets": 204,
+  "n_first": 5812,
+  "pooled_first": 0.094,
+  "within_poet_diff": 0.119,
+  "ci95": [
+   -0.079,
+   0.342
+  ],
+  "poets_positive": "89/204"
+ },
+ "newline_content": {
+  "poets": 173,
+  "n_first": 3524,
+  "pooled_first": 1.335,
+  "within_poet_diff": 0.336,
+  "ci95": [
+   0.127,
+   0.572
+  ],
+  "poets_positive": "95/173"
+ },
+ "hyphen_top_poets": [
+  [
+   "Walt Whitman",
+   27
+  ],
+  [
+   "John Keats",
+   25
+  ],
+  [
+   "Emily Dickinson",
+   18
+  ],
+  [
+   "Robert Browning",
+   14
+  ],
+  [
+   "Gerard Manley Hopkins",
+   13
+  ]
+ ]
+}
