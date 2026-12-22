@@ -1,0 +1,569 @@
+{
+ "n_all": 41245,
+ "base_s2": 0.001,
+ "classes": {
+  "liquid_glide": {
+   "n": 5357,
+   "s2": 0.345,
+   "sur": 7.822,
+   "ent": 7.477,
+   "mean_len": 4.298,
+   "top1": 0.0,
+   "p": 5.6e-14
+  },
+  "vowel": {
+   "n": 10222,
+   "s2": -0.699,
+   "sur": 5.625,
+   "ent": 6.325,
+   "mean_len": 2.918,
+   "top1": 0.0,
+   "p": 1.2e-67
+  },
+  "plosive": {
+   "n": 8744,
+   "s2": 1.138,
+   "sur": 8.823,
+   "ent": 7.685,
+   "mean_len": 4.419,
+   "top1": 0.0,
+   "p": 2.9e-139
+  },
+  "fricative": {
+   "n": 8246,
+   "s2": 0.579,
+   "sur": 8.012,
+   "ent": 7.434,
+   "mean_len": 4.369,
+   "top1": 0.0,
+   "p": 7.1e-42
+  },
+  "fricative_th": {
+   "n": 4480,
+   "s2": -2.189,
+   "sur": 4.099,
+   "ent": 6.288,
+   "mean_len": 3.652,
+   "top1": 0.0,
+   "p": 0.0
+  },
+  "nasal": {
+   "n": 3256,
+   "s2": -0.087,
+   "sur": 6.857,
+   "ent": 6.943,
+   "mean_len": 3.81,
+   "top1": 0.0,
+   "p": 0.65
+  },
+  "glide": {
+   "n": 648,
+   "s2": 0.52,
+   "sur": 7.147,
+   "ent": 6.627,
+   "mean_len": 4.329,
+   "top1": 0.0,
+   "p": 4.2e-06
+  },
+  "liquid": {
+   "n": 85,
+   "s2": 0.943,
+   "sur": 8.271,
+   "ent": 7.328,
+   "mean_len": 5.271,
+   "top1": 0.0,
+   "p": 0.0025
+  },
+  "affricate": {
+   "n": 207,
+   "s2": 1.3,
+   "sur": 9.898,
+   "ent": 8.598,
+   "mean_len": 5.469,
+   "top1": 0.0,
+   "p": 1.8e-08
+  }
+ },
+ "kruskal_p": 0.0,
+ "len_slope": 0.704,
+ "resid": {
+  "liquid_glide": 0.062,
+  "vowel": -0.012,
+  "plosive": 0.769,
+  "fricative": 0.245,
+  "fricative_th": -2.019,
+  "nasal": -0.027,
+  "glide": 0.215,
+  "liquid": -0.025,
+  "affricate": 0.192
+ },
+ "by_era": {
+  "liquid_glide": {
+   "romantic": [
+    351,
+    0.696
+   ],
+   "19th_century": [
+    259,
+    0.594
+   ],
+   "modernist": [
+    265,
+    0.808
+   ],
+   "new_york_school": [
+    207,
+    -0.271
+   ],
+   "contemporary": [
+    286,
+    0.316
+   ],
+   "surrealist": [
+    111,
+    0.635
+   ],
+   "victorian": [
+    478,
+    0.654
+   ],
+   "prose_poetry": [
+    139,
+    -0.247
+   ],
+   "metaphysical": [
+    102,
+    0.468
+   ],
+   "early_modern": [
+    208,
+    0.842
+   ],
+   "18th_century": [
+    123,
+    1.712
+   ],
+   "biblical": [
+    102,
+    0.159
+   ],
+   "war_poetry": [
+    110,
+    0.307
+   ],
+   "dramatic_monologue": [
+    414,
+    0.367
+   ],
+   "elegy": [
+    123,
+    0.607
+   ],
+   "ekphrastic": [
+    148,
+    0.213
+   ]
+  },
+  "vowel": {
+   "romantic": [
+    611,
+    -0.823
+   ],
+   "19th_century": [
+    580,
+    -0.316
+   ],
+   "modernist": [
+    625,
+    -0.316
+   ],
+   "beat": [
+    116,
+    0.505
+   ],
+   "confessional": [
+    109,
+    -1.053
+   ],
+   "new_york_school": [
+    590,
+    -0.939
+   ],
+   "language": [
+    102,
+    -0.586
+   ],
+   "contemporary": [
+    627,
+    -0.655
+   ],
+   "harlem_renaissance": [
+    146,
+    -0.916
+   ],
+   "oulipo": [
+    219,
+    -0.749
+   ],
+   "surrealist": [
+    200,
+    -1.488
+   ],
+   "victorian": [
+    892,
+    -0.894
+   ],
+   "prose_poetry": [
+    271,
+    -0.588
+   ],
+   "metaphysical": [
+    145,
+    -1.037
+   ],
+   "early_modern": [
+    336,
+    -0.728
+   ],
+   "found_poetry": [
+    215,
+    -0.471
+   ],
+   "fixed_form": [
+    133,
+    -1.061
+   ],
+   "18th_century": [
+    217,
+    -0.446
+   ],
+   "biblical": [
+    259,
+    -0.537
+   ],
+   "parody": [
+    112,
+    -0.115
+   ],
+   "ghazal": [
+    193,
+    0.015
+   ],
+   "war_poetry": [
+    196,
+    -0.303
+   ],
+   "postcolonial": [
+    126,
+    -0.106
+   ],
+   "dramatic_monologue": [
+    780,
+    -0.798
+   ],
+   "elegy": [
+    147,
+    -0.909
+   ],
+   "ekphrastic": [
+    270,
+    -0.753
+   ],
+   "objectivist": [
+    112,
+    -0.659
+   ],
+   "plague_poetry": [
+    178,
+    -1.106
+   ],
+   "riddle_poetry": [
+    117,
+    -1.292
+   ]
+  },
+  "plosive": {
+   "romantic": [
+    563,
+    1.181
+   ],
+   "19th_century": [
+    517,
+    1.28
+   ],
+   "modernist": [
+    460,
+    1.558
+   ],
+   "new_york_school": [
+    363,
+    0.66
+   ],
+   "contemporary": [
+    535,
+    0.956
+   ],
+   "harlem_renaissance": [
+    148,
+    1.104
+   ],
+   "oulipo": [
+    187,
+    1.021
+   ],
+   "surrealist": [
+    145,
+    1.18
+   ],
+   "victorian": [
+    874,
+    1.394
+   ],
+   "prose_poetry": [
+    220,
+    0.852
+   ],
+   "ballad": [
+    126,
+    0.739
+   ],
+   "metaphysical": [
+    155,
+    1.02
+   ],
+   "early_modern": [
+    291,
+    0.808
+   ],
+   "found_poetry": [
+    171,
+    0.11
+   ],
+   "18th_century": [
+    211,
+    1.131
+   ],
+   "biblical": [
+    118,
+    0.682
+   ],
+   "ghazal": [
+    134,
+    0.471
+   ],
+   "war_poetry": [
+    246,
+    1.269
+   ],
+   "postcolonial": [
+    108,
+    2.421
+   ],
+   "dramatic_monologue": [
+    659,
+    1.342
+   ],
+   "elegy": [
+    166,
+    1.383
+   ],
+   "ekphrastic": [
+    246,
+    1.163
+   ],
+   "plague_poetry": [
+    153,
+    0.663
+   ]
+  },
+  "fricative": {
+   "romantic": [
+    605,
+    0.406
+   ],
+   "19th_century": [
+    481,
+    0.501
+   ],
+   "modernist": [
+    379,
+    1.455
+   ],
+   "new_york_school": [
+    306,
+    0.877
+   ],
+   "contemporary": [
+    444,
+    0.414
+   ],
+   "harlem_renaissance": [
+    107,
+    0.088
+   ],
+   "oulipo": [
+    171,
+    1.128
+   ],
+   "surrealist": [
+    152,
+    0.28
+   ],
+   "victorian": [
+    798,
+    0.863
+   ],
+   "prose_poetry": [
+    206,
+    -0.136
+   ],
+   "ballad": [
+    123,
+    0.022
+   ],
+   "metaphysical": [
+    137,
+    0.222
+   ],
+   "early_modern": [
+    274,
+    0.857
+   ],
+   "found_poetry": [
+    118,
+    -0.532
+   ],
+   "18th_century": [
+    197,
+    0.094
+   ],
+   "biblical": [
+    257,
+    0.235
+   ],
+   "old_english": [
+    115,
+    0.452
+   ],
+   "ghazal": [
+    145,
+    0.717
+   ],
+   "war_poetry": [
+    190,
+    0.655
+   ],
+   "postcolonial": [
+    116,
+    0.537
+   ],
+   "dramatic_monologue": [
+    605,
+    0.51
+   ],
+   "elegy": [
+    158,
+    0.647
+   ],
+   "ekphrastic": [
+    219,
+    0.492
+   ],
+   "plague_poetry": [
+    147,
+    0.982
+   ]
+  },
+  "fricative_th": {
+   "romantic": [
+    321,
+    -2.299
+   ],
+   "19th_century": [
+    298,
+    -2.531
+   ],
+   "modernist": [
+    256,
+    -2.268
+   ],
+   "new_york_school": [
+    185,
+    -2.375
+   ],
+   "contemporary": [
+    292,
+    -2.339
+   ],
+   "victorian": [
+    438,
+    -2.013
+   ],
+   "prose_poetry": [
+    117,
+    -1.591
+   ],
+   "early_modern": [
+    138,
+    -1.482
+   ],
+   "biblical": [
+    135,
+    -1.49
+   ],
+   "war_poetry": [
+    109,
+    -2.551
+   ],
+   "dramatic_monologue": [
+    300,
+    -2.23
+   ],
+   "ekphrastic": [
+    109,
+    -2.459
+   ]
+  },
+  "nasal": {
+   "romantic": [
+    194,
+    0.182
+   ],
+   "19th_century": [
+    187,
+    0.027
+   ],
+   "modernist": [
+    110,
+    0.701
+   ],
+   "new_york_school": [
+    123,
+    -0.059
+   ],
+   "contemporary": [
+    168,
+    0.052
+   ],
+   "victorian": [
+    270,
+    0.047
+   ],
+   "early_modern": [
+    140,
+    -0.304
+   ],
+   "biblical": [
+    102,
+    -0.834
+   ],
+   "dramatic_monologue": [
+    303,
+    -0.115
+   ]
+  },
+  "glide": {},
+  "liquid": {},
+  "affricate": {}
+ }
+}
