@@ -1,0 +1,67 @@
+{
+ "n": 3542,
+ "a": {
+  "n": 792,
+  "art_s2": -2.757,
+  "art_surprisal": 3.825,
+  "next_entropy": 9.49,
+  "next_surprisal": 9.624,
+  "next_s2": 0.135,
+  "next_s2_ci": [
+   -0.15,
+   0.417
+  ],
+  "vowel_next": 0.0
+ },
+ "an": {
+  "n": 68,
+  "art_s2": 0.125,
+  "art_surprisal": 7.302,
+  "next_entropy": 8.394,
+  "next_surprisal": 8.316,
+  "next_s2": -0.079,
+  "next_s2_ci": [
+   -1.124,
+   1.136
+  ],
+  "vowel_next": 0.897
+ },
+ "the": {
+  "n": 2682,
+  "art_s2": -3.445,
+  "art_surprisal": 2.724,
+  "next_entropy": 9.566,
+  "next_surprisal": 9.353,
+  "next_s2": -0.213,
+  "next_s2_ci": [
+   -0.396,
+   -0.04
+  ],
+  "vowel_next": 0.098
+ },
+ "a_cons_next": {
+  "n": 792,
+  "next_s2": 0.135,
+  "next_ent": 9.49,
+  "next_surp": 9.624
+ },
+ "an_vowel_next": {
+  "n": 61,
+  "next_s2": -0.467,
+  "next_ent": 8.591,
+  "next_surp": 8.124
+ },
+ "an_cons_next": {
+  "n": 7,
+  "next_s2": 3.306,
+  "next_ent": 6.675,
+  "next_surp": 9.981
+ },
+ "within_poet": {
+  "poets": 4,
+  "an_minus_a_next_s2": -0.476,
+  "an_minus_a_next_entropy": -0.693,
+  "poets_an_lower_entropy": 3
+ },
+ "top_surprising_an_nexts": []
+}
