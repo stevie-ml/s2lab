@@ -1,0 +1,161 @@
+{
+ "n": 37864,
+ "base": -0.25,
+ "des_n": 147,
+ "des_s2": 1.043,
+ "per_word": {
+  "die": [
+   37,
+   -1.383
+  ],
+  "died": [
+   12,
+   -0.019
+  ],
+  "broken": [
+   11,
+   2.139
+  ],
+  "break": [
+   10,
+   -0.101
+  ],
+  "dying": [
+   10,
+   2.56
+  ],
+  "kill": [
+   7,
+   0.419
+  ],
+  "dies": [
+   7,
+   2.482
+  ],
+  "killed": [
+   7,
+   -0.434
+  ],
+  "breaks": [
+   6,
+   2.704
+  ],
+  "burn": [
+   5,
+   1.767
+  ],
+  "torn": [
+   5,
+   2.815
+  ],
+  "buried": [
+   5,
+   4.516
+  ],
+  "broke": [
+   5,
+   2.565
+  ],
+  "drowned": [
+   4,
+   1.432
+  ],
+  "tore": [
+   4,
+   4.866
+  ],
+  "burns": [
+   3,
+   4.858
+  ],
+  "tear": [
+   3,
+   0.001
+  ],
+  "burned": [
+   2,
+   1.451
+  ],
+  "destroyed": [
+   1,
+   7.208
+  ],
+  "destroy": [
+   1,
+   0.808
+  ],
+  "drown": [
+   1,
+   7.137
+  ],
+  "kills": [
+   1,
+   7.015
+  ]
+ },
+ "loo": {
+  "die": 1.859,
+  "died": 1.138,
+  "broken": 0.955,
+  "break": 1.127,
+  "dying": 0.933,
+  "kill": 1.074
+ },
+ "die_family": [
+  66,
+  -0.128
+ ],
+ "non_die": [
+  81,
+  1.997
+ ],
+ "within_poet": {
+  "poets": 18,
+  "diff": 0.302,
+  "ci": [
+   -0.443,
+   1.187
+  ],
+  "pos": "9/18"
+ },
+ "transitivity": {
+  "intransitive_end": [
+   70,
+   -0.204
+  ],
+  "followed_by_word": [
+   77,
+   2.177
+  ]
+ },
+ "non_des_by_trans": {
+  "true": 0.622,
+  "false": -0.528
+ },
+ "authors_top": [
+  [
+   "Robert Browning",
+   9
+  ],
+  [
+   "Alfred, Lord Tennyson",
+   8
+  ],
+  [
+   "Thomas Nashe",
+   7
+  ],
+  [
+   "Gerard Manley Hopkins",
+   4
+  ],
+  [
+   "Claude McKay",
+   4
+  ],
+  [
+   "W.B. Yeats",
+   4
+  ]
+ ]
+}
