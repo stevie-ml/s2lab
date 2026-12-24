@@ -1,0 +1,71 @@
+{
+ "progressive": {
+  "n": 78,
+  "s2": 1.29,
+  "surp": 9.57,
+  "ent": 8.29,
+  "ci": [
+   0.55,
+   2.19
+  ],
+  "matched_vs_oth": 0.07,
+  "within_poet": {
+   "poets": 3,
+   "diff": -1.4,
+   "pos": 0
+  }
+ },
+ "adjunct": {
+  "n": 63,
+  "s2": 4.67,
+  "surp": 12.67,
+  "ent": 8.0,
+  "ci": [
+   3.39,
+   5.79
+  ],
+  "matched_vs_oth": 2.91,
+  "within_poet": {
+   "poets": 1,
+   "diff": 5.32,
+   "pos": 1
+  }
+ },
+ "after_det_prep": {
+  "n": 166,
+  "s2": 3.37,
+  "surp": 12.55,
+  "ent": 9.19,
+  "ci": [
+   2.88,
+   3.86
+  ],
+  "matched_vs_oth": 2.59,
+  "within_poet": {
+   "poets": 10,
+   "diff": 1.74,
+   "pos": 9
+  }
+ },
+ "ing_other": {
+  "n": 286,
+  "s2": 4.15,
+  "surp": 11.18,
+  "ent": 7.03,
+  "ci": [
+   3.46,
+   4.89
+  ],
+  "matched_vs_oth": 2.34
+ },
+ "oth": {
+  "n": 11562,
+  "s2": 1.45,
+  "surp": 9.28,
+  "ent": 7.83,
+  "ci": [
+   1.29,
+   1.62
+  ]
+ }
+}
