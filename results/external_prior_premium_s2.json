@@ -1,0 +1,61 @@
+{
+ "n_types": 1570,
+ "rho_prior_premium": -0.03946609168826217,
+ "rho_prior_freq": 0.5216380372717588,
+ "rho_freq_premium": -0.3421897905802489,
+ "partial_prior_given_freq": 0.17343110767510764,
+ "ci": [
+  -0.1072533980623844,
+  0.003303601207230767
+ ],
+ "terciles": {
+  "low_prior(unexpected-out-of-context)": {
+   "types": 523,
+   "tokens": 4617,
+   "mean": 0.6567424924484276,
+   "examples": [
+    "oured",
+    "acles",
+    "ilies",
+    "rying",
+    "ently",
+    "elight"
+   ]
+  },
+  "mid": {
+   "types": 523,
+   "tokens": 6872,
+   "mean": 0.657042996467411,
+   "examples": []
+  },
+  "high_prior": {
+   "types": 524,
+   "tokens": 32703,
+   "mean": -0.9677358894294332,
+   "examples": [
+    "for",
+    "or",
+    "the",
+    "is",
+    "in",
+    "to",
+    "of",
+    "and"
+   ]
+  }
+ },
+ "within_freq_tercile": {
+  "rare": {
+   "low_prior": 1.402680597528296,
+   "high_prior": 1.9998346814839214
+  },
+  "mid": {
+   "low_prior": 0.8393132267800985,
+   "high_prior": 1.514960171841991
+  },
+  "common": {
+   "low_prior": -0.017409637480218412,
+   "high_prior": -1.2054919948051506
+  }
+ }
+}
