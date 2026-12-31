@@ -1,0 +1,68 @@
+{
+ "n_types": 1570,
+ "rho_freq_premium": -0.3421897905802489,
+ "terciles": {
+  "rare": {
+   "types": 523,
+   "tokens": 2925,
+   "min_f": 5,
+   "max_f": 7,
+   "mean": 1.7013597171272978,
+   "ci": [
+    1.567175110798011,
+    1.838743105648855
+   ]
+  },
+  "mid": {
+   "types": 523,
+   "tokens": 5114,
+   "min_f": 7,
+   "max_f": 14,
+   "mean": 1.1829498525341038,
+   "ci": [
+    1.074950900835617,
+    1.2844129580394705
+   ]
+  },
+  "common": {
+   "types": 524,
+   "tokens": 36153,
+   "min_f": 14,
+   "max_f": 3044,
+   "mean": -0.9716087171495883,
+   "ci": [
+    -1.0053106453802918,
+    -0.9408451565351779
+   ]
+  }
+ },
+ "rho_altrate_premium": -0.5920908774184951,
+ "rarely_expected": {
+  "types": 321,
+  "mean": 1.5397671180343844,
+  "examples": [
+   "probably",
+   "mus",
+   "tonight",
+   "sought",
+   "beside",
+   "bes",
+   "fr",
+   "flung"
+  ]
+ },
+ "often_expected": {
+  "types": 321,
+  "mean": -1.4942620918277485,
+  "examples": [
+   "ground",
+   "most",
+   "waves",
+   "great",
+   "ship",
+   "tree",
+   "been",
+   "thousand"
+  ]
+ }
+}
