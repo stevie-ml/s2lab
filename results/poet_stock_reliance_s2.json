@@ -1,0 +1,179 @@
+{
+ "rho": -0.3926108374384236,
+ "poets": {
+  "John Keats": {
+   "tokens": 2044,
+   "own_premium": 0.04869024815401447,
+   "stock_share": 0.6211928934010152,
+   "coverage": 0.7710371819960861
+  },
+  "Emily Dickinson": {
+   "tokens": 759,
+   "own_premium": 0.6026567344207643,
+   "stock_share": 0.7201365187713311,
+   "coverage": 0.7720685111989459
+  },
+  "Walt Whitman": {
+   "tokens": 1911,
+   "own_premium": -0.007223522151308557,
+   "stock_share": 0.7040743388134382,
+   "coverage": 0.7320774463631606
+  },
+  "Matthew Arnold": {
+   "tokens": 452,
+   "own_premium": -0.2620840318964103,
+   "stock_share": 0.6443850267379679,
+   "coverage": 0.827433628318584
+  },
+  "Percy Bysshe Shelley": {
+   "tokens": 599,
+   "own_premium": 0.0766803336508318,
+   "stock_share": 0.6354166666666666,
+   "coverage": 0.8013355592654424
+  },
+  "T.S. Eliot": {
+   "tokens": 633,
+   "own_premium": 0.12176561801492211,
+   "stock_share": 0.7249466950959488,
+   "coverage": 0.740916271721959
+  },
+  "John Ashbery": {
+   "tokens": 1148,
+   "own_premium": -0.25420002357223903,
+   "stock_share": 0.735658042744657,
+   "coverage": 0.774390243902439
+  },
+  "Gerard Manley Hopkins": {
+   "tokens": 912,
+   "own_premium": 0.8752805463699747,
+   "stock_share": 0.5928057553956835,
+   "coverage": 0.7620614035087719
+  },
+  "Alfred Lord Tennyson": {
+   "tokens": 1393,
+   "own_premium": -0.1206604400025589,
+   "stock_share": 0.6969432314410481,
+   "coverage": 0.8219669777458722
+  },
+  "Thomas Hardy": {
+   "tokens": 913,
+   "own_premium": 0.39294822977760213,
+   "stock_share": 0.687757909215956,
+   "coverage": 0.7962760131434831
+  },
+  "Robert Browning": {
+   "tokens": 2581,
+   "own_premium": 0.16194743293629857,
+   "stock_share": 0.714354527938343,
+   "coverage": 0.8043394033320418
+  },
+  "Marianne Moore": {
+   "tokens": 488,
+   "own_premium": 1.3179182809025711,
+   "stock_share": 0.6686046511627907,
+   "coverage": 0.7049180327868853
+  },
+  "Gertrude Stein": {
+   "tokens": 437,
+   "own_premium": -0.010416228002480005,
+   "stock_share": 0.6656891495601173,
+   "coverage": 0.7803203661327232
+  },
+  "William Blake": {
+   "tokens": 900,
+   "own_premium": -0.47575460540794734,
+   "stock_share": 0.7337110481586402,
+   "coverage": 0.7844444444444445
+  },
+  "Edgar Allan Poe": {
+   "tokens": 963,
+   "own_premium": -0.4127359021844191,
+   "stock_share": 0.7078189300411523,
+   "coverage": 0.7570093457943925
+  },
+  "Christina Rossetti": {
+   "tokens": 755,
+   "own_premium": 0.022561402492909187,
+   "stock_share": 0.6358974358974359,
+   "coverage": 0.7748344370860927
+  },
+  "W.B. Yeats": {
+   "tokens": 522,
+   "own_premium": 0.01633819812197915,
+   "stock_share": 0.6802030456852792,
+   "coverage": 0.7547892720306514
+  },
+  "Robert Frost": {
+   "tokens": 488,
+   "own_premium": -0.1688767074490508,
+   "stock_share": 0.7386091127098321,
+   "coverage": 0.8545081967213115
+  },
+  "Traditional (Scottish ballad)": {
+   "tokens": 600,
+   "own_premium": -0.02249469879925373,
+   "stock_share": 0.5632911392405063,
+   "coverage": 0.79
+  },
+  "William Shakespeare": {
+   "tokens": 403,
+   "own_premium": -0.3435616441150939,
+   "stock_share": 0.6781609195402298,
+   "coverage": 0.8635235732009926
+  },
+  "Anonymous (found text)": {
+   "tokens": 406,
+   "own_premium": -0.6235418000202383,
+   "stock_share": 0.6946564885496184,
+   "coverage": 0.645320197044335
+  },
+  "Alfred, Lord Tennyson": {
+   "tokens": 954,
+   "own_premium": -0.16850864869991347,
+   "stock_share": 0.7189460476787954,
+   "coverage": 0.8354297693920335
+  },
+  "Christopher Smart": {
+   "tokens": 473,
+   "own_premium": -0.19431829495177852,
+   "stock_share": 0.6871657754010695,
+   "coverage": 0.7906976744186046
+  },
+  "Anonymous (Hebrew Bible)": {
+   "tokens": 746,
+   "own_premium": -0.43415100086764163,
+   "stock_share": 0.7700617283950617,
+   "coverage": 0.868632707774799
+  },
+  "Lewis Carroll": {
+   "tokens": 783,
+   "own_premium": -0.3754763232440751,
+   "stock_share": 0.7083333333333334,
+   "coverage": 0.7662835249042146
+  },
+  "Alexander Pope": {
+   "tokens": 518,
+   "own_premium": 0.5663801912891359,
+   "stock_share": 0.6771653543307087,
+   "coverage": 0.7355212355212355
+  },
+  "Joy Harjo": {
+   "tokens": 467,
+   "own_premium": -0.5098122865763257,
+   "stock_share": 0.7087378640776699,
+   "coverage": 0.8822269807280514
+  },
+  "Algernon Charles Swinburne": {
+   "tokens": 581,
+   "own_premium": 0.040366350546824505,
+   "stock_share": 0.6072961373390557,
+   "coverage": 0.802065404475043
+  },
+  "Research Composition (S2 Lab)": {
+   "tokens": 586,
+   "own_premium": -0.08799457902285972,
+   "stock_share": 0.7479838709677419,
+   "coverage": 0.8464163822525598
+  }
+ }
+}
