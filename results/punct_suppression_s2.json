@@ -1,0 +1,302 @@
+{
+ "n_sup": 4818,
+ "mean_s2_sup": 1.203,
+ "mean_s2_all": -0.278,
+ "mean_ptop": 0.202,
+ "by_top_punct": {
+  ",": [
+   3477,
+   1.11
+  ],
+  ".": [
+   826,
+   1.57
+  ],
+  "-": [
+   359,
+   0.9
+  ],
+  "?": [
+   54,
+   1.24
+  ],
+  "—": [
+   34,
+   1.91
+  ],
+  ":": [
+   25,
+   3.66
+  ]
+ },
+ "top_replacements": [
+  [
+   "and",
+   340
+  ],
+  [
+   "of",
+   183
+  ],
+  [
+   "in",
+   169
+  ],
+  [
+   "to",
+   129
+  ],
+  [
+   "the",
+   107
+  ],
+  [
+   "on",
+   76
+  ],
+  [
+   "'s",
+   73
+  ],
+  [
+   "with",
+   64
+  ],
+  [
+   "that",
+   61
+  ],
+  [
+   "i",
+   57
+  ],
+  [
+   "for",
+   56
+  ],
+  [
+   "as",
+   55
+  ],
+  [
+   "at",
+   53
+  ],
+  [
+   "is",
+   52
+  ],
+  [
+   "from",
+   45
+  ]
+ ],
+ "era_rate": {
+  "clerihew": [
+   10,
+   11.67
+  ],
+  "imagist": [
+   8,
+   10.9
+  ],
+  "haiku": [
+   14,
+   10.17
+  ],
+  "early_modern": [
+   13,
+   9.86
+  ],
+  "elegy": [
+   8,
+   9.72
+  ],
+  "confessional": [
+   8,
+   9.53
+  ],
+  "romantic": [
+   25,
+   9.41
+  ],
+  "victorian": [
+   37,
+   9.24
+  ],
+  "dramatic_monologue": [
+   12,
+   8.94
+  ],
+  "ekphrastic": [
+   8,
+   8.89
+  ],
+  "18th_century": [
+   8,
+   8.75
+  ],
+  "fixed_form": [
+   8,
+   8.69
+  ],
+  "metaphysical": [
+   8,
+   8.26
+  ],
+  "harlem_renaissance": [
+   8,
+   7.83
+  ],
+  "modernist": [
+   33,
+   7.73
+  ],
+  "riddle_poetry": [
+   8,
+   7.56
+  ],
+  "contemporary": [
+   25,
+   7.17
+  ],
+  "oulipo": [
+   13,
+   6.97
+  ],
+  "19th_century": [
+   26,
+   6.89
+  ],
+  "beat": [
+   8,
+   6.38
+  ],
+  "prose_poetry": [
+   12,
+   6.37
+  ],
+  "surrealist": [
+   8,
+   5.8
+  ],
+  "ghazal": [
+   8,
+   5.69
+  ],
+  "procedural": [
+   8,
+   5.55
+  ],
+  "new_york_school": [
+   26,
+   5.34
+  ],
+  "biblical": [
+   8,
+   5.07
+  ],
+  "limerick": [
+   10,
+   3.39
+  ],
+  "found_poetry": [
+   9,
+   2.36
+  ]
+ },
+ "author_top": [
+  [
+   "Synthetic (double dactyl test case)",
+   5,
+   14.97
+  ],
+  [
+   "Gerard Manley Hopkins",
+   7,
+   13.85
+  ],
+  [
+   "Synthetic (clerihew test case)",
+   7,
+   13.4
+  ],
+  [
+   "Alexander Pope",
+   4,
+   12.5
+  ],
+  [
+   "Matsuo Bashō",
+   4,
+   11.01
+  ],
+  [
+   "Gertrude Stein",
+   4,
+   10.72
+  ],
+  [
+   "Alfred Lord Tennyson",
+   5,
+   10.4
+  ],
+  [
+   "Percy Bysshe Shelley",
+   5,
+   10.34
+  ]
+ ],
+ "author_bottom": [
+  [
+   "Lewis Carroll",
+   5,
+   5.57
+  ],
+  [
+   "John Ashbery",
+   17,
+   5.5
+  ],
+  [
+   "Emily Dickinson",
+   12,
+   5.43
+  ],
+  [
+   "Research Composition (S2 Lab)",
+   5,
+   5.32
+  ],
+  [
+   "William Carlos Williams",
+   4,
+   5.12
+  ],
+  [
+   "Anonymous",
+   4,
+   4.04
+  ],
+  [
+   "Synthetic (procedural test case)",
+   5,
+   3.4
+  ],
+  [
+   "Anonymous (found text)",
+   4,
+   2.88
+  ]
+ ],
+ "corr_rate_vs_poem_s2": 0.09,
+ "hi_conf": [
+  202,
+  4.4
+ ],
+ "lo_conf": [
+  4616,
+  1.06
+ ],
+ "overall_rate_pct": 7.82
+}
