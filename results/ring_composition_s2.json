@@ -1,0 +1,36 @@
+{
+ "last_line_reuses_first_line": {
+  "n": 88,
+  "mean_s2": -1.9100943181818182,
+  "sd": 2.741375279786919
+ },
+ "last_line_other_prior_word": {
+  "n": 261,
+  "mean_s2": -1.3621980842911878,
+  "sd": 3.2944035497401334
+ },
+ "last_line_new_word": {
+  "n": 986,
+  "mean_s2": 1.4145581135902636,
+  "sd": 4.17451307802242
+ },
+ "mid_reuses_first_line": {
+  "n": 817,
+  "mean_s2": -1.2669877600979191,
+  "sd": 2.951662022115676
+ },
+ "poems_with_ring_mean_lastline_s2": {
+  "n": 55,
+  "mean": -0.8331936766364948
+ },
+ "poems_without_ring_mean_lastline_s2": {
+  "n": 357,
+  "mean": 1.04265211708926
+ },
+ "paired_poem_diff_reuse_minus_new": {
+  "n": 38,
+  "mean": -3.235467192982456,
+  "sd": 4.185692771743374,
+  "se": 0.6790090298489706
+ }
+}
