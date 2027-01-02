@@ -1,0 +1,233 @@
+{
+ "n": {
+  "comma": 3947,
+  "semi": 544,
+  "end": 2747,
+  "colon": 341,
+  "dash": 436
+ },
+ "s2_at": {
+  "comma": -2.648,
+  "semi": 0.011,
+  "end": -1.58,
+  "colon": 0.809,
+  "dash": 0.868
+ },
+ "p_at": {
+  "comma": 0.272,
+  "semi": 0.081,
+  "end": 0.295,
+  "colon": 0.121,
+  "dash": 0.118
+ },
+ "s2_next_word": {
+  "comma": 3.129,
+  "semi": 6.37,
+  "colon": 6.389,
+  "dash": 7.43,
+  "end": 4.246
+ },
+ "n_next": {
+  "comma": 3942,
+  "semi": 535,
+  "colon": 337,
+  "dash": 423,
+  "end": 2278
+ },
+ "entropy_next_word": {
+  "comma": 5.921,
+  "semi": 4.477,
+  "colon": 4.566,
+  "dash": 4.933,
+  "end": 5.154
+ },
+ "era_dash_per100": [
+  [
+   "19th_century",
+   26,
+   6.396
+  ],
+  [
+   "haiku",
+   14,
+   3.533
+  ],
+  [
+   "clerihew",
+   10,
+   1.628
+  ],
+  [
+   "oulipo",
+   13,
+   1.608
+  ],
+  [
+   "prose_poetry",
+   12,
+   1.015
+  ],
+  [
+   "harlem_renaissance",
+   8,
+   0.977
+  ],
+  [
+   "ekphrastic",
+   8,
+   0.973
+  ],
+  [
+   "dramatic_monologue",
+   12,
+   0.611
+  ],
+  [
+   "modernist",
+   33,
+   0.552
+  ],
+  [
+   "elegy",
+   8,
+   0.459
+  ],
+  [
+   "fixed_form",
+   8,
+   0.453
+  ],
+  [
+   "victorian",
+   37,
+   0.412
+  ],
+  [
+   "contemporary",
+   25,
+   0.356
+  ],
+  [
+   "ghazal",
+   8,
+   0.295
+  ],
+  [
+   "surrealist",
+   8,
+   0.27
+  ],
+  [
+   "imagist",
+   8,
+   0.227
+  ],
+  [
+   "romantic",
+   25,
+   0.211
+  ],
+  [
+   "procedural",
+   8,
+   0.089
+  ],
+  [
+   "new_york_school",
+   26,
+   0.038
+  ],
+  [
+   "early_modern",
+   13,
+   0.025
+  ],
+  [
+   "beat",
+   8,
+   0.0
+  ],
+  [
+   "confessional",
+   8,
+   0.0
+  ],
+  [
+   "metaphysical",
+   8,
+   0.0
+  ],
+  [
+   "found_poetry",
+   9,
+   0.0
+  ],
+  [
+   "18th_century",
+   8,
+   0.0
+  ],
+  [
+   "biblical",
+   8,
+   0.0
+  ],
+  [
+   "limerick",
+   10,
+   0.0
+  ],
+  [
+   "riddle_poetry",
+   8,
+   0.0
+  ]
+ ],
+ "author_dash_per100": [
+  [
+   "Emily Dickinson",
+   12,
+   13.08
+  ],
+  [
+   "Matsuo Bash\u014d",
+   4,
+   4.7
+  ],
+  [
+   "Synthetic (double dactyl test case)",
+   5,
+   2.2
+  ],
+  [
+   "Edgar Allan Poe",
+   4,
+   1.96
+  ],
+  [
+   "Synthetic (clerihew test case)",
+   7,
+   1.573
+  ],
+  [
+   "Marianne Moore",
+   4,
+   0.897
+  ],
+  [
+   "John Keats",
+   9,
+   0.835
+  ],
+  [
+   "Walt Whitman",
+   11,
+   0.823
+  ]
+ ],
+ "next_word_diff_dash_minus_comma": 4.3,
+ "boot_ci": [
+  3.256,
+  5.372
+ ]
+}
